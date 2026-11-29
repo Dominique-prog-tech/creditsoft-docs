@@ -1620,7 +1620,9 @@ const VERWACHT = {
   // C3 (09/11/2026): het merkteken is het blok Herziening met een getal, niet meer de zin "draagt nog geen referte-index" (de demo geeft
   // haar variabiliteiten sinds de demostap een letter).
   'herfinanciering-lijst':      /(Netto besparing|Économie nette)[\s\S]*DEMO-\d+[\s\S]*€\s?\d/,
-  'kredietdossier-herfinanciering': /(Netto besparing|Économie nette)[\s\S]*(Wederbeleggingsvergoeding|Indemnité de remploi)/,
+  // De opbouw staat enkel in innerText als ze OPENGEKLAPT is (een dichte <details> verbergt haar): dit merkteken bewijst de klik.
+  // ⚠️ In de volgorde van het blok: eerst de vergoeding die afgaat, de netto besparing als laatste regel (de eerste ronde had ze omgekeerd).
+  'kredietdossier-herfinanciering': /(Wederbeleggingsvergoeding|Indemnité de remploi)[\s\S]*(Netto besparing|Économie nette)/,
   'kredietdossier-contract-herziening': /^(?=[\s\S]*(Voorstel:\s\d|Proposition\s:\s\d))[\s\S]*(Herziening op \d\d\/\d\d\/\d{4}: indicatief \d|Révision le \d\d\/\d\d\/\d{4} : indicatif \d)/,
   'kredietdossier-herziening-voorbij': /(Rentevoet sinds \d\d\/\d\d\/\d{4}: \d|Taux depuis le \d\d\/\d\d\/\d{4} : \d)/,
   'kredietdossier-aflossingstabel-herziening': /(Herziening op \d\d\/\d\d\/\d{4}: [\d,]+ %, herberekend|Révision le \d\d\/\d\d\/\d{4} : [\d,]+ %, recalculé)/,
