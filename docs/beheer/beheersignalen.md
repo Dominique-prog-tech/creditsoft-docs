@@ -15,7 +15,7 @@ De kaart bovenaan rekent uit wat de ronde van vandaag zou opleveren:
 - hoeveel **nieuwe taken voor een renteherziening**;
 - hoeveel **jaarlijkse checks** er vandaag zijn, en hoeveel akten de komende 30 dagen verjaren;
 - hoeveel dossiers er **te herbekijken** zijn;
-- hoeveel nieuwe **herfinancieringskansen** er zijn.
+- hoeveel nieuwe **herfinancieringskansen** er zijn. Is er geen marktrente, of is ze ouder dan 60 dagen, dan staat er dat er **niet gerekend** is, en niet "0": zonder recente marktrente weet CreditSoft het niet.
 
 Het is een berekening: er wordt niets aangemaakt. Ook een signaal dat uit staat, telt mee, zodat u ziet wat het zou geven voor u het aanzet.
 
