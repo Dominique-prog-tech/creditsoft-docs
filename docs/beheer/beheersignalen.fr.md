@@ -15,7 +15,7 @@ La carte du haut calcule ce que la tournée du jour donnerait :
 - combien de **nouvelles tâches pour une révision du taux** ;
 - combien de **contrôles annuels** il y a aujourd'hui, et combien d'actes ont leur anniversaire dans les 30 prochains jours ;
 - combien de dossiers sont **à revoir** ;
-- combien de nouvelles **opportunités de refinancement** il y a.
+- combien de nouvelles **opportunités de refinancement** il y a. S'il n'y a pas de taux du marché, ou s'il date de plus de 60 jours, la carte indique qu'elles ne sont **pas calculées**, et non « 0 » : sans taux du marché récent, CreditSoft ne le sait pas.
 
 C'est un calcul : rien n'est créé. Un signal désactivé compte aussi, pour que vous voyiez ce qu'il donnerait avant de l'activer.
 
