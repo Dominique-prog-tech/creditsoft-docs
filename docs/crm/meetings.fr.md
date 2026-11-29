@@ -31,15 +31,30 @@ Cliquez sur une plage libre. Dans la fenêtre qui s'ouvre, vous renseignez :
 - **Contact** — la relation que vous rencontrez.
 - **Apporteur** — si le rendez-vous passe par un apporteur.
 - **Lieu** — le bureau, chez le client, ou une adresse.
+- **Lien vidéo** — le lien de l'appel vidéo, si vous vous rencontrez en ligne (voir [Un appel vidéo](#un-appel-video)).
 - **Responsables** — un responsable principal (qui détermine la couleur) et éventuellement des collègues supplémentaires.
 
-![La fenêtre d’un rendez-vous, ici existant : titre, responsable principal et responsables supplémentaires, dates et heures de début et de fin, journée entière, récurrence, lieu, contact, apporteur, les deux cases pour la confirmation, et une description.](../images/afspraak-venster-fr.png "Tout ce qui concerne un rendez-vous, sur un seul écran")
+![La fenêtre d’un rendez-vous, ici existant : titre, responsable principal et responsables supplémentaires, dates et heures de début et de fin, journée entière, récurrence, lieu, lien vidéo, contact, apporteur, les deux cases pour la confirmation, et une description.](../images/afspraak-venster-fr.png "Tout ce qui concerne un rendez-vous, sur un seul écran")
+
+## Un appel vidéo
+
+Si vous vous rencontrez en ligne, collez le lien de l'appel dans **Lien vidéo** : le lien que Teams, Zoom ou Meet vous donne quand vous créez la réunion. Copiez le lien complet ; il commence par `https://`. Si vous saisissez autre chose, par exemple seulement « Teams », le champ indique que ce n'est pas un lien et CreditSoft n'enregistre pas le rendez-vous.
+
+Avec un lien valide, le bouton **Rejoindre** apparaît à côté : il ouvre l'appel dans un nouvel onglet.
+
+Le lien accompagne :
+
+- la **confirmation** au contact ou à l'apporteur, comme ligne *Appel vidéo* sous quand et où ;
+- votre **agenda associé** (Outlook ou Google), dans la description du rendez-vous ;
+- l'**application mobile**.
+
+Si vous modifiez le lien d'un rendez-vous dont une case de confirmation est cochée, la fenêtre de courriel s'ouvre à nouveau, pour que le client reçoive le nouveau lien.
 
 ## Envoyer une confirmation
 
 Sous **Contact** et **Apporteur** figurent deux cases : **Confirmation au contact** et **Confirmation à l'apporteur**. Cochez-en une et enregistrez : la fenêtre de courriel s'ouvre avec la confirmation déjà remplie — le destinataire, l'objet avec la date, et un bloc indiquant quand et où le rendez-vous a lieu.
 
-Si vous modifiez plus tard un rendez-vous dont une case est cochée, la fenêtre de courriel s'ouvre à nouveau si la date, l'heure ou le lieu a changé, y compris quand vous déplacez le rendez-vous dans l'agenda. Pour une autre modification, comme l'objet, elle ne s'ouvre pas.
+Si vous modifiez plus tard un rendez-vous dont une case est cochée, la fenêtre de courriel s'ouvre à nouveau si la date, l'heure, le lieu ou le lien vidéo a changé, y compris quand vous déplacez le rendez-vous dans l'agenda. Pour une autre modification, comme l'objet, elle ne s'ouvre pas.
 
 Si vous choisissez un apporteur qui a coché **E-mails par moment** sur sa fiche (voir [Apporteurs](contributors.fr.md#agrement-et-statut)), **Confirmation à l'apporteur** est déjà cochée. Si vous ne voulez rien lui envoyer cette fois, décochez-la.
 
@@ -48,7 +63,7 @@ Le courriel ne part **pas tout seul**. Vous le relisez, ajoutez éventuellement 
 !!! tip "Où retrouver la confirmation envoyée"
     Sur la fiche du contact ou de l'apporteur, sous **Journal → Courrier**. Vous y voyez ce qui a été envoyé exactement, avec la date et le destinataire.
 
-Le texte lui-même se modifie dans **Administration → Modèles d'e-mail**, modèle *Confirmation de rendez-vous*. Les espaces réservés `{{meeting.subject}}`, `{{meeting.date}}`, `{{meeting.from}}`, `{{meeting.to}}` et `{{meeting.location}}` sont remplis par CreditSoft avec les données du rendez-vous. Si vous préférez ne pas composer vous-même, utilisez `{{meeting.details}}` : c'est un bloc prêt à l'emploi indiquant quand et où.
+Le texte lui-même se modifie dans **Administration → Modèles d'e-mail**, modèle *Confirmation de rendez-vous*. Les espaces réservés `{{meeting.subject}}`, `{{meeting.date}}`, `{{meeting.from}}`, `{{meeting.to}}`, `{{meeting.location}}` et `{{meeting.video}}` (le lien vidéo) sont remplis par CreditSoft avec les données du rendez-vous. Si vous préférez ne pas composer vous-même, utilisez `{{meeting.details}}` : c'est un bloc prêt à l'emploi indiquant quand et où, et le lien vidéo s'il y en a un.
 
 ## Modifier un rendez-vous
 

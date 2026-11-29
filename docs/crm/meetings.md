@@ -31,15 +31,30 @@ Klik op een leeg tijdvak. In het venster dat opent, vult u in:
 - **Contact** — de relatie waarmee u afspreekt.
 - **Aanbrenger** — als de afspraak via een aanbrenger loopt.
 - **Locatie** — kantoor, bij de klant, of een adres.
+- **Videolink** — de link naar het videogesprek, als u online afspreekt (zie [Een videogesprek](#een-videogesprek)).
 - **Verantwoordelijken** — één hoofdverantwoordelijke (die de kleur bepaalt) en eventueel bijkomende collega's.
 
-![Het venster van een afspraak, hier een bestaande: titel, hoofdverantwoordelijke en bijkomende verantwoordelijken, begin- en einddatum met uur, hele dag, terugkerend, locatie, contact, aanbrenger, de twee vinkjes voor de bevestiging, en een omschrijving.](../images/afspraak-venster.png "Alles wat bij één afspraak hoort, op één scherm")
+![Het venster van een afspraak, hier een bestaande: titel, hoofdverantwoordelijke en bijkomende verantwoordelijken, begin- en einddatum met uur, hele dag, terugkerend, locatie, videolink, contact, aanbrenger, de twee vinkjes voor de bevestiging, en een omschrijving.](../images/afspraak-venster.png "Alles wat bij één afspraak hoort, op één scherm")
+
+## Een videogesprek
+
+Spreekt u online af, plak dan de link van het gesprek in **Videolink**: de link die Teams, Zoom of Meet u geeft wanneer u de vergadering maakt. Kopieer de volledige link; ze begint met `https://`. Typt u iets anders, bijvoorbeeld enkel "Teams", dan zegt het veld dat het geen link is en bewaart CreditSoft de afspraak niet.
+
+Met een geldige link verschijnt ernaast de knop **Deelnemen**: die opent het gesprek in een nieuw tabblad.
+
+De link gaat mee:
+
+- in de **bevestiging** aan het contact of de aanbrenger, als regel *Videogesprek* onder wanneer en waar;
+- in uw **gekoppelde agenda** (Outlook of Google), in de omschrijving van de afspraak;
+- in de **mobiele app**.
+
+Wijzigt u de link bij een afspraak waarbij een vinkje voor de bevestiging aan staat, dan opent het mailvenster opnieuw, zodat de klant de nieuwe link krijgt.
 
 ## Een bevestiging sturen
 
 Onder **Contact** en **Aanbrenger** staan twee vinkjes: **Bevestiging naar het contact** en **Bevestiging naar de aanbrenger**. Vinkt u er één aan en bewaart u, dan opent het mailvenster met de bevestiging al ingevuld: de ontvanger, het onderwerp met de datum, en een blok met wanneer en waar de afspraak doorgaat.
 
-Wijzigt u later een afspraak waarbij een vinkje aan staat, dan opent het mailvenster opnieuw als de datum, het uur of de plaats veranderde, ook wanneer u de afspraak in de agenda versleept. Bij een andere wijziging, zoals het onderwerp, opent het niet.
+Wijzigt u later een afspraak waarbij een vinkje aan staat, dan opent het mailvenster opnieuw als de datum, het uur, de plaats of de videolink veranderde, ook wanneer u de afspraak in de agenda versleept. Bij een andere wijziging, zoals het onderwerp, opent het niet.
 
 Kiest u een aanbrenger die op zijn fiche **Mails bij momenten** aangevinkt heeft (zie [Aanbrengers](contributors.md#erkenning-en-status)), dan staat **Bevestiging naar de aanbrenger** al aan. Wil u hem deze keer niets sturen, vink het dan uit.
 
@@ -48,7 +63,7 @@ De mail vertrekt **niet vanzelf**. U leest ze na, voegt eventueel een zin toe, e
 !!! tip "Waar u de verstuurde bevestiging terugvindt"
     Op de fiche van het contact of de aanbrenger, onder **Journaal → Mailverkeer**. Daar staat wat er precies verstuurd is, met datum en ontvanger.
 
-De tekst zelf past u aan bij **Platformbeheer → Mailsjablonen**, sjabloon *Bevestiging afspraak*. De plaatshouders `{{meeting.subject}}`, `{{meeting.date}}`, `{{meeting.from}}`, `{{meeting.to}}` en `{{meeting.location}}` vult CreditSoft in met de gegevens van de afspraak. Wilt u het niet zelf samenstellen, gebruik dan `{{meeting.details}}`: dat is een kant-en-klaar blokje met wanneer en waar.
+De tekst zelf past u aan bij **Platformbeheer → Mailsjablonen**, sjabloon *Bevestiging afspraak*. De plaatshouders `{{meeting.subject}}`, `{{meeting.date}}`, `{{meeting.from}}`, `{{meeting.to}}`, `{{meeting.location}}` en `{{meeting.video}}` (de videolink) vult CreditSoft in met de gegevens van de afspraak. Wilt u het niet zelf samenstellen, gebruik dan `{{meeting.details}}`: dat is een kant-en-klaar blokje met wanneer en waar, en de videolink als die er is.
 
 ## Een afspraak wijzigen
 
