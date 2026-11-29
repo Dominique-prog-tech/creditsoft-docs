@@ -14,13 +14,14 @@ La carte du haut calcule ce que la tournée du jour donnerait :
 
 - combien de **nouvelles tâches pour une révision du taux** ;
 - combien de **contrôles annuels** il y a aujourd'hui, et combien d'actes ont leur anniversaire dans les 30 prochains jours ;
-- combien de dossiers sont **à revoir**.
+- combien de dossiers sont **à revoir** ;
+- combien de nouvelles **opportunités de refinancement** il y a.
 
 C'est un calcul : rien n'est créé. Un signal désactivé compte aussi, pour que vous voyiez ce qu'il donnerait avant de l'activer.
 
 Si un avertissement jaune figure en dessous, certains signaux n'ont ni responsable avec un compte, ni responsable par défaut. Ils ne deviennent pas une tâche. La solution se trouve sous [Qui reçoit la tâche](#qui-recoit-la-tache).
 
-## Les trois signaux
+## Les quatre signaux
 
 Chaque signal a une case **Activé**. En dessous figure l'état :
 
@@ -55,6 +56,21 @@ Une tâche à la date **À revoir le** que quelqu'un a placée sur un [dossier d
 Un dossier abandonné, resté sans suite ou refusé ne reçoit pas de tâche : il se trouve dans une phase finale sans la case *Réussi*. Un dossier en cours garde sa date.
 
 Ce signal est **activé** par défaut.
+
+### Opportunité de refinancement
+
+Une tâche quand un crédit en cours ferait économiser assez en net au client au **taux du marché de votre bureau**. Le calcul de cette économie est expliqué dans [Refinancement](../credit-management/herfinanciering.md#comment-leconomie-nette-est-calculee). Au plus une tâche par contrat et par trimestre, et pas de nouvelle tant que la précédente est encore ouverte. Cette tâche ne cite pas non plus de montant : il vieillit avec le taux du marché. Elle renvoie au contrat et à la liste *Refinancement*.
+
+Ce signal est **désactivé** par défaut.
+
+**Seuils.** Un crédit est une opportunité si l'**écart de taux** (en points de pourcentage, 0,50 par défaut) et l'**économie nette** (3 000 € par défaut) sont tous deux atteints. Les **frais fixes** (2 000 € par défaut) regroupent l'acte, la mainlevée et les frais de dossier. Dans **Comparer avec**, vous choisissez avec quelle période fixe du taux du marché la comparaison se fait, par défaut *Fixe pour toute la durée*. Cliquez ensuite sur **Enregistrer**.
+
+**Taux du marché.** Par période fixe et durée, le taux qu'un client obtient à peu près aujourd'hui. Cliquez sur **Ajouter une ligne**, choisissez la période fixe, indiquez la durée (jusqu'à tant d'années) et le taux, puis enregistrez. Une ligne vaut jusqu'à sa durée incluse : pour un crédit qui a encore 17 ans, la plus petite ligne de 17 ans ou plus compte. S'il n'y a pas de ligne qui couvre la durée, ce crédit n'est pas calculé.
+
+!!! warning "Un ancien taux du marché ne donne pas d'opportunités"
+    Si le taux du marché date de plus de **60 jours**, CreditSoft ne calcule plus : un taux d'il y a des mois donne de fausses opportunités. L'écran indique la date de la dernière mise à jour. Mettez une ligne à jour, et le tableau redevient récent.
+
+Sous le taux du marché figure ce que le calcul n'a pas pu calculer et pourquoi : voir [Ce qui n'est pas calculé](../credit-management/herfinanciering.md#ce-qui-nest-pas-calcule).
 
 ## Quels dossiers comptent
 

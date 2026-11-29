@@ -421,6 +421,12 @@ chaque jour.
     Le bloc n'enregistre rien et recalcule chaque fois que vous ouvrez la fenêtre, avec la liste du moment. Ce n'est pas
     un courrier de la banque : le taux que la banque communique est le bon.
 
+#### Refinancement
+
+Sous la révision, pour chaque contrat, figure ce qu'un **refinancement** rapporterait aujourd'hui au client au taux du marché de votre bureau : *Un refinancement rapporte aujourd'hui ± … € net au client*. Cliquez sur **Comment c'est calculé** pour le détail : le taux actuel et le taux du marché, le solde restant dû, la durée restante, la mensualité actuelle et la nouvelle, l'économie brute, l'indemnité de remploi, les frais fixes et l'économie nette. Sous les seuils de votre bureau, le montant apparaît en gris.
+
+S'il n'y a pas de taux du marché, ou s'il date de plus de 60 jours, rien n'apparaît. Voir [Refinancement](herfinanciering.md) pour la liste sur tous les dossiers.
+
 #### Le tableau d'amortissement
 
 À côté de la mensualité figure **Tableau d'amortissement…**. Il ouvre le tableau d'amortissement de ce contrat, avec les

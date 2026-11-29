@@ -418,6 +418,12 @@ de referte-index van de variabiliteit, en met de lijst van de referte-indexen di
     Het blok bewaart niets en rekent opnieuw telkens u het venster opent, met de lijst van dat moment. Het is geen brief
     van de bank: de rentevoet die de bank meedeelt, is de juiste.
 
+#### Herfinanciering
+
+Onder de herziening, bij elk contract, staat wat **herfinanciering** de klant vandaag zou opleveren aan de marktrente van uw kantoor: *Herfinanciering levert de klant vandaag netto ± € … op*. Klik op **Hoe dit gerekend is** voor de opbouw: de rente nu en de marktrente, het openstaande saldo, de resterende looptijd, de maandlast nu en nieuw, de bruto besparing, de wederbeleggingsvergoeding, de vaste kosten en de netto besparing. Onder de drempels van uw kantoor staat het bedrag er in het grijs bij.
+
+Is er geen marktrente, of is ze ouder dan 60 dagen, dan staat er niets. Zie [Herfinanciering](herfinanciering.md) voor de lijst over alle dossiers heen.
+
 #### De aflossingstabel
 
 Naast de maandlast staat **Aflossingstabel…**. Die opent de aflossingstabel van dit contract, met de bedragen zoals ze
