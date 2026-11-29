@@ -425,6 +425,8 @@ chaque jour.
 
 Sous la révision, pour chaque contrat, figure ce qu'un **refinancement** rapporterait aujourd'hui au client au taux du marché de votre bureau : *Un refinancement rapporte aujourd'hui ± … € net au client*. Cliquez sur **Comment c'est calculé** pour le détail : le taux actuel et le taux du marché, le solde restant dû, la durée restante, la mensualité actuelle et la nouvelle, l'économie brute, l'indemnité de remploi, les frais fixes et l'économie nette. Sous les seuils de votre bureau, le montant apparaît en gris.
 
+![Le bloc Refinancement dans un contrat : Un refinancement rapporte aujourd'hui un montant net au client, avec en dessous Comment c'est calculé déplié : Taux actuel → taux du marché, Solde restant dû, Durée restante, Mensualité actuelle → nouvelle, Économie brute, Indemnité de remploi, Frais fixes et Économie nette.](../images/kredietdossier-herfinanciering-fr.png "Ce qu'un refinancement de ce contrat rapporte aujourd'hui")
+
 S'il n'y a pas de taux du marché, ou s'il date de plus de 60 jours, rien n'apparaît. Voir [Refinancement](herfinanciering.md) pour la liste sur tous les dossiers.
 
 #### Le tableau d'amortissement

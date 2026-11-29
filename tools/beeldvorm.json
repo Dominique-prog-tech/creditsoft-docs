@@ -773,7 +773,7 @@
   },
   "beheersignalen": {
     "breedte": 1280,
-    "hoogte": 1040
+    "hoogte": 1720
   },
   "keuzelijsten-aflossingswijze": {
     "breedte": 1280,
@@ -861,6 +861,18 @@
       "kies": ".dxbl-popup",
       "bevat": "Wie tekent|Qui signe",
       "minBreed": 400
+    }
+  },
+  "herfinanciering-lijst": {
+    "breedte": 1700,
+    "hoogte": 860
+  },
+  "kredietdossier-herfinanciering": {
+    "breedte": 1700,
+    "hoogte": 1500,
+    "element": {
+      "kies": "[data-herfinanciering]",
+      "minBreed": 300
     }
   }
 }

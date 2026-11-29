@@ -2,7 +2,7 @@
 
 Een krediet dat geakteerd is, vraagt later nog aandacht: een renteherziening die eraan komt, de verjaardag van de akte, een dossier dat u wou herbekijken. Op dit scherm bepaalt u voor welke van die gelegenheden CreditSoft **zelf een taak maakt** voor de eigenaar van het dossier. Dat gebeurt elke ochtend om 6 uur, één keer per gelegenheid.
 
-![Het scherm Beheersignalen: bovenaan de kaart Wat de ronde vandaag zou doen met drie regels, het aantal nieuwe taken voor een renteherziening, de jaarlijkse checks van vandaag en de akten die de komende 30 dagen verjaren, en het aantal dossiers om te herbekijken. Daaronder een kaart per signaal met een vinkje Aan en de stand: Renteherziening nadert met het veld Hoeveel dagen vooraf, Jaarlijkse check en Herbekijken op. Onderaan de keuze van de verantwoordelijke bij een dossier zonder eigenaar.](../images/beheersignalen.png "Welke signalen een taak worden, en wat dat vandaag zou geven"){ .volle-breedte }
+![Het scherm Beheersignalen: bovenaan de kaart Wat de ronde vandaag zou doen met het aantal nieuwe taken voor een renteherziening, de jaarlijkse checks van vandaag, de akten die de komende 30 dagen verjaren, het aantal dossiers om te herbekijken en de nieuwe herfinancieringskansen. Daaronder een kaart per signaal met een vinkje Aan en de stand: Renteherziening nadert met het veld Hoeveel dagen vooraf, Jaarlijkse check, Herbekijken op, en Herfinancieringskans met de Drempels en de Marktrente. Onderaan de keuze van de verantwoordelijke bij een dossier zonder eigenaar.](../images/beheersignalen.png "Welke signalen een taak worden, en wat dat vandaag zou geven"){ .volle-breedte }
 
 ## Het scherm openen
 

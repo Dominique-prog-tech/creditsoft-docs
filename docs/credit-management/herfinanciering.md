@@ -8,6 +8,8 @@ Klik in het menu links op **Herfinanciering**, onder *Krediet*. U ziet het menu-
 
 ## Wat er in de lijst staat
 
+![De lijst Herfinanciering met de kolommen Dossier, Aanvragers, Rente nu, Marktrente, Openstaand, Rest (jaar), Maandlast nu, Maandlast nieuw en Netto besparing, de grootste netto besparing bovenaan, en bovenaan de keuze Enkel kansen.](../images/herfinanciering-lijst.png "De herfinancieringskansen, de grootste besparing eerst"){ .volle-breedte }
+
 | Kolom | Wat het betekent |
 |---|---|
 | **Dossier** · **Aanvragers** | Het dossier en wie het krediet aanging |
