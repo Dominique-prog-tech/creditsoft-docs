@@ -14,13 +14,14 @@ De kaart bovenaan rekent uit wat de ronde van vandaag zou opleveren:
 
 - hoeveel **nieuwe taken voor een renteherziening**;
 - hoeveel **jaarlijkse checks** er vandaag zijn, en hoeveel akten de komende 30 dagen verjaren;
-- hoeveel dossiers er **te herbekijken** zijn.
+- hoeveel dossiers er **te herbekijken** zijn;
+- hoeveel nieuwe **herfinancieringskansen** er zijn.
 
 Het is een berekening: er wordt niets aangemaakt. Ook een signaal dat uit staat, telt mee, zodat u ziet wat het zou geven voor u het aanzet.
 
 Staat er een gele melding onder, dan zijn er signalen zonder eigenaar met een account en zonder standaardverantwoordelijke. Die worden geen taak. Hoe u dat oplost, leest u bij [Wie de taak krijgt](#wie-de-taak-krijgt).
 
-## De drie signalen
+## De vier signalen
 
 Elk signaal heeft een vinkje **Aan**. Daaronder staat de stand:
 
@@ -55,6 +56,21 @@ Een taak op de datum **Herbekijken op** die iemand op een [kredietdossier](../cr
 Een dossier dat afviel, zonder gevolg bleef of geweigerd werd, krijgt geen taak: het staat in een eindfase zonder het vinkje *Geslaagd*. Een lopend dossier houdt zijn datum.
 
 Dit signaal staat standaard **aan**.
+
+### Herfinancieringskans
+
+Een taak wanneer een lopend krediet de klant aan de **marktrente van uw kantoor** netto genoeg zou besparen. Hoe die besparing gerekend wordt, leest u bij [Herfinanciering](../credit-management/herfinanciering.md#hoe-de-netto-besparing-gerekend-is). Hoogstens één taak per contract per kwartaal, en geen nieuwe zolang de vorige nog open staat. Ook deze taak noemt geen bedrag: dat veroudert met de marktrente. Ze verwijst naar het contract en naar de lijst *Herfinanciering*.
+
+Dit signaal staat standaard **uit**.
+
+**Drempels.** Een krediet is een kans als het **renteverschil** (in procentpunt, standaard 0,50) én de **netto besparing** (standaard € 3.000) allebei gehaald worden. De **vaste kosten** (standaard € 2.000) zijn akte, handlichting en dossierkosten samen. Bij **Vergelijken met** kiest u met welke vaste periode uit de marktrente vergeleken wordt, standaard *Vast voor de hele looptijd*. Klik daarna op **Bewaren**.
+
+**Marktrente.** Per vaste periode en looptijd de rente die een klant vandaag ongeveer krijgt. Klik op **Rij toevoegen**, kies de vaste periode, vul de looptijd (tot en met zoveel jaar) en de rente in, en bewaar. Een rij geldt tot en met haar looptijd: voor een krediet met nog 17 jaar telt de kleinste rij van 17 jaar of meer. Staat er geen rij die de looptijd dekt, dan wordt dat krediet niet gerekend.
+
+!!! warning "Een oude marktrente geeft geen kansen"
+    Is de marktrente ouder dan **60 dagen**, dan rekent CreditSoft niet meer: een rente van maanden geleden geeft valse kansen. Het scherm zegt wanneer ze laatst bijgewerkt werd. Werk één rij bij, en de tabel is weer vers.
+
+Onder de marktrente staat wat de berekening niet kon rekenen en waarom: zie [Wat niet gerekend wordt](../credit-management/herfinanciering.md#wat-niet-gerekend-wordt).
 
 ## Welke dossiers meetellen
 
