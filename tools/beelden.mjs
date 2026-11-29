@@ -195,7 +195,12 @@ const SCHOTEN = [
   ['documentbibliotheek',          '/document-library'],
   ['taken-overzicht',              '/taken'],
   ['notities-lijst',               '/notities'],   // mak12
-  ['opvolging-na-akte',            '/krediet/opvolging-na-akte'],   // mak6 — vraagt td12 in de demo (status + instelling)
+  ['opvolging-na-akte',            '/krediet/opvolging-na-akte'],
+  // g6 (29/11/2026): de herfinancieringskansen, de grootste besparing eerst (de lijst sorteert zelf).
+  ['herfinanciering-lijst',        '/krediet/herfinanciering', async p => {
+      await p.locator('.dxbl-grid-table tbody tr td').first().waitFor({ timeout: 20000 });
+      await p.waitForTimeout(1500);
+  }],   // mak6 — vraagt td12 in de demo (status + instelling)
   // ── mak13 (02/10/2026): dossiers in bulk overdragen ──
   // Filter op een eigenaar, de pagina aanvinken, Overdragen… en een collega kiezen: pas dán staat er een samenvatting.
   // ⚠️ Het menu-item en niet getByText: "Lotte Cools" staat ook in de kolom Eigenaar, en een klik op die CEL filtert
@@ -748,6 +753,21 @@ const SCHOTEN = [
       const regels = await blok.locator('.adm-card').evaluateAll(ks => ks.map(k => k.querySelectorAll('li').length));
       if (regels.length !== 2 || regels.some(n => n === 0))
         throw new Error(`het opvolgingsblok hoort twee gevulde kaarten te tonen, gezien: ${JSON.stringify(regels)}`);
+  }],
+  // g6 (29/11/2026): het blok Herfinanciering in het contract, met de opbouw opengeklapt. Een uitsnede van het blok zelf.
+  ['kredietdossier-herfinanciering', `/credit-files/${ID.dossierHerfinanciering}`, async p => {
+      const venster = p.locator('.dxbl-popup').filter({ hasText: /Contract bewerken|Modifier le contrat/ });
+      for (let i = 0; i < 3 && !(await venster.count()); i++) {
+        await p.getByRole('gridcell', { name: /C-1581-1/ }).first().dblclick();
+        await p.waitForTimeout(2500);
+      }
+      const blok = venster.locator('[data-herfinanciering]');
+      await blok.waitFor({ timeout: 15000 });
+      if (await blok.getAttribute('data-herfinanciering') !== 'Kans')
+        throw new Error(`het blok toont geen kans maar "${await blok.getAttribute('data-herfinanciering')}": kijk de demo-marktrente en DEMO-2580 na`);
+      await blok.locator('summary').click();
+      await p.waitForTimeout(800);
+      await blok.scrollIntoViewIfNeeded();
   }],
   ['kredietdossier-contract-herziening', `/credit-files/${ID.dossierOpvolging}`, async p => {
       // ⚠️ Een dubbelklik vlak na het laden valt soms in het niets (het circuit is er nog niet) — dan opnieuw.
@@ -1599,6 +1619,8 @@ const VERWACHT = {
   // F7 golf 2 (1.218.0): ook de zin onder de vier velden uit het aanbod, die enkel bij die velden staat.
   // C3 (09/11/2026): het merkteken is het blok Herziening met een getal, niet meer de zin "draagt nog geen referte-index" (de demo geeft
   // haar variabiliteiten sinds de demostap een letter).
+  'herfinanciering-lijst':      /(Netto besparing|Économie nette)[\s\S]*DEMO-\d+[\s\S]*€\s?\d/,
+  'kredietdossier-herfinanciering': /(Netto besparing|Économie nette)[\s\S]*(Wederbeleggingsvergoeding|Indemnité de remploi)/,
   'kredietdossier-contract-herziening': /^(?=[\s\S]*(Voorstel:\s\d|Proposition\s:\s\d))[\s\S]*(Herziening op \d\d\/\d\d\/\d{4}: indicatief \d|Révision le \d\d\/\d\d\/\d{4} : indicatif \d)/,
   'kredietdossier-herziening-voorbij': /(Rentevoet sinds \d\d\/\d\d\/\d{4}: \d|Taux depuis le \d\d\/\d\d\/\d{4} : \d)/,
   'kredietdossier-aflossingstabel-herziening': /(Herziening op \d\d\/\d\d\/\d{4}: [\d,]+ %, herberekend|Révision le \d\d\/\d\d\/\d{4} : [\d,]+ %, recalculé)/,

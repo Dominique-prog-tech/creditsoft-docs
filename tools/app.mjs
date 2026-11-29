@@ -67,6 +67,9 @@ export const ID = {
   // C3 (09/11/2026): het dossier van C-1562-1, een 1/1/1-contract met voorbije herzieningen; cap, floor en begin-index uit de demostap
   // "Herziening in de demo" (AanvullenHerzieningAsync). Gekozen met een query op tenant_demo.
   dossierHerziening: 'c5b80752-69e5-46dd-a553-40dc39dfa695',
+  // g6 (29/11/2026): DEMO-2580, één contract C-1581-1 (gelijkblijvend, € 223.000 aan 4,49 %, akte 24/06/2026: vóór de vaste klok van
+  // 1 september). Aan de demo-marktrente een herfinancieringskans. Gekozen met een query op tenant_demo.
+  dossierHerfinanciering: '3f3ababd-e624-4a49-a76c-3875142295ec',
   // DEMO-1387 (F7 laag 3, 07/11/2026) — een lopende aankoop (Kredietaanbod getekend, nog geen akte) met kredietdoel Aankoop,
   // aankoopprijs 298.000, gevraagd krediet 238.000 en enige eigen woning ja. Zonder compromis of akte rekent de raming met
   // vandaag, dus met de vaste klok van de ronde (01/09/2026). Gekozen met een query na de knop "Opvolging, aflossingstabel,

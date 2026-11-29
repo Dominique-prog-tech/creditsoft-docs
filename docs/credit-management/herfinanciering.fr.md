@@ -8,6 +8,8 @@ Cliquez dans le menu de gauche sur **Refinancement**, sous *Crédit*. Vous voyez
 
 ## Ce que contient la liste
 
+![La liste Refinancement avec les colonnes Dossier, Demandeurs, Taux actuel, Taux marché, Solde, Reste (ans), Mensualité, Nouvelle mens. et Économie nette, la plus grande économie nette en haut, et en haut le choix Uniquement les opportunités.](../images/herfinanciering-lijst-fr.png "Les opportunités de refinancement, la plus grande économie d'abord"){ .volle-breedte }
+
 | Colonne | Ce que cela signifie |
 |---|---|
 | **Dossier** · **Demandeurs** | Le dossier et qui a contracté le crédit |
