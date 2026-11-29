@@ -1570,7 +1570,8 @@ const VERWACHT = {
   'rollen':                     /(Rechten|Droits) — Tenant-beheerder/,
   'aanbrenger-groepering':      /Groepering|Groupement/i,
   'afspraken-per-medewerker':   /Samengevoegd|Fusionné/,   // de echte controle telt de kolommen, in het recept
-  'afspraak-venster':           /Terugkerend|Récurrent|Hele dag|Journée entière/i,
+  // g13 (29/11/2026): het veld Videolink moet in beeld staan (enkel in het afspraakvenster), naast een woord dat het venster zelf bewijst.
+  'afspraak-venster':           /^(?=[\s\S]*(Videolink|Lien vidéo))[\s\S]*(Terugkerend|Récurrent|Hele dag|Journée entière)/i,
   'keuzelijsten':               /Nationaliteit|Nationalité/,
   'rapporten-periode':          /Afdrukken|Imprimer/,
   'professionals-fiche':        /Baken Immo Aalst/,

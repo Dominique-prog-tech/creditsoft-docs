@@ -590,7 +590,7 @@
   "afspraak-venster": {
     "route": "/crm/afspraken",
     "app": {
-      "sha": "b5aa36b7eeaced62d2137e18cf507f357950dd57",
+      "sha": "17dd55f26818858b6b72c12be982c302f82f9807",
       "vuil": true
     }
   },
@@ -1206,7 +1206,7 @@
   "afspraak-venster-fr": {
     "route": "/crm/afspraken",
     "app": {
-      "sha": "b5aa36b7eeaced62d2137e18cf507f357950dd57",
+      "sha": "17dd55f26818858b6b72c12be982c302f82f9807",
       "vuil": true
     }
   },
