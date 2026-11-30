@@ -36,6 +36,8 @@ Klik op een leeg tijdvak. In het venster dat opent, vult u in:
 
 ![Het venster van een afspraak, hier een bestaande: titel, hoofdverantwoordelijke en bijkomende verantwoordelijken, begin- en einddatum met uur, hele dag, terugkerend, locatie, videolink, contact, aanbrenger, de twee vinkjes voor de bevestiging, en een omschrijving.](../images/afspraak-venster.png "Alles wat bij één afspraak hoort, op één scherm")
 
+Klik op **Bewaren** om de afspraak te bewaren. Klikt u op **Annuleren** of drukt u op Escape nadat u iets gewijzigd hebt, dan vraagt CreditSoft eerst of u wil sluiten zonder te bewaren: kies **Blijven** om verder te werken, of **Sluiten** om de wijziging te laten vallen.
+
 ## Een videogesprek
 
 Spreekt u online af, plak dan de link van het gesprek in **Videolink**: de link die Teams, Zoom of Meet u geeft wanneer u de vergadering maakt. Kopieer de volledige link; ze begint met `https://`. Typt u iets anders, bijvoorbeeld enkel "Teams", dan zegt het veld dat het geen link is en bewaart CreditSoft de afspraak niet.
