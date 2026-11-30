@@ -5,7 +5,7 @@ Hier legt u vast wie er wanneer niet is, en op welke dagen uw kantoor dicht is. 
 
 ## Een periode invoeren
 
-![Het scherm Verlof & sluitingsdagen met drie periodes: een meerdaags verlof, een opleidingsdag en een kantoorsluiting met de aanduiding Hele kantoor, elk met de datums, het aantal dagen, het soort en een nota.](../images/afwezigheden.png "Verlof en sluitingsdagen")
+![Het scherm Verlof & sluitingsdagen met drie periodes: een meerdaags verlof, een opleidingsdag en een kantoorsluiting met de aanduiding Hele kantoor, elk met de datums, het aantal dagen, het soort, de stand Goedgekeurd en een nota. Bovenaan de filters op jaar, soort en stand.](../images/afwezigheden.png "Verlof en sluitingsdagen")
 
 Klik **Toevoegen**. Het **soort** bepaalt de rest van het venster:
 
