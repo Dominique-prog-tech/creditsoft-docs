@@ -114,7 +114,7 @@
   "afwezigheden": {
     "route": "/beheer/afwezigheden",
     "app": {
-      "sha": "1d6ddf934d356776a091c702b079c61a89a7850b",
+      "sha": "5faea750d0c07187a2a58215ba631f0580662f53",
       "vuil": true
     }
   },
@@ -198,7 +198,7 @@
   "platformbeheer-hub": {
     "route": "/administration",
     "app": {
-      "sha": "1d6ddf934d356776a091c702b079c61a89a7850b",
+      "sha": "5faea750d0c07187a2a58215ba631f0580662f53",
       "vuil": true
     }
   },
@@ -275,7 +275,7 @@
   "mijn-gegevens": {
     "route": "/account/mijn-gegevens",
     "app": {
-      "sha": "1d6ddf934d356776a091c702b079c61a89a7850b",
+      "sha": "5faea750d0c07187a2a58215ba631f0580662f53",
       "vuil": true
     }
   },
@@ -730,7 +730,7 @@
   "afwezigheden-fr": {
     "route": "/beheer/afwezigheden",
     "app": {
-      "sha": "1d6ddf934d356776a091c702b079c61a89a7850b",
+      "sha": "5faea750d0c07187a2a58215ba631f0580662f53",
       "vuil": true
     }
   },
@@ -814,7 +814,7 @@
   "platformbeheer-hub-fr": {
     "route": "/administration",
     "app": {
-      "sha": "1d6ddf934d356776a091c702b079c61a89a7850b",
+      "sha": "5faea750d0c07187a2a58215ba631f0580662f53",
       "vuil": true
     }
   },
@@ -891,7 +891,7 @@
   "mijn-gegevens-fr": {
     "route": "/account/mijn-gegevens",
     "app": {
-      "sha": "1d6ddf934d356776a091c702b079c61a89a7850b",
+      "sha": "5faea750d0c07187a2a58215ba631f0580662f53",
       "vuil": true
     }
   },

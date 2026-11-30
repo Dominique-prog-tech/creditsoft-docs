@@ -5,7 +5,7 @@ Vous consignez ici qui est absent et quand, et les jours où votre bureau est fe
 
 ## Encoder une période
 
-![L'écran Congés & jours de fermeture avec trois périodes : un congé de plusieurs jours, une journée de formation et une fermeture du bureau signalée par la mention Tout le bureau, chacune avec ses dates, son nombre de jours, son type, l'état Approuvé et une note. En haut, les filtres par année, type et état.](../images/afwezigheden-fr.png "Congés et jours de fermeture")
+![L'écran Congés & jours de fermeture avec cinq périodes : un congé demandé, deux journées de formation, un congé de plusieurs jours et une fermeture du bureau signalée par la mention Tout le bureau, chacune avec ses dates, son nombre de jours, son type, l'état (Demandé ou Approuvé) et une note. En haut, les filtres par année, type et état.](../images/afwezigheden-fr.png "Congés et jours de fermeture")
 
 Cliquez sur **Ajouter**. Le **type** détermine le reste de la fenêtre :
 
