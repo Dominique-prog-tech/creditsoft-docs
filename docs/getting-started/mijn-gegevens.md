@@ -67,6 +67,20 @@ Soms staat er een melding in het blok:
 
 Wordt uw gekoppelde agenda niet meer bijgewerkt, dan staat dat ook bovenaan de [agenda](../crm/meetings.md).
 
+## Verlof aanvragen { #verlof-aanvragen }
+
+In het blok **Mijn verlof** vraagt u zelf verlof of een opleiding aan, of meldt u dat u ziek bent. Klik **Verlof
+aanvragen**, kies het soort, vul de periode in (van tot en met) en klik **Aanvragen**.
+
+- **Verlof** en **Opleiding** wachten op wie verlof beheert in uw kantoor. U ziet de stand in de lijst: *Aangevraagd*,
+  *Goedgekeurd* of *Geweigerd*, met de reden bij een weigering. De beslissing verschijnt ook een week lang in uw belletje.
+- **Ziekte** geldt meteen; u hoeft niet op een akkoord te wachten.
+- Zolang een aanvraag wacht, kunt u ze **intrekken**. Is er al beslist en wilt u iets wijzigen, vraag het dan aan wie
+  verlof beheert.
+
+Een aanvraag die wacht, staat al lichter gearceerd in de [agenda](../crm/meetings.md); na goedkeuring zoals elk verlof.
+Hoe wie verlof beheert beslist, leest u bij [Verlof & sluitingsdagen](../beheer/afwezigheden.md#verlofaanvragen).
+
 ## Wat u hier niet kunt wijzigen
 
 **Uw naam, uw e-mailadres en uw functie** staan er niet bij. Die worden centraal beheerd — ze horen bij uw

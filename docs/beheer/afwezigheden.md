@@ -24,6 +24,26 @@ ingevuld, dan zet CreditSoft ze recht in plaats van te klagen.
 
 De **nota** is vrij en optioneel — handig voor "bereikbaar per mail" of "vervangen door Ann".
 
+## Verlofaanvragen beoordelen { #verlofaanvragen }
+
+Een medewerker kan zelf **verlof of een opleiding aanvragen** op [Mijn gegevens](../getting-started/mijn-gegevens.md#verlof-aanvragen).
+Zo'n aanvraag staat hier met de stand **Aangevraagd**, tot iemand die verlof beheert erover beslist. Ziekte meldt een
+medewerker ook zelf, maar die wacht niet op een akkoord: ze staat meteen op **Goedgekeurd**. Wat u hier zelf invoert, is
+ook meteen goedgekeurd.
+
+U ziet dat er een aanvraag wacht:
+
+- aan het **belletje** rechtsboven, met een melding per aanvraag;
+- aan een balk bovenaan **Platformbeheer**;
+- in de klassieke werkwijze aan een **teller** naast *Verlof en feestdagen* in het menu.
+
+Kies bij de filter **Alle standen** de stand **Te beoordelen** om enkel de wachtende aanvragen te zien. Open een aanvraag
+en klik **Goedkeuren**, of vul een **reden** in en klik **Weigeren**. Zonder reden kunt u niet weigeren: de medewerker
+leest ze op zijn Mijn gegevens. Een datum rechtzetten mag eerst; klik dan op **Bewaren**.
+
+De medewerker krijgt de beslissing een week lang te zien in zijn belletje. Een geweigerde aanvraag blijft in de lijst
+staan met de stand **Geweigerd**, maar telt nergens meer mee.
+
 ## Wat u in de agenda ziet
 
 ![De agenda in kolomweergave: de kolommen van twee afwezige medewerkers zijn diagonaal gearceerd, de andere kolommen zijn gewoon wit.](../images/agenda-afwezigheid.png "Gearceerde kolommen in de agenda")
@@ -33,6 +53,8 @@ De **nota** is vrij en optioneel — handig voor "bereikbaar per mail" of "verva
   dicht is — persoonlijk verlof zou er anders lijken te gelden voor iedereen.
 - Een **sluitingsdag** krijgt een dichtere arcering dan persoonlijk verlof, zodat u de twee uit elkaar houdt
   wanneer ze op dezelfde dag vallen.
+- Een **aanvraag die nog wacht**, krijgt een lichtere arcering, met de regel *Verlof aangevraagd* in de legende. Zo
+  ziet wie een afspraak plant dat iemand die dag misschien weg is. Een geweigerde aanvraag ziet u niet.
 
 !!! warning "Afwezigheid blokkeert niets"
     U kunt op een gearceerde dag nog altijd een afspraak zetten — soms moet dat. En een klant die **online**
