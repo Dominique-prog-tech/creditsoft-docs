@@ -216,6 +216,26 @@ Vous déterminez par apporteur s'il voit l'onglet des commissions et celui des d
 !!! warning "Un apporteur ne voit que ses propres données"
     Le portail est cloisonné par apporteur. Un bureau voit les dossiers de ses propres collaborateurs, mais jamais ceux d'un autre bureau.
 
+## Voir le portail comme l'apporteur
+
+Avec le bouton **Voir comme l'apporteur** à côté de **Portail**, vous ouvrez le portail apporteur tel que cet apporteur le voit, dans un
+nouvel onglet. Vous n'avez pas besoin de l'accès de l'apporteur, et vous restez vous-même connecté à CreditSoft. Pratique pour guider
+un apporteur dans son portail, ou pour montrer lors d'une démo ce que voit un intermédiaire.
+
+- Vous voyez **son** aperçu, **ses** dossiers (le dossier lui-même aussi), ses clients apportés, ses commissions et ses documents,
+  exactement comme il les voit.
+- Une bande en haut indique qu'il s'agit d'un aperçu. Avec **Fermer l'aperçu**, vous revenez à la fiche de l'apporteur.
+- Dans l'aperçu, **vous ne pouvez rien modifier** : rien enregistrer, ne transmettre aucun client, ne démarrer aucun dossier, ne
+  comptabiliser aucun décompte. Si vous essayez malgré tout, CreditSoft indique qu'il s'agit d'un aperçu.
+- Vos autres onglets dans CreditSoft continuent de fonctionner comme d'habitude.
+
+Le bouton est présent pour qui peut gérer l'accès au portail. Il est désactivé pour un apporteur sans numéro de l'application
+précédente : pour lui, il n'existe pas encore de portail. Chaque aperçu laisse une ligne dans le **Journal des actions**, avec qui a
+regardé et en tant que quel apporteur.
+
+!!! note "Un aperçu dure deux heures"
+    Ensuite, ou après un redémarrage de CreditSoft, vous l'ouvrez à nouveau avec le bouton.
+
 ## Définir un remplacement
 
 Si un apporteur dépend d'un bureau, le bloc **Remplacement** figure en bas de sa fiche. Vous y permettez à un autre apporteur du même
@@ -226,8 +246,8 @@ portail.
 
 ## Enregistrer
 
-La barre de boutons du bas reste visible. Les boutons se trouvent à droite : **Enregistrer**, **Portail**
-et **Annuler**, avec **Supprimer** à distance, tout au bout — il est mis à l'écart, car on le clique
+La barre de boutons du bas reste visible. Les boutons se trouvent à droite : **Enregistrer**, **Portail**,
+**Voir comme l'apporteur** et **Annuler**, avec **Supprimer** à distance, tout au bout — il est mis à l'écart, car on le clique
 rarement et jamais volontiers par erreur.
 
 S'il manque quelque chose, comme le nom ou la langue des documents, ou si une donnée n'est pas correcte, la bande en haut de la fiche indique ce qu'il reste à vérifier : *Encore 1 point à vérifier :* avec le champ concerné. Rien n'est enregistré tant que tout n'est pas en ordre. Une **adresse e-mail invalide** est signalée en direct sous le champ pendant que vous tapez. Les **numéros de téléphone sont mis en forme** dans la notation officielle : si vous tapez `09/3724829`, vous lirez `09 372 48 29` après l'enregistrement.
