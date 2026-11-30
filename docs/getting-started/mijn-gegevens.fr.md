@@ -72,6 +72,20 @@ Un message apparaît parfois dans le bloc :
 
 Si votre agenda associé n'est plus mis à jour, c'est aussi indiqué en haut de l'[agenda](../crm/meetings.md).
 
+## Demander un congé { #verlof-aanvragen }
+
+Dans le bloc **Mes congés**, vous demandez vous-même un congé ou une formation, ou signalez que vous êtes malade.
+Cliquez sur **Demander un congé**, choisissez le type, indiquez la période (du … au … inclus) et cliquez sur **Demander**.
+
+- Un **congé** et une **formation** attendent le responsable des congés de votre bureau. Vous voyez l'état dans la liste :
+  *Demandé*, *Approuvé* ou *Refusé*, avec le motif en cas de refus. La décision apparaît aussi une semaine dans votre cloche.
+- Une **maladie** vaut immédiatement ; vous n'attendez pas d'accord.
+- Tant qu'une demande attend, vous pouvez la **retirer**. Si une décision est déjà prise et que vous voulez changer
+  quelque chose, demandez-le au responsable des congés.
+
+Une demande en attente apparaît déjà avec une hachure plus légère dans l'[agenda](../crm/meetings.md) ; après approbation,
+comme tout congé. La façon dont le responsable décide est expliquée dans [Congés & jours de fermeture](../beheer/afwezigheden.md#verlofaanvragen).
+
 ## Ce que vous ne pouvez pas modifier ici
 
 **Vos nom, adresse e-mail et fonction** n'y figurent pas. Ils sont gérés de manière centrale — ils relèvent de

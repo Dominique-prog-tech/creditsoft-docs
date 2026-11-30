@@ -25,6 +25,26 @@ inversé les dates, CreditSoft les remet dans l'ordre au lieu de se plaindre.
 
 La **note** est libre et facultative — pratique pour « joignable par e-mail » ou « remplacé par Ann ».
 
+## Décider des demandes de congé { #verlofaanvragen }
+
+Un collaborateur peut lui-même **demander un congé ou une formation** dans [Mes données](../getting-started/mijn-gegevens.md#verlof-aanvragen).
+Une telle demande figure ici avec l'état **Demandé**, jusqu'à ce qu'un responsable des congés décide. Un collaborateur
+signale aussi lui-même une maladie, mais elle n'attend pas d'accord : elle est immédiatement **Approuvé**. Ce que vous
+encodez vous-même ici est aussi approuvé d'emblée.
+
+Vous voyez qu'une demande attend :
+
+- à la **cloche** en haut à droite, avec une notification par demande ;
+- à un bandeau en haut de l'**Administration** ;
+- dans le mode de travail classique, à un **compteur** à côté de *Congés et jours fériés* dans le menu.
+
+Dans le filtre **Tous les états**, choisissez **À décider** pour ne voir que les demandes en attente. Ouvrez une demande
+et cliquez sur **Approuver**, ou indiquez un **motif** et cliquez sur **Refuser**. Sans motif, vous ne pouvez pas
+refuser : le collaborateur le lit dans ses Mes données. Corriger une date reste possible ; cliquez alors sur **Enregistrer**.
+
+Le collaborateur voit la décision pendant une semaine dans sa cloche. Une demande refusée reste dans la liste avec
+l'état **Refusé**, mais ne compte plus nulle part.
+
 ## Ce que vous voyez dans l'agenda
 
 ![L'agenda en vue par colonnes : les colonnes de deux collaborateurs absents sont hachurées en diagonale, les autres colonnes restent blanches.](../images/agenda-afwezigheid-fr.png "Colonnes hachurées dans l'agenda")
@@ -35,6 +55,8 @@ La **note** est libre et facultative — pratique pour « joignable par e-mail �
   sont hachurés — un congé personnel semblerait sinon valoir pour tout le monde.
 - Un **jour de fermeture** reçoit une hachure plus dense qu'un congé personnel, afin que vous distinguiez les
   deux lorsqu'ils tombent le même jour.
+- Une **demande en attente** reçoit une hachure plus légère, avec la ligne *Congé demandé* dans la légende. Ainsi,
+  qui planifie un rendez-vous voit que quelqu'un sera peut-être absent ce jour-là. Une demande refusée n'apparaît pas.
 
 !!! warning "Une absence ne bloque rien"
     Vous pouvez toujours placer un rendez-vous sur un jour hachuré — c'est parfois nécessaire. Et un client qui
