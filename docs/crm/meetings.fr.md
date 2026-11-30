@@ -36,6 +36,8 @@ Cliquez sur une plage libre. Dans la fenêtre qui s'ouvre, vous renseignez :
 
 ![La fenêtre d’un rendez-vous, ici existant : titre, responsable principal et responsables supplémentaires, dates et heures de début et de fin, journée entière, récurrence, lieu, lien vidéo, contact, apporteur, les deux cases pour la confirmation, et une description.](../images/afspraak-venster-fr.png "Tout ce qui concerne un rendez-vous, sur un seul écran")
 
+Cliquez sur **Enregistrer** pour enregistrer le rendez-vous. Si vous cliquez sur **Annuler** ou appuyez sur Échap après avoir modifié quelque chose, CreditSoft vous demande d'abord si vous voulez fermer sans enregistrer : choisissez **Rester** pour continuer, ou **Fermer** pour abandonner la modification.
+
 ## Un appel vidéo
 
 Si vous vous rencontrez en ligne, collez le lien de l'appel dans **Lien vidéo** : le lien que Teams, Zoom ou Meet vous donne quand vous créez la réunion. Copiez le lien complet ; il commence par `https://`. Si vous saisissez autre chose, par exemple seulement « Teams », le champ indique que ce n'est pas un lien et CreditSoft n'enregistre pas le rendez-vous.
