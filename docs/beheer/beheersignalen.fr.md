@@ -68,7 +68,7 @@ Ce signal est **désactivé** par défaut.
 **Taux du marché.** Par période fixe et durée, le taux qu'un client obtient à peu près aujourd'hui. Cliquez sur **Ajouter une ligne**, choisissez la période fixe, indiquez la durée (jusqu'à tant d'années) et le taux, puis enregistrez. Une ligne vaut jusqu'à sa durée incluse : pour un crédit qui a encore 17 ans, la plus petite ligne de 17 ans ou plus compte. S'il n'y a pas de ligne qui couvre la durée, ce crédit n'est pas calculé.
 
 !!! warning "Un ancien taux du marché ne donne pas d'opportunités"
-    Si le taux du marché date de plus de **60 jours**, CreditSoft ne calcule plus : un taux d'il y a des mois donne de fausses opportunités. L'écran indique la date de la dernière mise à jour. Mettez une ligne à jour, et le tableau redevient récent.
+    Si le taux du marché date de plus de **60 jours**, CreditSoft ne calcule plus : un taux d'il y a des mois donne de fausses opportunités. L'écran indique la date de la dernière mise à jour. Mettez une ligne à jour, et le tableau redevient récent. Dans un environnement de démonstration figurent les taux d'exemple de la démo : ils ne vieillissent pas, et l'écran précise qu'il s'agit de taux d'exemple.
 
 Sous le taux du marché figure ce que le calcul n'a pas pu calculer et pourquoi : voir [Ce qui n'est pas calculé](../credit-management/herfinanciering.md#ce-qui-nest-pas-calcule).
 

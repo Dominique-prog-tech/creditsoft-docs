@@ -68,7 +68,7 @@ Dit signaal staat standaard **uit**.
 **Marktrente.** Per vaste periode en looptijd de rente die een klant vandaag ongeveer krijgt. Klik op **Rij toevoegen**, kies de vaste periode, vul de looptijd (tot en met zoveel jaar) en de rente in, en bewaar. Een rij geldt tot en met haar looptijd: voor een krediet met nog 17 jaar telt de kleinste rij van 17 jaar of meer. Staat er geen rij die de looptijd dekt, dan wordt dat krediet niet gerekend.
 
 !!! warning "Een oude marktrente geeft geen kansen"
-    Is de marktrente ouder dan **60 dagen**, dan rekent CreditSoft niet meer: een rente van maanden geleden geeft valse kansen. Het scherm zegt wanneer ze laatst bijgewerkt werd. Werk één rij bij, en de tabel is weer vers.
+    Is de marktrente ouder dan **60 dagen**, dan rekent CreditSoft niet meer: een rente van maanden geleden geeft valse kansen. Het scherm zegt wanneer ze laatst bijgewerkt werd. Werk één rij bij, en de tabel is weer vers. In een demo-omgeving staan de voorbeeldtarieven van de demo: die verouderen niet, en het scherm zegt dat het om voorbeeldtarieven gaat.
 
 Onder de marktrente staat wat de berekening niet kon rekenen en waarom: zie [Wat niet gerekend wordt](../credit-management/herfinanciering.md#wat-niet-gerekend-wordt).
 
