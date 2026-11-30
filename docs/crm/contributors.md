@@ -216,6 +216,25 @@ Per aanbrenger bepaalt u of hij het commissie-tabblad en het documenten-tabblad 
 !!! warning "Een aanbrenger ziet enkel zijn eigen gegevens"
     Het portaal is afgeschermd per aanbrenger. Een kantoor ziet de dossiers van zijn eigen medewerkers, maar nooit die van een ander kantoor.
 
+## Het portaal bekijken als de aanbrenger
+
+Met de knop **Bekijk als aanbrenger** naast **Portaal** opent u het aanbrengersportaal zoals deze aanbrenger het ziet, in een nieuw
+tabblad. U hebt daarvoor geen login van de aanbrenger nodig, en u blijft zelf gewoon aangemeld in CreditSoft. Handig om een
+aanbrenger door zijn portaal te loodsen, of om in een demo te tonen wat een tussenpersoon ziet.
+
+- U ziet **zijn** overzicht, **zijn** dossiers (ook het dossier zelf), zijn aangebrachte klanten, zijn commissies en zijn documenten,
+  precies zoals hij ze ziet.
+- Een band bovenaan zegt dat het een voorbeeld is. Met **Voorbeeld sluiten** keert u terug naar de fiche van de aanbrenger.
+- In het voorbeeld **kunt u niets wijzigen**: niets bewaren, geen klant doorgeven, geen dossier starten, geen afrekening boeken.
+  Probeert u het toch, dan zegt CreditSoft dat het een voorbeeld is.
+- Uw andere tabbladen in CreditSoft blijven werken zoals altijd.
+
+De knop staat er voor wie portaaltoegang mag beheren. Hij staat uit voor een aanbrenger zonder nummer uit de vorige toepassing: voor
+hem bestaat er nog geen portaal. Elk voorbeeld laat een regel na in het **Actielogboek**, met wie keek en als welke aanbrenger.
+
+!!! note "Een voorbeeld duurt twee uur"
+    Daarna, of na een herstart van CreditSoft, opent u het opnieuw met de knop.
+
 ## Een vervanging zetten
 
 Hangt een aanbrenger onder een kantoor, dan staat onderaan zijn fiche het blok **Vervanging**. Daarmee laat u een andere aanbrenger
@@ -225,7 +244,7 @@ de afwezige blijft de aanbrenger op zijn dossiers. Een kantoor dat zijn makelaar
 
 ## Bewaren
 
-De knoppenbalk onderaan blijft in beeld. De knoppen staan rechts: **Bewaren**, **Portaal** en
+De knoppenbalk onderaan blijft in beeld. De knoppen staan rechts: **Bewaren**, **Portaal**, **Bekijk als aanbrenger** en
 **Annuleren**, met **Verwijderen** op afstand aan het einde — die staat er los van, want u klikt hem
 zelden en per ongeluk nooit graag.
 
