@@ -114,7 +114,7 @@
   "afwezigheden": {
     "route": "/beheer/afwezigheden",
     "app": {
-      "sha": "b5aa36b7eeaced62d2137e18cf507f357950dd57",
+      "sha": "1d6ddf934d356776a091c702b079c61a89a7850b",
       "vuil": true
     }
   },
@@ -198,7 +198,7 @@
   "platformbeheer-hub": {
     "route": "/administration",
     "app": {
-      "sha": "b5aa36b7eeaced62d2137e18cf507f357950dd57",
+      "sha": "1d6ddf934d356776a091c702b079c61a89a7850b",
       "vuil": true
     }
   },
@@ -268,14 +268,14 @@
   "afspraken-week": {
     "route": "/crm/afspraken",
     "app": {
-      "sha": "b5aa36b7eeaced62d2137e18cf507f357950dd57",
+      "sha": "1d6ddf934d356776a091c702b079c61a89a7850b",
       "vuil": true
     }
   },
   "mijn-gegevens": {
     "route": "/account/mijn-gegevens",
     "app": {
-      "sha": "b5aa36b7eeaced62d2137e18cf507f357950dd57",
+      "sha": "1d6ddf934d356776a091c702b079c61a89a7850b",
       "vuil": true
     }
   },
@@ -541,14 +541,14 @@
   "afspraken-per-medewerker": {
     "route": "/crm/afspraken",
     "app": {
-      "sha": "b5aa36b7eeaced62d2137e18cf507f357950dd57",
+      "sha": "1d6ddf934d356776a091c702b079c61a89a7850b",
       "vuil": true
     }
   },
   "agenda-afwezigheid": {
     "route": "/crm/afspraken",
     "app": {
-      "sha": "b5aa36b7eeaced62d2137e18cf507f357950dd57",
+      "sha": "1d6ddf934d356776a091c702b079c61a89a7850b",
       "vuil": true
     }
   },
@@ -590,7 +590,7 @@
   "afspraak-venster": {
     "route": "/crm/afspraken",
     "app": {
-      "sha": "17dd55f26818858b6b72c12be982c302f82f9807",
+      "sha": "1d6ddf934d356776a091c702b079c61a89a7850b",
       "vuil": true
     }
   },
@@ -730,7 +730,7 @@
   "afwezigheden-fr": {
     "route": "/beheer/afwezigheden",
     "app": {
-      "sha": "b5aa36b7eeaced62d2137e18cf507f357950dd57",
+      "sha": "1d6ddf934d356776a091c702b079c61a89a7850b",
       "vuil": true
     }
   },
@@ -814,7 +814,7 @@
   "platformbeheer-hub-fr": {
     "route": "/administration",
     "app": {
-      "sha": "b5aa36b7eeaced62d2137e18cf507f357950dd57",
+      "sha": "1d6ddf934d356776a091c702b079c61a89a7850b",
       "vuil": true
     }
   },
@@ -884,14 +884,14 @@
   "afspraken-week-fr": {
     "route": "/crm/afspraken",
     "app": {
-      "sha": "b5aa36b7eeaced62d2137e18cf507f357950dd57",
+      "sha": "1d6ddf934d356776a091c702b079c61a89a7850b",
       "vuil": true
     }
   },
   "mijn-gegevens-fr": {
     "route": "/account/mijn-gegevens",
     "app": {
-      "sha": "b5aa36b7eeaced62d2137e18cf507f357950dd57",
+      "sha": "1d6ddf934d356776a091c702b079c61a89a7850b",
       "vuil": true
     }
   },
@@ -1157,14 +1157,14 @@
   "afspraken-per-medewerker-fr": {
     "route": "/crm/afspraken",
     "app": {
-      "sha": "b5aa36b7eeaced62d2137e18cf507f357950dd57",
+      "sha": "1d6ddf934d356776a091c702b079c61a89a7850b",
       "vuil": true
     }
   },
   "agenda-afwezigheid-fr": {
     "route": "/crm/afspraken",
     "app": {
-      "sha": "b5aa36b7eeaced62d2137e18cf507f357950dd57",
+      "sha": "1d6ddf934d356776a091c702b079c61a89a7850b",
       "vuil": true
     }
   },
@@ -1206,7 +1206,7 @@
   "afspraak-venster-fr": {
     "route": "/crm/afspraken",
     "app": {
-      "sha": "17dd55f26818858b6b72c12be982c302f82f9807",
+      "sha": "1d6ddf934d356776a091c702b079c61a89a7850b",
       "vuil": true
     }
   },
@@ -2088,14 +2088,14 @@
   "beheersignalen": {
     "route": "/beheer/beheersignalen",
     "app": {
-      "sha": "b5aa36b7eeaced62d2137e18cf507f357950dd57",
+      "sha": "1d6ddf934d356776a091c702b079c61a89a7850b",
       "vuil": true
     }
   },
   "beheersignalen-fr": {
     "route": "/beheer/beheersignalen",
     "app": {
-      "sha": "b5aa36b7eeaced62d2137e18cf507f357950dd57",
+      "sha": "1d6ddf934d356776a091c702b079c61a89a7850b",
       "vuil": true
     }
   },
@@ -2382,14 +2382,14 @@
   "herfinanciering-lijst": {
     "route": "/krediet/herfinanciering",
     "app": {
-      "sha": "b5aa36b7eeaced62d2137e18cf507f357950dd57",
+      "sha": "1d6ddf934d356776a091c702b079c61a89a7850b",
       "vuil": true
     }
   },
   "herfinanciering-lijst-fr": {
     "route": "/krediet/herfinanciering",
     "app": {
-      "sha": "b5aa36b7eeaced62d2137e18cf507f357950dd57",
+      "sha": "1d6ddf934d356776a091c702b079c61a89a7850b",
       "vuil": true
     }
   },
