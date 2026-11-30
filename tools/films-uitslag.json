@@ -1325,8 +1325,8 @@
       "/crm/online-afspraken"
     ],
     "app": {
-      "sha": "f4e27423c628c41c49fcc67063e7122912ed10c5",
-      "vuil": true
+      "sha": "5faea750d0c07187a2a58215ba631f0580662f53",
+      "vuil": false
     },
     "titel": "De agenda: afspraken maken en laten maken",
     "omschrijving": "De agenda van uw kantoor: de kleuren die zeggen wie afwezig is en wanneer u gesloten bent, de weergave per medewerker of samengevoegd, een afspraak met haar verantwoordelijken en de bevestiging naar uw klant. En de andere kant: uren openzetten zodat mensen zelf een moment kiezen.",
@@ -1404,8 +1404,8 @@
       "/crm/online-afspraken"
     ],
     "app": {
-      "sha": "f4e27423c628c41c49fcc67063e7122912ed10c5",
-      "vuil": true
+      "sha": "5faea750d0c07187a2a58215ba631f0580662f53",
+      "vuil": false
     },
     "titel": "L’agenda : prendre et faire prendre des rendez-vous",
     "omschrijving": "L’agenda de votre bureau : les couleurs qui indiquent qui est absent et quand vous êtes fermé, l’affichage par collaborateur ou fusionné, un rendez-vous avec ses responsables et la confirmation au client. Et l’autre côté : ouvrir des plages pour que les gens choisissent eux-mêmes un moment.",
