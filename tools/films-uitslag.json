@@ -1318,25 +1318,25 @@
     "film": "afspraken",
     "taal": "nl-BE",
     "pagina": "crm/meetings",
-    "lengte": 139.8,
+    "lengte": 140,
     "uitvoering": "handleiding",
     "routes": [
       "/crm/afspraken",
       "/crm/online-afspraken"
     ],
     "app": {
-      "sha": "e9eece41725f951cd1b642ae68498ae088b5ebec",
-      "vuil": false
+      "sha": "f4e27423c628c41c49fcc67063e7122912ed10c5",
+      "vuil": true
     },
     "titel": "De agenda: afspraken maken en laten maken",
     "omschrijving": "De agenda van uw kantoor: de kleuren die zeggen wie afwezig is en wanneer u gesloten bent, de weergave per medewerker of samengevoegd, een afspraak met haar verantwoordelijken en de bevestiging naar uw klant. En de andere kant: uren openzetten zodat mensen zelf een moment kiezen.",
     "hash": "ae4c6ed1d4635650",
-    "guid": "814a5261-174f-4907-ac4b-8b2f90ad86e6",
+    "guid": "61291d08-ea79-4803-bd60-d833ed553fc8",
     "hoofdstukken": [
       {
         "titel": "De agenda",
-        "start": 5.43,
-        "eind": 14.67
+        "start": 5.47,
+        "eind": 14.71
       },
       {
         "titel": "Wat de kleuren zeggen",
@@ -1345,126 +1345,132 @@
       },
       {
         "titel": "Samen of per medewerker",
-        "start": 34.85,
+        "start": 34.86,
         "eind": 45.12
       },
       {
         "titel": "Een afspraak openen",
-        "start": 50.05,
-        "eind": 60.5
+        "start": 50.02,
+        "eind": 60.47
       },
       {
         "titel": "Wie erbij is",
-        "start": 64.59,
-        "eind": 73.46
+        "start": 64.55,
+        "eind": 73.42
       },
       {
         "titel": "De bevestiging",
-        "start": 77.52,
-        "eind": 87.09
+        "start": 77.5,
+        "eind": 87.07
       },
       {
         "titel": "Online afspraken",
-        "start": 93.1,
-        "eind": 102.81
+        "start": 93.16,
+        "eind": 102.86
       },
       {
         "titel": "Uren openzetten",
-        "start": 106.91,
-        "eind": 113.97
+        "start": 106.94,
+        "eind": 114
       },
       {
         "titel": "Wat er gebeurt als iemand boekt",
-        "start": 119.12,
-        "eind": 128.36
+        "start": 119.33,
+        "eind": 128.58
       },
       {
         "titel": "Tot slot",
-        "start": 131.09,
-        "eind": 137.41
+        "start": 131.3,
+        "eind": 137.62
       }
     ],
-    "gepubliceerdOp": "2026-11-28T18:43:55.588",
-    "thumbnail": "https://vz-dc03dc92-718.b-cdn.net/814a5261-174f-4907-ac4b-8b2f90ad86e6/thumbnail.jpg",
-    "embed": "https://iframe.mediadelivery.net/embed/741183/814a5261-174f-4907-ac4b-8b2f90ad86e6",
-    "vorigeGuid": "2dbcb2b8-53e4-4a37-9526-6148d0559440",
-    "gepubliceerdeHash": "ae4c6ed1d4635650"
+    "gepubliceerdOp": "2026-11-30T08:54:36.292",
+    "thumbnail": "https://vz-dc03dc92-718.b-cdn.net/61291d08-ea79-4803-bd60-d833ed553fc8/thumbnail.jpg",
+    "embed": "https://iframe.mediadelivery.net/embed/741183/61291d08-ea79-4803-bd60-d833ed553fc8",
+    "vorigeGuid": "814a5261-174f-4907-ac4b-8b2f90ad86e6",
+    "gepubliceerdeHash": "ae4c6ed1d4635650",
+    "opTeRuimen": [
+      "2dbcb2b8-53e4-4a37-9526-6148d0559440"
+    ]
   },
   "afspraken-fr": {
     "film": "afspraken",
     "taal": "fr-BE",
     "pagina": "crm/meetings",
-    "lengte": 133.24,
+    "lengte": 133.72,
     "uitvoering": "handleiding",
     "routes": [
       "/crm/afspraken",
       "/crm/online-afspraken"
     ],
     "app": {
-      "sha": "e9eece41725f951cd1b642ae68498ae088b5ebec",
-      "vuil": false
+      "sha": "f4e27423c628c41c49fcc67063e7122912ed10c5",
+      "vuil": true
     },
     "titel": "L’agenda : prendre et faire prendre des rendez-vous",
     "omschrijving": "L’agenda de votre bureau : les couleurs qui indiquent qui est absent et quand vous êtes fermé, l’affichage par collaborateur ou fusionné, un rendez-vous avec ses responsables et la confirmation au client. Et l’autre côté : ouvrir des plages pour que les gens choisissent eux-mêmes un moment.",
     "hash": "66c10fd7171d2a29",
-    "guid": "770952eb-afe3-430b-9b97-d1b577da5f25",
+    "guid": "d4806319-84d5-409f-8a4c-17c7a110e6a4",
     "hoofdstukken": [
       {
         "titel": "L’agenda",
-        "start": 5.19,
-        "eind": 13.45
+        "start": 5.34,
+        "eind": 13.61
       },
       {
         "titel": "Ce que disent les couleurs",
-        "start": 17.39,
-        "eind": 27.97
+        "start": 17.5,
+        "eind": 28.09
       },
       {
         "titel": "Ensemble ou par collaborateur",
-        "start": 31.84,
-        "eind": 40.3
+        "start": 32.07,
+        "eind": 40.52
       },
       {
         "titel": "Ouvrir un rendez-vous",
-        "start": 45.19,
-        "eind": 56.1
+        "start": 45.43,
+        "eind": 56.34
       },
       {
         "titel": "Qui y participe",
-        "start": 60.18,
-        "eind": 68.22
+        "start": 60.42,
+        "eind": 68.45
       },
       {
         "titel": "La confirmation",
-        "start": 72.28,
-        "eind": 81.01
+        "start": 72.56,
+        "eind": 81.29
       },
       {
         "titel": "Rendez-vous en ligne",
-        "start": 86.82,
-        "eind": 96.53
+        "start": 87.33,
+        "eind": 97.03
       },
       {
         "titel": "Ouvrir des plages",
-        "start": 100.64,
-        "eind": 107.61
+        "start": 101.12,
+        "eind": 108.09
       },
       {
         "titel": "Ce qui se passe quand on réserve",
-        "start": 112.78,
-        "eind": 121.88
+        "start": 113.32,
+        "eind": 122.42
       },
       {
         "titel": "Pour conclure",
-        "start": 124.59,
-        "eind": 130.82
+        "start": 125.15,
+        "eind": 131.37
       }
     ],
-    "gepubliceerdOp": "2026-11-28T18:44:09.908",
-    "thumbnail": "https://vz-dc03dc92-718.b-cdn.net/770952eb-afe3-430b-9b97-d1b577da5f25/thumbnail.jpg",
-    "embed": "https://iframe.mediadelivery.net/embed/741183/770952eb-afe3-430b-9b97-d1b577da5f25",
-    "vorigeGuid": "b8040cc2-9244-4e78-a657-0aab718d67ac",
-    "gepubliceerdeHash": "66c10fd7171d2a29"
+    "gepubliceerdOp": "2026-11-30T08:54:54.948",
+    "thumbnail": "https://vz-dc03dc92-718.b-cdn.net/d4806319-84d5-409f-8a4c-17c7a110e6a4/thumbnail.jpg",
+    "embed": "https://iframe.mediadelivery.net/embed/741183/d4806319-84d5-409f-8a4c-17c7a110e6a4",
+    "vorigeGuid": "770952eb-afe3-430b-9b97-d1b577da5f25",
+    "gepubliceerdeHash": "66c10fd7171d2a29",
+    "opTeRuimen": [
+      "b8040cc2-9244-4e78-a657-0aab718d67ac"
+    ]
   },
   "commissie-instellen-nl": {
     "film": "commissie-instellen",
