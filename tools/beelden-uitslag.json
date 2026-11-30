@@ -317,8 +317,8 @@
   "aanbrengers-fiche": {
     "route": "/contributors/0447a42c-66a4-4afd-9939-80050a0b3279",
     "app": {
-      "sha": "b5aa36b7eeaced62d2137e18cf507f357950dd57",
-      "vuil": true
+      "sha": "1c9d544a3a3a5bc42ff787c2c3f2a37a404b5ac7",
+      "vuil": false
     }
   },
   "relaties-fiche": {
@@ -478,8 +478,8 @@
   "portaal-toegang": {
     "route": "/contributors/05b820be-792d-4ecb-b41e-c8b00619b872",
     "app": {
-      "sha": "b5aa36b7eeaced62d2137e18cf507f357950dd57",
-      "vuil": true
+      "sha": "1c9d544a3a3a5bc42ff787c2c3f2a37a404b5ac7",
+      "vuil": false
     }
   },
   "commissieschemas-journaal": {
@@ -527,8 +527,8 @@
   "aanbrenger-groepering": {
     "route": "/contributors/0447a42c-66a4-4afd-9939-80050a0b3279",
     "app": {
-      "sha": "b5aa36b7eeaced62d2137e18cf507f357950dd57",
-      "vuil": true
+      "sha": "1c9d544a3a3a5bc42ff787c2c3f2a37a404b5ac7",
+      "vuil": false
     }
   },
   "bedrijfsfiche-logo": {
@@ -933,8 +933,8 @@
   "aanbrengers-fiche-fr": {
     "route": "/contributors/0447a42c-66a4-4afd-9939-80050a0b3279",
     "app": {
-      "sha": "b5aa36b7eeaced62d2137e18cf507f357950dd57",
-      "vuil": true
+      "sha": "1c9d544a3a3a5bc42ff787c2c3f2a37a404b5ac7",
+      "vuil": false
     }
   },
   "relaties-fiche-fr": {
@@ -1094,8 +1094,8 @@
   "portaal-toegang-fr": {
     "route": "/contributors/05b820be-792d-4ecb-b41e-c8b00619b872",
     "app": {
-      "sha": "b5aa36b7eeaced62d2137e18cf507f357950dd57",
-      "vuil": true
+      "sha": "1c9d544a3a3a5bc42ff787c2c3f2a37a404b5ac7",
+      "vuil": false
     }
   },
   "commissieschemas-journaal-fr": {
@@ -1143,8 +1143,8 @@
   "aanbrenger-groepering-fr": {
     "route": "/contributors/0447a42c-66a4-4afd-9939-80050a0b3279",
     "app": {
-      "sha": "b5aa36b7eeaced62d2137e18cf507f357950dd57",
-      "vuil": true
+      "sha": "1c9d544a3a3a5bc42ff787c2c3f2a37a404b5ac7",
+      "vuil": false
     }
   },
   "bedrijfsfiche-logo-fr": {
@@ -1304,15 +1304,15 @@
   "aanbrengers-productie": {
     "route": "/contributors/05b820be-792d-4ecb-b41e-c8b00619b872",
     "app": {
-      "sha": "b5aa36b7eeaced62d2137e18cf507f357950dd57",
-      "vuil": true
+      "sha": "1c9d544a3a3a5bc42ff787c2c3f2a37a404b5ac7",
+      "vuil": false
     }
   },
   "aanbrengers-productie-fr": {
     "route": "/contributors/05b820be-792d-4ecb-b41e-c8b00619b872",
     "app": {
-      "sha": "b5aa36b7eeaced62d2137e18cf507f357950dd57",
-      "vuil": true
+      "sha": "1c9d544a3a3a5bc42ff787c2c3f2a37a404b5ac7",
+      "vuil": false
     }
   },
   "dashboard-productie": {
