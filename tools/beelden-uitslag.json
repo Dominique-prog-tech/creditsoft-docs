@@ -2,43 +2,43 @@
   "kredietdossiers-lijst": {
     "route": "/credit-files",
     "app": {
-      "sha": "b5aa36b7eeaced62d2137e18cf507f357950dd57",
-      "vuil": true
+      "sha": "be472d10c8fbdf55c7b9d026a3f42972596f0ab5",
+      "vuil": false
     }
   },
   "kredietdossiers-lijst-fr": {
     "route": "/credit-files",
     "app": {
-      "sha": "b5aa36b7eeaced62d2137e18cf507f357950dd57",
-      "vuil": true
+      "sha": "be472d10c8fbdf55c7b9d026a3f42972596f0ab5",
+      "vuil": false
     }
   },
   "aanbrengers-lijst": {
     "route": "/contributors",
     "app": {
-      "sha": "b5aa36b7eeaced62d2137e18cf507f357950dd57",
-      "vuil": true
+      "sha": "be472d10c8fbdf55c7b9d026a3f42972596f0ab5",
+      "vuil": false
     }
   },
   "relaties-lijst": {
     "route": "/crm/relaties",
     "app": {
-      "sha": "b5aa36b7eeaced62d2137e18cf507f357950dd57",
-      "vuil": true
+      "sha": "be472d10c8fbdf55c7b9d026a3f42972596f0ab5",
+      "vuil": false
     }
   },
   "leads-lijst": {
     "route": "/crm/leads",
     "app": {
-      "sha": "b5aa36b7eeaced62d2137e18cf507f357950dd57",
-      "vuil": true
+      "sha": "be472d10c8fbdf55c7b9d026a3f42972596f0ab5",
+      "vuil": false
     }
   },
   "professionals-lijst": {
     "route": "/crm/professionals",
     "app": {
-      "sha": "b5aa36b7eeaced62d2137e18cf507f357950dd57",
-      "vuil": true
+      "sha": "be472d10c8fbdf55c7b9d026a3f42972596f0ab5",
+      "vuil": false
     }
   },
   "groepen-lijst": {
@@ -107,8 +107,8 @@
   "taken-overzicht": {
     "route": "/taken",
     "app": {
-      "sha": "b5aa36b7eeaced62d2137e18cf507f357950dd57",
-      "vuil": true
+      "sha": "be472d10c8fbdf55c7b9d026a3f42972596f0ab5",
+      "vuil": false
     }
   },
   "afwezigheden": {
@@ -317,7 +317,7 @@
   "aanbrengers-fiche": {
     "route": "/contributors/0447a42c-66a4-4afd-9939-80050a0b3279",
     "app": {
-      "sha": "1c9d544a3a3a5bc42ff787c2c3f2a37a404b5ac7",
+      "sha": "be472d10c8fbdf55c7b9d026a3f42972596f0ab5",
       "vuil": false
     }
   },
@@ -380,29 +380,29 @@
   "journaal-taken": {
     "route": "/crm/relaties/09ee4eb1-5c32-4e3d-ade5-a0fe4fd9ded2",
     "app": {
-      "sha": "b5aa36b7eeaced62d2137e18cf507f357950dd57",
-      "vuil": true
+      "sha": "be472d10c8fbdf55c7b9d026a3f42972596f0ab5",
+      "vuil": false
     }
   },
   "journaal-notities": {
     "route": "/crm/relaties/09ee4eb1-5c32-4e3d-ade5-a0fe4fd9ded2",
     "app": {
-      "sha": "b5aa36b7eeaced62d2137e18cf507f357950dd57",
-      "vuil": true
+      "sha": "be472d10c8fbdf55c7b9d026a3f42972596f0ab5",
+      "vuil": false
     }
   },
   "journaal-gesprekken": {
     "route": "/crm/relaties/09ee4eb1-5c32-4e3d-ade5-a0fe4fd9ded2",
     "app": {
-      "sha": "b5aa36b7eeaced62d2137e18cf507f357950dd57",
-      "vuil": true
+      "sha": "be472d10c8fbdf55c7b9d026a3f42972596f0ab5",
+      "vuil": false
     }
   },
   "journaal-bijlagen": {
     "route": "/crm/relaties/09ee4eb1-5c32-4e3d-ade5-a0fe4fd9ded2",
     "app": {
-      "sha": "b5aa36b7eeaced62d2137e18cf507f357950dd57",
-      "vuil": true
+      "sha": "be472d10c8fbdf55c7b9d026a3f42972596f0ab5",
+      "vuil": false
     }
   },
   "journaal-mailverkeer": {
@@ -429,8 +429,8 @@
   "relaties-fiche-journaal": {
     "route": "/crm/relaties/09ee4eb1-5c32-4e3d-ade5-a0fe4fd9ded2",
     "app": {
-      "sha": "b5aa36b7eeaced62d2137e18cf507f357950dd57",
-      "vuil": true
+      "sha": "be472d10c8fbdf55c7b9d026a3f42972596f0ab5",
+      "vuil": false
     }
   },
   "relaties-gevraagde-documenten": {
@@ -478,15 +478,15 @@
   "portaal-toegang": {
     "route": "/contributors/05b820be-792d-4ecb-b41e-c8b00619b872",
     "app": {
-      "sha": "1c9d544a3a3a5bc42ff787c2c3f2a37a404b5ac7",
+      "sha": "be472d10c8fbdf55c7b9d026a3f42972596f0ab5",
       "vuil": false
     }
   },
   "commissieschemas-journaal": {
     "route": "/credit-files/903a2553-1e1d-4a9d-baab-f456bd96145c",
     "app": {
-      "sha": "b5aa36b7eeaced62d2137e18cf507f357950dd57",
-      "vuil": true
+      "sha": "be472d10c8fbdf55c7b9d026a3f42972596f0ab5",
+      "vuil": false
     }
   },
   "dashboard-pijplijn": {
@@ -527,7 +527,7 @@
   "aanbrenger-groepering": {
     "route": "/contributors/0447a42c-66a4-4afd-9939-80050a0b3279",
     "app": {
-      "sha": "1c9d544a3a3a5bc42ff787c2c3f2a37a404b5ac7",
+      "sha": "be472d10c8fbdf55c7b9d026a3f42972596f0ab5",
       "vuil": false
     }
   },
@@ -576,8 +576,8 @@
   "gebruikers-fiche": {
     "route": "/administration/users",
     "app": {
-      "sha": "b5aa36b7eeaced62d2137e18cf507f357950dd57",
-      "vuil": true
+      "sha": "be472d10c8fbdf55c7b9d026a3f42972596f0ab5",
+      "vuil": false
     }
   },
   "commissieschema-fiche": {
@@ -625,36 +625,36 @@
   "journaal-lade": {
     "route": "/crm/relaties",
     "app": {
-      "sha": "b5aa36b7eeaced62d2137e18cf507f357950dd57",
-      "vuil": true
+      "sha": "be472d10c8fbdf55c7b9d026a3f42972596f0ab5",
+      "vuil": false
     }
   },
   "aanbrengers-lijst-fr": {
     "route": "/contributors",
     "app": {
-      "sha": "b5aa36b7eeaced62d2137e18cf507f357950dd57",
-      "vuil": true
+      "sha": "be472d10c8fbdf55c7b9d026a3f42972596f0ab5",
+      "vuil": false
     }
   },
   "relaties-lijst-fr": {
     "route": "/crm/relaties",
     "app": {
-      "sha": "b5aa36b7eeaced62d2137e18cf507f357950dd57",
-      "vuil": true
+      "sha": "be472d10c8fbdf55c7b9d026a3f42972596f0ab5",
+      "vuil": false
     }
   },
   "leads-lijst-fr": {
     "route": "/crm/leads",
     "app": {
-      "sha": "b5aa36b7eeaced62d2137e18cf507f357950dd57",
-      "vuil": true
+      "sha": "be472d10c8fbdf55c7b9d026a3f42972596f0ab5",
+      "vuil": false
     }
   },
   "professionals-lijst-fr": {
     "route": "/crm/professionals",
     "app": {
-      "sha": "b5aa36b7eeaced62d2137e18cf507f357950dd57",
-      "vuil": true
+      "sha": "be472d10c8fbdf55c7b9d026a3f42972596f0ab5",
+      "vuil": false
     }
   },
   "groepen-lijst-fr": {
@@ -723,8 +723,8 @@
   "taken-overzicht-fr": {
     "route": "/taken",
     "app": {
-      "sha": "b5aa36b7eeaced62d2137e18cf507f357950dd57",
-      "vuil": true
+      "sha": "be472d10c8fbdf55c7b9d026a3f42972596f0ab5",
+      "vuil": false
     }
   },
   "afwezigheden-fr": {
@@ -933,7 +933,7 @@
   "aanbrengers-fiche-fr": {
     "route": "/contributors/0447a42c-66a4-4afd-9939-80050a0b3279",
     "app": {
-      "sha": "1c9d544a3a3a5bc42ff787c2c3f2a37a404b5ac7",
+      "sha": "be472d10c8fbdf55c7b9d026a3f42972596f0ab5",
       "vuil": false
     }
   },
@@ -996,29 +996,29 @@
   "journaal-taken-fr": {
     "route": "/crm/relaties/09ee4eb1-5c32-4e3d-ade5-a0fe4fd9ded2",
     "app": {
-      "sha": "b5aa36b7eeaced62d2137e18cf507f357950dd57",
-      "vuil": true
+      "sha": "be472d10c8fbdf55c7b9d026a3f42972596f0ab5",
+      "vuil": false
     }
   },
   "journaal-notities-fr": {
     "route": "/crm/relaties/09ee4eb1-5c32-4e3d-ade5-a0fe4fd9ded2",
     "app": {
-      "sha": "b5aa36b7eeaced62d2137e18cf507f357950dd57",
-      "vuil": true
+      "sha": "be472d10c8fbdf55c7b9d026a3f42972596f0ab5",
+      "vuil": false
     }
   },
   "journaal-gesprekken-fr": {
     "route": "/crm/relaties/09ee4eb1-5c32-4e3d-ade5-a0fe4fd9ded2",
     "app": {
-      "sha": "b5aa36b7eeaced62d2137e18cf507f357950dd57",
-      "vuil": true
+      "sha": "be472d10c8fbdf55c7b9d026a3f42972596f0ab5",
+      "vuil": false
     }
   },
   "journaal-bijlagen-fr": {
     "route": "/crm/relaties/09ee4eb1-5c32-4e3d-ade5-a0fe4fd9ded2",
     "app": {
-      "sha": "b5aa36b7eeaced62d2137e18cf507f357950dd57",
-      "vuil": true
+      "sha": "be472d10c8fbdf55c7b9d026a3f42972596f0ab5",
+      "vuil": false
     }
   },
   "journaal-mailverkeer-fr": {
@@ -1045,8 +1045,8 @@
   "relaties-fiche-journaal-fr": {
     "route": "/crm/relaties/09ee4eb1-5c32-4e3d-ade5-a0fe4fd9ded2",
     "app": {
-      "sha": "b5aa36b7eeaced62d2137e18cf507f357950dd57",
-      "vuil": true
+      "sha": "be472d10c8fbdf55c7b9d026a3f42972596f0ab5",
+      "vuil": false
     }
   },
   "relaties-gevraagde-documenten-fr": {
@@ -1094,15 +1094,15 @@
   "portaal-toegang-fr": {
     "route": "/contributors/05b820be-792d-4ecb-b41e-c8b00619b872",
     "app": {
-      "sha": "1c9d544a3a3a5bc42ff787c2c3f2a37a404b5ac7",
+      "sha": "be472d10c8fbdf55c7b9d026a3f42972596f0ab5",
       "vuil": false
     }
   },
   "commissieschemas-journaal-fr": {
     "route": "/credit-files/903a2553-1e1d-4a9d-baab-f456bd96145c",
     "app": {
-      "sha": "b5aa36b7eeaced62d2137e18cf507f357950dd57",
-      "vuil": true
+      "sha": "be472d10c8fbdf55c7b9d026a3f42972596f0ab5",
+      "vuil": false
     }
   },
   "dashboard-pijplijn-fr": {
@@ -1143,7 +1143,7 @@
   "aanbrenger-groepering-fr": {
     "route": "/contributors/0447a42c-66a4-4afd-9939-80050a0b3279",
     "app": {
-      "sha": "1c9d544a3a3a5bc42ff787c2c3f2a37a404b5ac7",
+      "sha": "be472d10c8fbdf55c7b9d026a3f42972596f0ab5",
       "vuil": false
     }
   },
@@ -1192,8 +1192,8 @@
   "gebruikers-fiche-fr": {
     "route": "/administration/users",
     "app": {
-      "sha": "b5aa36b7eeaced62d2137e18cf507f357950dd57",
-      "vuil": true
+      "sha": "be472d10c8fbdf55c7b9d026a3f42972596f0ab5",
+      "vuil": false
     }
   },
   "commissieschema-fiche-fr": {
@@ -1241,8 +1241,8 @@
   "journaal-lade-fr": {
     "route": "/crm/relaties",
     "app": {
-      "sha": "b5aa36b7eeaced62d2137e18cf507f357950dd57",
-      "vuil": true
+      "sha": "be472d10c8fbdf55c7b9d026a3f42972596f0ab5",
+      "vuil": false
     }
   },
   "commissie-vooruitzicht-aanbrengers": {
@@ -1304,14 +1304,14 @@
   "aanbrengers-productie": {
     "route": "/contributors/05b820be-792d-4ecb-b41e-c8b00619b872",
     "app": {
-      "sha": "1c9d544a3a3a5bc42ff787c2c3f2a37a404b5ac7",
+      "sha": "be472d10c8fbdf55c7b9d026a3f42972596f0ab5",
       "vuil": false
     }
   },
   "aanbrengers-productie-fr": {
     "route": "/contributors/05b820be-792d-4ecb-b41e-c8b00619b872",
     "app": {
-      "sha": "1c9d544a3a3a5bc42ff787c2c3f2a37a404b5ac7",
+      "sha": "be472d10c8fbdf55c7b9d026a3f42972596f0ab5",
       "vuil": false
     }
   },
@@ -1514,15 +1514,15 @@
   "notities-lijst": {
     "route": "/notities",
     "app": {
-      "sha": "b5aa36b7eeaced62d2137e18cf507f357950dd57",
-      "vuil": true
+      "sha": "be472d10c8fbdf55c7b9d026a3f42972596f0ab5",
+      "vuil": false
     }
   },
   "notities-lijst-fr": {
     "route": "/notities",
     "app": {
-      "sha": "b5aa36b7eeaced62d2137e18cf507f357950dd57",
-      "vuil": true
+      "sha": "be472d10c8fbdf55c7b9d026a3f42972596f0ab5",
+      "vuil": false
     }
   },
   "kredietdossiers-overdragen": {
