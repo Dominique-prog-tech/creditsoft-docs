@@ -264,7 +264,7 @@
   },
   "lead-fiche": {
     "breedte": 1280,
-    "hoogte": 860
+    "hoogte": 920
   },
   "lead-klant-maken": {
     "breedte": 1280,
@@ -295,7 +295,7 @@
   },
   "mijn-gegevens": {
     "breedte": 1280,
-    "hoogte": 1180
+    "hoogte": 1320
   },
   "navigatie": {
     "breedte": 1280,
@@ -350,7 +350,7 @@
   },
   "professionals-fiche": {
     "breedte": 1280,
-    "hoogte": 860
+    "hoogte": 920
   },
   "professionals-lijst": {
     "breedte": 1280,
@@ -672,7 +672,7 @@
   },
   "factuur-fiche": {
     "breedte": 1700,
-    "hoogte": 1250
+    "hoogte": 1300
   },
   "factuur-fiche-fr": {
     "breedte": 1700,
@@ -803,7 +803,7 @@
   },
   "simulatie": {
     "breedte": 1440,
-    "hoogte": 1300
+    "hoogte": 1340
   },
   "kredietdossier-herziening-voorbij": {
     "breedte": 1700,
@@ -874,5 +874,9 @@
       "kies": "[data-herfinanciering]",
       "minBreed": 300
     }
+  },
+  "advies-pagina": {
+    "breedte": 1700,
+    "hoogte": 900
   }
 }

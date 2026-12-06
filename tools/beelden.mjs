@@ -436,8 +436,23 @@ const SCHOTEN = [
           + 'belooft een geboekt én een vrij moment. Haalt het scherm de blokken nog op met de klok van de ronde?');
   }],
   ['afspraken-week',               '/crm/afspraken'],
-  ['mijn-gegevens',                '/account/mijn-gegevens'],
-  ['wachtwoord',                   '/account/wachtwoord-wijzigen'],
+  // ⚠️ 1280×1320 en niet ×1180 sinds 06/12/2026 (beeldvorm.json). Met de hogere kaarttitel van AppKit 0.516.2 viel de titel
+  //    Beveiliging half achter de knoppenbalk, terwijl het bijschrift dat blok mét zijn knoppen belooft (gemeten: het blok eindigt op
+  //    1239 px, de balk is 57 px hoog).
+  // ⚠️ HET BLOK AI-ASSISTENTEN WEG (MCP-connector, CreditSoft 06/12/2026). Het staat enkel op een SANDBOX, en lokaal is demo dat
+  //    (PartnerApi:SandboxTenants); op productie ziet niemand het. Het staat net onder Beveiliging en zou met dit venster half in
+  //    beeld komen. Weghalen (display: none mag: het staat onderaan, er schuift niets op) op het merkteken van de AppKit, en NAMETEN
+  //    op iets anders: het koppeladres en de kop. Hernoemt de AppKit het merkteken, dan weigert deze scène en lekt het niet stil mee.
+  ['mijn-gegevens',                '/account/mijn-gegevens', async p => {
+      await p.waitForTimeout(1500);
+      const nog = await p.evaluate(() => {
+        for (const s of document.querySelectorAll('section[data-adm-mcp-mijn]')) s.style.display = 'none';
+        return [...document.querySelectorAll('main *')].some(e => e.offsetParent && e.children.length === 0
+          && (/\/mcp$/.test((e.textContent || '').trim()) || /^(AI-assistenten|Assistants IA)$/i.test((e.textContent || '').trim())));
+      });
+      if (nog) throw new Error('het blok AI-assistenten (enkel op een sandbox) staat nog in beeld');
+  }],
+  ['wachtwoord',                  '/account/wachtwoord-wijzigen'],
   ['tweestapsverificatie',         '/account/2fa'],
   ['portaal-overzicht',            '/portal-intermediary/overzicht'],
   // W-285 (1.240.0): het blok Op te volgen. Het staat ONDER de tegels en valt dus buiten portaal-overzicht (720×400, enkel de
@@ -486,6 +501,9 @@ const SCHOTEN = [
       await p.waitForTimeout(1500);
   }],
   ['relaties-fiche',               `/crm/relaties/${ID.relatie}`],
+  // ⚠️ 1280×920 en niet ×860 sinds 06/12/2026 (beeldvorm.json), voor lead-fiche én professionals-fiche. De kaarttitel van AppKit
+  //    0.516.2 (groter, met een lijn eronder) maakte elk blok een paar pixels hoger: op 860 vielen de velden van Opvolging weg
+  //    (het bijschrift belooft "wie opvolgt") en het tekstvak Opmerkingen half achter de knoppenbalk.
   ['lead-fiche',                   `/crm/leads/${ID.lead}`],
   ['professionals-fiche',          `/crm/professionals/${ID.prof}`],
   ['kredietinstellingen-fiche',    `/credit/financial-institutions/${ID.fin}`],
@@ -556,7 +574,9 @@ const SCHOTEN = [
       await p.waitForTimeout(800);
   }],
   // Het bovenste deel: advies, basis en de klant. De rest van de pagina past niet in één beeld — vandaar een tweede.
-  ['advies-pagina',             `/credit-files/${ID.dossierAdvies}/advies`, async p => {
+  // ⚠️ 1700×900 sinds 06/12/2026 (beeldvorm.json; daarvoor de standaard ×860). Met de hogere kaarttitel van AppKit 0.516.2 vielen
+  //    de vakken Doelstellingen en Voorkeuren half onder de rand, terwijl het bijschrift ze belooft.
+  ['advies-pagina',            `/credit-files/${ID.dossierAdvies}/advies`, async p => {
       await p.waitForTimeout(2500);
       await adviesInDeTaalVanHetBeeld(p);
   }],
@@ -859,6 +879,8 @@ const SCHOTEN = [
   // 3,99 %; een aankoop van 300.000 in Vlaanderen, enige woning). Velden op hun OPSCHRIFT, niet op volgorde; de keuzelijsten via
   // het pijltje (een klik in het vak opent de lijst niet, zie kredietdossier-raming). Na elk getal Tab: de pagina rekent bij het
   // verlaten van een veld.
+  // ⚠️ 1440×1340 en niet ×1300 sinds 06/12/2026 (beeldvorm.json): met de hogere kaarttitel van AppKit 0.516.2 stond de zin over de
+  //    investering 4 px onder de rand, en de controle onderaan deze scène weigerde het beeld (zoals bedoeld).
   ['simulatie', '/krediet/simulatie', async p => {
       const veld = naam => p.locator('.dxbl-fl-item').filter({ hasText: naam });
       // ⚠️ GEEN fill(): het DevExpress-getalveld gooit een met fill gezette waarde weg bij het verlaten (gemeten 07/11: leeg na Tab).
@@ -936,6 +958,8 @@ const SCHOTEN = [
   // ── Facturatie (vrijgegeven 06/10/2026). Vraagt de demostap "Facturatie aanvullen" (td13) in tenant_demo. ──
   ['facturen-lijst',               '/facturen'],
   ['factuur-fiche-klad',           `/facturen/${ID.factuurKlad}`],
+  // ⚠️ 1700×1300 en niet ×1250 sinds 06/12/2026 (beeldvorm.json), zoals het Franse beeld al had. Met de hogere kaarttitel van AppKit
+  //    0.516.2 viel de betaling van 400,00 onderaan half weg, en het bijschrift belooft ze met Wijzigen en Verwijderen.
   ['factuur-fiche',                `/facturen/${ID.factuur}`],
   ['te-factureren',                '/facturen/te-factureren'],
   ['creditnotas-koppelen',         '/facturen/koppels'],
