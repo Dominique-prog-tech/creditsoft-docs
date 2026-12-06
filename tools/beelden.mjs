@@ -156,6 +156,28 @@ async function naarRij(p, merkteken) {
   await p.goto(BASIS + href, { waitUntil: 'networkidle' });
   await p.waitForTimeout(3000);
 }
+// Het LAATSTE blok dat een bijschrift belooft, moet VOLLEDIG in beeld staan (06/12/2026). De bijschriftcontrole leest innerText, en
+// die bevat ook wat onder de rand van een vak staat dat binnenin scrolt: zo stonden aanbrengers-fiche, kredietinstellingen-fiche en
+// beheersignalen maandenlang onder een bijschrift dat meer beloofde dan het beeld toonde, met een groene controle erboven. Meet de
+// kaart rond de kop tegen het venster, tegen haar scrollende ouder en tegen de knoppenbalk van de fiche (die plakt en dekt af).
+async function blokInBeeld(p, kop, wat) {
+  const uitslag = await p.evaluate(bron => {
+    const re = new RegExp(bron);
+    const h = [...document.querySelectorAll('main h1,main h2,main h3,main h4,main h5,main h6')]
+      .find(e => e.offsetParent && re.test((e.textContent || '').trim()));
+    if (!h) return 'geen kop';
+    const kaart = h.closest('.adm-card, .card');
+    if (!kaart) return 'geen kaart rond de kop';
+    const r = kaart.getBoundingClientRect();
+    let rand = window.innerHeight, ouder = kaart.parentElement;
+    while (ouder && !/(auto|scroll)/.test(getComputedStyle(ouder).overflowY)) ouder = ouder.parentElement;
+    if (ouder) rand = Math.min(rand, ouder.getBoundingClientRect().bottom);
+    const balk = document.querySelector('.adm-fiche-acties');
+    if (balk && balk.offsetParent) rand = Math.min(rand, balk.getBoundingClientRect().top);
+    return r.bottom <= rand + 1 ? 'ok' : `${Math.ceil(r.bottom - rand)} px onder de rand`;
+  }, kop.source);
+  if (uitslag !== 'ok') throw new Error(`${wat} staat niet volledig in beeld: ${uitslag}`);
+}
 
 const SCHOTEN = [
   // ── lijstschermen ──
@@ -262,9 +284,13 @@ const SCHOTEN = [
   ['dashboard-fases',              '/beheer/dashboard-fases'],
   // F8 (07/11/2026, 1.213.0): de beheersignalen. Haar eerste vorm staat met de hand in beeldvorm.json: een nieuw beeld heeft nog geen
   // PNG. Wachten tot de kaart "Wat de ronde vandaag zou doen" er staat: daarvoor toont het scherm enkel "Laden…".
+  // ⚠️ 1280×2150 en niet ×1880 sinds 06/12/2026 (beeldvorm.json): de kaart Verantwoordelijke bij een dossier zonder eigenaar, die
+  //    het bijschrift onderaan belooft, stond er sinds de marktrentetabel (29/11) onder de rand. Gemeten: NL 2117, FR 2135.
   ['beheersignalen',               '/beheer/beheersignalen', async p => {
       await p.getByText(/Wat de ronde vandaag zou doen|Ce que la tournée ferait aujourd'hui/).first().waitFor({ timeout: 15000 });
       await p.waitForTimeout(1200);
+      await blokInBeeld(p, /^(Verantwoordelijke bij een dossier zonder eigenaar|Responsable pour un dossier sans responsable)$/,
+                        'de kaart Verantwoordelijke bij een dossier zonder eigenaar');
   }],
   ['commissie-instellingen',       '/beheer/commissie-instellingen'],
   ['klantportaal-vormgeving',      '/beheer/klantportaal'],
@@ -486,7 +512,11 @@ const SCHOTEN = [
   ['portaal-commissies',           '/portal-intermediary/commissies'],
   ['portaal-documenten',           '/portal-intermediary/documenten'],
   // ── fiches ──
-  ['aanbrengers-fiche',            `/contributors/${ID.aanbrenger}`],
+  // ⚠️ 1280×1910 en niet ×860 sinds 06/12/2026 (beeldvorm.json): het bijschrift belooft de vijf blokken tot en met Opmerkingen,
+  //    en op 860 toonde het beeld er anderhalf. Gemeten: 1895 in NL en FR.
+  ['aanbrengers-fiche',            `/contributors/${ID.aanbrenger}`, async p => {
+      await blokInBeeld(p, /^(Opmerkingen|Remarques)$/, 'het blok Opmerkingen');
+  }],
   ['aanbrengers-productie',        `/contributors/${ID.aanbrengerProductie}`, async p => {
       // Het tabblad Productie, MET de onderliggende aanbrengers: dat is wat de handleiding belooft.
       await p.getByText(/^(Productie|Production)$/).first().click();
@@ -506,7 +536,12 @@ const SCHOTEN = [
   //    (het bijschrift belooft "wie opvolgt") en het tekstvak Opmerkingen half achter de knoppenbalk.
   ['lead-fiche',                   `/crm/leads/${ID.lead}`],
   ['professionals-fiche',          `/crm/professionals/${ID.prof}`],
-  ['kredietinstellingen-fiche',    `/credit/financial-institutions/${ID.fin}`],
+  // ⚠️ 1280×1150 en niet ×860 sinds 06/12/2026 (beeldvorm.json): het bijschrift belooft het brede blok Opmerkingen, dat onder de
+  //    rand stond. Gemeten: 1132 in NL en FR. Het bijschrift sprak tot dan van "vijf geplande betalingen": Demetris HEEFT die rijen
+  //    in de databank, maar staat op Gespreide betaling (24 maanden), en dan toont de fiche ze niet. Rechtgezet naar het scherm.
+  ['kredietinstellingen-fiche',    `/credit/financial-institutions/${ID.fin}`, async p => {
+      await blokInBeeld(p, /^(Opmerkingen|Remarques)$/, 'het blok Opmerkingen');
+  }],
   ['verzekeraars-fiche',           `/credit/insurance-institutions/${ID.verz}`],
   // ⚠️ 1920×1200 sinds 06/11/2026: de dossierkop duwt de pagina ±105 px omlaag, en op 1080 vielen de rijen van Patrimonium,
   //    Leningen en lasten en de aanvragers weer onder de rand (gezien in de beelden zelf; de merktekens lieten het door).

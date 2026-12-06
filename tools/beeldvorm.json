@@ -5,7 +5,7 @@
   },
   "aanbrengers-fiche": {
     "breedte": 1280,
-    "hoogte": 860
+    "hoogte": 1910
   },
   "aanbrengers-lijst": {
     "breedte": 1280,
@@ -256,7 +256,7 @@
   },
   "kredietinstellingen-fiche": {
     "breedte": 1280,
-    "hoogte": 860
+    "hoogte": 1150
   },
   "kredietinstellingen-lijst": {
     "breedte": 1280,
@@ -773,7 +773,7 @@
   },
   "beheersignalen": {
     "breedte": 1280,
-    "hoogte": 1880
+    "hoogte": 2150
   },
   "keuzelijsten-aflossingswijze": {
     "breedte": 1280,
