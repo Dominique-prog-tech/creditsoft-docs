@@ -534,7 +534,7 @@
   "bedrijfsfiche-logo": {
     "route": "/administration/company-profile",
     "app": {
-      "sha": "b5aa36b7eeaced62d2137e18cf507f357950dd57",
+      "sha": "c6b431228eeca89533be5a291b57f406d1dbf0f7",
       "vuil": true
     }
   },
@@ -1150,7 +1150,7 @@
   "bedrijfsfiche-logo-fr": {
     "route": "/administration/company-profile",
     "app": {
-      "sha": "b5aa36b7eeaced62d2137e18cf507f357950dd57",
+      "sha": "c6b431228eeca89533be5a291b57f406d1dbf0f7",
       "vuil": true
     }
   },

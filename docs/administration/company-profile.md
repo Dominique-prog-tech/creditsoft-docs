@@ -37,9 +37,11 @@ Vul uw **BTW / ondernemingsnummer** in en klik op **Ophalen**. De adresgegevens 
 
 ## Logo
 
-**Sleep** een afbeelding naar het logovak of **klik** erop om een bestand te kiezen (PNG of JPG, max 4 MB). Met **Verwijderen** haalt u het logo weer weg.
+**Sleep** een afbeelding naar het logovak of **klik** erop om een bestand te kiezen (PNG of JPG, max 2 MB). Met **Verwijderen** haalt u het logo weer weg.
 
-![Het blok Documenten en huisstijl: het label Logo met het huidige logo en Verwijderen, een gestippeld sleepvak met een pijl omhoog, de tekst "Sleep een afbeelding hierheen" en daaronder "of klik om te selecteren · PNG of JPG, max 4 MB"; daaronder Foto aanmeldscherm met een tweede sleepvak voor "een foto met het onderwerp in het midden, PNG of JPG, max 8 MB" en de uitleg dat de foto links op het aanmeldscherm verschijnt.](../images/bedrijfsfiche-logo.png "Het logo en de foto van het aanmeldscherm: slepen of klikken om een bestand te kiezen"){ .eigen-breedte style="width:492px" }
+Het logo staat ook op het briefhoofd van de documenten die CreditSoft voor u opmaakt; daarom geldt dezelfde grens van 2 MB. Is het bestand groter, dan laadt CreditSoft het niet op: een melding zegt waarom, en uw huidige logo blijft staan. Verklein de afbeelding dan eerst.
+
+![Het blok Documenten en huisstijl: het label Logo met het huidige logo en Verwijderen, een gestippeld sleepvak met een pijl omhoog, de tekst "Sleep een afbeelding hierheen" en daaronder "of klik om te selecteren · PNG of JPG, max 2 MB"; daaronder Foto aanmeldscherm met een tweede sleepvak voor "een foto met het onderwerp in het midden, PNG of JPG, max 8 MB" en de uitleg dat de foto links op het aanmeldscherm verschijnt.](../images/bedrijfsfiche-logo.png "Het logo en de foto van het aanmeldscherm: slepen of klikken om een bestand te kiezen"){ .eigen-breedte style="width:492px" }
 
 ## Foto op het aanmeldscherm
 
