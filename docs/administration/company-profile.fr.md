@@ -38,9 +38,11 @@ Saisissez votre **numéro de TVA / d'entreprise** et cliquez sur **Récupérer**
 
 ## Logo
 
-**Glissez** une image dans la zone du logo ou **cliquez** dessus pour choisir un fichier (PNG ou JPG, max. 4 Mo). Le bouton **Supprimer** retire le logo.
+**Glissez** une image dans la zone du logo ou **cliquez** dessus pour choisir un fichier (PNG ou JPG, max. 2 Mo). Le bouton **Supprimer** retire le logo.
 
-![Le bloc Documents et charte graphique : l'intitulé Logo avec le logo actuel et Supprimer, une zone en pointillés portant une flèche vers le haut, le texte « Glissez une image ici » et, en dessous, « ou cliquez pour sélectionner · PNG ou JPG, max. 4 Mo » ; en dessous, Photo de l'écran de connexion avec une deuxième zone pour « une photo avec le sujet au centre, PNG ou JPG, max 8 Mo » et l'explication que la photo apparaît à gauche de l'écran de connexion.](../images/bedrijfsfiche-logo-fr.png "Le logo et la photo de l'écran de connexion : glisser ou cliquer pour choisir un fichier"){ .eigen-breedte style="width:492px" }
+Le logo figure aussi dans l'en-tête des documents que CreditSoft établit pour vous ; c'est pourquoi la même limite de 2 Mo s'applique. Si le fichier est plus lourd, CreditSoft ne le charge pas : un message en indique la raison et votre logo actuel reste en place. Réduisez d'abord l'image.
+
+![Le bloc Documents et charte graphique : l'intitulé Logo avec le logo actuel et Supprimer, une zone en pointillés portant une flèche vers le haut, le texte « Glissez une image ici » et, en dessous, « ou cliquez pour sélectionner · PNG ou JPG, max. 2 Mo » ; en dessous, Photo de l'écran de connexion avec une deuxième zone pour « une photo avec le sujet au centre, PNG ou JPG, max 8 Mo » et l'explication que la photo apparaît à gauche de l'écran de connexion.](../images/bedrijfsfiche-logo-fr.png "Le logo et la photo de l'écran de connexion : glisser ou cliquer pour choisir un fichier"){ .eigen-breedte style="width:492px" }
 
 ## Photo de l'écran de connexion
 
