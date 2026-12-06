@@ -317,7 +317,7 @@
   "aanbrengers-fiche": {
     "route": "/contributors/0447a42c-66a4-4afd-9939-80050a0b3279",
     "app": {
-      "sha": "43f0c20d86d3347ef516936c195c5c1854fd8d10",
+      "sha": "db3b447213a4c7afbd21f7b9097d559823b10aa2",
       "vuil": true
     }
   },
@@ -345,7 +345,7 @@
   "kredietinstellingen-fiche": {
     "route": "/credit/financial-institutions/5427b583-7b10-460f-83b3-c4719f4aaad9",
     "app": {
-      "sha": "43f0c20d86d3347ef516936c195c5c1854fd8d10",
+      "sha": "db3b447213a4c7afbd21f7b9097d559823b10aa2",
       "vuil": true
     }
   },
@@ -933,7 +933,7 @@
   "aanbrengers-fiche-fr": {
     "route": "/contributors/0447a42c-66a4-4afd-9939-80050a0b3279",
     "app": {
-      "sha": "43f0c20d86d3347ef516936c195c5c1854fd8d10",
+      "sha": "db3b447213a4c7afbd21f7b9097d559823b10aa2",
       "vuil": true
     }
   },
@@ -961,7 +961,7 @@
   "kredietinstellingen-fiche-fr": {
     "route": "/credit/financial-institutions/5427b583-7b10-460f-83b3-c4719f4aaad9",
     "app": {
-      "sha": "43f0c20d86d3347ef516936c195c5c1854fd8d10",
+      "sha": "db3b447213a4c7afbd21f7b9097d559823b10aa2",
       "vuil": true
     }
   },
@@ -2088,14 +2088,14 @@
   "beheersignalen": {
     "route": "/beheer/beheersignalen",
     "app": {
-      "sha": "43f0c20d86d3347ef516936c195c5c1854fd8d10",
+      "sha": "db3b447213a4c7afbd21f7b9097d559823b10aa2",
       "vuil": true
     }
   },
   "beheersignalen-fr": {
     "route": "/beheer/beheersignalen",
     "app": {
-      "sha": "43f0c20d86d3347ef516936c195c5c1854fd8d10",
+      "sha": "db3b447213a4c7afbd21f7b9097d559823b10aa2",
       "vuil": true
     }
   },
