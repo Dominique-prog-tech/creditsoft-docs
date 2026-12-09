@@ -2045,9 +2045,9 @@ export const FILMS = [
       fr: 'Visite guidée de CreditSoft : de la première demande jusqu’à la commission',
     },
     omschrijving: {
-      nl: 'Drie minuten door CreditSoft: een lead, de simulatie, het kredietdossier, de documenten van uw klant, '
+      nl: 'Een rondleiding door CreditSoft: een lead, de simulatie, het kredietdossier, de documenten van uw klant, '
         + 'advies en de FVF-documenten, na de akte, de commissie en het dashboard',
-      fr: 'Trois minutes dans CreditSoft : un lead, la simulation, le dossier de crédit, les documents du client, '
+      fr: 'Une visite de CreditSoft : un lead, la simulation, le dossier de crédit, les documents du client, '
         + 'le conseil et les documents FVF, après l’acte, la commission et le tableau de bord',
     },
     uitvoeringen: {
@@ -2058,8 +2058,8 @@ export const FILMS = [
         doe: async (p) => { await toonKaart(p, 'opening-merk'); },
         merk: /CreditSoft/,
         rondleiding: {
-          nl: 'CreditSoft is software voor hypothecaire kredietmakelaars in België. In drie minuten ziet u hoe een dossier erin loopt: van de eerste vraag tot de commissie.',
-          fr: 'CreditSoft est un logiciel pour les courtiers en crédit hypothécaire en Belgique. En trois minutes, vous allez voir comment un dossier y avance : de la première demande jusqu’à la commission.',
+          nl: 'CreditSoft is software voor hypothecaire kredietmakelaars in België. In een paar minuten ziet u hoe een dossier erin loopt: van de eerste vraag tot de commissie.',
+          fr: 'CreditSoft est un logiciel pour les courtiers en crédit hypothécaire en Belgique. En quelques minutes, vous allez voir comment un dossier y avance : de la première demande jusqu’à la commission.',
         } },
 
       // 1 · Een vraag komt binnen
