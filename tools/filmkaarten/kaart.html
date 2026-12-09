@@ -1,0 +1,90 @@
+<!doctype html>
+<!--
+  Stilstaande kaarten voor de rondleidingsfilm (draaiboek.mjs, film `creditsoft`, uitvoering `rondleiding`).
+  Eén sjabloon, gekozen met de zoekparameters:
+    ?soort=opening-persoon&taal=nl     opening A: naam en profielfoto (foto.jpg naast dit bestand), stem van Dominique
+    ?soort=opening-merk&taal=fr        opening B: het logo en één zin, huisstem
+    ?soort=slot&taal=nl&link=…         de kernbelofte, dan de vraag met de link
+  1920×1080, zoals elke film (FILMS-SPEC §3.3). Geen persoon in beeld behalve de foto die de prospect op LinkedIn al zag.
+  De teksten komen letterlijk uit content-hub/merken/creditsoft/rondleiding-film.md (goedgekeurd 09/12/2026); de
+  kernbelofte is die van positionering.md, geen variant.
+-->
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<title>CreditSoft</title>
+<style>
+  :root { --accent: #0f6cbd; --inkt: #1b1b1b; --grijs: #5c6670; }
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1920px; height: 1080px; overflow: hidden; }
+  body {
+    font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+    color: var(--inkt);
+    background: radial-gradient(1200px 700px at 50% 38%, #ffffff 0%, #f3f6fa 70%, #e9eff6 100%);
+    display: flex; align-items: center; justify-content: center;
+  }
+  .kaart { display: none; flex-direction: column; align-items: center; text-align: center; animation: in .9s ease-out both; }
+  .kaart.aan { display: flex; }
+  @keyframes in { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+  .merk { display: flex; align-items: center; gap: 22px; }
+  .merk img { width: 96px; height: 96px; }
+  .merk span { font-size: 72px; font-weight: 600; letter-spacing: -0.5px; }
+  .klein .merk img { width: 52px; height: 52px; }
+  .klein .merk span { font-size: 38px; }
+  .zin { margin-top: 44px; font-size: 40px; color: var(--grijs); max-width: 1300px; line-height: 1.35; }
+  .streep { width: 120px; height: 5px; background: var(--accent); border-radius: 3px; margin: 40px 0 0; }
+  /* opening A */
+  .foto { width: 300px; height: 300px; border-radius: 50%; object-fit: cover; box-shadow: 0 10px 40px rgba(15, 108, 189, .18); border: 6px solid #fff; }
+  .naam { margin-top: 44px; font-size: 64px; font-weight: 600; }
+  .bedrijf { margin-top: 10px; font-size: 36px; color: var(--grijs); }
+  .persoon .klein { margin-top: 70px; }
+  /* slot */
+  .belofte { font-size: 76px; font-weight: 600; line-height: 1.22; letter-spacing: -0.5px; }
+  .belofte .tweede { color: var(--accent); }
+  .vraag { margin-top: 70px; font-size: 40px; color: var(--grijs); }
+  .link { margin-top: 26px; font-size: 44px; font-weight: 600; color: var(--accent); }
+  .slot .klein { margin-top: 80px; }
+</style>
+</head>
+<body>
+  <section class="kaart persoon" data-soort="opening-persoon">
+    <img class="foto" src="foto.jpg" alt="">
+    <div class="naam">Dominique Bernaert</div>
+    <div class="bedrijf">ADM-Concept</div>
+    <div class="klein"><div class="merk"><img src="logo.svg" alt=""><span>CreditSoft</span></div></div>
+  </section>
+
+  <section class="kaart" data-soort="opening-merk">
+    <div class="merk"><img src="logo.svg" alt=""><span>CreditSoft</span></div>
+    <div class="streep"></div>
+    <div class="zin" data-taal="nl">Software voor hypothecaire kredietmakelaars in België</div>
+    <div class="zin" data-taal="fr">Logiciel pour les courtiers en crédit hypothécaire en Belgique</div>
+  </section>
+
+  <section class="kaart slot" data-soort="slot">
+    <div class="belofte" data-taal="nl">Kredietdossiers zijn complex.<br><span class="tweede">Uw software mag dat niet zijn.</span></div>
+    <div class="belofte" data-taal="fr">Les dossiers de crédit sont complexes.<br><span class="tweede">Votre logiciel ne doit pas l'être.</span></div>
+    <div class="vraag" data-taal="nl">Plan een gesprek van twintig minuten</div>
+    <div class="vraag" data-taal="fr">Prenons vingt minutes pour en parler</div>
+    <div class="link"></div>
+    <div class="klein"><div class="merk"><img src="logo.svg" alt=""><span>CreditSoft</span></div></div>
+  </section>
+
+<script>
+  const q = new URLSearchParams(location.search);
+  const soort = q.get('soort'), taal = q.get('taal');
+  const kaart = document.querySelector(`.kaart[data-soort="${soort}"]`);
+  // Geen terugval: een onbekende soort of taal geeft een LEGE pagina met de reden, en het draaiboek meet dat.
+  if (!kaart || !['nl', 'fr'].includes(taal)) {
+    document.body.textContent = `FOUT: onbekende kaart (soort=${soort}, taal=${taal})`;
+  } else {
+    document.documentElement.lang = taal;
+    for (const e of kaart.querySelectorAll('[data-taal]')) if (e.dataset.taal !== taal) e.remove();
+    const link = kaart.querySelector('.link');
+    if (link) link.textContent = q.get('link') ?? '';
+    kaart.classList.add('aan');
+    kaart.dataset.klaar = 'ja';
+  }
+</script>
+</body>
+</html>

@@ -9,6 +9,7 @@
 // ⚠️ ALLES WAT HIERONDER AANGEROEPEN WORDT, KOMT UIT DE MACHINERIE. Groeit die lijst, dan groeit het
 // contract tussen draaiboek en motor — en dan hoort er een reden bij. Vandaag zijn het er zes.
 
+import { existsSync } from 'node:fs';
 import { BASIS, ID } from './aansturing.mjs';
 import { beweegNaar, klik, kopbalkKnop, tabblad, sluitLade, zichtbareAfspraak } from '/Users/dominique/projects/adm-appkit/tools/schermmachinerie/browser.mjs';
 
@@ -25,6 +26,78 @@ async function sluitZonderBewaren(p, venster) {
 
 // Het adviesdossier in de taal van de film: het advies staat in de taal van de KLANT (zie de film adviesdossier).
 // De taal leest de film uit het cultuurkoekje dat /culture/set zet; zonder koekje: Nederlands.
+// ── Hulp voor de rondleiding (film `creditsoft`) ──────────────────────────────────────────────────────────────
+// De schermtaal uit de cultuurcookie. Die is HttpOnly, maar de browsercontext geeft ze wel. Geen terugval: een
+// onbekende waarde laat de scène vallen in plaats van stil de Nederlandse kaart te tonen.
+async function taalUitCookie(p) {
+  const k = (await p.context().cookies()).find(c => c.name === '.AspNetCore.Culture');
+  const w = decodeURIComponent(k?.value ?? '');
+  if (/fr-BE/.test(w)) return 'fr';
+  if (/nl-BE/.test(w)) return 'nl';
+  throw new Error(`taal van de opname onbekend (cultuurcookie: "${w}")`);
+}
+
+// De link op de slotkaart: het gesprek van twintig minuten. ⚠️ NOG NIET BEKEND (09/12/2026): na de overstap naar
+// Microsoft 365 wordt dat de boekingslink van de Pipedrive-Scheduler (content-hub, prospectie-teksten.md). Zolang
+// hij leeg is, weigert de opname; FILM_PROEF=1 toont de kaart zonder link, voor een proef die niets publiceert.
+const RONDLEIDING_LINK = { nl: '', fr: '' };
+const KAARTEN = new URL('./filmkaarten/', import.meta.url).pathname;
+async function toonKaart(p, soort) {
+  const taal = await taalUitCookie(p);
+  if (soort === 'opening-persoon' && !existsSync(`${KAARTEN}foto.jpg`))
+    throw new Error(`de openingskaart vraagt Dominiques LinkedIn-foto in ${KAARTEN}foto.jpg`);
+  const link = RONDLEIDING_LINK[taal];
+  if (soort === 'slot' && !link && process.env.FILM_PROEF !== '1')
+    throw new Error('de slotkaart heeft nog geen link (RONDLEIDING_LINK in draaiboek.mjs); FILM_PROEF=1 voor een proef');
+  await p.goto(`file://${KAARTEN}kaart.html?soort=${soort}&taal=${taal}&link=${encodeURIComponent(link)}`);
+  await p.locator('.kaart[data-klaar="ja"]').waitFor({ timeout: 5000 });
+  await p.mouse.move(1900, 1060);                          // de cursor uit het midden van de kaart
+  await p.waitForTimeout(900);                             // de kaart schuift in (0,9 s)
+}
+
+// De simulatie, met dezelfde waarden als het handleidingsbeeld `simulatie` (beelden.mjs). Echte toetsen, geen fill():
+// het DevExpress-getalveld gooit een met fill gezette waarde weg bij het verlaten.
+const simVeld = (p, naam) => p.locator('.dxbl-fl-item').filter({ hasText: naam });
+async function simGetal(p, naam, waarde) {
+  await klik(p, simVeld(p, naam).locator('input').first()); await p.waitForTimeout(300);
+  await p.keyboard.press('Meta+A'); await p.keyboard.type(waarde, { delay: 25 });
+  await p.keyboard.press('Tab'); await p.waitForTimeout(300);
+}
+async function simKies(p, naam, optie) {
+  await klik(p, simVeld(p, naam).locator('.dxbl-edit-btn-dropdown').first()); await p.waitForTimeout(500);
+  await klik(p, p.getByRole('option', { name: optie })); await p.waitForTimeout(500);
+}
+async function vulSimulatie(p) {
+  const termijn = p.getByText(/^(Eerste termijn|Première échéance)$/).first();
+  // Vlak na het laden is de live verbinding er soms nog niet; dan valt de invoer weg. Hoogstens drie keer.
+  for (let i = 0; i < 3 && !(await termijn.isVisible()); i++) {
+    if (i) await p.waitForTimeout(1500);
+    await simGetal(p, /^(Bedrag|Montant)/, '255000');
+    await simGetal(p, /^(Looptijd|Durée)/, '300');
+    await simGetal(p, /^(Rentevoet per jaar|Taux annuel)/, '3,99');
+    await simKies(p, /^(Aflossingswijze|Mode de remboursement)/, /^(Gelijkblijvende maandlast|Mensualité constante)$/);
+  }
+  await termijn.waitFor({ timeout: 10000 });
+  await beweegNaar(p, termijn);
+}
+async function vulRaming(p) {
+  await simGetal(p, /^(Aankoopprijs|Prix d'achat)/, '300000');
+  await simKies(p, /^(Doel van de raming|Objet de l'estimation)/, /^(Aankoop \(met of zonder werken\)|Achat \(avec ou sans travaux\))$/);
+  await simKies(p, /^(Gewest van het pand|Région du bien)/, /^(Vlaams Gewest|Région flamande)$/);
+  await simKies(p, /^(Enige eigen woning|Seule habitation propre)/, /^(Ja|Oui)$/);
+  const zin = p.getByText(/totale investering van|investissement total de/).first();
+  await zin.waitFor({ timeout: 15000 });
+  await beweegNaar(p, zin);
+}
+
+// De dossierkop openklappen (zoals kopOpen in beelden.mjs): ingeklapt toont hij het blok "Vraagt aandacht" niet.
+async function dossierKopOpen(p) {
+  const knop = p.locator('.cf-kop-knop').first();
+  await knop.waitFor({ timeout: 15000 });
+  if (await knop.getAttribute('aria-expanded') === 'false') { await klik(p, knop); await p.waitForTimeout(600); }
+  if (await knop.getAttribute('aria-expanded') !== 'true') throw new Error('de dossierkop gaat niet open');
+}
+
 async function adviesDossier(p) {
   const k = (await p.context().cookies()).find(c => c.name === '.AspNetCore.Culture');
   return /fr-BE/.test(decodeURIComponent(k?.value ?? '')) ? ID.dossierAdviesFr : ID.dossierAdvies;
@@ -1946,6 +2019,266 @@ export const FILMS = [
         nl: 'Zo staat bij elk dossier wat u voorstelde, waarom, en wanneer uw klant het kreeg.',
         fr: 'Ainsi, chaque dossier garde ce que vous avez proposé, pourquoi, et quand votre client l’a reçu.',
         website: { nl: 'Wat u voorstelde, en wanneer hij het kreeg.', fr: 'Ce que vous avez proposé, et quand il l’a reçu.', en: 'What you proposed, and when they received it.' } },
+    ],
+  }],
+
+  // ── DE RONDLEIDING (09/12/2026) ────────────────────────────────────────────────────────────────────────────
+  // Een derde soort film naast handleiding en website: ± 3½ min voor een prospect die ja zei op een eerste contact,
+  // meegestuurd in een persoonlijk bericht. Scenario: content-hub/merken/creditsoft/rondleiding-film.md, NL en FR
+  // goedgekeurd door Dominique op 09/12/2026. ⚠️ DE ZINNEN STAAN ER LETTERLIJK; wijzig ze daar, niet hier. Een
+  // scenarioalinea is hier over meerdere scènes verdeeld, op een zinsgrens (één keer op een komma: borderel /
+  // vooruitzicht), omdat de stem pas begint als de handeling klaar is (FILMS-SPEC §3.1).
+  //
+  // Opnemen:  node tools/films.mjs creditsoft --uitvoering=rondleiding [--taal=fr]
+  // Als gewone kantoorgebruiker (Eva Coppens), niet als admin: zie films-instellingen.mjs.
+  //
+  // ⚠️ NOG NIET OPNEEMBAAR IN HET NEDERLANDS. De NL-film opent met Dominiques EIGEN stem (keuze A). De motor spreekt
+  //    elke zin zelf in; tot hij een eigen geluidsbestand per scène aanvaardt (aangevraagd bij adm-platform),
+  //    zou de huisstem "ik ben Dominique Bernaert" zeggen, en dat verbiedt het scenario uitdrukkelijk. Daarom
+  //    draagt de uitvoering enkel fr-BE. Voeg nl-BE pas toe samen met `geluid` op de openingsscène.
+  // ⚠️ Schermen die iets VASTLEGGEN (Afkeuren, Verdelen) worden geopend en ZONDER bewaren gesloten: een opname
+  //    mag de demo niet veranderen.
+  ['creditsoft', {
+    pagina: null,                                  // hoort op creditsoft.be/rondleiding/, niet in de handleiding
+    titel: {
+      nl: 'Rondleiding door CreditSoft: van de eerste vraag tot de commissie',
+      fr: 'Visite guidée de CreditSoft : de la première demande jusqu’à la commission',
+    },
+    omschrijving: {
+      nl: 'Drie minuten door CreditSoft: een lead, de simulatie, het kredietdossier, de documenten van uw klant, '
+        + 'advies en de FVF-documenten, na de akte, de commissie en het dashboard',
+      fr: 'Trois minutes dans CreditSoft : un lead, la simulation, le dossier de crédit, les documents du client, '
+        + 'le conseil et les documents FVF, après l’acte, la commission et le tableau de bord',
+    },
+    uitvoeringen: {
+      rondleiding: { stem: true, talen: [{ ui: 'fr-BE', tekst: 'fr' }] },
+    },
+    scenes: [
+      { naam: 'opening', kop: { nl: 'Opening', fr: 'Ouverture' },
+        // NL: keuze A, Dominiques eigen stem bij zijn naam en foto. FR: keuze B, de huisstem bij het logo.
+        doe: async (p) => { await toonKaart(p, (await taalUitCookie(p)) === 'nl' ? 'opening-persoon' : 'opening-merk'); },
+        merk: /CreditSoft/,
+        rondleiding: {
+          nl: 'Goeiedag, ik ben Dominique Bernaert van ADM-Concept. Wij bouwen CreditSoft, voor hypothecaire kredietmakelaars in België. In drie minuten ziet u hoe een dossier erin loopt: van de eerste vraag tot de commissie.',
+          fr: 'CreditSoft est un logiciel pour les courtiers en crédit hypothécaire en Belgique. En trois minutes, vous allez voir comment un dossier y avance : de la première demande jusqu’à la commission.',
+        } },
+
+      // 1 · Een vraag komt binnen
+      { naam: 'leads', kop: { nl: 'Een vraag komt binnen', fr: 'Une demande arrive' },
+        doe: async (p) => {
+          await p.goto(`${BASIS}/crm/leads`); await p.waitForLoadState('networkidle');
+          await beweegNaar(p, p.getByText(/Wacht al|En attente depuis/i).first());
+        },
+        merk: /Wacht al|En attente depuis/i,
+        rondleiding: {
+          nl: 'Alles begint met een vraag. Is uw contactformulier gekoppeld, dan staat wie het invult binnen de minuut in uw leadlijst. Die opent op wie het langst wacht: na twee dagen zonder contact kleurt de wachttijd rood.',
+          fr: 'Tout commence par une demande. Si votre formulaire de contact est relié, la personne qui le remplit figure en moins d’une minute dans votre liste de leads. Celle-ci s’ouvre sur celui qui attend le plus longtemps : après deux jours sans contact, le délai passe au rouge.',
+        } },
+      { naam: 'boeken', kop: { nl: 'Een vraag komt binnen', fr: 'Une demande arrive' },
+        // ⚠️ Het scenario vraagt hier de boekingspagina ZOALS DE BEZOEKER ZE ZIET. Die staat op de ADM One-hub, niet in
+        //    deze app; tot daarover beslist is, tonen we het scherm Online afspraken met de link (gemaskeerd) en de uren.
+        doe: async (p) => {
+          await sluitLade(p);
+          await p.goto(`${BASIS}/crm/online-afspraken`); await p.waitForLoadState('networkidle');
+          await beweegNaar(p, p.getByText(/open te zetten|Faites glisser/i).first());
+        },
+        merk: /Boekingslink|Lien de réservation/i,
+        rondleiding: {
+          nl: 'En wie liever zelf een moment kiest, boekt het via uw boekingslink, in de uren die u openzette.',
+          fr: 'Et celui qui préfère choisir lui-même un moment réserve via votre lien, dans les créneaux que vous avez ouverts.',
+        } },
+
+      // 2 · Het eerste gesprek
+      { naam: 'gesprek', kop: { nl: 'Het eerste gesprek', fr: 'Le premier entretien' },
+        doe: async (p) => { await p.goto(`${BASIS}/krediet/simulatie`); await p.waitForLoadState('networkidle'); await vulSimulatie(p); },
+        merk: /Eerste termijn|Première échéance/,
+        rondleiding: {
+          nl: 'In het eerste gesprek is er nog geen dossier.',
+          fr: 'Au premier entretien, il n’y a pas encore de dossier.',
+        } },
+      { naam: 'simulatie', kop: { nl: 'Het eerste gesprek', fr: 'Le premier entretien' },
+        doe: async (p) => { await vulRaming(p); },
+        merk: /totale investering van|investissement total de/,
+        rondleiding: {
+          nl: 'Met de simulatie rekent u de maandlast, de aflossingstabel en het JKP door, en raamt u de registratierechten, de notariskosten en de hypotheekinschrijving. CreditSoft bewaart daar niets van.',
+          fr: 'La simulation calcule la mensualité, le tableau d’amortissement et le TAEG, et estime les droits d’enregistrement, les frais de notaire et l’inscription hypothécaire. CreditSoft n’en garde aucune trace.',
+        } },
+
+      // 3 · Het dossier
+      { naam: 'dossier', kop: { nl: 'Het dossier', fr: 'Le dossier' },
+        doe: async (p) => { await p.goto(`${BASIS}/credit-files/${ID.dossierKop}`); await p.waitForLoadState('networkidle'); await dossierKopOpen(p); },
+        merk: /Kredietbedrag|Montant du crédit/i,
+        rondleiding: {
+          nl: 'Wordt het een aanvraag, dan opent u een kredietdossier. Aanvragers, pand, contracten, betrokken partijen en gevraagde documenten staan op één pagina.',
+          fr: 'Si la demande se concrétise, vous ouvrez un dossier de crédit. Demandeurs, bien, contrats, parties et documents demandés : tout tient sur une seule page.',
+        } },
+      { naam: 'aandacht', kop: { nl: 'Het dossier', fr: 'Le dossier' },
+        doe: async (p) => { await beweegNaar(p, p.getByText(/Vraagt aandacht|Demande attention/i).first()); },
+        merk: /Vraagt aandacht|Demande attention/i,
+        rondleiding: {
+          nl: 'Bovenaan ziet u waar het dossier staat, en wat er aandacht vraagt: een document dat ontbreekt, een ondertekening die wacht, een termijn die nadert.',
+          fr: 'En haut, vous voyez où en est le dossier et ce qui demande attention : une pièce manquante, une signature en attente, un délai qui approche.',
+        } },
+
+      // 4 · De documenten
+      { naam: 'uitnodigen', kop: { nl: 'De documenten', fr: 'Les documents' },
+        doe: async (p) => {
+          await p.goto(`${BASIS}/credit-files/${ID.dossierHerinnering}`); await p.waitForLoadState('networkidle');
+          await klik(p, p.getByRole('tab', { name: /^(Gevraagd|Demandés) \(/i }).first());
+          await beweegNaar(p, p.getByText(/Klant uitnodigen|Inviter le client/i).first());
+        },
+        merk: /Klant uitnodigen|Inviter le client/i,
+        rondleiding: {
+          nl: 'Voor de documenten nodigt u uw klant uit.',
+          fr: 'Pour les pièces, vous invitez votre client.',
+        } },
+      { naam: 'klantblik', kop: { nl: 'De documenten', fr: 'Les documents' },
+        // Het voorbeeld van het klantenportaal opent in HETZELFDE tabblad (de motor neemt één pagina op).
+        doe: async (p) => { await p.goto(`${BASIS}/klantportaal/voorbeeld/${ID.dossierMetSchema}`); await p.waitForLoadState('networkidle'); },
+        merk: /Welkom bij uw dossier|Bienvenue dans votre dossier/i,
+        rondleiding: {
+          nl: 'Hij krijgt een persoonlijke link, ziet welke stukken u vraagt en laadt ze op, zonder account of wachtwoord.',
+          fr: 'Il reçoit un lien personnel, voit ce que vous lui demandez et téléverse ses documents, sans compte ni mot de passe.',
+        } },
+      { naam: 'valideren', kop: { nl: 'De documenten', fr: 'Les documents' },
+        doe: async (p) => { await p.goto(`${BASIS}/krediet/documenten-valideren`); await p.waitForLoadState('networkidle'); },
+        merk: /Te valideren documenten|Documents à valider/,   // de paginatitel; "Te valideren" alleen staat ook in het menu
+        rondleiding: {
+          nl: 'Wat binnenkomt, staat in één lijst om te beoordelen.',
+          fr: 'Tout ce qui arrive se retrouve dans une seule liste à valider.',
+        } },
+      { naam: 'afkeuren', kop: { nl: 'De documenten', fr: 'Les documents' },
+        doe: async (p) => {
+          await p.locator('td input[type=checkbox]').nth(1).check(); await p.waitForTimeout(600);
+          await klik(p, p.getByText('Afkeuren', { exact: true }).or(p.getByText('Refuser', { exact: true })).first());
+        },
+        merk: /Ongeldige documenten|Documents non valides/i,
+        rondleiding: {
+          nl: 'Keurt u een stuk af, dan leest de klant waarom en krijgt hij een nieuwe link.',
+          fr: 'Si vous refusez une pièce, le client lit pourquoi et reçoit un nouveau lien.',
+        } },
+      { naam: 'herinnering', kop: { nl: 'De documenten', fr: 'Les documents' },
+        doe: async (p) => {
+          await p.keyboard.press('Escape'); await p.waitForTimeout(400);        // het afkeurvenster dicht, zonder bewaren
+          await p.goto(`${BASIS}/credit-files/${ID.dossierHerinnering}`); await p.waitForLoadState('networkidle');
+          await klik(p, p.getByRole('tab', { name: /^(Gevraagd|Demandés) \(/i }).first());
+          await beweegNaar(p, p.getByText(/Herinneringen|Rappels/).first());
+        },
+        merk: /Herinneringen|Rappels/,
+        rondleiding: {
+          nl: 'En ontbreekt er nog iets, dan kan er vanzelf een herinnering vertrekken, hoogstens drie.',
+          fr: 'Et s’il manque encore quelque chose, un rappel peut partir de lui-même, trois au plus.',
+        } },
+
+      // 5 · Advies en de documenten voor de klant
+      { naam: 'advies', kop: { nl: 'Advies en de documenten voor de klant', fr: 'Le conseil et les documents pour le client' },
+        doe: async (p) => {
+          await p.goto(`${BASIS}/credit-files/${await adviesDossier(p)}`); await p.waitForLoadState('networkidle');
+          await klik(p, p.getByRole('tab', { name: /^(Advies|Conseil)$/i }).first());
+        },
+        merk: /Advies openen|Ouvrir le conseil/,
+        rondleiding: {
+          nl: 'Vóór u bemiddelt, krijgt de klant zijn documenten.',
+          fr: 'Avant d’intervenir, vous remettez au client ses documents.',
+        } },
+      { naam: 'fvf', kop: { nl: 'Advies en de documenten voor de klant', fr: 'Le conseil et les documents pour le client' },
+        doe: async (p) => {
+          await p.goto(`${BASIS}/credit-files/${await adviesDossier(p)}/precontractueel/bemiddelingsfiche`);
+          await p.waitForLoadState('networkidle');
+        },
+        merk: /bemiddelingsfiche|fiche d.intermédiation/i,
+        rondleiding: {
+          nl: 'CreditSoft maakt de voorstelling van het kantoor, de bemiddelingsfiche en de analyse schuldsaldoverzekering, op het standaardmodel van FVF, en vult ze in vanuit het dossier.',
+          fr: 'CreditSoft prépare la présentation du bureau, la fiche d’intermédiation crédit hypothécaire et l’analyse assurance solde restant dû, sur le modèle standard de la FVF, complétées à partir du dossier.',
+        } },
+      { naam: 'oksign', kop: { nl: 'Advies en de documenten voor de klant', fr: 'Le conseil et les documents pour le client' },
+        doe: async (p) => {
+          await p.goto(`${BASIS}/credit-files/${await adviesDossier(p)}`); await p.waitForLoadState('networkidle');
+          await klik(p, p.getByRole('tab', { name: /^(Ondertekenen|Signature)/i }).first());
+        },
+        // ⚠️ De demo heeft op dit dossier geen ondertekening met een OKSign-status; het tabblad toont de knop "Laten
+        //    ondertekenen". Een status in de demo zetten zou de app bij OKSign laten navragen met verzonnen nummers.
+        merk: /Laten ondertekenen|Faire signer/,
+        rondleiding: {
+          nl: 'Werkt u met OKSign, dan tekent de klant ze digitaal.',
+          fr: 'Si vous travaillez avec OKSign, le client les signe électroniquement.',
+        } },
+
+      // 6 · Na de akte
+      { naam: 'nadeakte', kop: { nl: 'Na de akte', fr: 'Après l’acte' },
+        doe: async (p) => {
+          await p.goto(`${BASIS}/krediet/opvolging-na-akte`); await p.waitForLoadState('networkidle');
+          await beweegNaar(p, p.locator('th', { hasText: /^\s*(SSV|ASRD)(?=Geen|Aucun|$)/ }).first());
+        },
+        merk: /Opvolging na de akte|Suivi après l.acte/i,
+        rondleiding: {
+          nl: 'Na de akte is een dossier zelden af. Een aparte lijst toont wat er nog openstaat, zoals een schuldsaldoverzekering die er nog niet bij is.',
+          fr: 'Après l’acte, un dossier est rarement terminé. Une liste à part montre ce qui reste ouvert, par exemple une assurance solde restant dû qui n’a pas encore été ajoutée.',
+        } },
+
+      // 7 · De commissie
+      { naam: 'commissie', kop: { nl: 'De commissie', fr: 'La commission' },
+        // DEMO-1629 en niet de bovenste rij: die toont "Geen standaardpercentage", een waarschuwing en geen voorstel.
+        doe: async (p) => {
+          await p.goto(`${BASIS}/commissie/te-bevestigen`); await p.waitForLoadState('networkidle');
+          await beweegNaar(p, p.locator('tr', { hasText: 'DEMO-1629' }).first());
+        },
+        merk: /DEMO-1629/,
+        rondleiding: {
+          nl: 'Dan de commissie. CreditSoft rekent per dossier uit wat uw aanbrenger toekomt, en stelt voor hoe de commissie van de bank verdeeld wordt.',
+          fr: 'Vient ensuite la commission. CreditSoft calcule par dossier ce qui revient à votre apporteur, et propose comment répartir la commission de la banque.',
+        } },
+      { naam: 'verdelen', kop: { nl: 'De commissie', fr: 'La commission' },
+        // Het venster wordt getoond en in de volgende scène ZONDER bevestigen gesloten.
+        doe: async (p) => { await klik(p, p.locator('tr', { hasText: 'DEMO-1629' }).getByText(/^(Verdelen|Répartir)$/).first()); },
+        merk: /Dossier DEMO-1629 verdelen|Répartir le dossier DEMO-1629/,   // de venstertitel; de knop heet zelf ook Verdelen
+        rondleiding: {
+          nl: 'U bevestigt, en alle termijnen staan klaar.',
+          fr: 'Vous confirmez, et tous les termes sont en place.',
+        } },
+      { naam: 'borderel', kop: { nl: 'De commissie', fr: 'La commission' },
+        doe: async (p) => {
+          await p.keyboard.press('Escape'); await p.waitForTimeout(400);        // het verdeelvenster dicht, zonder bevestigen
+          await p.goto(`${BASIS}/commissie/borderel/${ID.borderel}`); await p.waitForLoadState('networkidle');
+        },
+        merk: /Kredietverstrekker|Prêteur/,              // een kolomkop; Borderel staat ook in het menu
+        rondleiding: {
+          nl: 'Per aanbrenger maakt u een borderel,',
+          fr: 'Par apporteur, vous établissez un bordereau,',
+        } },
+      { naam: 'vooruitzicht', kop: { nl: 'De commissie', fr: 'La commission' },
+        doe: async (p) => { await p.goto(`${BASIS}/commissie/vooruitzicht`); await p.waitForLoadState('networkidle'); },
+        merk: /Commissie-vooruitzicht|Perspective des commissions/,
+        rondleiding: {
+          nl: 'en het vooruitzicht toont wat er de komende maanden nog uitbetaald moet worden.',
+          fr: 'et la perspective montre ce qu’il reste à payer dans les prochains mois.',
+        } },
+
+      // 8 · Elke ochtend
+      { naam: 'dashboard', kop: { nl: 'Elke ochtend', fr: 'Chaque matin' },
+        doe: async (p) => { await p.goto(`${BASIS}/dashboard`); await p.waitForLoadState('networkidle'); },
+        merk: /Gerealiseerd volume per maand|Volume réalisé par mois/,
+        rondleiding: {
+          nl: 'Elke ochtend begint op het dashboard: de kerncijfers, uw dossiers per fase, en wat vandaag aandacht vraagt.',
+          fr: 'Chaque matin commence sur le tableau de bord : les indicateurs, vos dossiers par phase, et ce qui demande attention aujourd’hui.',
+        } },
+      { naam: 'herfinanciering', kop: { nl: 'Elke ochtend', fr: 'Chaque matin' },
+        doe: async (p) => { await p.goto(`${BASIS}/krediet/herfinanciering`); await p.waitForLoadState('networkidle'); },
+        merk: /Netto besparing|Économie nette/i,
+        rondleiding: {
+          nl: 'En de lijst herfinanciering toont bij welke lopende kredieten herfinancieren de klant netto genoeg oplevert, met de grootste besparing bovenaan.',
+          fr: 'Et la liste Refinancement montre pour quels crédits en cours un refinancement rapporterait assez en net au client, la plus grande économie en tête.',
+        } },
+
+      // 9 · Slot
+      { naam: 'slot', kop: { nl: 'Slot', fr: 'Fin' },
+        doe: async (p) => { await toonKaart(p, 'slot'); },
+        merk: /CreditSoft/,
+        aanloop: 1.2, adem: 2.5,
+        rondleiding: {
+          nl: 'Kredietdossiers zijn complex. Uw software mag dat niet zijn. Wilt u zien hoe dit voor uw kantoor werkt? Plan een gesprek van twintig minuten.',
+          fr: 'Les dossiers de crédit sont complexes. Votre logiciel ne doit pas l’être. Vous voulez voir comment cela fonctionnerait pour votre bureau ? Prenons vingt minutes pour en parler.',
+        } },
     ],
   }],
 ];
