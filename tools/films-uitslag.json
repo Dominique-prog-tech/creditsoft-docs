@@ -3378,7 +3378,7 @@
     "film": "creditsoft",
     "taal": "fr-BE",
     "pagina": null,
-    "lengte": 242.96,
+    "lengte": 239.68,
     "uitvoering": "rondleiding",
     "routes": [
       "/crm/leads",
@@ -3400,71 +3400,70 @@
       "vuil": true
     },
     "titel": "Visite guidée de CreditSoft : de la première demande jusqu’à la commission",
-    "omschrijving": "Trois minutes dans CreditSoft : un lead, la simulation, le dossier de crédit, les documents du client, le conseil et les documents FVF, après l’acte, la commission et le tableau de bord",
-    "hash": "a6bcfd5768b0308e",
+    "omschrijving": "Une visite de CreditSoft : un lead, la simulation, le dossier de crédit, les documents du client, le conseil et les documents FVF, après l’acte, la commission et le tableau de bord",
+    "hash": "fcb8dd27d0b216ed",
     "guid": "bf6e5dd1-8382-4f52-847d-fe12a32b6feb",
     "hoofdstukken": [
       {
         "titel": "Ouverture",
-        "start": 2.14,
-        "eind": 12.59
+        "start": 2.13,
+        "eind": 12.58
       },
       {
         "titel": "Une demande arrive",
-        "start": 16.04,
-        "eind": 40.54
+        "start": 15.64,
+        "eind": 39.84
       },
       {
         "titel": "Le premier entretien",
-        "start": 50.68,
-        "eind": 77.06
+        "start": 49.78,
+        "eind": 76.18
       },
       {
         "titel": "Le dossier",
-        "start": 79.79,
-        "eind": 100.09
+        "start": 78.65,
+        "eind": 98.95
       },
       {
         "titel": "Les documents",
-        "start": 104.17,
-        "eind": 136.91
+        "start": 102.9,
+        "eind": 135.08
       },
       {
         "titel": "Le conseil et les documents pour le client",
-        "start": 140.16,
-        "eind": 164.65
+        "start": 138.3,
+        "eind": 162.64
       },
       {
         "titel": "Après l’acte",
-        "start": 167.69,
-        "eind": 177.58
+        "start": 165.67,
+        "eind": 175.56
       },
       {
         "titel": "La commission",
-        "start": 180.6,
-        "eind": 205.12
+        "start": 178.53,
+        "eind": 202.74
       },
       {
         "titel": "Chaque matin",
-        "start": 207.94,
-        "eind": 226.21
+        "start": 205.13,
+        "eind": 222.98
       },
       {
         "titel": "Fin",
-        "start": 229.31,
-        "eind": 238.92
+        "start": 226.05,
+        "eind": 235.67
       }
     ],
     "thumbnail": "https://vz-dc03dc92-718.b-cdn.net/bf6e5dd1-8382-4f52-847d-fe12a32b6feb/thumbnail.jpg",
     "gepubliceerdOp": "2026-12-09T13:30:41.556",
-    "gepubliceerdeHash": "a6bcfd5768b0308e",
     "embed": "https://iframe.mediadelivery.net/embed/741183/bf6e5dd1-8382-4f52-847d-fe12a32b6feb"
   },
   "creditsoft-rondleiding-nl": {
     "film": "creditsoft",
     "taal": "nl-BE",
     "pagina": null,
-    "lengte": 249,
+    "lengte": 247,
     "uitvoering": "rondleiding",
     "routes": [
       "/crm/leads",
@@ -3486,64 +3485,63 @@
       "vuil": true
     },
     "titel": "Rondleiding door CreditSoft: van de eerste vraag tot de commissie",
-    "omschrijving": "Drie minuten door CreditSoft: een lead, de simulatie, het kredietdossier, de documenten van uw klant, advies en de FVF-documenten, na de akte, de commissie en het dashboard",
-    "hash": "300c20fc38d8360b",
+    "omschrijving": "Een rondleiding door CreditSoft: een lead, de simulatie, het kredietdossier, de documenten van uw klant, advies en de FVF-documenten, na de akte, de commissie en het dashboard",
+    "hash": "6a542f69b9924a4d",
     "guid": "afc746f6-acef-490e-bb91-a83e432b314f",
     "hoofdstukken": [
       {
         "titel": "Opening",
-        "start": 2.15,
-        "eind": 11.81
+        "start": 2.13,
+        "eind": 12.82
       },
       {
         "titel": "Een vraag komt binnen",
-        "start": 15.08,
-        "eind": 40.12
+        "start": 15.95,
+        "eind": 40.48
       },
       {
         "titel": "Het eerste gesprek",
-        "start": 50.22,
-        "eind": 78.25
+        "start": 50.37,
+        "eind": 78.01
       },
       {
         "titel": "Het dossier",
-        "start": 80.84,
-        "eind": 102.52
+        "start": 80.42,
+        "eind": 102.12
       },
       {
         "titel": "De documenten",
-        "start": 107.14,
-        "eind": 141.59
+        "start": 106.04,
+        "eind": 140.31
       },
       {
         "titel": "Advies en de documenten voor de klant",
-        "start": 144.79,
-        "eind": 168.94
+        "start": 143.53,
+        "eind": 167.64
       },
       {
         "titel": "Na de akte",
-        "start": 171.97,
-        "eind": 180.8
+        "start": 170.66,
+        "eind": 179.48
       },
       {
         "titel": "De commissie",
-        "start": 183.76,
-        "eind": 209.85
+        "start": 182.47,
+        "eind": 208.35
       },
       {
         "titel": "Elke ochtend",
-        "start": 212.65,
-        "eind": 232.2
+        "start": 210.73,
+        "eind": 230.21
       },
       {
         "titel": "Slot",
-        "start": 235.28,
-        "eind": 244.99
+        "start": 233.28,
+        "eind": 242.99
       }
     ],
     "thumbnail": "https://vz-dc03dc92-718.b-cdn.net/afc746f6-acef-490e-bb91-a83e432b314f/thumbnail.jpg",
     "gepubliceerdOp": "2026-12-09T13:50:46.172",
-    "gepubliceerdeHash": "300c20fc38d8360b",
     "embed": "https://iframe.mediadelivery.net/embed/741183/afc746f6-acef-490e-bb91-a83e432b314f"
   }
 }
