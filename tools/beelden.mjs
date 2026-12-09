@@ -1073,7 +1073,7 @@ const SCHOTEN = [
   ['documenttypes-categorieen', '/beheer/documenttypes',          p => knop(p, 'Categorieën beheren', 'Gérer les catégories')],
   ['mail-momenten',             '/beheer/mail-momenten'],
   ['mail-momenten-venster',     '/beheer/mail-momenten',          async p => {
-      await p.locator('.dxbl-grid-table tbody tr').first().dblclick();
+      await p.locator('.dxbl-grid-table tbody tr:not(.dxbl-grid-empty-row)').first().dblclick();
       await p.waitForTimeout(2000);
   }],
   ['mail-momenten-termijn',     '/beheer/mail-momenten',          async p => {
@@ -1353,7 +1353,7 @@ const SCHOTEN = [
   ['gebruikers-fiche',          '/administration/users', async p => {
       // ⚠️ Stond hier als kaal paginabezoek — en dan is er geen fiche te fotograferen. De fiche zit achter
       // de chevron van de rij (vloot-regel: alles in een lijst-werkbalk is de chevron-knop).
-      await p.locator('tbody tr').first().locator('button').first().click();
+      await p.locator('tbody tr:not(.dxbl-grid-empty-row)').first().locator('button').first().click();
       await p.waitForTimeout(1200);
       await p.locator('[role=dialog]').first().getByText(/^(Fiche)$/).first().click();
       await p.waitForTimeout(2500);
