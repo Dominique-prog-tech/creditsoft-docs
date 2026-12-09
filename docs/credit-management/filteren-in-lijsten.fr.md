@@ -45,9 +45,11 @@ Cette barre fait trois choses :
 
 ## Ce qui est conservé
 
-Vos filtres, l'ordre de vos colonnes, leurs largeurs et les colonnes que vous avez affichées ou masquées sont conservés par liste dans votre navigateur. Si vous revenez demain sur le même écran, votre mise en page est toujours là — et la barre de filtre en bas vous indique aussitôt quels filtres sont encore actifs.
+Vos filtres, l'ordre de vos colonnes, leurs largeurs, le tri, le regroupement et les colonnes que vous avez affichées ou masquées sont conservés par liste pour vous en tant qu'utilisateur. Si vous revenez demain sur le même écran, même sur un autre PC, votre disposition est toujours là, et la barre de filtre en bas vous indique aussitôt quels filtres sont encore actifs. Un collègue qui travaille sur le même PC voit sa propre disposition.
 
-**Ce que vous avez tapé dans le champ de recherche n'est pas conservé.** C'est voulu : une recherche est un geste du moment, pas un réglage. Vous ouvrez ainsi chaque liste avec tout à l'écran, sans qu'un ancien terme de recherche reste actif à votre insu.
+Le bouton **Disposition par défaut** dans la barre d'outils de la liste rétablit la liste telle qu'elle était à l'origine : vos filtres, votre tri et vos colonnes sont alors effacés.
+
+**Ce que vous avez tapé dans le champ de recherche n'est pas conservé.** C'est voulu : une recherche est un geste du moment, pas un réglage. Ainsi, aucun ancien terme de recherche ne reste actif à votre insu.
 
 ## L'exportation et l'impression suivent vos filtres
 

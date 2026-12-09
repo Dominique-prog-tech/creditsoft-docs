@@ -45,9 +45,11 @@ Met **Voorwaarde toevoegen** zet u er een tweede bij, en met de keuze **En / Of*
 
 ## Wat er bewaard blijft
 
-Uw filters, uw kolomvolgorde, uw kolombreedtes en welke kolommen u aan of uit zette, blijven per lijst bewaard in uw browser. Komt u morgen terug op hetzelfde scherm, dan staat uw indeling er nog — en de filterbalk onderaan toont u meteen welke filters nog actief zijn.
+Uw filters, uw kolomvolgorde, uw kolombreedtes, de sortering, de groepering en welke kolommen u aan of uit zette, blijven per lijst bewaard voor u als gebruiker. Komt u morgen terug op hetzelfde scherm, ook op een andere pc, dan staat uw indeling er nog, en de filterbalk onderaan toont u meteen welke filters nog actief zijn. Een collega die op dezelfde pc werkt, ziet zijn eigen indeling.
 
-**Wat u in het zoekveld typte, blijft niet bewaard.** Dat is bewust: zoeken is een handeling van dat moment, geen instelling. Zo begint u elke lijst met alles in beeld, en blijft er nooit een oude zoekterm hangen die u niet meer ziet staan.
+Met de knop **Standaardindeling** in de werkbalk van de lijst zet u de lijst terug zoals ze oorspronkelijk was: uw filters, sortering en kolommen zijn dan weg.
+
+**Wat u in het zoekveld typte, blijft niet bewaard.** Dat is bewust: zoeken is een handeling van dat moment, geen instelling. Zo blijft er nooit een oude zoekterm hangen die u niet meer ziet staan.
 
 ## Exporteren en afdrukken volgen uw filters
 
