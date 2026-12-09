@@ -2252,10 +2252,34 @@ export const FILMS = [
           nl: 'en het vooruitzicht toont wat er de komende maanden nog uitbetaald moet worden.',
           fr: 'et la perspective montre ce qu’il reste à payer dans les prochains mois.',
         } },
+      // Het aanbrengersportaal (09/12/2026, Dominique akkoord in content-hub): "Bekijk als aanbrenger" vanuit het filmaccount, dus zonder
+      // van account te wisselen. De band "Voorbeeld: u ziet het portaal zoals … het ziet" staat bewust in beeld: zo ziet een kantoor het ook.
+      // ⚠️ DE AANBRENGER IS DATA VAN DE LOKALE DEMO (Horizon Makelaars Oostende, 900000002): vier aangebrachte klanten sinds blok 3 van
+      // buffer 1.246.14, en 74 boekingen in 2026. Een andere demo geeft een ander nummer, en dan geeft start een 404 en grijpt het merkteken.
+      { naam: 'portaal-aangebracht', kop: { nl: 'De commissie', fr: 'La commission' },
+        doe: async (p) => {
+          await p.goto(`${BASIS}/aanbrenger-voorbeeld/start/05b820be-792d-4ecb-b41e-c8b00619b872`); await p.waitForLoadState('networkidle');
+          await p.goto(`${BASIS}/portal-intermediary/aangebracht`); await p.waitForLoadState('networkidle');
+        },
+        // DATA, geen schermtitel: "Aangebracht" staat ook in het menu en boven een lege lijst.
+        merk: /Jonas Wouters/,
+        rondleiding: {
+          nl: 'Uw aanbrengers hebben hun eigen portaal. Daar geven ze een nieuwe klant door, zien ze hoe ver elke aangebrachte klant staat,',
+          fr: 'Vos apporteurs ont leur propre portail. Ils y transmettent un nouveau client, voient où en est chaque client apporté,',
+        } },
+      { naam: 'portaal-commissies', kop: { nl: 'De commissie', fr: 'La commission' },
+        doe: async (p) => { await p.goto(`${BASIS}/portal-intermediary/commissies`); await p.waitForLoadState('networkidle'); },
+        // Het jaartotaal: staat enkel op dit scherm, niet in het menu ("Mijn commissies" wel).
+        merk: /Totaal commissie 2026|Total commissions 2026/,
+        rondleiding: {
+          nl: 'en lezen ze welke commissie er voor hen geboekt is.',
+          fr: 'et consultent les commissions comptabilisées pour eux.',
+        } },
 
       // 8 · Elke ochtend
       { naam: 'dashboard', kop: { nl: 'Elke ochtend', fr: 'Chaque matin' },
-        doe: async (p) => { await p.goto(`${BASIS}/dashboard`); await p.waitForLoadState('networkidle'); },
+        // Eerst het voorbeeld van het aanbrengersportaal sluiten (de scène ervoor): het blijft anders aan voor dit account.
+        doe: async (p) => { await p.goto(`${BASIS}/aanbrenger-voorbeeld/stop`); await p.goto(`${BASIS}/dashboard`); await p.waitForLoadState('networkidle'); },
         merk: /Gerealiseerd volume per maand|Volume réalisé par mois/,
         rondleiding: {
           nl: 'Elke ochtend begint op het dashboard: de kerncijfers, uw dossiers per fase, en wat vandaag aandacht vraagt.',
