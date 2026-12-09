@@ -3373,5 +3373,156 @@
     "embed": "https://iframe.mediadelivery.net/embed/741183/eb2dff2d-859b-46ce-bb4c-677cd9846119",
     "vorigeGuid": "a7fa4d0a-3735-4333-83d0-3761b0a5ac62",
     "gepubliceerdeHash": "9f4eb3345b6381c0"
+  },
+  "creditsoft-rondleiding-fr": {
+    "film": "creditsoft",
+    "taal": "fr-BE",
+    "pagina": null,
+    "lengte": 242.96,
+    "uitvoering": "rondleiding",
+    "routes": [
+      "/crm/leads",
+      "/crm/online-afspraken",
+      "/krediet/simulatie",
+      "/credit-files/{id}",
+      "/klantportaal/voorbeeld/{id}",
+      "/krediet/documenten-valideren",
+      "/credit-files/{id}/precontractueel/bemiddelingsfiche",
+      "/krediet/opvolging-na-akte",
+      "/commissie/te-bevestigen",
+      "/commissie/borderel/{id}",
+      "/commissie/vooruitzicht",
+      "/dashboard",
+      "/krediet/herfinanciering"
+    ],
+    "app": {
+      "sha": "f4e27423c628c41c49fcc67063e7122912ed10c5",
+      "vuil": true
+    },
+    "titel": "Visite guidée de CreditSoft : de la première demande jusqu’à la commission",
+    "omschrijving": "Trois minutes dans CreditSoft : un lead, la simulation, le dossier de crédit, les documents du client, le conseil et les documents FVF, après l’acte, la commission et le tableau de bord",
+    "hash": "a6bcfd5768b0308e",
+    "guid": "bf6e5dd1-8382-4f52-847d-fe12a32b6feb",
+    "hoofdstukken": [
+      {
+        "titel": "Ouverture",
+        "start": 2.14,
+        "eind": 12.59
+      },
+      {
+        "titel": "Une demande arrive",
+        "start": 16.04,
+        "eind": 30.63
+      },
+      {
+        "titel": "Une demande arrive",
+        "start": 34.69,
+        "eind": 40.54
+      },
+      {
+        "titel": "Le premier entretien",
+        "start": 50.68,
+        "eind": 53.56
+      },
+      {
+        "titel": "Le premier entretien",
+        "start": 64.94,
+        "eind": 77.06
+      },
+      {
+        "titel": "Le dossier",
+        "start": 79.79,
+        "eind": 88.7
+      },
+      {
+        "titel": "Le dossier",
+        "start": 90.98,
+        "eind": 100.09
+      },
+      {
+        "titel": "Les documents",
+        "start": 104.17,
+        "eind": 106.4
+      },
+      {
+        "titel": "Les documents",
+        "start": 108.48,
+        "eind": 114.98
+      },
+      {
+        "titel": "Les documents",
+        "start": 117.9,
+        "eind": 120.83
+      },
+      {
+        "titel": "Les documents",
+        "start": 123.83,
+        "eind": 127.59
+      },
+      {
+        "titel": "Les documents",
+        "start": 132.03,
+        "eind": 136.91
+      },
+      {
+        "titel": "Le conseil et les documents pour le client",
+        "start": 140.16,
+        "eind": 142.94
+      },
+      {
+        "titel": "Le conseil et les documents pour le client",
+        "start": 145.34,
+        "eind": 157.41
+      },
+      {
+        "titel": "Le conseil et les documents pour le client",
+        "start": 160.65,
+        "eind": 164.65
+      },
+      {
+        "titel": "Après l’acte",
+        "start": 167.69,
+        "eind": 177.58
+      },
+      {
+        "titel": "La commission",
+        "start": 180.6,
+        "eind": 189.1
+      },
+      {
+        "titel": "La commission",
+        "start": 191.4,
+        "eind": 194.19
+      },
+      {
+        "titel": "La commission",
+        "start": 196.91,
+        "eind": 199.18
+      },
+      {
+        "titel": "La commission",
+        "start": 201.68,
+        "eind": 205.12
+      },
+      {
+        "titel": "Chaque matin",
+        "start": 207.94,
+        "eind": 215.13
+      },
+      {
+        "titel": "Chaque matin",
+        "start": 217.95,
+        "eind": 226.21
+      },
+      {
+        "titel": "Fin",
+        "start": 229.31,
+        "eind": 238.92
+      }
+    ],
+    "thumbnail": null,
+    "gepubliceerdOp": "2026-12-09T13:30:41.556",
+    "gepubliceerdeHash": "a6bcfd5768b0308e",
+    "embed": "https://iframe.mediadelivery.net/embed/741183/bf6e5dd1-8382-4f52-847d-fe12a32b6feb"
   }
 }

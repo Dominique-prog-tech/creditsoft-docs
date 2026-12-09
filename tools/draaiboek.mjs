@@ -2033,10 +2033,9 @@ export const FILMS = [
   // Opnemen:  node tools/films.mjs creditsoft --uitvoering=rondleiding [--taal=fr]
   // Als gewone kantoorgebruiker (Eva Coppens), niet als admin: zie films-instellingen.mjs.
   //
-  // ⚠️ DE NL-OPENING IS DOMINIQUES EIGEN STEM (keuze A), nooit de huisstem: die zou "ik ben Dominique Bernaert" zeggen,
-  //    en dat verbiedt het scenario. De openingsscène draagt daarom `geluid.nl` (adm-appkit 9e9f013, 09/12/2026);
-  //    ontbreekt het bestand, dan stopt de motor, zonder terugval op de huisstem. Tot de opname er is: `--taal=fr`.
-  //    De NL-tekst van de opening is de ondertitel; houd hem gelijk aan wat Dominique zegt.
+  // ⚠️ BEIDE TALEN OPENEN MET DE MERKKAART EN DE HUISSTEM (keuze B). Dominique besliste op 09/12/2026 (via content-hub)
+  //    toch geen eigen opname te maken, ook niet in het Nederlands. De huisstem mag nooit "ik ben Dominique" zeggen:
+  //    de NL-tekst is daarom de B-tekst uit het scenario. De kaart opening-persoon blijft in kaart.html staan, ongebruikt.
   // ⚠️ Schermen die iets VASTLEGGEN (Afkeuren, Verdelen) worden geopend en ZONDER bewaren gesloten: een opname
   //    mag de demo niet veranderen.
   ['creditsoft', {
@@ -2056,12 +2055,10 @@ export const FILMS = [
     },
     scenes: [
       { naam: 'opening', kop: { nl: 'Opening', fr: 'Ouverture' },
-        // NL: keuze A, Dominiques eigen stem bij zijn naam en foto. FR: keuze B, de huisstem bij het logo.
-        doe: async (p) => { await toonKaart(p, (await taalUitCookie(p)) === 'nl' ? 'opening-persoon' : 'opening-merk'); },
+        doe: async (p) => { await toonKaart(p, 'opening-merk'); },
         merk: /CreditSoft/,
-        geluid: { nl: 'filmkaarten/opening-nl.m4a' },     // Dominiques opname (± 15 s); FR: de huisstem
         rondleiding: {
-          nl: 'Goeiedag, ik ben Dominique Bernaert van ADM-Concept. Wij bouwen CreditSoft, voor hypothecaire kredietmakelaars in België. In drie minuten ziet u hoe een dossier erin loopt: van de eerste vraag tot de commissie.',
+          nl: 'CreditSoft is software voor hypothecaire kredietmakelaars in België. In drie minuten ziet u hoe een dossier erin loopt: van de eerste vraag tot de commissie.',
           fr: 'CreditSoft est un logiciel pour les courtiers en crédit hypothécaire en Belgique. En trois minutes, vous allez voir comment un dossier y avance : de la première demande jusqu’à la commission.',
         } },
 
