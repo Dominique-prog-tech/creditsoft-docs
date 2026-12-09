@@ -3402,7 +3402,7 @@
     "titel": "Visite guidée de CreditSoft : de la première demande jusqu’à la commission",
     "omschrijving": "Une visite de CreditSoft : un lead, la simulation, le dossier de crédit, les documents du client, le conseil et les documents FVF, après l’acte, la commission et le tableau de bord",
     "hash": "fcb8dd27d0b216ed",
-    "guid": "bf6e5dd1-8382-4f52-847d-fe12a32b6feb",
+    "guid": "da91d2c1-9c1c-458e-b409-8a340813e9cf",
     "hoofdstukken": [
       {
         "titel": "Ouverture",
@@ -3455,9 +3455,11 @@
         "eind": 235.67
       }
     ],
-    "thumbnail": "https://vz-dc03dc92-718.b-cdn.net/bf6e5dd1-8382-4f52-847d-fe12a32b6feb/thumbnail.jpg",
-    "gepubliceerdOp": "2026-12-09T13:30:41.556",
-    "embed": "https://iframe.mediadelivery.net/embed/741183/bf6e5dd1-8382-4f52-847d-fe12a32b6feb"
+    "thumbnail": "https://vz-dc03dc92-718.b-cdn.net/da91d2c1-9c1c-458e-b409-8a340813e9cf/thumbnail.jpg",
+    "gepubliceerdOp": "2026-12-09T14:28:49.133",
+    "embed": "https://iframe.mediadelivery.net/embed/741183/da91d2c1-9c1c-458e-b409-8a340813e9cf",
+    "gepubliceerdeHash": "fcb8dd27d0b216ed",
+    "vorigeGuid": "bf6e5dd1-8382-4f52-847d-fe12a32b6feb"
   },
   "creditsoft-rondleiding-nl": {
     "film": "creditsoft",
@@ -3487,7 +3489,7 @@
     "titel": "Rondleiding door CreditSoft: van de eerste vraag tot de commissie",
     "omschrijving": "Een rondleiding door CreditSoft: een lead, de simulatie, het kredietdossier, de documenten van uw klant, advies en de FVF-documenten, na de akte, de commissie en het dashboard",
     "hash": "6a542f69b9924a4d",
-    "guid": "afc746f6-acef-490e-bb91-a83e432b314f",
+    "guid": "44757d6d-3f4a-4bbe-bb0c-0f3fcd3f05c6",
     "hoofdstukken": [
       {
         "titel": "Opening",
@@ -3540,8 +3542,10 @@
         "eind": 242.99
       }
     ],
-    "thumbnail": "https://vz-dc03dc92-718.b-cdn.net/afc746f6-acef-490e-bb91-a83e432b314f/thumbnail.jpg",
-    "gepubliceerdOp": "2026-12-09T13:50:46.172",
-    "embed": "https://iframe.mediadelivery.net/embed/741183/afc746f6-acef-490e-bb91-a83e432b314f"
+    "thumbnail": "https://vz-dc03dc92-718.b-cdn.net/44757d6d-3f4a-4bbe-bb0c-0f3fcd3f05c6/thumbnail.jpg",
+    "gepubliceerdOp": "2026-12-09T14:39:04.753",
+    "embed": "https://iframe.mediadelivery.net/embed/741183/44757d6d-3f4a-4bbe-bb0c-0f3fcd3f05c6",
+    "gepubliceerdeHash": "6a542f69b9924a4d",
+    "vorigeGuid": "afc746f6-acef-490e-bb91-a83e432b314f"
   }
 }
