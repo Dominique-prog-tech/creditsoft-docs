@@ -3553,7 +3553,7 @@
     "titel": "Rondleiding door CreditSoft: van de eerste vraag tot de commissie",
     "omschrijving": "Drie minuten door CreditSoft: een lead, de simulatie, het kredietdossier, de documenten van uw klant, advies en de FVF-documenten, na de akte, de commissie en het dashboard",
     "hash": "300c20fc38d8360b",
-    "guid": null,
+    "guid": "afc746f6-acef-490e-bb91-a83e432b314f",
     "hoofdstukken": [
       {
         "titel": "Opening",
@@ -3670,6 +3670,10 @@
         "start": 235.28,
         "eind": 244.99
       }
-    ]
+    ],
+    "thumbnail": null,
+    "gepubliceerdOp": "2026-12-09T13:50:46.172",
+    "gepubliceerdeHash": "300c20fc38d8360b",
+    "embed": "https://iframe.mediadelivery.net/embed/741183/afc746f6-acef-490e-bb91-a83e432b314f"
   }
 }
