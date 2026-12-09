@@ -343,12 +343,17 @@ apart en breekt apart. Een selectie uit dezelfde lijst erft elke reparatie.
 **Elke browser start video gedempt.** Wie niet klikt, hoort niets. Onze pijplijn is precies andersom
 gebouwd — het beeld wácht op de zin (§3.1). Voor de website moet het beeld de boodschap dragen.
 
-| | handleiding | website |
-|---|---|---|
-| duur | 90–100 s | 30–45 s |
-| geluid | draagt het verhaal | mag ontbreken |
-| ondertitels | standaard **uit** | **ingebrand** of standaard aan |
-| kijker | gebruiker die iets zoekt | bezoeker die twijfelt |
+| | handleiding | website | rondleiding |
+|---|---|---|---|
+| duur (richtwaarde) | 90–100 s | 30–45 s | ± 3½ min |
+| grens van de controle (`DUUR_NORM` in films.mjs) | 60–180 s | 30–45 s | 180–240 s |
+| geluid | draagt het verhaal | mag ontbreken | draagt het verhaal; de NL-opening is Dominiques eigen stem |
+| ondertitels | standaard **uit** | **ingebrand** of standaard aan | standaard **uit** |
+| kijker | gebruiker die iets zoekt | bezoeker die twijfelt | prospect die ja zei op een eerste contact |
+
+De rondleiding (09/12/2026) is de derde soort: één film van het hele product (`creditsoft`, uitvoering `rondleiding`,
+`pagina: null`), meegestuurd in een persoonlijk bericht. De controle meet de duur pas op een opgenomen film, niet in
+een droge ronde. Een uitvoering zonder eigen norm valt terug op die van de handleiding, en de ronde meldt dat bij de start.
 
 Concreet in de pijplijn: de tijdsturing van §3.1 blijft, maar bij `stem: false` komt de **narratie als tekst
 in beeld** en bepaalt een leessnelheid de scèneduur in plaats van een audiofragment. De rest — cursor,
