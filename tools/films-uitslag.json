@@ -3406,7 +3406,7 @@
     "titel": "Visite guidée de CreditSoft : de la première demande jusqu’à la commission",
     "omschrijving": "Une visite de CreditSoft : un lead, la simulation, le dossier de crédit, les documents du client, le conseil et les documents FVF, après l’acte, la commission et le tableau de bord",
     "hash": "77ab88edd120fb5d",
-    "guid": "da91d2c1-9c1c-458e-b409-8a340813e9cf",
+    "guid": "86d09a52-5dbe-46b4-b436-51ba8f1392dd",
     "hoofdstukken": [
       {
         "titel": "Ouverture",
@@ -3459,10 +3459,11 @@
         "eind": 245.28
       }
     ],
-    "thumbnail": "https://vz-dc03dc92-718.b-cdn.net/da91d2c1-9c1c-458e-b409-8a340813e9cf/thumbnail.jpg",
-    "gepubliceerdOp": "2026-12-09T14:28:49.133",
-    "embed": "https://iframe.mediadelivery.net/embed/741183/da91d2c1-9c1c-458e-b409-8a340813e9cf",
-    "vorigeGuid": "bf6e5dd1-8382-4f52-847d-fe12a32b6feb"
+    "thumbnail": "https://vz-dc03dc92-718.b-cdn.net/86d09a52-5dbe-46b4-b436-51ba8f1392dd/thumbnail.jpg",
+    "gepubliceerdOp": "2026-12-09T16:03:20.273",
+    "embed": "https://iframe.mediadelivery.net/embed/741183/86d09a52-5dbe-46b4-b436-51ba8f1392dd",
+    "vorigeGuid": "da91d2c1-9c1c-458e-b409-8a340813e9cf",
+    "gepubliceerdeHash": "77ab88edd120fb5d"
   },
   "creditsoft-rondleiding-nl": {
     "film": "creditsoft",
@@ -3496,7 +3497,7 @@
     "titel": "Rondleiding door CreditSoft: van de eerste vraag tot de commissie",
     "omschrijving": "Een rondleiding door CreditSoft: een lead, de simulatie, het kredietdossier, de documenten van uw klant, advies en de FVF-documenten, na de akte, de commissie en het dashboard",
     "hash": "00dd2ed7524cee82",
-    "guid": "44757d6d-3f4a-4bbe-bb0c-0f3fcd3f05c6",
+    "guid": "191d32ae-313a-4704-9573-b2272abe5f25",
     "hoofdstukken": [
       {
         "titel": "Opening",
@@ -3549,9 +3550,10 @@
         "eind": 256.34
       }
     ],
-    "thumbnail": "https://vz-dc03dc92-718.b-cdn.net/44757d6d-3f4a-4bbe-bb0c-0f3fcd3f05c6/thumbnail.jpg",
-    "gepubliceerdOp": "2026-12-09T14:39:04.753",
-    "embed": "https://iframe.mediadelivery.net/embed/741183/44757d6d-3f4a-4bbe-bb0c-0f3fcd3f05c6",
-    "vorigeGuid": "afc746f6-acef-490e-bb91-a83e432b314f"
+    "thumbnail": "https://vz-dc03dc92-718.b-cdn.net/191d32ae-313a-4704-9573-b2272abe5f25/thumbnail.jpg",
+    "gepubliceerdOp": "2026-12-09T16:13:37.742",
+    "embed": "https://iframe.mediadelivery.net/embed/741183/191d32ae-313a-4704-9573-b2272abe5f25",
+    "vorigeGuid": "44757d6d-3f4a-4bbe-bb0c-0f3fcd3f05c6",
+    "gepubliceerdeHash": "00dd2ed7524cee82"
   }
 }
