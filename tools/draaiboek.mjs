@@ -37,10 +37,11 @@ async function taalUitCookie(p) {
   throw new Error(`taal van de opname onbekend (cultuurcookie: "${w}")`);
 }
 
-// De link op de slotkaart: het gesprek van twintig minuten. ⚠️ NOG NIET BEKEND (09/12/2026): na de overstap naar
-// Microsoft 365 wordt dat de boekingslink van de Pipedrive-Scheduler (content-hub, prospectie-teksten.md). Zolang
-// hij leeg is, weigert de opname; FILM_PROEF=1 toont de kaart zonder link, voor een proef die niets publiceert.
-const RONDLEIDING_LINK = { nl: '', fr: '' };
+// De link op de slotkaart: het gesprek van twintig minuten. Vaste adressen op de site die doorverwijzen (nu naar de
+// demopagina, later naar de boekingslink van Pipedrive), goedgekeurd door Dominique op 09/12/2026 via content-hub.
+// Zonder https:// en zonder slash op het einde: leesbaar en over te tikken. ⚠️ Ze staan pas live als content-hub de
+// doorverwijzing op de site zet, en dat moet vóór de film uitgaat. Leeg = de opname weigert (FILM_PROEF=1 voor een proef).
+const RONDLEIDING_LINK = { nl: 'www.creditsoft.be/gesprek', fr: 'www.creditsoft.be/fr/entretien' };
 const KAARTEN = new URL('./filmkaarten/', import.meta.url).pathname;
 async function toonKaart(p, soort) {
   const taal = await taalUitCookie(p);
@@ -2077,7 +2078,7 @@ export const FILMS = [
         } },
       { naam: 'boeken', kop: { nl: 'Een vraag komt binnen', fr: 'Une demande arrive' },
         // ⚠️ Het scenario vraagt hier de boekingspagina ZOALS DE BEZOEKER ZE ZIET. Die staat op de ADM One-hub, niet in
-        //    deze app; tot daarover beslist is, tonen we het scherm Online afspraken met de link (gemaskeerd) en de uren.
+        //    deze app (productie). Dominique aanvaardde op 09/12/2026 het scherm Online afspraken met de link en de uren.
         doe: async (p) => {
           await sluitLade(p);
           await p.goto(`${BASIS}/crm/online-afspraken`); await p.waitForLoadState('networkidle');
