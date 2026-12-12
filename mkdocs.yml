@@ -145,6 +145,7 @@ plugins:
             Navigeren in CreditSoft: Naviguer dans CreditSoft
             Tweestapsverificatie (2FA): Vérification en deux étapes (2FA)
             De mobiele app: L'application mobile
+            De Outlook-invoegtoepassing: Le complément Outlook
             Kredieten: Crédits
             Lijsten: Listes
             Relatiebeheer: Gestion des relations
@@ -312,6 +313,9 @@ nav:
     # De mobiele app (23/09/2026, live in de App Store). Onder Aan de slag en niet bij het aanbrengersportaal:
     # de app is er voor medewerkers én aanbrengers.
     - De mobiele app: getting-started/mobiele-app.md
+    # De Outlook-invoegtoepassing (CS-6, AppKit 0.524.0, 12/12/2026): naast de mobiele app, want ook dat is een ingang buiten
+    # het scherm met hetzelfde account. Het paneel verwijst hiernaar als hulpadres (HulpAdres in Program.cs van de app).
+    - De Outlook-invoegtoepassing: getting-started/outlook.md
 
   # Het journaal hangt aan zes schermen en werkt overal hetzelfde. Daarom één keer beschreven, en
   # vanuit die zes pagina's aangehaald — niet zes keer herhaald en zes keer bij te werken.
