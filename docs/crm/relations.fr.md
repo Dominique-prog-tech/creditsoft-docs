@@ -144,6 +144,85 @@ auquel elle y était attribuée. Pour une **entreprise**, le responsable figure 
     La plupart des fiches n'ont pas besoin de cette seconde série. Elle est bien là, mais hors écran, pour que
     vous n'ayez pas à faire défiler vingt champs vides avant d'atteindre l'onglet suivant.
 
+### Lire la carte d'identité { #identiteitskaart-inlezen }
+
+Pour un **particulier**, vous lisez les données de la carte d'identité belge directement dans la fiche, au lieu
+de les recopier. Cela fonctionne sur une nouvelle fiche comme sur une fiche existante.
+
+<!-- Bron: adm-creditsoft RelationDetail.razor (LeesIdentiteitskaart), EidKaart.cs (EidInvulling) en
+     tools/CreditSoft.EidLezer. Beproefd op Windows in Edge, 12/2026. -->
+
+**Ce qu'il vous faut :** un PC Windows avec un lecteur de carte et le programme **CreditSoft eID-lezer** (voir
+[plus bas](#het-programma-creditsoft-eid-lezer)). Ce n'est pas possible sur un Mac, une tablette ou un smartphone.
+
+1. Insérez la carte d'identité dans le lecteur, puce vers le haut.
+2. En haut de l'onglet **Général**, cliquez sur **Lire la carte d'identité**.
+3. CreditSoft remplit les champs et affiche un cadre bleu indiquant les champs qu'il a remplis ou modifiés. Les
+   champs sous **Plus de champs** se déploient en même temps, pour que vous voyiez aussi le sexe, le numéro de
+   carte et la validité.
+4. Vérifiez les champs et cliquez sur **Enregistrer**. Jusque-là, rien n'est enregistré : si vous cliquez sur
+   **Annuler**, la fiche reste telle qu'elle était.
+
+<!-- AFBEELDING: het tabblad Général van een particulier, net na het inlezen, met het blauwe vak "Lu depuis la carte d'identité" (demo-tenant, verzonnen persoon, Franse interface) -->
+
+**Ce que la carte remplit :** nom, prénom, date de naissance, lieu de naissance, sexe, nationalité, numéro de
+registre national, numéro de carte eID, **Valable du** et **Valable jusqu'au**, et l'**adresse principale**.
+L'adresse de la carte est le domicile en Belgique ; le pays est donc toujours la Belgique.
+
+**Ce qui arrive aux données existantes :**
+
+- Ce qui figure sur la carte **remplace** ce qui figurait sur la fiche.
+- Ce qui ne figure pas sur la carte, ou n'était pas lisible, **est conservé**. Si un champ figurait sur la carte
+  mais était illisible, le cadre le signale, pour qu'un champ vide ne se lise pas comme « absent de la carte ».
+- CreditSoft recherche la **nationalité** et le **sexe** dans vos listes de choix. S'il ne trouve pas de valeur
+  correspondante, la valeur existante est conservée et le cadre indique le texte qui figurait sur la carte. C'est
+  notamment le cas pour une carte en allemand.
+
+!!! warning "Cette personne existe-t-elle déjà ?"
+    Si une autre relation porte déjà le même **numéro de registre national**, le cadre l'indique en rouge, avec un
+    lien vers sa fiche. Ouvrez cette fiche au lieu d'en créer une deuxième. S'il y en a déjà deux, fusionnez-les
+    avec [Fusionner deux fiches](#fusionner-deux-fiches).
+
+Le fait que vous ayez lu une carte figure dans le [Journal des actions](../administration/activity-log.md) : qui,
+quand et pour quelle relation, sans les données elles-mêmes. Les champs modifiés n'entrent dans l'**historique**
+de la fiche qu'au moment où vous enregistrez.
+
+#### Si la lecture échoue
+
+| Message | Ce que vous faites |
+|---|---|
+| *Le programme CreditSoft eID-lezer ne tourne pas sur ce PC, ou votre navigateur a refusé l'accès.* | Lancez le programme. Si le navigateur a demandé l'accès et que vous avez cliqué sur **Bloquer**, remettez-le sur **Autoriser** (l'icône à gauche de l'adresse dans le navigateur). |
+| *Aucun lecteur de carte n'a été trouvé.* | Branchez le lecteur et réessayez. |
+| *Aucune carte d'identité dans le lecteur.* | Insérez la carte dans le lecteur. |
+| *La carte ne répond pas.* | Insérez la carte entièrement dans le lecteur, puce vers le haut. |
+| *La lecture a pris trop de temps.* ou *La carte n'a pas pu être lue.* | Retirez la carte du lecteur, réinsérez-la et réessayez. |
+
+#### Le programme CreditSoft eID-lezer { #het-programma-creditsoft-eid-lezer }
+
+Le navigateur ne peut pas accéder lui-même à un lecteur de carte. C'est pourquoi un petit programme tourne sur le
+PC : il lit la carte et transmet les données à CreditSoft. Il ne lit que les données ci-dessus : **ni la photo, ni
+le code PIN**. Il ne conserve rien, et seul CreditSoft peut s'y adresser.
+
+Vous l'installez une seule fois par PC :
+
+1. Branchez le lecteur de carte. Windows reconnaît lui-même un lecteur eID ordinaire ; aucun logiciel des pouvoirs
+   publics n'est nécessaire.
+2. Placez le fichier **CreditSoft.EidLezer.exe**, que vous recevez d'ADM-Concept, sur le PC, par exemple dans
+   `C:\CreditSoft\`. Il n'y a rien à installer : c'est un seul fichier.
+3. Double-cliquez dessus. Si Windows vous demande la première fois si vous voulez l'exécuter, vérifiez que
+   l'éditeur indiqué est **ADM-Concept**.
+4. Une fenêtre noire s'ouvre avec *CreditSoft eID-lezer — actief op http://127.0.0.1:5252*. **Laissez-la
+   ouverte** pendant que vous travaillez. Si vous la fermez, CreditSoft ne peut pas lire la carte.
+5. La première fois, cliquez dans CreditSoft sur **Lire la carte d'identité**. Edge ou Chrome demande alors si
+   *creditsoft.digitalcloud.be* peut utiliser les appareils de votre réseau local. Cliquez sur **Autoriser** :
+   c'est le programme sur votre propre PC.
+
+<!-- NAKIJKEN na het ondertekenen (Azure Artifact Signing, 12/2026): wat Windows bij stap 3 precies toont. -->
+
+!!! tip "Le lancer automatiquement"
+    Si vous ne voulez pas lancer le programme vous-même chaque jour, placez-en un raccourci dans le dossier
+    Démarrage : appuyez sur la touche Windows + R, tapez `shell:startup` et appuyez sur Entrée.
+
 ### Pour une entreprise
 
 Les onglets s'appellent alors **Général** et **Divers**. Le premier porte la raison sociale, la **forme
