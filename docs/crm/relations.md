@@ -203,15 +203,15 @@ U installeert het één keer per pc:
    voor nodig.
 2. Zet het bestand **CreditSoft.EidLezer.exe**, dat u van ADM-Concept krijgt, op de pc, bijvoorbeeld in
    `C:\CreditSoft\`. Er valt niets te installeren: het is één bestand.
-3. Dubbelklik erop. Vraagt Windows de eerste keer of u het wil uitvoeren, kijk dan na dat als uitgever
-   **ADM-Concept** vermeld staat.
+3. Dubbelklik erop. Toont Windows de eerste keer *Windows heeft uw pc beschermd*, klik dan op **Meer info** en
+   daarna op **Toch uitvoeren**. Dat vraagt Windows maar één keer.
 4. Er opent een zwart venster met *CreditSoft eID-lezer — actief op http://127.0.0.1:5252*. **Laat het open**
    terwijl u werkt. Sluit u het, dan kan CreditSoft de kaart niet lezen.
 5. Klik de eerste keer in CreditSoft op **Identiteitskaart inlezen**. Edge of Chrome vraagt dan of
    *creditsoft.digitalcloud.be* apparaten op uw lokale netwerk mag gebruiken. Klik **Toestaan**: dat is het
    programma op uw eigen pc.
 
-<!-- NAKIJKEN na het ondertekenen (Azure Artifact Signing, 12/2026): wat Windows bij stap 3 precies toont. -->
+<!-- NAKIJKEN na het ondertekenen (Azure Artifact Signing, 12/2026): toont Windows dan nog SmartScreen, of de uitgever ADM-Concept? Stap 3 aanpassen. -->
 
 !!! tip "Vanzelf laten starten"
     Wilt u het programma niet elke dag zelf starten, zet er dan een snelkoppeling naar in de map Opstarten:
