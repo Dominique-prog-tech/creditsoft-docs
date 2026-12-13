@@ -140,6 +140,83 @@ toegewezen was. Bij een **bedrijf** staat de verantwoordelijke op het tabblad **
     De meeste fiches hebben die tweede reeks niet nodig. Ze staan er wel, maar buiten beeld, zodat u niet door
     twintig lege velden hoeft te scrollen om bij het volgende tabblad te raken.
 
+### De identiteitskaart inlezen { #identiteitskaart-inlezen }
+
+Bij een **particulier** leest u de gegevens van de Belgische identiteitskaart rechtstreeks in de fiche, in plaats
+van ze over te typen. Dat kan op een nieuwe fiche en op een bestaande.
+
+<!-- Bron: adm-creditsoft RelationDetail.razor (LeesIdentiteitskaart), EidKaart.cs (EidInvulling) en
+     tools/CreditSoft.EidLezer. Beproefd op Windows in Edge, 12/2026. -->
+
+**Wat u nodig hebt:** een Windows-pc met een kaartlezer en het programma **CreditSoft eID-lezer** (zie
+[hieronder](#het-programma-creditsoft-eid-lezer)). Op een Mac, tablet of gsm kan het niet.
+
+1. Steek de identiteitskaart in de lezer, met de chip naar boven.
+2. Klik bovenaan het tabblad **Algemeen** op **Identiteitskaart inlezen**.
+3. CreditSoft vult de velden in en toont een blauw vak met welke velden het invulde of wijzigde. De velden
+   onder **Meer velden** klappen daarbij open, zodat u ook het geslacht, het kaartnummer en de geldigheid ziet.
+4. Kijk de velden na en klik **Bewaren**. Tot dan is er niets bewaard: klikt u **Annuleren**, dan blijft de
+   fiche zoals ze was.
+
+<!-- AFBEELDING: het tabblad Algemeen van een particulier, net na het inlezen, met het blauwe vak "Ingelezen van de identiteitskaart" (demo-tenant, verzonnen persoon) -->
+
+**Wat de kaart invult:** naam, voornaam, geboortedatum, geboorteplaats, geslacht, nationaliteit,
+rijksregisternummer, eID-kaartnummer, **Geldig van** en **Geldig tot**, en het **hoofdadres**. Het adres op de
+kaart is de woonplaats in België; het land wordt dus altijd België.
+
+**Wat er met de bestaande gegevens gebeurt:**
+
+- Wat op de kaart staat, **vervangt** wat er op de fiche stond.
+- Wat niet op de kaart staat, of niet te lezen was, **blijft staan**. Stond een veld op de kaart maar was het niet
+  te lezen, dan zegt het vak dat, zodat een leeg veld niet leest als "stond niet op de kaart".
+- De **nationaliteit** en het **geslacht** zoekt CreditSoft op in uw keuzelijsten. Vindt het geen passende waarde,
+  dan blijft de bestaande waarde staan en meldt het vak welke tekst op de kaart stond. Dat gebeurt onder meer bij
+  een Duitstalige kaart.
+
+!!! warning "Bestaat deze persoon al?"
+    Staat er al een andere relatie met hetzelfde **rijksregisternummer**, dan toont het vak in het rood welke, met
+    een link naar haar fiche. Open die fiche in plaats van een tweede aan te maken. Zijn het er al twee, dan
+    voegt u ze samen met [Twee fiches samenvoegen](#twee-fiches-samenvoegen).
+
+Dat u een kaart inlas, staat in het [actielogboek](../administration/activity-log.md): wie, wanneer en voor welke relatie, zonder de gegevens zelf.
+De gewijzigde velden komen pas in het **logboek** van de fiche wanneer u bewaart.
+
+#### Als het inlezen niet lukt
+
+| Melding | Wat u doet |
+|---|---|
+| *Het programma CreditSoft eID-lezer draait niet op deze pc, of uw browser weigerde de toegang.* | Start het programma. Vroeg de browser om toegang en klikte u **Blokkeren**, zet het dan op **Toestaan** (het pictogram links van het adres in de browser). |
+| *Er is geen kaartlezer gevonden.* | Sluit de lezer aan en probeer opnieuw. |
+| *Er zit geen identiteitskaart in de lezer.* | Steek de kaart in de lezer. |
+| *De kaart antwoordt niet.* | Steek de kaart volledig in de lezer, met de chip naar boven. |
+| *Het lezen duurde te lang.* of *De kaart kon niet gelezen worden.* | Haal de kaart uit de lezer, steek ze opnieuw in en probeer opnieuw. |
+
+#### Het programma CreditSoft eID-lezer { #het-programma-creditsoft-eid-lezer }
+
+De browser mag zelf niet aan een kaartlezer. Daarom draait er op de pc een klein programma dat de kaart leest en
+de gegevens aan CreditSoft doorgeeft. Het leest enkel de gegevens hierboven: **geen foto en geen pincode**. Het
+bewaart niets, en enkel CreditSoft kan het aanspreken.
+
+U installeert het één keer per pc:
+
+1. Sluit de kaartlezer aan. Windows herkent een gewone eID-lezer zelf; u hebt er geen software van de overheid
+   voor nodig.
+2. Zet het bestand **CreditSoft.EidLezer.exe**, dat u van ADM-Concept krijgt, op de pc, bijvoorbeeld in
+   `C:\CreditSoft\`. Er valt niets te installeren: het is één bestand.
+3. Dubbelklik erop. Vraagt Windows de eerste keer of u het wil uitvoeren, kijk dan na dat als uitgever
+   **ADM-Concept** vermeld staat.
+4. Er opent een zwart venster met *CreditSoft eID-lezer — actief op http://127.0.0.1:5252*. **Laat het open**
+   terwijl u werkt. Sluit u het, dan kan CreditSoft de kaart niet lezen.
+5. Klik de eerste keer in CreditSoft op **Identiteitskaart inlezen**. Edge of Chrome vraagt dan of
+   *creditsoft.digitalcloud.be* apparaten op uw lokale netwerk mag gebruiken. Klik **Toestaan**: dat is het
+   programma op uw eigen pc.
+
+<!-- NAKIJKEN na het ondertekenen (Azure Artifact Signing, 12/2026): wat Windows bij stap 3 precies toont. -->
+
+!!! tip "Vanzelf laten starten"
+    Wilt u het programma niet elke dag zelf starten, zet er dan een snelkoppeling naar in de map Opstarten:
+    druk op de Windows-toets + R, typ `shell:startup` en druk op Enter.
+
 ### Bij een bedrijf
 
 Daar heten de tabbladen **Algemeen** en **Overig**. Op het eerste staan de bedrijfsnaam, de **rechtsvorm**, het
