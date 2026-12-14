@@ -111,6 +111,7 @@ texte tel qu'il a été envoyé. Cette fenêtre comporte ces boutons :
 - **Imprimer** — crée un PDF du message.
 - **Répondre** — ouvre un nouveau message à l'expéditeur (pour un e-mail reçu) ou au destinataire (pour un e-mail envoyé), avec *Re:* devant l'objet et le texte d'origine cité en dessous. Vous écrivez au-dessus.
 - **Transférer** — ouvre un nouveau message avec *Fwd:* devant l'objet et l'en-tête et le texte de l'e-mail d'origine ; vous indiquez vous-même le destinataire. Les pièces jointes ne suivent que pour un e-mail conservé sous forme de fichier (voir ci-dessous) : CreditSoft ne conserve pas les pièces jointes d'un e-mail qu'il a envoyé, et la fenêtre le dit.
+- **Déplacer** — place l'e-mail sur une autre fiche ; voir [Déplacer un courrier vers une autre fiche](#deplacer-un-courrier-vers-une-autre-fiche).
 - **Supprimer** — le retire de la liste ; il part vers la [Corbeille](../administration/recycle-bin.md). Le [Journal des actions](../administration/activity-log.md) note qui a supprimé l'e-mail, avec son objet et sa date.
 - **Fermer**.
 
@@ -125,6 +126,28 @@ l'expéditeur, les destinataires, la date, le texte et les pièces jointes, comm
 
 Si le fichier ne se trouve pas dans l'archive, ou s'il ne s'agit pas d'un e-mail lisible, la fenêtre l'indique.
 L'e-mail reste toutefois dans la liste, avec son expéditeur, son objet et sa date.
+
+## Déplacer un courrier vers une autre fiche
+
+Si un e-mail se trouve sur la mauvaise fiche, par exemple sur le client alors qu'il concerne l'un de ses dossiers,
+vous le déplacez vers la bonne.
+
+1. Dans la liste, cliquez sur l'icône du dossier avec la flèche, à droite de la corbeille. Dans un e-mail ouvert,
+   c'est le bouton **Déplacer**.
+2. Choisissez le type de fiche : **Relation**, **Dossier de crédit** ou **Apporteur**. Sur un dossier, *Relation*
+   est déjà choisi ; sur les autres fiches, *Dossier de crédit*.
+3. Tapez un nom ou un numéro. La recherche fonctionne comme le champ de recherche en haut de l'écran : un dossier se
+   trouve aussi par le nom du client.
+4. Cliquez sur la bonne fiche dans la liste, puis sur **Déplacer**.
+
+L'e-mail disparaît de cette liste et rejoint le courrier de la fiche choisie, avec ses pièces jointes. Le
+[Journal des actions](../administration/activity-log.md) note qui a déplacé l'e-mail, depuis quelle fiche et vers laquelle.
+
+!!! note "Bon à savoir"
+    - La fiche où se trouve l'e-mail n'apparaît pas dans la liste.
+    - Vous ne trouvez que des fiches d'un type que vous pouvez ouvrir.
+    - Si le même e-mail figure déjà sur la fiche choisie, rien n'est déplacé : ainsi, il n'y a pas de doublon.
+    - Déplacer demande le même droit qu'envoyer ou supprimer un e-mail.
 
 ## Le statut d'un message
 
