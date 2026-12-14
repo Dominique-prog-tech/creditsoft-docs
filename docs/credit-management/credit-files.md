@@ -496,7 +496,7 @@ De kolom **Status** zegt in één woord waar elk stuk staat: *Gevraagd* (nog nie
 
 Is het stuk een loonfiche, klik dan **Lezen als loonfiche** naast een bestand. De AI stelt de tewerkstelling en de inkomsten van de aanvrager voor, en u kiest wat u overneemt. Zie [Een loonfiche laten lezen door AI](ai-loonfiche.md).
 
-Vraagt u een stuk toch niet, dan haalt **Verwijderen** in datzelfde venster het van de lijst. Het verhuist naar de [prullenbak](../administration/recycle-bin.md) en is dus niet definitief weg; de teller bovenaan telt er meteen één minder.
+Vraagt u een stuk toch niet, dan haalt **Verwijderen** in datzelfde venster het van de lijst. Het komt niet in de [prullenbak](../administration/recycle-bin.md): hebt u het later toch nodig, dan vraagt u het opnieuw. De teller bovenaan telt er meteen één minder.
 
 #### Stukken die de klant al aanleverde
 
