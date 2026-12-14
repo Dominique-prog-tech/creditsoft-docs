@@ -177,6 +177,8 @@ L'adresse de la carte est le domicile en Belgique ; le pays est donc toujours la
 - CreditSoft recherche la **nationalité** et le **sexe** dans vos listes de choix. S'il ne trouve pas de valeur
   correspondante, la valeur existante est conservée et le cadre indique le texte qui figurait sur la carte. C'est
   notamment le cas pour une carte en allemand.
+- L'**appellation** suit le sexe indiqué sur la carte (*Monsieur* ou *Madame*), mais **uniquement si elle était encore
+  vide**. Une appellation déjà présente, comme *Mademoiselle*, est conservée : la carte ne fait pas cette distinction.
 
 !!! warning "Cette personne existe-t-elle déjà ?"
     Si une autre relation porte déjà le même **numéro de registre national**, le cadre l'indique en rouge, avec un

@@ -172,6 +172,8 @@ kaart is de woonplaats in België; het land wordt dus altijd België.
 - De **nationaliteit** en het **geslacht** zoekt CreditSoft op in uw keuzelijsten. Vindt het geen passende waarde,
   dan blijft de bestaande waarde staan en meldt het vak welke tekst op de kaart stond. Dat gebeurt onder meer bij
   een Duitstalige kaart.
+- De **aanspreking** volgt het geslacht op de kaart (*De heer* of *Mevrouw*), maar **enkel als ze nog leeg was**. Een
+  aanspreking die er al stond, zoals *Juffrouw*, blijft staan: de kaart maakt dat onderscheid niet.
 
 !!! warning "Bestaat deze persoon al?"
     Staat er al een andere relatie met hetzelfde **rijksregisternummer**, dan toont het vak in het rood welke, met
