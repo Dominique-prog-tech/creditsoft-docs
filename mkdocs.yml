@@ -166,6 +166,7 @@ plugins:
             Afrekeningen: Décomptes
             Documenten: Documents
             Een andere fiche kiezen: Choisir une autre fiche
+            Mijn profiel: Mon profil
             Afrekeningen aan mijn makelaars: Décomptes à mes courtiers
             # "Beheer" stond hier ook, met vertaling "Gestion", én verderop met
             # "Configuration". YAML slikt een dubbele sleutel zonder waarschuwing en
@@ -412,6 +413,7 @@ nav:
     - Fiche 281.50: portaal/fiches-281-50.md
     - Documenten: portaal/documenten.md
     - Een andere fiche kiezen: portaal/fiche-kiezen.md
+    - Mijn profiel: portaal/profiel.md
 
   - Beheer:
     - Bedrijfsfiche: administration/company-profile.md

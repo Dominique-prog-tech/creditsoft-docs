@@ -66,6 +66,7 @@ l'activez pour lui.
 - [Décomptes à mes courtiers](afrekeningen.fr.md) — pour un bureau avec ses propres courtiers : ce qu'il leur a reversé et décompte
 - [Fiches 281.50 pour mes courtiers](fiches-281-50.fr.md) — pour un bureau avec ses propres courtiers : la fiche fiscale de ce qu'il leur a versé
 - [Documents](documenten.fr.md) — les documents que votre bureau partage avec les apporteurs
+- [Mon profil](profiel.fr.md) — modifier soi-même son adresse et son téléphone, et changer de mot de passe
 
 !!! info "Toutes les rubriques ne figurent pas toujours dans la barre de menu"
     Une rubrique sans contenu n'apparaît pas. **Décomptes** apparaît dès que le bureau a reversé une commission à un
