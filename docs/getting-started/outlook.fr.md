@@ -33,7 +33,7 @@ adresse.
 
 ## Se connecter
 
-La première fois que vous ouvrez **CreditSoft** dans Outlook, le volet demande votre **adresse e-mail** et votre **mot
+La première fois que vous ouvrez **CreditSoft** dans Outlook, le volet demande votre **nom d'utilisateur ou e-mail** et votre **mot
 de passe** CreditSoft. Cliquez sur **Se connecter**.
 
 Si vous avez activé la [vérification en deux étapes](tweestapsverificatie.md), le volet demande ensuite un **code** :
