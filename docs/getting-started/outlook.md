@@ -33,7 +33,7 @@ adres.
 
 ## Aanmelden
 
-De eerste keer dat u **CreditSoft** opent in Outlook, vraagt het paneel uw **e-mailadres** en **wachtwoord** van
+De eerste keer dat u **CreditSoft** opent in Outlook, vraagt het paneel uw **gebruikersnaam of e-mail** en **wachtwoord** van
 CreditSoft. Klik **Aanmelden**.
 
 Hebt u [tweestapsverificatie](tweestapsverificatie.md) aangezet, dan vraagt het paneel daarna een **code**: die uit uw
