@@ -67,4 +67,4 @@ Zodra de afdruk klaar is, verschijnt ze in een voorbeeldvenster met twee mogelij
 
 ## Statussen die twee keer voorkomen
 
-Ziet u een status twee keer in de keuzelijst, waarvan één met **(verwijderd)** erachter? Dan bestaan er in uw gegevens twee statussen met dezelfde naam: een oude die op verwijderd staat, en een nieuwe. Beide dragen nog dossiers, dus beide blijven kiesbaar — anders zou u een deel van uw dossiers niet meer terugvinden. De toevoeging maakt duidelijk welke van de twee u kiest.
+In de overgezette gegevens van sommige kantoren bestaan twee statussen met dezelfde naam: een oude die op verwijderd staat, en een nieuwe. Beide dragen nog dossiers. In de statusfilter staat zo'n naam maar **één keer**, en die keuze toont de dossiers van **allebei**. Kiest u bijvoorbeeld *Gerealiseerd*, dan ziet u alle gerealiseerde dossiers, ook die van de oude status. Dat geldt ook voor de statusfilter op [Kredietdossiers](credit-files.md).
