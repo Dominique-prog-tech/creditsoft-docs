@@ -25,7 +25,7 @@ La pastille **ambre** **Via la page de réservation** rassemble les rendez-vous 
 
 ## Créer un rendez-vous
 
-Cliquez sur une plage libre. Dans la fenêtre qui s'ouvre, vous renseignez :
+Cliquez une seule fois sur une plage libre. Un double-clic n'ouvre rien ici : il sert uniquement à ouvrir un rendez-vous existant. Dans la fenêtre qui s'ouvre, vous renseignez :
 
 - **Objet et description** — le sujet du rendez-vous.
 - **Contact** — la relation que vous rencontrez.

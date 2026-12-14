@@ -25,7 +25,7 @@ Het **amberkleurige** bolletje **Via de boekingspagina** verzamelt de afspraken 
 
 ## Een afspraak maken
 
-Klik op een leeg tijdvak. In het venster dat opent, vult u in:
+Klik één keer op een leeg tijdvak. Een dubbelklik opent hier niets: die dient enkel om een bestaande afspraak te openen. In het venster dat opent, vult u in:
 
 - **Onderwerp en omschrijving** — waar de afspraak over gaat.
 - **Contact** — de relatie waarmee u afspreekt.
