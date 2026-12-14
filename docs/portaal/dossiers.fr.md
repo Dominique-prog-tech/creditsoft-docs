@@ -43,7 +43,7 @@ Cliquez sur un numéro de dossier pour l'ouvrir. Avec **Ctrl-clic** (Cmd sur un 
 
 ## Ouvrir un dossier
 
-![Un dossier ouvert dans le portail apporteurs : à gauche les données du crédit, à droite les contrats et les onglets.](../images/portaal-dossier-detail-fr.png "Ouvrir un dossier dans le portail apporteurs")
+![Un dossier ouvert dans le portail apporteurs : en haut le numéro du dossier avec son statut et le bouton Journal, puis les données du crédit, à commencer par Statut, Numéro de dossier et Propriétaire.](../images/portaal-dossier-detail-fr.png "Ouvrir un dossier dans le portail apporteurs")
 
 Le dossier s'ouvre sur une page distincte, avec le même contenu que celui que voit votre bureau : les
 données du crédit, le bien, les demandeurs, les contrats, les parties concernées et le journal.

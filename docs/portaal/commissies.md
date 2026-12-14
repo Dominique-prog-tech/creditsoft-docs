@@ -15,7 +15,7 @@ Bovenaan kiest u het jaar. Alleen jaren waarin er effectief geboekt is, staan in
 
 Naast het jaar staat het **totaal** en hoeveel **boekingen** dat zijn.
 
-![Het scherm Mijn commissies in het aanbrengersportaal: bovenaan de jaarkeuze met het jaartotaal, daaronder een tabel met het bedrag per maand en het detail per dossier.](../images/portaal-commissies.png "Mijn commissies in het aanbrengersportaal")
+![Het scherm Mijn commissies in het aanbrengersportaal: rechts bovenaan de jaarkeuze, daaronder het bedrag dat u nog te ontvangen hebt en een staafgrafiek per maand.](../images/portaal-commissies.png "Mijn commissies in het aanbrengersportaal")
 
 ## De lijst per maand
 
