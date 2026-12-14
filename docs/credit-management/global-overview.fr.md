@@ -67,4 +67,4 @@ Dès que l'impression est prête, elle s'affiche dans une fenêtre d'aperçu off
 
 ## Des statuts qui apparaissent deux fois
 
-Vous voyez un statut deux fois dans la liste de choix, dont un suivi de **(supprimé)** ? C'est qu'il existe dans vos données deux statuts portant le même nom : un ancien marqué comme supprimé, et un nouveau. Les deux portent encore des dossiers, ils restent donc tous deux sélectionnables — sinon vous ne retrouveriez plus une partie de vos dossiers. La mention indique clairement lequel des deux vous choisissez.
+Dans les données reprises de certains bureaux, il existe deux statuts portant le même nom : un ancien marqué comme supprimé, et un nouveau. Les deux portent encore des dossiers. Dans le filtre de statut, ce nom n'apparaît **qu'une fois**, et ce choix affiche les dossiers des **deux**. Si vous choisissez par exemple *Réalisé*, vous voyez tous les dossiers réalisés, y compris ceux de l'ancien statut. Il en va de même pour le filtre de statut des [Dossiers de crédit](credit-files.md).
