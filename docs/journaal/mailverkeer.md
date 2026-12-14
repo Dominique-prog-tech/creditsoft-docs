@@ -110,6 +110,7 @@ tekst zoals ze verstuurd is. In dat venster staan deze knoppen:
 - **Afdrukken** — maakt een PDF van het bericht.
 - **Beantwoorden** — opent een nieuw bericht aan de afzender (bij een binnengekomen mail) of aan de bestemmeling (bij een verstuurde mail), met *Re:* voor het onderwerp en de oorspronkelijke tekst als citaat eronder. U schrijft erboven.
 - **Doorsturen** — opent een nieuw bericht met *Fwd:* voor het onderwerp en de kop en tekst van de oorspronkelijke mail; u vult zelf de bestemmeling in. De bijlagen gaan enkel mee bij een mail die als bestand bewaard is (zie hieronder): van een mail die CreditSoft verstuurde, worden de bijlagen niet bewaard, en het venster zegt dat.
+- **Verplaatsen** — zet de mail bij een andere fiche; zie [Een mail naar een andere fiche verplaatsen](#een-mail-naar-een-andere-fiche-verplaatsen).
 - **Verwijderen** — haalt het uit de lijst; het gaat naar de [Prullenbak](../administration/recycle-bin.md). Het [Actielogboek](../administration/activity-log.md) noteert wie de mail verwijderde, met haar onderwerp en datum.
 - **Sluiten**.
 
@@ -123,6 +124,28 @@ mail in [Bijlagen](bijlagen.md#een-bijlage-openen). Een bijlage van zo'n mail do
 
 Staat het bestand niet in het archief, of is het geen leesbare mail, dan zegt het venster dat. De mail blijft wel
 in de lijst staan, met haar afzender, onderwerp en datum.
+
+## Een mail naar een andere fiche verplaatsen
+
+Staat een mail bij de verkeerde fiche, bijvoorbeeld bij de klant terwijl ze over één van zijn dossiers gaat, dan
+verplaatst u ze naar de juiste.
+
+1. Klik in de lijst op het icoon met de map en de pijl, rechts naast het vuilbakje. In een geopende mail is het de knop
+   **Verplaatsen**.
+2. Kies de soort fiche: **Relatie**, **Kredietdossier** of **Aanbrenger**. Op een dossier staat *Relatie* al
+   gekozen, op de andere fiches *Kredietdossier*.
+3. Typ een naam of een nummer. Dat zoekt zoals het zoekveld bovenaan het scherm: een dossier vindt u ook op de naam
+   van de klant.
+4. Klik de juiste fiche in de lijst aan en klik **Verplaatsen**.
+
+De mail verdwijnt uit deze lijst en staat in het mailverkeer van de gekozen fiche, met haar bijlagen. Het
+[Actielogboek](../administration/activity-log.md) noteert wie de mail verplaatste, van welke fiche en naar welke.
+
+!!! note "Goed om te weten"
+    - De fiche waar de mail nu staat, verschijnt niet in de lijst.
+    - U vindt enkel fiches van een soort die u mag openen.
+    - Staat dezelfde mail al bij de gekozen fiche, dan wordt er niets verplaatst: zo komt er geen dubbel.
+    - Verplaatsen vraagt hetzelfde recht als een mail versturen of verwijderen.
 
 ## De status van een bericht
 
