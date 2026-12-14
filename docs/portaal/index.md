@@ -65,6 +65,7 @@ hij het niet meer wijzigen. Rechten erven niet: een makelaar onder een kantoor k
 - [Afrekeningen aan mijn makelaars](afrekeningen.md) — voor een kantoor met eigen makelaars: wat het hun doorgaf en afrekent
 - [Fiches 281.50 voor mijn makelaars](fiches-281-50.md) — voor een kantoor met eigen makelaars: de fiscale fiche van wat het hun uitbetaalde
 - [Documenten](documenten.md) — de documenten die uw kantoor met de aanbrengers deelt
+- [Mijn profiel](profiel.md) — adres en telefoon zelf aanpassen, en het wachtwoord wijzigen
 
 !!! info "Niet elk onderdeel staat altijd in de menubalk"
     Een onderdeel zonder inhoud blijft weg. **Afrekeningen** verschijnt zodra het kantoor commissie aan een makelaar
