@@ -2406,5 +2406,19 @@
       "sha": "0c7bd1a4d234f9fc6dc7bcaab6cbd07017071613",
       "vuil": false
     }
+  },
+  "aanbrengers-portaalaanmeldingen": {
+    "route": "/contributors/48966c0a-0c71-4524-96c5-9a37570c4f63",
+    "app": {
+      "sha": "9c2001305c1efa317a386976e9d4329ecb9fc68a",
+      "vuil": false
+    }
+  },
+  "aanbrengers-portaalaanmeldingen-fr": {
+    "route": "/contributors/48966c0a-0c71-4524-96c5-9a37570c4f63",
+    "app": {
+      "sha": "9c2001305c1efa317a386976e9d4329ecb9fc68a",
+      "vuil": false
+    }
   }
 }

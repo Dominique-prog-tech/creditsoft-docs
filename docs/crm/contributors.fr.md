@@ -25,8 +25,8 @@ Le tableau affiche par apporteur : **nom**, **type**, **qualité**, **groupement
 
 À droite de l'écran se trouve le tiroir **Journal**. Sélectionnez un apporteur et ouvrez-le : vous y trouvez ce
 qui se passe autour de cette fiche — les **schémas de commission libres**, les [tâches](../journaal/taken.md), les
-[notes](../journaal/notities.md), les [pièces jointes](../journaal/bijlagen.md), le [courrier](../journaal/mailverkeer.md)
-et l'[historique](../journaal/logboek.md) des modifications.
+[notes](../journaal/notities.md), les [pièces jointes](../journaal/bijlagen.md), le [courrier](../journaal/mailverkeer.md),
+les [connexions au portail](#portaalaanmeldingen) et l'[historique](../journaal/logboek.md) des modifications.
 
 #### Schémas de commission libres
 
@@ -235,6 +235,24 @@ regardé et en tant que quel apporteur.
 
 !!! note "Un aperçu dure deux heures"
     Ensuite, ou après un redémarrage de CreditSoft, vous l'ouvrez à nouveau avec le bouton.
+
+## Voir quand un apporteur s'est connecté { #portaalaanmeldingen }
+
+Sous **Journal** sur la fiche se trouve le sous-onglet **Connexions au portail**. Il montre quand cet apporteur s'est connecté à son
+portail.
+
+![Le sous-onglet Connexions au portail sous Journal sur la fiche d'un apporteur : en haut « Dernière connexion le » avec la date et l'heure, puis chaque connexion avec la date et l'heure, la plus récente d'abord, et en bas le délai de conservation de deux ans.](../images/aanbrengers-portaalaanmeldingen-fr.png "Quand l'apporteur s'est connecté à son portail")
+
+- En haut figure la **dernière connexion**, puis chaque connexion avec la date et l'heure, la plus récente d'abord. Vous y voyez les
+  200 dernières ; s'il y en a davantage, le total figure en bas.
+- Si l'apporteur a **plus d'un accès**, chaque connexion indique avec quelle adresse e-mail il s'est connecté.
+- Uniquement les connexions **réussies**. Une tentative échouée, avec l'adresse IP, se trouve dans le [Journal des actions](../administration/activity-log.md).
+- Si l'apporteur n'a pas d'accès au portail, le sous-onglet le dit. S'il a un accès mais ne s'est encore jamais connecté, c'est
+  indiqué aussi.
+
+!!! note "Qui le voit, et combien de temps"
+    Qui peut voir le Journal des actions voit aussi ce sous-onglet : il en est une partie. Les connexions sont conservées pendant
+    **deux ans**. Les connexions dans l'application précédente ne sont pas reprises ici.
 
 ## Définir un remplacement
 

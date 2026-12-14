@@ -131,6 +131,11 @@ export const ID = {
   // "Deze aanbrenger heeft nog geen portaaltoegang" — en dan mist het beeld precies de knoppen waar de
   // handleiding naar verwijst (Nieuw tijdelijk wachtwoord, Deactiveren).
   aanbrengerMetPortaal: '05b820be-792d-4ecb-b41e-c8b00619b872',
+  // Tabje Portaalaanmeldingen (CS-101, 14/12/2026): Horizon Makelaars Ieper, met een login (aanbrenger8) die de ronde NOOIT gebruikt.
+  // ⚠️ Niet aanbrengerMetPortaal: als die aanbrenger meldt de generator zich bij elke ronde aan (de portaalbeelden), na de vaste klok,
+  // en dan wijzigt het beeld elke ronde. De aanmeldingen hier komen uit adm-creditsoft/dev/beeldronde/portaalaanmeldingen-demo.sql
+  // (control-databank, blijvend): tien in augustus 2026, vóór de klok.
+  aanbrengerAanmeldingen: '48966c0a-0c71-4524-96c5-9a37570c4f63',
   relatie:  '09ee4eb1-5c32-4e3d-ade5-a0fe4fd9ded2',   // draagt bijlagen én journaal-items
   // ⚠️ Een BORDEREL-DOCUMENT, geen batch. De route /commissie/borderel/{Id} verwacht een rij uit
   // `commission.documents` (één per aanbrenger, 5.349 stuks), niet uit `commission.document_batches`
