@@ -40,7 +40,7 @@ Klik op een dossiernummer om het dossier te openen. Met **Ctrl-klik** (Cmd op ee
 
 ## Een dossier openen
 
-![Een geopend dossier in het aanbrengersportaal: links de kredietgegevens, rechts de contracten en de tabbladen.](../images/portaal-dossier-detail.png "Een dossier openen in het aanbrengersportaal")
+![Een geopend dossier in het aanbrengersportaal: bovenaan het dossiernummer met zijn status en de knop Journaal, daaronder de kredietgegevens, te beginnen met Status, Dossiernummer en Eigenaar.](../images/portaal-dossier-detail.png "Een dossier openen in het aanbrengersportaal")
 
 Het dossier opent op een eigen pagina, met dezelfde inhoud als uw kantoor ziet: kredietgegevens, het pand,
 de aanvragers, de contracten, de betrokken partijen en het journaal.
