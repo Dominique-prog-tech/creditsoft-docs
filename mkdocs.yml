@@ -255,6 +255,25 @@ plugins:
             Schattingen: Estimations
             Taken: Tâches
             Beheer: Configuration
+  # Omleidingen voor verdwenen pagina's (14/12/2026). De handleiding is indexeerbaar: Google en oude mails kennen deze
+  # adressen nog, en zonder omleiding geven ze een 404. GitHub Pages kan niet omleiden aan serverkant; deze plugin zet op elk
+  # oud adres een klein blad dat doorverwijst. De deploy-poort van adm-creditsoft (HandleidingRedirects) eist een regel hier
+  # voor elk pad uit gepubliceerde-paden.txt dat niet meer bestaat. NL en FR apart: het Franse adres begint met fr/.
+  # ⚠️ ENKEL NEDERLANDS (Dominique, 14/12/2026: "Enkel NL + AppKit melden"). De Franse oude adressen (/fr/…) blijven
+  # voorlopig een 404. Ze werken technisch wél, met de sleutel fr/<pad>.md en een volledig adres als doel (gemeten 14/12),
+  # maar de controle HandleidingRedirects van de AppKit (0.524.1) kent de opbouw met een taalachtervoegsel niet: ze eist de
+  # sleutel <pad>.fr.md, en op die sleutel zet de plugin het blad op /<pad>.fr/. Gemeld aan ADM One; de Franse komen erbij
+  # zodra de AppKit dat kent. Om dezelfde reden staan de Franse verdwenen paden NIET in gepubliceerde-paden.txt.
+  # Te zetten, telkens naar de Franse tegenhanger van het Nederlandse doel: crm/online-afspraken-vragenlijst,
+  # credit-management/file-follow-up en beheer/referentielijsten.
+  - redirects:
+      redirect_maps:
+        # 22/08/2026 (f44810e): de vragenlijst hoort bij de AppKit en ADM One; Online afspraken vermeldt ze nog.
+        crm/online-afspraken-vragenlijst.md: crm/online-afspraken.md
+        # 17/08/2026 (da63348): hernoemd naar Globaal overzicht.
+        credit-management/file-follow-up.md: credit-management/global-overview.md
+        # 14/08/2026 (bcc219b): Referentielijsten geschrapt; Keuzelijsten is wat er in de plaats kwam.
+        beheer/referentielijsten.md: beheer/keuzelijsten.md
 
 extra:
   generator: false
