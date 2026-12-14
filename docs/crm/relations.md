@@ -274,8 +274,8 @@ vraagt.
 
 **Dubbelklik** een regel om ze te beoordelen: u ziet de bestanden die binnenkwamen en keurt ze goed of af,
 net als [op een kredietdossier](../credit-management/credit-files.md#gevraagde-documenten). Vraagt u een stuk
-toch niet, dan haalt **Verwijderen** het van de lijst — het verhuist naar de
-[prullenbak](../administration/recycle-bin.md) en is niet definitief weg.
+toch niet, dan haalt **Verwijderen** het van de lijst. Het komt niet in de
+[prullenbak](../administration/recycle-bin.md): hebt u het later toch nodig, dan vraagt u het opnieuw.
 
 ## Gelinkte contacten
 

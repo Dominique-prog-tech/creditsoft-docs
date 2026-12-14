@@ -280,8 +280,8 @@ Le titre affiche deux nombres. *Demandés (2/5)* signifie deux validés sur les 
 
 **Double-cliquez** une ligne pour l'évaluer : vous voyez les fichiers reçus et les approuvez ou les refusez,
 comme [sur un dossier de crédit](../credit-management/credit-files.md). Si finalement
-vous ne demandez pas une pièce, **Supprimer** la retire de la liste — elle part à la
-[corbeille](../administration/recycle-bin.md) et n'est pas définitivement effacée.
+vous ne demandez pas une pièce, **Supprimer** la retire de la liste. Elle ne va pas dans la
+[corbeille](../administration/recycle-bin.md) : si vous en avez besoin plus tard, demandez-la à nouveau.
 
 ## Contacts liés
 

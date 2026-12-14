@@ -499,7 +499,7 @@ La colonne **Statut** indique en un mot où en est chaque pièce : *Demandé* (r
 
 Si la pièce est une fiche de paie, cliquez sur **Lire comme fiche de paie** à côté d'un fichier. L'IA propose l'emploi et les revenus du demandeur, et vous choisissez ce que vous reprenez. Voir [Faire lire une fiche de paie par l'IA](ai-loonfiche.md).
 
-Si finalement vous ne demandez pas une pièce, **Supprimer** dans cette même fenêtre la retire de la liste. Elle part à la [corbeille](../administration/recycle-bin.md) et n'est donc pas définitivement effacée ; le compteur en haut en décompte une aussitôt.
+Si finalement vous ne demandez pas une pièce, **Supprimer** dans cette même fenêtre la retire de la liste. Elle ne va pas dans la [corbeille](../administration/recycle-bin.md) : si vous en avez besoin plus tard, demandez-la à nouveau. Le compteur en haut en décompte une aussitôt.
 
 #### Pièces déjà fournies par le client
 
