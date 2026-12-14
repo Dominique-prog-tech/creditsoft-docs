@@ -25,8 +25,8 @@ De tabel toont per aanbrenger: **naam**, **type**, **hoedanigheid**, **groeperin
 
 Rechts op het scherm zit de lade **Journaal**. Selecteer een aanbrenger en klap ze open: daar staat wat er rond
 die fiche gebeurt — de **vrije commissieschema's**, [taken](../journaal/taken.md), [notities](../journaal/notities.md),
-[bijlagen](../journaal/bijlagen.md), [mailverkeer](../journaal/mailverkeer.md) en het
-[logboek](../journaal/logboek.md) van de wijzigingen.
+[bijlagen](../journaal/bijlagen.md), [mailverkeer](../journaal/mailverkeer.md), de
+[portaalaanmeldingen](#portaalaanmeldingen) en het [logboek](../journaal/logboek.md) van de wijzigingen.
 
 #### Vrije commissieschema's
 
@@ -234,6 +234,24 @@ hem bestaat er nog geen portaal. Elk voorbeeld laat een regel na in het **Actiel
 
 !!! note "Een voorbeeld duurt twee uur"
     Daarna, of na een herstart van CreditSoft, opent u het opnieuw met de knop.
+
+## Zien wanneer een aanbrenger zich aanmeldde { #portaalaanmeldingen }
+
+Onder **Journaal** op de fiche staat het tabje **Portaalaanmeldingen**. Het toont wanneer deze aanbrenger zich aanmeldde in zijn
+portaal.
+
+![Het tabje Portaalaanmeldingen onder Journaal op de fiche van een aanbrenger: bovenaan "Laatst aangemeld op" met datum en uur, daaronder elke aanmelding met datum en uur, de nieuwste eerst, en onderaan de bewaartermijn van twee jaar.](../images/aanbrengers-portaalaanmeldingen.png "Wanneer de aanbrenger zich aanmeldde in zijn portaal")
+
+- Bovenaan staat de **laatste aanmelding**, daaronder elke aanmelding met datum en uur, de nieuwste eerst. U ziet er de laatste
+  200; zijn er meer, dan staat onderaan hoeveel er in totaal zijn.
+- Heeft de aanbrenger **meer dan één login**, dan staat bij elke aanmelding met welk e-mailadres hij zich aanmeldde.
+- Enkel **geslaagde** aanmeldingen. Een mislukte poging, met het IP-adres, vindt u in het [Actielogboek](../administration/activity-log.md).
+- Heeft de aanbrenger geen portaaltoegang, dan zegt het tabje dat. Heeft hij een login maar meldde hij zich nog nooit aan, dan staat
+  dat er.
+
+!!! note "Wie het ziet, en hoe lang"
+    Wie het Actielogboek mag zien, ziet ook dit tabje: het is een stukje van dat logboek. Aanmeldingen worden **twee jaar** bewaard.
+    Aanmeldingen in de vorige toepassing komen hier niet mee.
 
 ## Een vervanging zetten
 

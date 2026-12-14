@@ -1090,6 +1090,8 @@ const SCHOTEN = [
   ['documenttypes-herinnering', '/beheer/documenttypes',          p => knop(p, 'Herinneringen: na 7 dagen', 'Rappels : après 7 jours')],
   ['lead-klant-maken',          `/crm/leads/${ID.lead}`,          p => knop(p, 'Klant van maken', 'En faire un client')],
   ['portaal-toegang',           `/contributors/${ID.aanbrengerMetPortaal}`, p => knop(p, 'Portaal', 'Portail')],
+  // CS-101 (14/12/2026): het tabje onder Journaal. Een eigen aanbrenger, zie ID.aanbrengerAanmeldingen in app.mjs.
+  ['aanbrengers-portaalaanmeldingen', `/contributors/${ID.aanbrengerAanmeldingen}`, p => journaalTab(p, 'Portaalaanmeldingen', 'Connexions au portail')],
   ['commissieschemas-journaal', `/credit-files/${ID.dossierMetSchema}`, async p => {
       // eerst het journaal openen — de knop staat RECHTSBOVEN, niet in het linkermenu
       await p.evaluate(() => {
@@ -1558,6 +1560,8 @@ const VERWACHT = {
   // in het geopende venster voorkomt.
   'borderel-nieuwe-ronde':      /Voorbeeld tonen|Afficher l'aperçu/i,
   'portaal-toegang':            /Nieuw tijdelijk wachtwoord|Nouveau mot de passe/i,
+  // De zin bovenaan, en NIET de tabnaam: die staat er ook als het tabje dicht is. Zonder aanmeldingen staat er "nog niet aangemeld".
+  'aanbrengers-portaalaanmeldingen': /Laatst aangemeld op|Dernière connexion le/,
   'lead-klant-maken':           /Documenttaal|Langue des documents/i,
   // Het venster Aanvrager koppelen draagt de knop "+ Nieuwe klant" ook — de taal staat ENKEL in het nieuwe venster.
   'portaal-nieuwe-klant':       /Taal van de documenten|Langue des documents/,
