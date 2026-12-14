@@ -47,7 +47,7 @@ U blijft daarna aangemeld. Het paneel toont met welk account u aangemeld bent; m
 
 1. Open de mail in Outlook.
 2. Klik **Apps** → **CreditSoft**. Het paneel opent rechts.
-3. Kies bij **Wat wil je koppelen?**:
+3. Kies bij **Wat wilt u koppelen?**:
     - **De hele mail** — de mail komt in het [mailverkeer](../journaal/mailverkeer.md) van het dossier of de relatie,
       met haar bijlagen erin, zoals bij **Mail toevoegen**.
     - **Enkel de bijlagen** — de bestanden komen bij de [bijlagen](../journaal/bijlagen.md). U vinkt aan welke.
@@ -81,7 +81,7 @@ ze niet een tweede keer toegevoegd. Bijlagen worden wel opnieuw toegevoegd als u
 | de hele mail te koppelen | **Mail versturen** |
 | bijlagen te koppelen | **Bijlagen beheren** |
 
-Mag u een dossier zien, maar niets toevoegen, dan zegt het paneel *Je mag hier niets aan toevoegen.* Het
+Mag u een dossier zien, maar niets toevoegen, dan zegt het paneel *U mag hier niets aan toevoegen.* Het
 [Actielogboek](../administration/activity-log.md) noteert elke koppeling, met *via Outlook*.
 
 ## Veelgemaakte fouten
