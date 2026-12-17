@@ -51,7 +51,7 @@ U blijft daarna aangemeld. Het paneel toont met welk account u aangemeld bent; m
     - **De hele mail** — de mail komt in het [mailverkeer](../journaal/mailverkeer.md) van het dossier of de relatie,
       met haar bijlagen erin, zoals bij **Mail toevoegen**.
     - **Enkel de bijlagen** — de bestanden komen bij de [bijlagen](../journaal/bijlagen.md). U vinkt aan welke.
-    - **De mail en de bijlagen** — allebei.
+    - **De mail en de bijlagen** — allebei. Duidt u geen enkele bijlage aan, dan wordt enkel de mail gekoppeld.
 4. Kies bij **Waar hoort ze?** het dossier of de relatie. Bovenaan staan de **voorgestelde**: de relatie met het
    e-mailadres van de afzender, en de kredietdossiers waarin die relatie aanvrager is. Staat het juiste er niet bij,
    zoek dan op naam of dossiernummer.
@@ -70,7 +70,10 @@ waarin ze aanvrager is, onder **Bijlagen van de aanvragers**. U hoeft niets over
 
 Opent u een mail die al gekoppeld is, dan toont het paneel bij **Al gekoppeld:** waar ze staat. Koppelt u
 dezelfde mail nog eens aan hetzelfde dossier of dezelfde relatie, dan zegt het *Deze mail stond al bij …* en wordt
-ze niet een tweede keer toegevoegd. Bijlagen worden wel opnieuw toegevoegd als u ze nog eens koppelt.
+ze niet een tweede keer toegevoegd.
+
+Staan de bijlagen van de mail al bij het dossier of de relatie die u kiest, dan zijn ze niet aangeduid, en het
+paneel zegt *De bijlagen van deze mail staan al bij …*. Duidt u ze toch aan, dan worden ze opnieuw toegevoegd.
 
 ## Wie wat ziet en mag
 

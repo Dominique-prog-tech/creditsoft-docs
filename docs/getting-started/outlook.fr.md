@@ -54,7 +54,7 @@ déconnecte.
       relation, avec ses pièces jointes, comme avec **Ajouter un courrier**.
     - **Uniquement les pièces jointes** — les fichiers arrivent dans les [pièces jointes](../journaal/bijlagen.md).
       Vous cochez lesquelles.
-    - **L'e-mail et les pièces jointes** — les deux.
+    - **L'e-mail et les pièces jointes** — les deux. Si vous ne cochez aucune pièce jointe, seul l'e-mail est lié.
 4. Sous **Où va-t-il ?**, choisissez le dossier ou la relation. En haut figurent les éléments **suggérés** : la
    relation qui a l'adresse e-mail de l'expéditeur, et les dossiers de crédit dont cette relation est demandeur. Si le
    bon n'y est pas, recherchez par nom ou par numéro de dossier.
@@ -74,7 +74,11 @@ transférer.
 
 Si vous ouvrez un e-mail déjà lié, le volet indique sous **Déjà lié :** où il se trouve. Si vous liez le même e-mail
 une nouvelle fois au même dossier ou à la même relation, il indique *Cet e-mail était déjà lié à …* et ne l'ajoute pas
-une deuxième fois. Les pièces jointes, elles, sont ajoutées à nouveau si vous les liez une nouvelle fois.
+une deuxième fois.
+
+Si les pièces jointes de l'e-mail sont déjà liées au dossier ou à la relation que vous choisissez, elles ne sont pas
+cochées, et le volet indique *Les pièces jointes de cet e-mail sont déjà liées à …*. Si vous les cochez quand même,
+elles sont ajoutées à nouveau.
 
 ## Qui voit et peut quoi
 
