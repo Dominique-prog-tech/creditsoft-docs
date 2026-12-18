@@ -59,7 +59,7 @@ Ce signal est **activé** par défaut.
 
 ### Opportunité de refinancement
 
-Une tâche quand un crédit en cours ferait économiser assez en net au client au **taux du marché de votre bureau**. Le calcul de cette économie est expliqué dans [Refinancement](../credit-management/herfinanciering.md#comment-leconomie-nette-est-calculee). Au plus une tâche par contrat et par trimestre, et pas de nouvelle tant que la précédente est encore ouverte. Cette tâche ne cite pas non plus de montant : il vieillit avec le taux du marché. Elle renvoie au contrat et à la liste *Refinancement*.
+Une tâche quand un crédit en cours ferait économiser assez en net au client au **taux du marché de votre bureau**. Le calcul de cette économie est expliqué dans [Refinancement](../credit-management/herfinanciering.md#comment-leconomie-nette-est-calculee). Au plus une tâche par contrat et par trimestre, et pas de nouvelle tant que la précédente est encore ouverte. La tâche échoit le jour où elle est créée. Cette tâche ne cite pas non plus de montant : il vieillit avec le taux du marché. Elle renvoie au contrat et à la liste *Refinancement*.
 
 Ce signal est **désactivé** par défaut.
 
