@@ -85,7 +85,7 @@ Een signaal gaat enkel naar een dossier dat er nog iets aan heeft. CreditSoft ki
 Het blok [Opvolging van lopende kredieten](../getting-started/dashboard.md#opvolging-van-lopende-kredieten) op het dashboard en *Vraagt aandacht* bovenaan een [kredietdossier](../credit-management/credit-files.md) volgen dezelfde regel.
 
 !!! info "Nog niets ingesteld bij de Dashboard-fases?"
-    Hangt er bij uw kantoor nog geen enkele status aan een eindfase, dan let CreditSoft voor de renteherziening en de jaarlijkse check niet op de fase: elk dossier met een akte telt dan mee. Draagt nog geen enkele contractstatus de betekenis *Gerealiseerd*, dan telt voor de renteherziening elk contract mee. Zo valt er geen signaal weg omdat een instelling ontbreekt.
+    Hangt er bij uw kantoor nog geen enkele status aan een eindfase, dan let CreditSoft voor de renteherziening en de jaarlijkse check niet op de fase: elk dossier met een akte telt dan mee. Hetzelfde geldt als geen enkele eindfase het vinkje *Geslaagd* draagt: dan is een afgevallen dossier niet te onderscheiden van een gerealiseerd, dus telt ook het afgevallen dossier mee, en blijft *Herbekijken op* bij elk dossier staan. Het scherm [Dashboard-fases](dashboard-fases.md#de-fases) meldt dat. Een dossier met een status die aan geen enkele fase hangt, telt eveneens mee. Draagt nog geen enkele contractstatus de betekenis *Gerealiseerd*, dan telt voor de renteherziening elk contract mee. Zo valt er geen signaal weg omdat een instelling ontbreekt.
 
 ## Wie de taak krijgt
 

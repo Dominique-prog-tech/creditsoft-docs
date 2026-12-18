@@ -85,7 +85,7 @@ Un signal ne va qu'à un dossier qui en a encore l'utilité. CreditSoft se base 
 Le bloc [Le suivi des crédits en cours](../getting-started/dashboard.md#le-suivi-des-credits-en-cours) du tableau de bord et *Demande attention* en haut d'un [dossier de crédit](../credit-management/credit-files.md) suivent la même règle.
 
 !!! info "Rien encore configuré dans les Phases du tableau de bord ?"
-    Si, dans votre bureau, aucun statut n'est encore lié à une phase finale, CreditSoft ne tient pas compte de la phase pour la révision du taux et le contrôle annuel : tout dossier avec un acte compte alors. Si aucun statut de contrat ne porte encore la signification *Réalisé*, tout contrat compte pour la révision du taux. Ainsi, aucun signal ne disparaît parce qu'un réglage manque.
+    Si, dans votre bureau, aucun statut n'est encore lié à une phase finale, CreditSoft ne tient pas compte de la phase pour la révision du taux et le contrôle annuel : tout dossier avec un acte compte alors. Il en va de même si aucune phase finale ne porte la case *Réussi* : un dossier abandonné ne se distingue alors pas d'un dossier réalisé, donc le dossier abandonné compte aussi, et *À revoir le* reste sur chaque dossier. L'écran [Phases du tableau de bord](dashboard-fases.md#les-phases) le signale. Un dossier dont le statut n'est lié à aucune phase compte également. Si aucun statut de contrat ne porte encore la signification *Réalisé*, tout contrat compte pour la révision du taux. Ainsi, aucun signal ne disparaît parce qu'un réglage manque.
 
 ## Qui reçoit la tâche
 
