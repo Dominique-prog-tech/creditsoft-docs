@@ -52,6 +52,8 @@ Les dossiers à suivre après l'acte ne se choisissent plus par phase mais par *
 
 **Réussi** se coche sur la phase finale des dossiers aboutis — dans la plupart des bureaux, *Finalisé*. L'onglet [Production](../crm/contributors.md#la-production-dun-apporteur) d'un apporteur compte un dossier dans une phase finale **sans** cette case comme abandonné — avec le [motif d'abandon](../credit-management/credit-files.md#motif-dabandon) du dossier, ou le nom de la phase s'il n'y en a pas. Sur un tel dossier apparaît aussi le champ *Motif d'abandon*. Sans la case sur *Finalisé*, un dossier finalisé sans date d'acte y figurerait donc comme abandonné. La phase standard *Finalisé* porte déjà la case ; si vous avez nommé autrement une phase finale, cochez-la ici.
 
+La case détermine aussi pour quels dossiers les [signaux de gestion](beheersignalen.md) créent une tâche : la révision du taux et le contrôle annuel ne valent que pour un dossier dans une phase finale réussie. Si un statut est bien lié à une phase finale, mais à aucune cochée **Réussi**, l'écran le signale sous les statuts de dossier. Les signaux de gestion vont alors à chaque dossier avec un acte, y compris les dossiers abandonnés.
+
 En bas du tableau figure une ligne vide : saisissez-y un nom pour ajouter une phase.
 
 ## Rattacher les statuts de dossier à une phase

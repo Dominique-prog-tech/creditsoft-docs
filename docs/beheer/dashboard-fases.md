@@ -52,6 +52,8 @@ Welke dossiers na de akte nog opgevolgd moeten worden, kiest u niet meer op een 
 
 **Geslaagd** zet u op de eindfase van de dossiers die rond zijn — bij de meeste kantoren *Afgewerkt*. Het tabblad [Productie](../crm/contributors.md#de-productie-van-een-aanbrenger) van een aanbrenger telt een dossier in een eindfase **zonder** dit vinkje als afgevallen — met de [reden van afvallen](../credit-management/credit-files.md#reden-van-afvallen) van het dossier, of de naam van de fase als er geen reden is. Op zo'n dossier verschijnt ook het veld *Reden van afvallen*. Zonder het vinkje op *Afgewerkt* zou een afgewerkt dossier zonder aktedatum daar dus als afgevallen staan. De standaardfase *Afgewerkt* draagt het vinkje al; hebt u zelf een eindfase anders genoemd, vink ze dan hier aan.
 
+Het vinkje bepaalt ook voor welke dossiers de [beheersignalen](beheersignalen.md) een taak maken: de renteherziening en de jaarlijkse check gelden enkel voor een dossier in een geslaagde eindfase. Hangt er wel een status aan een eindfase, maar aan geen enkele met het vinkje **Geslaagd**, dan meldt het scherm dat onder de dossierstatussen. De beheersignalen gaan dan naar elk dossier met een akte, ook naar de afgevallen.
+
 Onderaan de tabel staat een lege regel: vul daar een naam in om een fase toe te voegen.
 
 ## Dossierstatussen aan een fase koppelen
