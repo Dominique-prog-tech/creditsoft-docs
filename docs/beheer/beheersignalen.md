@@ -59,7 +59,7 @@ Dit signaal staat standaard **aan**.
 
 ### Herfinancieringskans
 
-Een taak wanneer een lopend krediet de klant aan de **marktrente van uw kantoor** netto genoeg zou besparen. Hoe die besparing gerekend wordt, leest u bij [Herfinanciering](../credit-management/herfinanciering.md#hoe-de-netto-besparing-gerekend-is). Hoogstens één taak per contract per kwartaal, en geen nieuwe zolang de vorige nog open staat. Ook deze taak noemt geen bedrag: dat veroudert met de marktrente. Ze verwijst naar het contract en naar de lijst *Herfinanciering*.
+Een taak wanneer een lopend krediet de klant aan de **marktrente van uw kantoor** netto genoeg zou besparen. Hoe die besparing gerekend wordt, leest u bij [Herfinanciering](../credit-management/herfinanciering.md#hoe-de-netto-besparing-gerekend-is). Hoogstens één taak per contract per kwartaal, en geen nieuwe zolang de vorige nog open staat. De taak vervalt op de dag dat ze aangemaakt wordt. Ook deze taak noemt geen bedrag: dat veroudert met de marktrente. Ze verwijst naar het contract en naar de lijst *Herfinanciering*.
 
 Dit signaal staat standaard **uit**.
 
