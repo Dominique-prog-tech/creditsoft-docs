@@ -20,6 +20,7 @@ Met **Nieuw moment** — of een dubbelklik op een bestaand moment — opent het 
 | **Status** | De status waarbij de mail vertrekt. |
 | **Naar** | *De aanvragers* of *De aanbrenger* van het dossier: zie [Naar de aanbrenger](#naar-de-aanbrenger). Of *De notaris*, *De schatter* of *Het immokantoor*: zie [Naar een notaris, schatter of immokantoor](#naar-een-notaris-schatter-of-immokantoor). |
 | **Tekst** | De mail zelf. Met *Nieuwe tekst* krijgt u een standaardtekst; met **Tekst aanpassen** past u die aan bij [Mailsjablonen](../administration/mail-templates.md). |
+| **Verborgen kopie (BCC)** | Een adres dat elke mail van dit moment ongezien meekrijgt, bijvoorbeeld voor Trustpilot. Leeg = geen kopie. Zie [Een verborgen kopie, bijvoorbeeld voor Trustpilot](#een-verborgen-kopie-bijvoorbeeld-voor-trustpilot). |
 | **Hoe** | **Voorstellen**: na *Bewaren* opent de mail, ingevuld, en u verstuurt ze zelf. **Automatisch**: de mail vertrekt meteen. |
 
 **Voorstellen** is de veilige keuze: u ziet de mail eerst. Bij **Automatisch** vertrekt ze bij het bewaren, ook als u de status per vergissing aanklikte.
@@ -33,6 +34,20 @@ Bewaart u een contract of dossier en krijgt het daarbij een status waarvoor een 
 - staat ze daarna bij het **mailverkeer** van het dossier.
 
 Een dossier bewaren zonder zijn status te wijzigen, stuurt niets. Bij *Voorstellen* telt de mail pas als verstuurd wanneer u ze ook verstuurt: sluit u het venster, dan stelt een volgende wissel ze opnieuw voor.
+
+## Een verborgen kopie, bijvoorbeeld voor Trustpilot
+
+Bij **Verborgen kopie (BCC)** vult u een mailadres in dat elke mail van dit moment ongezien meekrijgt. Zo kan u een klant bijvoorbeeld laten uitnodigen voor een review: vul het persoonlijke uitnodigingsadres in dat Trustpilot uw kantoor geeft, en Trustpilot stuurt de klant zelf een uitnodiging.
+
+- De ontvanger ziet de kopie niet. Het [mailverkeer](../journaal/mailverkeer.md) van het dossier toont ze wel, bij de ontvangers.
+- Meerdere adressen scheidt u met een puntkomma. Een ongeldig adres weigert het venster bij *Bewaren*.
+- Gaat het moment naar **de aanvragers**, dan krijgt met een kopie **elke aanvrager een eigen mail**, aangesproken op zijn eigen naam. Zonder kopie gaat er, zoals altijd, één mail naar alle aanvragers samen. Twee aanvragers met hetzelfde adres krijgen samen één mail.
+- Bij **Voorstellen** opent het mailvenster dan één keer per aanvrager, met de kopie ingevuld. Wist u het veld, dan vertrekt die ene mail zonder kopie.
+- Mislukt de mail aan één aanvrager, dan noemt de melding zijn adres. Wie de mail wel kreeg, krijgt bij een volgende wissel geen tweede.
+- Bij *De renteherziening van een contract nadert* en *De akte verjaart* kan er geen kopie mee: die mails dragen een afmeldlink.
+
+!!! warning "Privacy"
+    Met de kopie gaan de naam en het mailadres van uw klant naar de dienst achter dat adres. Vermeld dat in uw privacyverklaring en maak er afspraken over met die dienst, bijvoorbeeld in een verwerkersovereenkomst.
 
 ## Naar de aanbrenger
 

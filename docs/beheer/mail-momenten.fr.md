@@ -20,6 +20,7 @@ Avec **Nouveau moment** — ou un double-clic sur un moment existant — la fen�
 | **Statut** | Le statut auquel l'e-mail part. |
 | **À** | *Les demandeurs* ou *L'apporteur* du dossier : voir [À l'apporteur](#a-lapporteur). Ou *Le notaire*, *L'expert* ou *L'agence immobilière* : voir [À un notaire, un expert ou une agence immobilière](#a-un-notaire-un-expert-ou-une-agence-immobiliere). |
 | **Texte** | L'e-mail lui-même. Avec *Nouveau texte*, vous recevez un texte standard ; avec **Adapter le texte**, vous l'adaptez sous [Modèles d'e-mail](../administration/mail-templates.md). |
+| **Copie cachée (CCI)** | Une adresse qui reçoit, sans être vue, chaque e-mail de ce moment, par exemple pour Trustpilot. Vide = pas de copie. Voir [Une copie cachée, par exemple pour Trustpilot](#une-copie-cachee-par-exemple-pour-trustpilot). |
 | **Comment** | **Proposer** : après *Enregistrer*, l'e-mail s'ouvre, complété, et vous l'envoyez vous-même. **Automatique** : l'e-mail part tout de suite. |
 
 **Proposer** est le choix prudent : vous voyez d'abord l'e-mail. En mode **Automatique**, il part dès l'enregistrement, même si vous avez cliqué le statut par erreur.
@@ -33,6 +34,20 @@ Si vous enregistrez un contrat ou un dossier et qu'il reçoit un statut pour leq
 - il figure ensuite dans le **courrier** du dossier.
 
 Enregistrer un dossier sans modifier son statut n'envoie rien. En mode *Proposer*, l'e-mail ne compte comme envoyé que lorsque vous l'envoyez réellement : si vous fermez la fenêtre, un changement suivant le proposera à nouveau.
+
+## Une copie cachée, par exemple pour Trustpilot
+
+Sous **Copie cachée (CCI)**, vous indiquez une adresse e-mail qui reçoit, sans être vue, chaque e-mail de ce moment. Vous pouvez ainsi faire inviter un client à laisser un avis : indiquez l'adresse d'invitation personnelle que Trustpilot attribue à votre bureau, et Trustpilot envoie lui-même une invitation au client.
+
+- Le destinataire ne voit pas la copie. Le [courrier](../journaal/mailverkeer.md) du dossier l'affiche bien, parmi les destinataires.
+- Séparez plusieurs adresses par un point-virgule. La fenêtre refuse une adresse non valable à l'*Enregistrement*.
+- Si le moment s'adresse **aux demandeurs**, avec une copie **chaque demandeur reçoit son propre e-mail**, à son propre nom. Sans copie, un seul e-mail part, comme toujours, à tous les demandeurs ensemble. Deux demandeurs avec la même adresse reçoivent un seul e-mail.
+- En mode **Proposer**, la fenêtre d'e-mail s'ouvre alors une fois par demandeur, avec la copie complétée. Si vous videz le champ, cet e-mail-là part sans copie.
+- Si l'e-mail à un demandeur échoue, le message cite son adresse. Celui qui a reçu l'e-mail n'en reçoit pas un deuxième lors d'un changement suivant.
+- Pour *La révision du taux d'un contrat approche* et *L'acte a son anniversaire*, aucune copie n'est possible : ces e-mails portent un lien de désinscription.
+
+!!! warning "Vie privée"
+    Avec la copie, le nom et l'adresse e-mail de votre client partent vers le service derrière cette adresse. Mentionnez-le dans votre déclaration de confidentialité et convenez-en avec ce service, par exemple dans un contrat de sous-traitance.
 
 ## À l'apporteur
 
