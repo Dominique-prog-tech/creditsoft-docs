@@ -56,6 +56,7 @@ De fiche heeft drie blokken.
 - **Bedrag** — het bedrag waar het over gaat, voor zover u het al weet.
 - **Taal van de prospect** — Nederlands of Frans. Leeg betekent *de taal van het kantoor*. De maandelijkse opvolgmail gaat in deze taal, en **Klant van maken** neemt ze over als documenttaal.
 - **Herkomst** — langs welke weg deze lead binnenkwam: *Mobiele app*, *Aanbrengersportaal*, *Handmatig ingevoerd*, of bij een koppeling de pagina of de referentie waar hij vandaan komt. Dit veld is niet bewerkbaar; het is een vaststelling, geen invoer.
+- **UTM-bron**, **UTM-medium** en **UTM-campagne** — enkel bij een lead van uw website die met campagnelabels binnenkwam. Niet bewerkbaar. Zie [Campagnes opvolgen met UTM-labels](leads-webformulier.md#campagnes-opvolgen-met-utm-labels).
 - **Aangebracht door** — enkel bij een lead van een aanbrenger: wie hem doorgaf, met een link naar diens fiche. Niet bewerkbaar.
 - **Toestemming klant bevestigd** — wanneer de aanbrenger bevestigde dat de klant akkoord gaat om door u gecontacteerd te worden. Zonder die bevestiging kan hij geen klant doorgeven.
 - **Vraag** — de vraag zoals ze binnenkwam, in vrije tekst. Bij een lead van een aanbrenger staat de soort vraag bovenaan (bijvoorbeeld *Woonkrediet*), met zijn opmerking eronder.

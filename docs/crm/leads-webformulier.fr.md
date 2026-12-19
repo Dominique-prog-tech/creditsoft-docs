@@ -65,9 +65,21 @@ Deux points fonctionnent délibérément ainsi :
 | **Demande** | l'objet, le message, et tous les autres champs de votre formulaire |
 | **Source** | le nom de la clé de site web |
 | **Provenance** | la page sur laquelle se trouvait le formulaire |
+| **Source UTM**, **Support UTM**, **Campagne UTM** | les champs `utm_source`, `utm_medium` et `utm_campaign` de votre formulaire, ou à défaut les mêmes étiquettes dans l'adresse de la page |
 
 !!! tip "Vos propres champs de formulaire ne se perdent pas"
     Si votre formulaire demande par exemple le nombre de m² ou comment quelqu'un vous a trouvé, ces réponses sont reprises au bas du champ *Demande*. Vous ne devez donc pas adapter votre formulaire à CreditSoft.
+
+## Suivre vos campagnes avec les étiquettes UTM
+
+Qui envoie des annonces ou des newsletters ajoute souvent des **étiquettes UTM** au lien : `?utm_source=google&utm_medium=cpc&utm_campaign=refinancement`. CreditSoft lit ces étiquettes et les place dans trois champs propres sur le lead : **Source UTM**, **Support UTM** et **Campagne UTM**.
+
+- **Elles arrivent de deux façons.** Si votre formulaire les envoie comme champs, ce sont celles-là qui comptent. Sinon, CreditSoft les lit dans l'adresse de la page où se trouvait le formulaire.
+- **Dans la liste des leads**, elles sont prêtes en colonne, mais masquées. Affichez-les via **Choisir les colonnes**, ou filtrez dessus via **Filtres avancés** : vous voyez ainsi combien de leads une campagne a rapporté.
+- **Sur la fiche du lead**, elles figurent dans le bloc *La demande*, uniquement lorsqu'elles sont remplies. Elles ne sont pas modifiables : elles disent ce qui est arrivé.
+- **Si la même personne remplit à nouveau plus tard** via une autre campagne, les étiquettes de la **première** inscription restent. C'est cette campagne qui a amené le client.
+
+La **source** reste le nom de votre clé de site web. Les étiquettes UTM s'y ajoutent, elles ne remplacent pas la source.
 
 ## La même personne qui remplit deux fois
 

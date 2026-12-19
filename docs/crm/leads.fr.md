@@ -56,6 +56,7 @@ La fiche comporte trois blocs.
 - **Montant** — le montant dont il est question, pour autant que vous le sachiez déjà.
 - **Langue du prospect** — néerlandais ou français. Vide signifie *la langue du bureau*. L'e-mail de suivi mensuel part dans cette langue, et **En faire un client** la reprend comme langue des documents.
 - **Provenance** — par quelle voie ce lead est arrivé : *Application mobile*, *Portail apporteurs*, *Saisi manuellement*, ou pour une connexion la page ou la référence d'où il provient. Ce champ n'est pas modifiable : c'est un constat, pas une saisie.
+- **Source UTM**, **Support UTM** et **Campagne UTM** — uniquement pour un lead de votre site web arrivé avec des étiquettes de campagne. Non modifiables. Voir [Suivre vos campagnes avec les étiquettes UTM](leads-webformulier.md#suivre-vos-campagnes-avec-les-etiquettes-utm).
 - **Apporté par** — uniquement pour un lead d'un apporteur : qui l'a transmis, avec un lien vers sa fiche. Non modifiable.
 - **Consentement du client confirmé** — le moment où l'apporteur a confirmé que le client accepte d'être contacté par vous. Sans cette confirmation, il ne peut pas transmettre de client.
 - **Demande** — la demande telle qu'elle est arrivée, en texte libre. Pour un lead d'un apporteur, le type de demande figure en premier (par exemple *Crédit logement*), avec sa remarque en dessous.

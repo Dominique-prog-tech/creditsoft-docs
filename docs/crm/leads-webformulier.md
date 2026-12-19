@@ -65,9 +65,21 @@ Twee dingen die bewust zo werken:
 | **Vraag** | het onderwerp, het bericht, en alle overige velden van uw formulier |
 | **Bron** | de naam van de websitesleutel |
 | **Herkomst** | de pagina waarop het formulier stond |
+| **UTM-bron**, **UTM-medium**, **UTM-campagne** | de velden `utm_source`, `utm_medium` en `utm_campaign` van uw formulier, of anders dezelfde labels in het adres van de pagina |
 
 !!! tip "Uw eigen formuliervelden gaan niet verloren"
     Vraagt uw formulier bijvoorbeeld naar het aantal m² of naar hoe iemand u gevonden heeft, dan komen die antwoorden mee onderaan het veld *Vraag*. U hoeft uw formulier dus niet aan te passen aan CreditSoft.
+
+## Campagnes opvolgen met UTM-labels
+
+Wie advertenties of nieuwsbrieven verstuurt, zet vaak **UTM-labels** in de link: `?utm_source=google&utm_medium=cpc&utm_campaign=herfinanciering`. CreditSoft leest die labels en zet ze in drie eigen velden op de lead: **UTM-bron**, **UTM-medium** en **UTM-campagne**.
+
+- **Ze komen op twee manieren binnen.** Stuurt uw formulier ze mee als velden, dan gelden die. Zo niet, dan leest CreditSoft ze uit het adres van de pagina waarop het formulier stond.
+- **In de leadlijst** staan ze als kolom klaar, maar verborgen. Haal ze erbij met **Kolommen kiezen**, of filter erop met **Uitgebreid filteren**: zo ziet u hoeveel leads één campagne opleverde.
+- **Op de leadfiche** staan ze in het blok *De vraag*, enkel wanneer er iets ingevuld is. Ze zijn niet bewerkbaar: ze zeggen wat er binnenkwam.
+- **Vult dezelfde persoon later opnieuw in** via een andere campagne, dan blijven de labels van de **eerste** aanmelding staan. Die campagne bracht de klant binnen.
+
+De **bron** blijft de naam van uw websitesleutel. De UTM-labels komen erbij, ze vervangen de bron niet.
 
 ## Dezelfde persoon die twee keer invult
 
