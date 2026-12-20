@@ -4,7 +4,7 @@ Vos propres données telles que le bureau les connaît. Vous y modifiez vous-mê
 
 ## Ouvrir l'écran
 
-Dans le portail, cliquez à droite dans la barre de menu sur **Mon profil**.
+Dans le portail, cliquez dans la barre de menu sur **Mon profil**, le dernier élément.
 
 ## Vos données
 
@@ -25,6 +25,9 @@ Votre **adresse**, votre **téléphone** et votre **GSM**, vous les modifiez vou
 
 Un numéro de téléphone incorrect n'est pas enregistré : vous recevez un message et corrigez le numéro. Un numéro belge ou
 néerlandais sans indicatif de pays est accepté ; le portail le met lui-même dans la bonne forme.
+
+Vous ne pouvez pas vider votre adresse : elle figure sur vos bordereaux et vos fiches 281.50. Si vous indiquez une autre adresse,
+elle remplace l'ancienne. Si l'adresse doit vraiment disparaître, demandez-le au bureau.
 
 Le bureau voit la modification immédiatement sur votre fiche, avec la date et votre nom.
 

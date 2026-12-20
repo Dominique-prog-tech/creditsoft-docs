@@ -4,7 +4,7 @@ Uw eigen gegevens zoals het kantoor ze kent. Uw adres en telefoonnummers past u 
 
 ## Het scherm openen
 
-Klik in het portaal in de menubalk rechts op **Mijn profiel**.
+Klik in het portaal in de menubalk op **Mijn profiel**, het laatste item.
 
 ## Uw gegevens
 
@@ -25,6 +25,9 @@ Uw **adres**, uw **telefoon** en uw **gsm** wijzigt u zelf:
 
 Een telefoonnummer dat niet klopt, wordt niet bewaard: u krijgt een melding en past het nummer aan. Een Belgisch of
 Nederlands nummer zonder landcode mag; het portaal zet het zelf in de juiste vorm.
+
+Uw adres leegmaken kan niet: het staat op uw borderellen en uw fiches 281.50. Vult u een ander adres in, dan vervangt dat het
+oude. Moet het adres echt weg, vraag het dan aan het kantoor.
 
 Het kantoor ziet de wijziging meteen op uw fiche, met de datum en uw naam erbij.
 

@@ -14,8 +14,8 @@ La liste est triée sur le temps d'attente. Après la date, vous voyez depuis co
 
 | Colonne | Signification |
 |---|---|
-| **Dossier** | Le numéro de dossier. Cliquez dessus pour ouvrir le dossier dans un nouvel onglet. Si vous avez demandé la pièce sur la relation, la colonne indique *sur la relation* et le lien ouvre la fiche de la relation |
-| **Demandeur** | Le ou les clients de ce dossier, ou la relation elle-même |
+| **Dossier** | Le numéro de dossier. Cliquez dessus pour ouvrir le dossier dans un nouvel onglet. Si vous avez demandé la pièce sur la relation, il n'y a pas de dossier : la colonne indique alors un *— (relation)* en gris |
+| **Demandeur** | Le ou les clients de ce dossier. Si la pièce est liée à une relation, son nom figure ici sous forme de lien : cliquez dessus pour ouvrir la fiche de la relation |
 | **Document** | La pièce que vous aviez demandée. La mention *Nouvelle tentative* signifie qu'elle a déjà été refusée — survolez l'étiquette pour lire le motif précédent |
 | **Fourni le** | Quand le client l'a envoyée |
 | **Fichiers** | Combien de fichiers il a joints à cette seule pièce |

@@ -14,8 +14,8 @@ De lijst is gesorteerd op wachttijd. Achter de datum ziet u hoeveel dagen een st
 
 | Kolom | Wat het betekent |
 |---|---|
-| **Dossier** | Het dossiernummer. Klik erop om het dossier in een nieuw tabblad te openen. Vroeg u het stuk op de relatie, dan staat hier *op de relatie* en opent de link de relatiefiche |
-| **Aanvrager** | De klant(en) van dat dossier, of de relatie zelf |
+| **Dossier** | Het dossiernummer. Klik erop om het dossier in een nieuw tabblad te openen. Vroeg u het stuk op de relatie, dan is er geen dossier: hier staat dan een grijs *— (relatie)* |
+| **Aanvrager** | De klant(en) van dat dossier. Hangt het stuk aan een relatie, dan staat hier haar naam als link: klik erop om de relatiefiche te openen |
 | **Document** | Welk stuk u gevraagd had. Staat er *Herkansing* naast, dan werd het eerder al afgekeurd — beweeg over het label voor de vorige reden |
 | **Aangeleverd** | Wanneer de klant het opstuurde |
 | **Bestanden** | Hoeveel bestanden hij onder dat ene stuk plaatste |
