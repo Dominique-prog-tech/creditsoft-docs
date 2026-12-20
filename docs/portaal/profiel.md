@@ -6,6 +6,8 @@ Uw eigen gegevens zoals het kantoor ze kent. Uw adres en telefoonnummers past u 
 
 Klik in het portaal in de menubalk op **Mijn profiel**, het laatste item.
 
+![Het scherm Mijn profiel in het aanbrengersportaal: bovenaan uw naam, e-mailadres en FSMA-nummer, daaronder de velden voor uw adres, telefoon en gsm met de knop Bewaren, en onderaan de link Wachtwoord wijzigen.](../images/portaal-profiel.png "Uw eigen gegevens in het aanbrengersportaal")
+
 ## Uw gegevens
 
 Bovenaan staan uw **naam**, uw **e-mailadres** en uw **FSMA-nummer**. Die drie past het kantoor aan, niet u:

@@ -878,5 +878,9 @@
   "advies-pagina": {
     "breedte": 1700,
     "hoogte": 900
+  },
+  "portaal-profiel": {
+    "breedte": 1280,
+    "hoogte": 620
   }
 }

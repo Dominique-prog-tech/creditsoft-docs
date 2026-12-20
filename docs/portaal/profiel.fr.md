@@ -6,6 +6,8 @@ Vos propres données telles que le bureau les connaît. Vous y modifiez vous-mê
 
 Dans le portail, cliquez dans la barre de menu sur **Mon profil**, le dernier élément.
 
+![L'écran Mon profil du portail apporteurs : en haut votre nom, votre adresse e-mail et votre numéro FSMA, en dessous les champs de votre adresse, téléphone et GSM avec le bouton Enregistrer, et en bas le lien Modifier le mot de passe.](../images/portaal-profiel-fr.png "Vos propres données dans le portail apporteurs")
+
 ## Vos données
 
 En haut figurent votre **nom**, votre **adresse e-mail** et votre **numéro FSMA**. Ces trois données sont modifiées par le bureau, pas par vous :

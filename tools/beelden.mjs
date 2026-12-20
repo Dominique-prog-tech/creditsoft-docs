@@ -64,7 +64,7 @@ const VORM = JSON.parse(readFileSync(new URL('./beeldvorm.json', import.meta.url
 const AANBRENGER_PORTAAL = ['portaal-overzicht', 'portaal-op-te-volgen', 'portaal-dossiers', 'portaal-commissies',
                             'portaal-documenten', 'portaal-dossier-detail',
                             'portaal-aangebracht', 'portaal-klant-aanbrengen', 'portaal-nieuwe-klant', 'portaal-advies',
-                            'portaal-klantgegevens', 'portaal-makelaars', 'portaal-makelaar-fiche'];
+                            'portaal-klantgegevens', 'portaal-makelaars', 'portaal-makelaar-fiche', 'portaal-profiel'];
 
 // ⚠️ MET DE HAND UITGESNEDEN. Deze twee beelden tonen een stuk scherm dat geen enkel element is:
 // rapporten-voorbeeld is één blad uit een gerenderd rapport, kantoorprofiel-vragenlijst een uitsnede
@@ -511,6 +511,8 @@ const SCHOTEN = [
   ['portaal-makelaar-fiche',       `/portal-intermediary/makelaars/${ID.makelaarPortaal}`],
   ['portaal-commissies',           '/portal-intermediary/commissies'],
   ['portaal-documenten',           '/portal-intermediary/documenten'],
+  // CS-140 (20/12/2026): Mijn profiel. Haar eerste vorm staat met de hand in beeldvorm.json: een nieuw beeld heeft nog geen PNG.
+  ['portaal-profiel',              '/portal-intermediary/profiel'],
   // ── fiches ──
   // ⚠️ 1280×1910 en niet ×860 sinds 06/12/2026 (beeldvorm.json): het bijschrift belooft de vijf blokken tot en met Opmerkingen,
   //    en op 860 toonde het beeld er anderhalf. Gemeten: 1895 in NL en FR.
@@ -1662,6 +1664,9 @@ const VERWACHT = {
   'portaal-makelaars':          /Sint-Niklaas 61/,
   // Een veld dat enkel op het formulier staat, niet op "Deze makelaar is niet beschikbaar".
   'portaal-makelaar-fiche':     /Standaard percentage|Pourcentage standard/,
+  // De groep met de velden die de aanbrenger zelf wijzigt: staat enkel op het formulier, niet boven "hangt aan geen enkele
+  // aanbrengerfiche" en niet bij een laadfout (de titel Mijn profiel staat er wel boven allebei).
+  'portaal-profiel':            /Adres en telefoon|Adresse et téléphone/,
   'bedrijfsfiche-logo':         /Logo/i,
   // DATA, geen titel: de melding en de status tonen samen dat het randgeval op het beeld staat.
   'betrokken-personen-lijst':   /Onvolledig|Incomplet/,

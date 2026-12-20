@@ -2420,5 +2420,19 @@
       "sha": "4880d2c2de6a4ab32b92a8db0dbfb0bf37f7bbba",
       "vuil": false
     }
+  },
+  "portaal-profiel": {
+    "route": "/portal-intermediary/profiel",
+    "app": {
+      "sha": "4880d2c2de6a4ab32b92a8db0dbfb0bf37f7bbba",
+      "vuil": false
+    }
+  },
+  "portaal-profiel-fr": {
+    "route": "/portal-intermediary/profiel",
+    "app": {
+      "sha": "4880d2c2de6a4ab32b92a8db0dbfb0bf37f7bbba",
+      "vuil": false
+    }
   }
 }
