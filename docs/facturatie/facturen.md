@@ -209,6 +209,7 @@ Klikt u op **Versturen**, dan zegt het venster hoe het afliep:
 - *Aangeboden. Of het netwerk de factuur kreeg, is nog niet zeker.* ADM gaat het na. Verstuur ze niet opnieuw.
 - *Niet verstuurd: het Peppol-netwerk weigerde de factuur.* Met de reden erachter. Er is niets vertrokken: zie [Bij een weigering](#bij-een-weigering).
 - *Geen antwoord van het Peppol-netwerk: de factuur kan vertrokken zijn.* Probeer gerust opnieuw. Een factuur die al vertrok, vertrekt geen tweede keer; u ziet dan haar status.
+- *Niet opnieuw verstuurd: deze factuur vertrok al eerder via Peppol.* Met de status van die eerdere verzending erachter. Er is niets nieuws vertrokken. Staat die status op *mislukt* of *geweigerd door de ontvanger*, vraag het dan na bij ADM.
 
 ### Na het versturen: de status
 

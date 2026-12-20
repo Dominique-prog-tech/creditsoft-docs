@@ -209,6 +209,7 @@ Quand vous cliquez sur **Envoyer**, la fenêtre indique comment cela s'est pass�
 - *Proposée. Il n'est pas encore certain que le réseau ait reçu la facture.* ADM vérifie. Ne la renvoyez pas.
 - *Non envoyée : le réseau Peppol a refusé la facture.* Avec la raison à la suite. Rien n'est parti : voir [En cas de refus](#en-cas-de-refus).
 - *Pas de réponse du réseau Peppol : la facture est peut-être partie.* Réessayez sans crainte. Une facture déjà partie ne repart pas une seconde fois ; vous voyez alors son statut.
+- *Pas renvoyée : cette facture est déjà partie via Peppol.* Avec le statut de cet envoi précédent à la suite. Rien de nouveau n'est parti. Si ce statut est *échec* ou *refusée par le destinataire*, renseignez-vous auprès d'ADM.
 
 ### Après l'envoi : le statut
 
