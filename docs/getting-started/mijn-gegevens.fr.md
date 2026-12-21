@@ -33,11 +33,13 @@ mise en forme situés au-dessus.
 
 ## Associer l'agenda { #agenda-koppelen }
 
-Avec le bloc **Associer l'agenda**, vous placez vos rendez-vous CreditSoft dans votre propre agenda Outlook. Vous ne
-voyez ce bloc que si votre bureau l'autorise, avec la case de la [fiche d'entreprise](../administration/company-profile.md#agenda-koppelen).
+Avec le bloc **Associer l'agenda**, vous placez vos rendez-vous CreditSoft dans votre propre agenda chez
+Microsoft 365 (Outlook) ou Google. Vous ne voyez ce bloc que si votre bureau l'autorise, avec la case de la
+[fiche d'entreprise](../administration/company-profile.md#agenda-koppelen). Le bouton **Associer à Google** n'apparaît
+que si votre bureau autorise aussi Google.
 
-1. Cliquez sur **Associer à Microsoft 365**.
-2. Vous arrivez chez Microsoft. Connectez-vous avec le compte de votre agenda et donnez votre accord.
+1. Cliquez sur **Associer à Microsoft 365** ou sur **Associer à Google**.
+2. Vous arrivez chez Microsoft ou chez Google. Connectez-vous avec le compte de votre agenda et donnez votre accord.
 3. Vous revenez sur Mes données, avec le message *Votre agenda est associé*.
 
 Vos rendez-vous apparaissent dans un **agenda distinct nommé CreditSoft**, à côté de votre propre agenda. Il s'agit
@@ -51,8 +53,8 @@ combien de rendez-vous figurent dans l'agenda. CreditSoft met l'agenda à jour t
 CreditSoft reste dans votre compte jusqu'à ce que vous le supprimiez vous-même.
 
 !!! warning "Modifiez vos rendez-vous dans CreditSoft"
-    L'association fonctionne dans un seul sens. Si vous modifiez un rendez-vous dans Outlook, la synchronisation
-    suivante le rétablit tel qu'il figure dans CreditSoft.
+    L'association fonctionne dans un seul sens. Si vous modifiez un rendez-vous dans l'agenda CreditSoft, dans
+    Outlook ou dans Google, la synchronisation suivante le rétablit tel qu'il figure dans CreditSoft.
 
 !!! note "Microsoft demande l'approbation d'un administrateur"
     Si Microsoft indique qu'une approbation de l'administrateur est nécessaire, votre organisation n'autorise ce type
@@ -69,6 +71,9 @@ Un message apparaît parfois dans le bloc :
   ADM-Concept.
 - **L'exportation est désactivée pour ce bureau.** Plus rien n'est alors envoyé vers votre agenda. Ce qui s'y
   trouvait déjà reste en place, mais n'est plus mis à jour.
+- **Votre bureau n'autorise plus l'association avec Google.** Vos rendez-vous ne sont alors plus envoyés vers votre
+  agenda Google. Ce qui s'y trouvait déjà reste en place. Cliquez sur **Dissocier**, puis associez votre agenda à
+  Microsoft 365.
 
 Si votre agenda associé n'est plus mis à jour, c'est aussi indiqué en haut de l'[agenda](../crm/meetings.md).
 

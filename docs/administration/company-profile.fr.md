@@ -78,15 +78,20 @@ courtier d'assurance**. Elle est décochée par défaut. Ne la cochez que si vot
 catégorie : vous créez alors aussi l'[analyse assurance solde restant dû](precontractual-documents.md#ssv) dans
 l'onglet *Conseil* d'un dossier, et ce document indique que votre bureau est courtier d'assurance.
 
-## Associer l'agenda à Microsoft 365 { #agenda-koppelen }
+## Associer l'agenda { #agenda-koppelen }
 
 Dans le bloc **Identité**, sous *Base de notre conseil*, figure la case **Les collaborateurs peuvent associer leur
 agenda à Microsoft 365**. Elle est décochée par défaut. Si vous la cochez, chaque collaborateur peut placer ses
 rendez-vous CreditSoft dans son propre agenda Outlook, depuis [Mes données](../getting-started/mijn-gegevens.md#agenda-koppelen).
 
-Pour chaque rendez-vous, le titre, le nom du client, le lieu et un lien sont transmis à Microsoft. Les numéros de
-téléphone, les adresses e-mail et les montants des dossiers ne le sont pas. C'est pourquoi votre bureau en décide
-lui-même.
+En dessous figure la case **Aussi avec Google**. Elle est décochée par défaut, et vous ne pouvez la cocher que si la
+première case est cochée. Si vous la cochez, un collaborateur peut associer son agenda Google à la place. Microsoft et
+Google sont deux choix distincts, car les données sont transmises à une autre partie. Si vous décochez Google plus
+tard, un agenda associé à Google ne reçoit plus de rendez-vous.
+
+Pour chaque rendez-vous, le titre, le nom du client, le lieu et un lien sont transmis à Microsoft ou à Google. Les
+numéros de téléphone, les adresses e-mail et les montants des dossiers ne le sont pas. C'est pourquoi votre bureau en
+décide lui-même.
 
 ## Signature électronique (OKSign) { #digitaal-ondertekenen-oksign }
 

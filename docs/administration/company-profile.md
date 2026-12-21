@@ -77,13 +77,18 @@ dan maakt u op het tabblad *Advies* van een dossier ook de
 [analyse schuldsaldoverzekering](precontractual-documents.md#ssv), en dat document zegt dat uw kantoor
 verzekeringsmakelaar is.
 
-## Agenda koppelen met Microsoft 365 { #agenda-koppelen }
+## Agenda koppelen { #agenda-koppelen }
 
 In het blok **Identiteit**, onder *Basis van ons advies*, staat het vinkje **Medewerkers mogen hun agenda koppelen
 met Microsoft 365**. Het staat standaard uit. Zet u het aan, dan kan elke medewerker zijn afspraken uit CreditSoft
 in zijn eigen Outlook-agenda zetten, vanuit [Mijn gegevens](../getting-started/mijn-gegevens.md#agenda-koppelen).
 
-Van elke afspraak gaan de titel, de klantnaam, de locatie en een link mee naar Microsoft. Telefoonnummers,
+Daaronder staat het vinkje **Ook met Google**. Het staat standaard uit, en u kunt het enkel aanzetten als het eerste
+vinkje aan staat. Zet u het aan, dan kan een medewerker in de plaats daarvan zijn Google-agenda koppelen. Microsoft
+en Google zijn twee aparte keuzes, omdat de gegevens naar een andere partij gaan. Zet u Google later weer uit, dan
+krijgt een agenda die met Google gekoppeld is geen afspraken meer.
+
+Van elke afspraak gaan de titel, de klantnaam, de locatie en een link mee naar Microsoft of Google. Telefoonnummers,
 e-mailadressen en dossierbedragen niet. Daarom beslist uw kantoor dit zelf.
 
 ## Digitaal ondertekenen (OKSign) { #digitaal-ondertekenen-oksign }

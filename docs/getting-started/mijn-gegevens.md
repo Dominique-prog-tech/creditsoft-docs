@@ -30,11 +30,13 @@ Wat u hier invult, verschijnt onderaan de e-mails die u vanuit CreditSoft verstu
 
 ## Agenda koppelen { #agenda-koppelen }
 
-Met het blok **Agenda koppelen** zet u uw afspraken uit CreditSoft in uw eigen Outlook-agenda. U ziet het blok
-enkel als uw kantoor het toelaat, met het vinkje op de [Bedrijfsfiche](../administration/company-profile.md#agenda-koppelen).
+Met het blok **Agenda koppelen** zet u uw afspraken uit CreditSoft in uw eigen agenda bij Microsoft 365 (Outlook)
+of Google. U ziet het blok enkel als uw kantoor het toelaat, met het vinkje op de
+[Bedrijfsfiche](../administration/company-profile.md#agenda-koppelen). De knop **Koppelen met Google** staat er enkel
+als uw kantoor ook Google toelaat.
 
-1. Klik op **Koppelen met Microsoft 365**.
-2. U komt bij Microsoft. Meld u aan met het account van uw agenda en geef toestemming.
+1. Klik op **Koppelen met Microsoft 365** of op **Koppelen met Google**.
+2. U komt bij Microsoft of bij Google. Meld u aan met het account van uw agenda en geef toestemming.
 3. U komt terug op Mijn gegevens, met de melding *Uw agenda is gekoppeld*.
 
 Uw afspraken verschijnen in een **aparte agenda CreditSoft**, naast uw eigen agenda. Het gaat om de afspraken waarvan
@@ -47,8 +49,8 @@ meteen. Met **Ontkoppelen** stopt de synchronisatie; de agenda CreditSoft blijft
 verwijdert.
 
 !!! warning "Wijzig afspraken in CreditSoft"
-    De koppeling werkt in één richting. Wijzigt u een afspraak in Outlook, dan zet de volgende synchronisatie ze
-    terug zoals ze in CreditSoft staat.
+    De koppeling werkt in één richting. Wijzigt u een afspraak in de agenda CreditSoft, in Outlook of in Google,
+    dan zet de volgende synchronisatie ze terug zoals ze in CreditSoft staat.
 
 !!! note "Microsoft vraagt de goedkeuring van een beheerder"
     Toont Microsoft *Beheerdersgoedkeuring vereist*, dan laat uw organisatie zulke koppelingen enkel toe met de
@@ -64,6 +66,8 @@ Soms staat er een melding in het blok:
 - **Uw account is nog niet klaar om een agenda te koppelen.** Vraag dit na bij uw beheerder of bij ADM-Concept.
 - **Exporteren staat uit voor dit kantoor.** Dan gaat er niets meer naar uw agenda. Wat er al stond, blijft staan
   maar wordt niet meer bijgewerkt.
+- **Uw kantoor laat koppelen met Google niet meer toe.** Uw afspraken gaan dan niet meer naar uw Google-agenda. Wat
+  er al stond, blijft staan. Klik op **Ontkoppelen** en koppel daarna met Microsoft 365.
 
 Wordt uw gekoppelde agenda niet meer bijgewerkt, dan staat dat ook bovenaan de [agenda](../crm/meetings.md).
 
