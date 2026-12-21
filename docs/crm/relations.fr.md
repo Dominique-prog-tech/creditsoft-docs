@@ -98,7 +98,9 @@ Une relation est soit un **particulier**, soit une **entreprise**. Vous le chois
 ## La fiche d'une relation
 
 **Nouveau** et un double-clic ouvrent tous deux la **fiche sur une page entière**. En haut figure un bouton de
-retour vers la liste, suivi du type et du nom.
+retour vers la liste, suivi du type et du nom. Une petite ligne grise indique quand la fiche a été modifiée pour la
+dernière fois et par qui, comme dans l'[historique](../journaal/logboek.md). Une fiche qui n'a plus été modifiée depuis
+le passage à CreditSoft n'affiche pas cette ligne.
 
 ![La fiche du particulier Alain Adriaenssens sur toute la page : l'onglet Général avec le type, le nom, le prénom, le téléphone, le GSM, la langue des documents et l'adresse principale à gauche, et à droite le numéro interne, la formule d'appel, l'e-mail et le site web, en dessous le large bloc Remarques et une barre avec les boutons Enregistrer, Annuler et Supprimer.](../images/relaties-fiche-fr.png "La fiche complète d'une relation, avec les données générales et les remarques"){ .volle-breedte }
 

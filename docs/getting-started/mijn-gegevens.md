@@ -37,7 +37,10 @@ als uw kantoor ook Google toelaat.
 
 1. Klik op **Koppelen met Microsoft 365** of op **Koppelen met Google**.
 2. U komt bij Microsoft of bij Google. Meld u aan met het account van uw agenda en geef toestemming.
-3. U komt terug op Mijn gegevens, met de melding *Uw agenda is gekoppeld*.
+3. Heeft dat account een ander e-mailadres dan het adres waarmee u bij CreditSoft gekend bent, bijvoorbeeld een
+   privé-Gmail, dan vraagt een pagina eerst of u dat bent. Kies **Ja** om te koppelen. Kiest u **Nee**, dan wordt er
+   niets gekoppeld en blijft alles zoals het was; u ziet dan de melding *U hebt de koppeling niet bevestigd*.
+4. U komt terug op Mijn gegevens, met de melding *Uw agenda is gekoppeld*.
 
 Uw afspraken verschijnen in een **aparte agenda CreditSoft**, naast uw eigen agenda. Het gaat om de afspraken waarvan
 u verantwoordelijke bent, van de voorbije maand tot twaalf maanden vooruit. Van elke afspraak gaan de titel, de

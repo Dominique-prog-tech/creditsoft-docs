@@ -40,7 +40,11 @@ que si votre bureau autorise aussi Google.
 
 1. Cliquez sur **Associer à Microsoft 365** ou sur **Associer à Google**.
 2. Vous arrivez chez Microsoft ou chez Google. Connectez-vous avec le compte de votre agenda et donnez votre accord.
-3. Vous revenez sur Mes données, avec le message *Votre agenda est associé*.
+3. Si ce compte a une autre adresse e-mail que celle sous laquelle CreditSoft vous connaît, par exemple un Gmail
+   privé, une page vous demande d'abord si c'est bien vous. Choisissez **Oui** pour associer. Si vous choisissez
+   **Non**, rien n'est associé et tout reste comme avant ; vous voyez alors le message *Vous n'avez pas confirmé
+   l'association*.
+4. Vous revenez sur Mes données, avec le message *Votre agenda est associé*.
 
 Vos rendez-vous apparaissent dans un **agenda distinct nommé CreditSoft**, à côté de votre propre agenda. Il s'agit
 des rendez-vous dont vous êtes responsable, du mois écoulé jusqu'à douze mois à l'avance. Pour chaque rendez-vous, le

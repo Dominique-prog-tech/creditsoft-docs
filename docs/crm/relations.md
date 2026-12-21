@@ -95,7 +95,9 @@ Een relatie is ofwel een **particulier** ofwel een **bedrijf**. Dat kiest u bove
 ## De fiche van een relatie
 
 **Nieuw** en een dubbelklik openen allebei de **fiche als een volledige pagina**. Bovenaan staat een
-terugkeerknop naar de lijst, met daarnaast de soort en de naam.
+terugkeerknop naar de lijst, met daarnaast de soort en de naam. Een kleine grijze regel zegt wanneer de fiche het
+laatst gewijzigd werd en door wie, zoals in het [logboek](../journaal/logboek.md). Een fiche die sinds de overzet naar
+CreditSoft niet meer gewijzigd werd, toont die regel niet.
 
 ![De fiche van particulier Alain Adriaenssens over de volle pagina: het tabblad Algemeen met type, naam, voornaam, telefoon, gsm, documenttaal en het hoofdadres links, en rechts het interne nummer, de aanspreking, e-mail en website, daaronder het brede blok Opmerkingen en een balk met de knoppen Bewaren, Annuleren en Verwijderen.](../images/relaties-fiche.png "De volledige fiche van een relatie, met de algemene gegevens en de opmerkingen"){ .volle-breedte }
 
