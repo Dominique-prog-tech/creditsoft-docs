@@ -50,6 +50,7 @@ beheer/mail-momenten.fr.md
 beheer/mail-momenten.md
 beheer/mededelingen.fr.md
 beheer/mededelingen.md
+beheer/referentielijsten.fr.md
 beheer/referentielijsten.md
 beheer/referte-indexen.fr.md
 beheer/referte-indexen.md
@@ -81,6 +82,7 @@ credit-management/document-validation.fr.md
 credit-management/document-validation.md
 credit-management/fiche-281-50.fr.md
 credit-management/fiche-281-50.md
+credit-management/file-follow-up.fr.md
 credit-management/file-follow-up.md
 credit-management/filteren-in-lijsten.fr.md
 credit-management/filteren-in-lijsten.md
@@ -114,6 +116,7 @@ crm/leads.fr.md
 crm/leads.md
 crm/meetings.fr.md
 crm/meetings.md
+crm/online-afspraken-vragenlijst.fr.md
 crm/online-afspraken-vragenlijst.md
 crm/online-afspraken.fr.md
 crm/online-afspraken.md
