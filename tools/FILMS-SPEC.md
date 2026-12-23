@@ -511,7 +511,7 @@ bestaat al; dat een latere film eerst gemaakt is, verandert niets aan waar hij h
 | 5 | `documentketen` | klantportaal · document-validation · document-library | 180 s |
 | 6 | `journaal` | journaal/overzicht · gesprekken · taken · bijlagen · mailverkeer | 150 s |
 | 7 | `afspraken` | crm/meetings · online-afspraken | 150 s |
-| 8 | `aanbrengers` *(draaiboek 23/12/2026, nog niet opgenomen)* | crm/contributors · het aanbrengersportaal | ± 150 s |
+| 8 | `aanbrengers` *(opgenomen 23/12/2026)* | crm/contributors · het aanbrengersportaal | 139 s |
 | 9 | `commissie-instellen` | commission-schemes · financial-institutions | 120 s |
 | 10 | `commissie-uitbetalen` | commission-statements · commission-forecast · restanten | 180 s |
 | 11 | ~~`fiche-281-50`~~ ✅ **OPGENOMEN IN 10** | credit-management/fiche-281-50 | — |
@@ -521,7 +521,7 @@ bestaat al; dat een latere film eerst gemaakt is, verandert niets aan waar hij h
 | 15 | `mailketen` | kantoorprofiel · sender-addresses · mailverkeer | 120 s |
 | 16 | `klantenportaal` | portaal/index · portaal/overzicht — dóór de ogen van de klant | 120 s |
 | 17 | `na-de-akte` *(opgenomen 23/12/2026)* | after-deed · beheersignalen · herfinanciering — de weg ná de akte | 137 s |
-| 18 | `precontractueel` *(draaiboek 23/12/2026, nog niet opgenomen)* | precontractual-documents: één keer instellen, maken in het dossier, laten ondertekenen | ± 150 s |
+| 18 | `precontractueel` *(opgenomen 23/12/2026)* | precontractual-documents: één keer instellen, maken in het dossier, laten ondertekenen | 151 s |
 
 ### ✅ Vervallen: `fiche-281-50` als eigen film (01/09/2026)
 Bij het uitschrijven van film 10 (`commissie-uitbetalen`) bleek de fiche 281.50 daar natuurlijk in te

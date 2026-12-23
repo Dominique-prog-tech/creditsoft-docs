@@ -3735,5 +3735,311 @@
     "gepubliceerdOp": "2026-12-23T05:47:58.862",
     "gepubliceerdeHash": "d28ed1832d9b7871",
     "embed": "https://iframe.mediadelivery.net/embed/741183/cc373787-c1c1-49bc-82a0-954bfab09d55"
+  },
+  "aanbrengers-nl": {
+    "film": "aanbrengers",
+    "taal": "nl-BE",
+    "tekst": "nl",
+    "pagina": "crm/contributors",
+    "lengte": 139.48,
+    "uitvoering": "handleiding",
+    "routes": [
+      "/contributors",
+      "/contributors/{id}",
+      "/aanbrenger-voorbeeld/start/{id}"
+    ],
+    "app": {
+      "sha": "7e8e51a88c61b3e249729993bab1773a47322fc5",
+      "vuil": false
+    },
+    "titel": "Aanbrengers en hun portaal",
+    "omschrijving": "Uw aanbrengers in één boom, wat elke aanbrenger opbrengt, en het portaal waar hij zijn dossiers en commissies zelf volgt. U bepaalt per aanbrenger wat hij te zien krijgt",
+    "hash": "4c5c6fb23e3d2d92",
+    "guid": null,
+    "hoofdstukken": [
+      {
+        "titel": "De boom met aanbrengers",
+        "start": 3.58,
+        "eind": 12.03
+      },
+      {
+        "titel": "De fiche van een aanbrenger",
+        "start": 16.5,
+        "eind": 24.02
+      },
+      {
+        "titel": "Wat hij opbrengt",
+        "start": 28.13,
+        "eind": 39.32
+      },
+      {
+        "titel": "Toegang tot het portaal",
+        "start": 42.41,
+        "eind": 52.82
+      },
+      {
+        "titel": "U bepaalt wat hij ziet",
+        "start": 55.12,
+        "eind": 66.22
+      },
+      {
+        "titel": "Bekijk als aanbrenger",
+        "start": 71.56,
+        "eind": 81.84
+      },
+      {
+        "titel": "Op te volgen",
+        "start": 84.11,
+        "eind": 91.59
+      },
+      {
+        "titel": "Mijn dossiers",
+        "start": 95.39,
+        "eind": 104.43
+      },
+      {
+        "titel": "Een klant aanbrengen",
+        "start": 107.61,
+        "eind": 116.16
+      },
+      {
+        "titel": "Mijn commissies",
+        "start": 119.6,
+        "eind": 129.04
+      },
+      {
+        "titel": "Tot slot",
+        "start": 132.1,
+        "eind": 136.98
+      }
+    ]
+  },
+  "aanbrengers-fr": {
+    "film": "aanbrengers",
+    "taal": "fr-BE",
+    "tekst": "fr",
+    "pagina": "crm/contributors",
+    "lengte": 133.03,
+    "uitvoering": "handleiding",
+    "routes": [
+      "/contributors",
+      "/contributors/{id}",
+      "/aanbrenger-voorbeeld/start/{id}"
+    ],
+    "app": {
+      "sha": "7e8e51a88c61b3e249729993bab1773a47322fc5",
+      "vuil": false
+    },
+    "titel": "Les apporteurs et leur portail",
+    "omschrijving": "Vos apporteurs dans une arborescence, ce que chacun rapporte, et le portail où il suit lui-même ses dossiers et commissions. Vous décidez par apporteur de ce qu’il voit",
+    "hash": "b86e0ca26b5a910e",
+    "guid": null,
+    "hoofdstukken": [
+      {
+        "titel": "L’arborescence des apporteurs",
+        "start": 3.77,
+        "eind": 12.45
+      },
+      {
+        "titel": "La fiche d’un apporteur",
+        "start": 16.97,
+        "eind": 23.45
+      },
+      {
+        "titel": "Ce qu’il rapporte",
+        "start": 28.27,
+        "eind": 37.98
+      },
+      {
+        "titel": "L’accès au portail",
+        "start": 41.13,
+        "eind": 51.5
+      },
+      {
+        "titel": "Vous décidez de ce qu’il voit",
+        "start": 53.78,
+        "eind": 64.25
+      },
+      {
+        "titel": "Voir comme l’apporteur",
+        "start": 69.74,
+        "eind": 80.51
+      },
+      {
+        "titel": "À suivre",
+        "start": 82.76,
+        "eind": 89.09
+      },
+      {
+        "titel": "Mes dossiers",
+        "start": 92.39,
+        "eind": 100.77
+      },
+      {
+        "titel": "Apporter un client",
+        "start": 103.93,
+        "eind": 110.36
+      },
+      {
+        "titel": "Mes commissions",
+        "start": 113.55,
+        "eind": 122.75
+      },
+      {
+        "titel": "Pour conclure",
+        "start": 125.84,
+        "eind": 130.53
+      }
+    ]
+  },
+  "precontractueel-nl": {
+    "film": "precontractueel",
+    "taal": "nl-BE",
+    "tekst": "nl",
+    "pagina": "administration/precontractual-documents",
+    "lengte": 151.09,
+    "uitvoering": "handleiding",
+    "routes": [
+      "/administration/precontractuele-documenten",
+      "/administration/precontractuele-documenten/{id}",
+      "/administration/precontractuele-documenten/{id}/{id}",
+      "/credit-files/{id}",
+      "/credit-files/{id}/precontractueel/bemiddelingsfiche"
+    ],
+    "app": {
+      "sha": "7e8e51a88c61b3e249729993bab1773a47322fc5",
+      "vuil": false
+    },
+    "titel": "Precontractuele documenten maken",
+    "omschrijving": "De voorstelling van uw kantoor, de bemiddelingsfiche en de analyse schuldsaldoverzekering: één keer instellen, daarna maken vanuit het dossier en digitaal laten ondertekenen",
+    "hash": "f680e76835fd658c",
+    "guid": null,
+    "hoofdstukken": [
+      {
+        "titel": "De documenten voor de klant",
+        "start": 2.96,
+        "eind": 15.07
+      },
+      {
+        "titel": "De versies van een document",
+        "start": 18.97,
+        "eind": 28.77
+      },
+      {
+        "titel": "De tekst aanpassen",
+        "start": 36.91,
+        "eind": 48.22
+      },
+      {
+        "titel": "Vaste keuzes van uw kantoor",
+        "start": 51.82,
+        "eind": 63.44
+      },
+      {
+        "titel": "Maken vanuit het dossier",
+        "start": 68.3,
+        "eind": 76.62
+      },
+      {
+        "titel": "De bemiddelingsfiche voorbereiden",
+        "start": 80.03,
+        "eind": 92.02
+      },
+      {
+        "titel": "Wat nog ontbreekt",
+        "start": 94.28,
+        "eind": 104.73
+      },
+      {
+        "titel": "Digitaal laten ondertekenen",
+        "start": 109.83,
+        "eind": 120.74
+      },
+      {
+        "titel": "Alles blijft bij het dossier",
+        "start": 126.43,
+        "eind": 138.73
+      },
+      {
+        "titel": "Tot slot",
+        "start": 141.18,
+        "eind": 148.58
+      }
+    ]
+  },
+  "precontractueel-fr": {
+    "film": "precontractueel",
+    "taal": "fr-BE",
+    "tekst": "fr",
+    "pagina": "administration/precontractual-documents",
+    "lengte": 140.85,
+    "uitvoering": "handleiding",
+    "routes": [
+      "/administration/precontractuele-documenten",
+      "/administration/precontractuele-documenten/{id}",
+      "/administration/precontractuele-documenten/{id}/{id}",
+      "/credit-files/{id}",
+      "/credit-files/{id}/precontractueel/bemiddelingsfiche"
+    ],
+    "app": {
+      "sha": "7e8e51a88c61b3e249729993bab1773a47322fc5",
+      "vuil": false
+    },
+    "titel": "Créer les documents précontractuels",
+    "omschrijving": "La présentation du bureau, la fiche d’intermédiation et l’analyse assurance solde restant dû : à régler une fois, puis à créer depuis le dossier et à faire signer en ligne",
+    "hash": "83e843014b403296",
+    "guid": null,
+    "hoofdstukken": [
+      {
+        "titel": "Les documents pour le client",
+        "start": 2.81,
+        "eind": 13.64
+      },
+      {
+        "titel": "Les versions d’un document",
+        "start": 17.48,
+        "eind": 26.52
+      },
+      {
+        "titel": "Adapter le texte",
+        "start": 34.87,
+        "eind": 43.7
+      },
+      {
+        "titel": "Choix fixes de votre bureau",
+        "start": 47.1,
+        "eind": 57.96
+      },
+      {
+        "titel": "Créer depuis le dossier",
+        "start": 62.71,
+        "eind": 69.78
+      },
+      {
+        "titel": "Préparer la fiche d’intermédiation",
+        "start": 73.11,
+        "eind": 84.25
+      },
+      {
+        "titel": "Ce qui manque encore",
+        "start": 86.5,
+        "eind": 96.68
+      },
+      {
+        "titel": "Faire signer en ligne",
+        "start": 102.22,
+        "eind": 111.45
+      },
+      {
+        "titel": "Tout reste dans le dossier",
+        "start": 117.09,
+        "eind": 129.23
+      },
+      {
+        "titel": "Pour conclure",
+        "start": 131.63,
+        "eind": 138.35
+      }
+    ]
   }
 }
