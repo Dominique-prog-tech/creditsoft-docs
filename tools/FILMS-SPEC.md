@@ -520,6 +520,7 @@ bestaat al; dat een latere film eerst gemaakt is, verandert niets aan waar hij h
 | 14 | `lijsten-en-rapporten` | filteren-in-lijsten · reports · global-overview | 150 s |
 | 15 | `mailketen` | kantoorprofiel · sender-addresses · mailverkeer | 120 s |
 | 16 | `klantenportaal` | portaal/index · portaal/overzicht — dóór de ogen van de klant | 120 s |
+| 17 | `na-de-akte` *(draaiboek 23/12/2026, nog niet opgenomen)* | after-deed · beheersignalen · herfinanciering — de weg ná de akte | ± 120 s |
 
 ### ✅ Vervallen: `fiche-281-50` als eigen film (01/09/2026)
 Bij het uitschrijven van film 10 (`commissie-uitbetalen`) bleek de fiche 281.50 daar natuurlijk in te

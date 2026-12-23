@@ -2023,6 +2023,120 @@ export const FILMS = [
     ],
   }],
 
+  // ── NA DE AKTE (23/12/2026, op vraag van Dominique: "schrijf het draaiboek uit") ─────────────────────────────────
+  // De keten ná de akte: wat er nog open staat, welke taken CreditSoft zelf maakt, en wie kan herfinancieren.
+  // ⚠️ Er wordt NIETS bewaard: geen vinkje omgezet, geen taak gemaakt, het contractvenster gaat dicht zonder bewaren.
+  // Vraagt de demo zoals de beeldronde ze gebruikt (vaste klok 01/09/2026): DEMO-2580 is dan een herfinancieringskans.
+  ['na-de-akte', {
+    pagina: 'credit-management/after-deed',
+    titel: {
+      nl: 'Na de akte: geen klant en geen kans vergeten',
+      fr: 'Après l’acte : aucun client ni aucune opportunité oubliés',
+    },
+    omschrijving: {
+      nl: 'Wat na de akte nog open staat op één lijst, de taken die CreditSoft zelf klaarzet voor een renteherziening of een jaarlijkse check, en de klanten voor wie herfinancieren de moeite loont',
+      fr: 'Ce qui reste ouvert après l’acte sur une liste, les tâches que CreditSoft prépare pour une révision du taux ou un contrôle annuel, et les clients qui ont intérêt à refinancer',
+    },
+    dossier: ID.dossierHerfinanciering,
+    uitvoeringen: { handleiding: { stem: true } },
+    scenes: [
+      { naam: 'lijst', kop: { nl: 'De lijst Na de akte', fr: 'La liste Après l’acte' },
+        doe: async (p) => {
+          await p.goto(`${BASIS}/krediet/opvolging-na-akte`); await p.waitForLoadState('networkidle');
+          await p.locator('.dxbl-grid-table tbody tr td').first().waitFor({ timeout: 20000 });
+          await beweegNaar(p, p.locator('th', { hasText: /Akte|Acte/ }).first());
+        },
+        merk: /Opvolging na de akte[\s\S]*DEMO-\d+|Suivi après l'acte[\s\S]*DEMO-\d+/,
+        nl: 'De akte is getekend, maar het dossier is zelden af. De lijst Na de akte toont elk dossier in die fase, met de oudste akte bovenaan.',
+        fr: 'L’acte est signé, mais le dossier est rarement terminé. La liste Après l’acte montre chaque dossier dans cette phase, l’acte le plus ancien en haut.' },
+
+      { naam: 'open', kop: { nl: 'Wat er nog open staat', fr: 'Ce qui reste ouvert' },
+        // De CEL en niet de kolomkop: het merkteken eist een dossier zónder schuldsaldoverzekering.
+        doe: async (p) => { await beweegNaar(p, p.locator('.dxbl-grid td .text-danger', { hasText: /^(Nee|Non)$/ }).first()); },
+        merk: /(Stukken open|Pièces ouvertes)[\s\S]*DEMO-\d+[\s\S]*(Nee|Non)/,
+        nl: 'Per dossier ziet u of er al een schuldsaldoverzekering is, en hoeveel stukken en taken nog open staan. Een rode Nee vraagt een telefoontje.',
+        fr: 'Par dossier, vous voyez s’il y a déjà une assurance solde restant dû, et combien de pièces et de tâches restent ouvertes. Un Non en rouge mérite un appel.' },
+
+      { naam: 'signalen', kop: { nl: 'CreditSoft kijkt mee', fr: 'CreditSoft veille avec vous' },
+        doe: async (p) => {
+          await p.goto(`${BASIS}/beheer/beheersignalen`); await p.waitForLoadState('networkidle');
+          const kop = p.getByText(/^(Wat de ronde vandaag zou doen|Ce que la tournée ferait aujourd'hui)$/).first();
+          await kop.waitFor({ timeout: 20000 }); await beweegNaar(p, kop);
+        },
+        merk: /Wat de ronde vandaag zou doen|Ce que la tournée ferait aujourd'hui/,
+        nl: 'Daarna loopt het krediet nog jaren. Op het scherm Beheersignalen kiest u waarvoor CreditSoft zelf een taak maakt. Dat gebeurt elke ochtend, en bovenaan ziet u wat het vandaag zou opleveren.',
+        fr: 'Ensuite, le crédit court encore des années. Sur l’écran Signaux de gestion, vous choisissez pour quoi CreditSoft crée lui-même une tâche. Cela se fait chaque matin, et en haut vous voyez ce que cela donnerait aujourd’hui.' },
+
+      { naam: 'herziening', kop: { nl: 'De renteherziening', fr: 'La révision du taux' },
+        doe: async (p) => { await beweegNaar(p, p.getByText(/^(Hoeveel dagen vooraf|Combien de jours à l'avance)/).first()); },
+        merk: /Renteherziening nadert|Révision du taux à venir/,
+        nl: 'Nadert de renteherziening van een variabel krediet, dan staat er op tijd een taak klaar. U kiest zelf hoeveel dagen vooraf.',
+        fr: 'Quand la révision du taux d’un crédit variable approche, une tâche vous attend à temps. Vous choisissez combien de jours à l’avance.' },
+
+      { naam: 'jaarcheck', kop: { nl: 'Jaarlijkse check en herbekijken', fr: 'Contrôle annuel et dossiers à revoir' },
+        doe: async (p) => {
+          await beweegNaar(p, p.getByRole('heading', { name: /^(Jaarlijkse check|Contrôle annuel)/ }).first()); await p.waitForTimeout(1200);
+          await beweegNaar(p, p.getByRole('heading', { name: /^(Herbekijken op|À revoir le)/ }).first());
+        },
+        merk: /(Jaarlijkse check|Contrôle annuel)[\s\S]*(Herbekijken op|À revoir le)/,
+        nl: 'Er is ook een jaarlijkse check op de verjaardag van de akte, en een taak op de dag waarop u een dossier wou herbekijken. Elk signaal zet u apart aan of uit.',
+        fr: 'Il y a aussi un contrôle annuel à l’anniversaire de l’acte, et une tâche le jour où vous vouliez revoir un dossier. Chaque signal s’active ou se désactive séparément.' },
+
+      { naam: 'drempels', kop: { nl: 'Marktrente en drempels', fr: 'Taux du marché et seuils' },
+        doe: async (p) => {
+          await beweegNaar(p, p.getByRole('heading', { name: /^(Drempels|Seuils)$/ }).first()); await p.waitForTimeout(1200);
+          await beweegNaar(p, p.getByRole('heading', { name: /^(Marktrente|Taux du marché)$/ }).first());
+        },
+        merk: /(Drempels|Seuils)[\s\S]*(Marktrente|Taux du marché)/,
+        nl: 'Voor herfinanciering vult u de marktrente van uw kantoor in, en vanaf welke besparing het de moeite is. Houd die rente bij: na zestig dagen rekent CreditSoft er niet meer mee.',
+        fr: 'Pour le refinancement, vous indiquez le taux du marché de votre bureau, et à partir de quelle économie cela vaut la peine. Tenez ce taux à jour : après soixante jours, CreditSoft ne l’utilise plus.' },
+
+      { naam: 'taak', kop: { nl: 'Wie krijgt de taak', fr: 'Qui reçoit la tâche' },
+        doe: async (p) => { await beweegNaar(p, p.getByText(/^(Verantwoordelijke bij een dossier zonder eigenaar|Responsable pour un dossier sans responsable)$/).first()); },
+        merk: /Verantwoordelijke bij een dossier zonder eigenaar|Responsable pour un dossier sans responsable/,
+        nl: 'De taak gaat naar de eigenaar van het dossier. Heeft een dossier geen eigenaar, dan gaat ze naar de collega die u hier kiest.',
+        fr: 'La tâche va au responsable du dossier. Si un dossier n’en a pas, elle va au collègue que vous choisissez ici.' },
+
+      { naam: 'kansen', kop: { nl: 'De herfinancieringskansen', fr: 'Les opportunités de refinancement' },
+        doe: async (p) => {
+          await p.goto(`${BASIS}/krediet/herfinanciering`); await p.waitForLoadState('networkidle');
+          await p.locator('.dxbl-grid-table tbody tr td').first().waitFor({ timeout: 20000 });
+          await beweegNaar(p, p.locator('th', { hasText: /Netto besparing|Économie nette/ }).first());
+        },
+        merk: /(Netto besparing|Économie nette)[\s\S]*DEMO-\d+[\s\S]*€\s?\d/,
+        nl: 'Wie u eerst belt, leest u op de lijst Herfinanciering: de lopende kredieten waar uw klant netto genoeg bespaart, met de grootste besparing bovenaan.',
+        fr: 'Qui appeler en premier ? La liste Refinancement montre les crédits en cours pour lesquels votre client économise assez en net, la plus grande économie en haut.' },
+
+      { naam: 'berekening', kop: { nl: 'De berekening in het contract', fr: 'Le calcul dans le contrat' },
+        doe: async (p) => {
+          await p.goto(`${BASIS}/credit-files/${ID.dossierHerfinanciering}`); await p.waitForLoadState('networkidle');
+          const venster = p.locator('.dxbl-popup').filter({ hasText: /Contract bewerken|Modifier le contrat/ });
+          const cel = p.getByRole('gridcell', { name: /C-1581-1/ }).first();
+          await cel.waitFor({ timeout: 20000 }); await beweegNaar(p, cel);
+          // Een dubbelklik vlak na het laden valt soms in het niets (zelfde recept als beelden.mjs).
+          for (let i = 0; i < 3 && !(await venster.count()); i++) { await cel.dblclick(); await p.waitForTimeout(1800); }
+          const blok = venster.locator('[data-herfinanciering="Kans"]');
+          await blok.waitFor({ timeout: 15000 });
+          await klik(p, blok.locator('summary')); await p.waitForTimeout(500);
+          await beweegNaar(p, blok.locator('tr.fw-semibold').first());
+        },
+        merk: /Contract bewerken|Modifier le contrat/,
+        nl: 'In het contract klapt u de berekening open: de oude en de nieuwe maandlast, de wederbeleggingsvergoeding en de vaste kosten. Wat overblijft, is wat uw klant wint. Het blijft een raming: de bank beslist.',
+        fr: 'Dans le contrat, vous dépliez le calcul : l’ancienne et la nouvelle mensualité, l’indemnité de remploi et les frais fixes. Ce qui reste est le gain de votre client. Cela reste une estimation : la banque décide.' },
+
+      { naam: 'slot', kop: { nl: 'Tot slot', fr: 'Pour conclure' },
+        // Het venster dicht zonder bewaren, en terug naar de lijst waar de film begon.
+        doe: async (p) => {
+          await sluitZonderBewaren(p, p.locator('.dxbl-popup').filter({ hasText: /Contract bewerken|Modifier le contrat/ }));
+          await p.goto(`${BASIS}/krediet/opvolging-na-akte`); await p.waitForLoadState('networkidle');
+          await p.locator('.dxbl-grid-table tbody tr td').first().waitFor({ timeout: 20000 });
+        },
+        merk: /Opvolging na de akte[\s\S]*DEMO-\d+|Suivi après l'acte[\s\S]*DEMO-\d+/,
+        nl: 'Zo stopt uw werk niet bij de akte. U belt uw klant op het juiste moment, en met een goede reden.',
+        fr: 'Votre travail ne s’arrête donc pas à l’acte. Vous appelez votre client au bon moment, et avec une bonne raison.' },
+    ],
+  }],
+
   // ── DE RONDLEIDING (09/12/2026) ────────────────────────────────────────────────────────────────────────────
   // Een derde soort film naast handleiding en website: ± 3½ min voor een prospect die ja zei op een eerste contact,
   // meegestuurd in een persoonlijk bericht. Scenario: content-hub/merken/creditsoft/rondleiding-film.md, NL en FR
