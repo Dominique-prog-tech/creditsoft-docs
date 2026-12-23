@@ -292,7 +292,7 @@ Le tableau **Par collaborateur** place les mêmes chiffres côte à côte par co
 - **Exporter vers Excel** reprend le tableau tel que vous le voyez : la même période, le même type et le même choix entre Sales et Propriétaire. Chaque export figure dans le [Journal des actions](../administration/activity-log.md).
 
 !!! note "Qui voit quelles lignes ?"
-    Avec le droit **Voir les performances de tous les collaborateurs**, vous voyez toutes les lignes. Par défaut, seul l'Administrateur de tenant a ce droit ; via [Rôles & droits](../administration/roles.md), vous pouvez l'attribuer à un rôle propre. Sans ce droit, vous ne voyez que votre propre ligne, à côté de celle du bureau. Votre ligne est celle de la fiche de collaborateur liée à votre compte. Si aucune fiche n'y est liée, le tableau le signale, et votre administrateur peut le vérifier sous **Administration → Utilisateurs** (action *Fiche*). L'export suit la même règle.
+    Avec le droit **Voir les performances de tous les collaborateurs**, vous voyez toutes les lignes. Par défaut, seul l'Administrateur du client a ce droit ; via [Rôles & droits](../administration/roles.md), vous pouvez l'attribuer à un rôle propre. Sans ce droit, vous ne voyez que votre propre ligne, à côté de celle du bureau. Votre ligne est celle de la fiche de collaborateur liée à votre compte. Si aucune fiche n'y est liée, le tableau le signale, et votre administrateur peut le vérifier sous **Administration → Utilisateurs** (action *Fiche*). L'export suit la même règle.
 
 !!! tip "Des chiffres sur votre personnel"
     Ce tableau montre des chiffres par personne. Vérifiez si vous devez informer vos collaborateurs que ces chiffres existent et qui peut les voir.

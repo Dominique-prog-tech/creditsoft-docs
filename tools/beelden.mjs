@@ -306,7 +306,7 @@ const SCHOTEN = [
       const sel = p.locator('select').first();
       await sel.selectOption(await sel.evaluate(s => [...s.options].find(o => o.text.includes('(demo)'))?.value));
       await p.waitForTimeout(1500);
-      await p.locator('*:visible', { hasText: /^\s*Tenant-beheerder/ }).last().click();
+      await p.locator('*:visible', { hasText: /^\s*(Tenant-beheerder|Administrateur du client)/ }).last().click();   // FR vertaald sinds AppKit 0.530.0
       await p.waitForTimeout(1500);
     }],
   ['actielogboek',                 '/beheer/audit'],
@@ -1632,7 +1632,7 @@ const VERWACHT = {
   'keuzelijsten':               /Nationaliteit|Nationalité|Volgorde|Ordre/i,
   // De kop van de MIDDELSTE kolom: staat er enkel als een klant gekozen én precies de systeemrol open is. Het oude
   // merkteken (/Tenant-beheerder/) stond ook in de uitleg bovenaan en keurde zo het lege scherm goed.
-  'rollen':                     /(Rechten|Droits) — Tenant-beheerder/,
+  'rollen':                     /Rechten — Tenant-beheerder|Droits — Administrateur du client/,
   'aanbrenger-groepering':      /Groepering|Groupement/i,
   'afspraken-per-medewerker':   /Samengevoegd|Fusionné/,   // de echte controle telt de kolommen, in het recept
   // g13 (29/11/2026): het veld Videolink moet in beeld staan (enkel in het afspraakvenster), naast een woord dat het venster zelf bewijst.
