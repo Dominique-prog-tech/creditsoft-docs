@@ -3755,7 +3755,7 @@
     "titel": "Aanbrengers en hun portaal",
     "omschrijving": "Uw aanbrengers in één boom, wat elke aanbrenger opbrengt, en het portaal waar hij zijn dossiers en commissies zelf volgt. U bepaalt per aanbrenger wat hij te zien krijgt",
     "hash": "4c5c6fb23e3d2d92",
-    "guid": null,
+    "guid": "d2c1b82a-2841-4b85-8919-d3a1388c06c6",
     "hoofdstukken": [
       {
         "titel": "De boom met aanbrengers",
@@ -3812,7 +3812,11 @@
         "start": 132.1,
         "eind": 136.98
       }
-    ]
+    ],
+    "thumbnail": "https://vz-dc03dc92-718.b-cdn.net/d2c1b82a-2841-4b85-8919-d3a1388c06c6/thumbnail.jpg",
+    "gepubliceerdOp": "2026-12-23T07:01:47.597",
+    "gepubliceerdeHash": "4c5c6fb23e3d2d92",
+    "embed": "https://iframe.mediadelivery.net/embed/741183/d2c1b82a-2841-4b85-8919-d3a1388c06c6"
   },
   "aanbrengers-fr": {
     "film": "aanbrengers",
@@ -3833,7 +3837,7 @@
     "titel": "Les apporteurs et leur portail",
     "omschrijving": "Vos apporteurs dans une arborescence, ce que chacun rapporte, et le portail où il suit lui-même ses dossiers et commissions. Vous décidez par apporteur de ce qu’il voit",
     "hash": "b86e0ca26b5a910e",
-    "guid": null,
+    "guid": "d93a591b-ba19-47a7-8b7c-403d83830e5e",
     "hoofdstukken": [
       {
         "titel": "L’arborescence des apporteurs",
@@ -3890,7 +3894,11 @@
         "start": 125.84,
         "eind": 130.53
       }
-    ]
+    ],
+    "thumbnail": "https://vz-dc03dc92-718.b-cdn.net/d93a591b-ba19-47a7-8b7c-403d83830e5e/thumbnail.jpg",
+    "gepubliceerdOp": "2026-12-23T07:02:42.505",
+    "gepubliceerdeHash": "b86e0ca26b5a910e",
+    "embed": "https://iframe.mediadelivery.net/embed/741183/d93a591b-ba19-47a7-8b7c-403d83830e5e"
   },
   "precontractueel-nl": {
     "film": "precontractueel",
@@ -3913,7 +3921,7 @@
     "titel": "Precontractuele documenten maken",
     "omschrijving": "De voorstelling van uw kantoor, de bemiddelingsfiche en de analyse schuldsaldoverzekering: één keer instellen, daarna maken vanuit het dossier en digitaal laten ondertekenen",
     "hash": "f680e76835fd658c",
-    "guid": null,
+    "guid": "dc1fac20-128b-4924-8579-b6be4c943fee",
     "hoofdstukken": [
       {
         "titel": "De documenten voor de klant",
@@ -3965,7 +3973,11 @@
         "start": 141.18,
         "eind": 148.58
       }
-    ]
+    ],
+    "thumbnail": "https://vz-dc03dc92-718.b-cdn.net/dc1fac20-128b-4924-8579-b6be4c943fee/thumbnail.jpg",
+    "gepubliceerdOp": "2026-12-23T07:03:31.912",
+    "gepubliceerdeHash": "f680e76835fd658c",
+    "embed": "https://iframe.mediadelivery.net/embed/741183/dc1fac20-128b-4924-8579-b6be4c943fee"
   },
   "precontractueel-fr": {
     "film": "precontractueel",
@@ -3988,7 +4000,7 @@
     "titel": "Créer les documents précontractuels",
     "omschrijving": "La présentation du bureau, la fiche d’intermédiation et l’analyse assurance solde restant dû : à régler une fois, puis à créer depuis le dossier et à faire signer en ligne",
     "hash": "83e843014b403296",
-    "guid": null,
+    "guid": "8723a5ab-081a-4c02-9081-08100341be29",
     "hoofdstukken": [
       {
         "titel": "Les documents pour le client",
@@ -4040,6 +4052,10 @@
         "start": 131.63,
         "eind": 138.35
       }
-    ]
+    ],
+    "thumbnail": "https://vz-dc03dc92-718.b-cdn.net/8723a5ab-081a-4c02-9081-08100341be29/thumbnail.jpg",
+    "gepubliceerdOp": "2026-12-23T07:04:30.908",
+    "gepubliceerdeHash": "83e843014b403296",
+    "embed": "https://iframe.mediadelivery.net/embed/741183/8723a5ab-081a-4c02-9081-08100341be29"
   }
 }
