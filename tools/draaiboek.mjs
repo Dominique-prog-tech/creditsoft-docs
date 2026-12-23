@@ -907,6 +907,137 @@ export const FILMS = [
     ],
   }],
 
+  // ── DE AANBRENGERS EN HUN PORTAAL (23/12/2026) ─────────────────────────────────────────────────────────────
+  // Uitgesteld op 01/09/2026 (het portaal was nog niet af), gevraagd door Dominique op 23/12/2026.
+  // ⚠️ HET PORTAAL KOMT IN BEELD VIA "BEKIJK ALS AANBRENGER", niet via een aanmelding als aanbrenger: geen wachtwoord nodig, en
+  //    het voorbeeld kan niets schrijven. De knop opent een NIEUW tabblad, en de opname ziet enkel het eerste; daarom gaat de
+  //    scène `voorbeeld` naar hetzelfde adres in dit tabblad.
+  // ⚠️ "Nieuw tijdelijk wachtwoord" en "Deactiveren" worden aangewezen, NOOIT aangeklikt.
+  ['aanbrengers', {
+    pagina: 'crm/contributors',
+    titel: {
+      nl: 'Aanbrengers en hun portaal',
+      fr: 'Les apporteurs et leur portail',
+    },
+    omschrijving: {
+      nl: 'Uw aanbrengers in één boom, wat elke aanbrenger opbrengt, en het portaal waar hij zijn dossiers en commissies zelf volgt. U bepaalt per aanbrenger wat hij te zien krijgt',
+      fr: 'Vos apporteurs dans une arborescence, ce que chacun rapporte, et le portail où il suit lui-même ses dossiers et commissions. Vous décidez par apporteur de ce qu’il voit',
+    },
+    uitvoeringen: { handleiding: { stem: true } },
+    scenes: [
+      { naam: 'boom', kop: { nl: 'De boom met aanbrengers', fr: 'L’arborescence des apporteurs' },
+        doe: async (p) => {
+          await p.goto(`${BASIS}/contributors`); await p.waitForLoadState('networkidle');
+          const sub = p.getByRole('gridcell', { name: /^(Subaanbrenger|Sous-apporteur)$/ }).first();
+          await sub.waitFor({ timeout: 20000 }); await beweegNaar(p, sub);
+        },
+        merk: /(Hoofdaanbrenger|Apporteur principal)[\s\S]*(Subaanbrenger|Sous-apporteur)/,
+        nl: 'Uw aanbrengers staan in een boom: een hoofdaanbrenger, met daaronder zijn kantoren en medewerkers. Zo ziet u meteen wie bij wie hoort.',
+        fr: 'Vos apporteurs sont présentés en arborescence : un apporteur principal, et en dessous ses bureaux et collaborateurs. Vous voyez tout de suite qui dépend de qui.' },
+
+      { naam: 'fiche', kop: { nl: 'De fiche van een aanbrenger', fr: 'La fiche d’un apporteur' },
+        doe: async (p) => {
+          await p.goto(`${BASIS}/contributors/${ID.aanbrengerMetPortaal}`); await p.waitForLoadState('networkidle');
+          const kop = p.getByRole('heading', { name: /^(Erkenning en status|Agrément et statut)$/ }).first();
+          await kop.waitFor({ timeout: 20000 }); await p.waitForTimeout(1200); await beweegNaar(p, kop);
+        },
+        merk: /Horizon Makelaars Oostende[\s\S]*(Erkenning en status|Agrément et statut)/,
+        nl: 'Op de fiche staan zijn gegevens en zijn erkenning bij de FSMA. Verder naar onder vult u in hoe zijn commissie betaald wordt.',
+        fr: 'La fiche reprend ses données et son agrément auprès de la FSMA. Plus bas, vous indiquez comment sa commission est payée.' },
+
+      { naam: 'productie', kop: { nl: 'Wat hij opbrengt', fr: 'Ce qu’il rapporte' },
+        doe: async (p) => {
+          await klik(p, p.getByRole('tab', { name: /^(Productie|Production)$/ }).first());
+          await p.waitForSelector('.adm-metric', { timeout: 15000 });
+          await klik(p, p.getByText(/^(Met onderliggende aanbrengers|Avec les apporteurs sous-jacents)$/).first());
+          // DevExpress tekent de grafieken pas na de eerste paint: op de vier tekeningen wachten, niet op een timer.
+          await p.waitForFunction(() => document.querySelectorAll('.productie-raster svg').length >= 4, null, { timeout: 20000 });
+          await beweegNaar(p, p.getByText(/^(Omzetting|Taux de conversion)$/).first());
+        },
+        merk: /onder deze aanbrenger mee|rattaché\(s\) à cet apporteur/,
+        nl: 'Het tabblad Productie toont wat hij voor uw kantoor betekent: hoeveel dossiers hij aanbrengt, hoeveel er tot een akte komen, en hoe dat zich verhoudt tot uw hele kantoor.',
+        fr: 'L’onglet Production montre ce qu’il représente pour votre bureau : combien de dossiers il apporte, combien aboutissent à un acte, et comment cela se compare à l’ensemble du bureau.' },
+
+      { naam: 'toegang', kop: { nl: 'Toegang tot het portaal', fr: 'L’accès au portail' },
+        doe: async (p) => {
+          await klik(p, p.getByRole('button', { name: /^(Portaal|Portail)$/ }).first());
+          const knop = p.getByRole('button', { name: /^(Nieuw tijdelijk wachtwoord|Nouveau mot de passe temporaire)$/ }).first();
+          await knop.waitFor({ timeout: 15000 }); await beweegNaar(p, knop);
+        },
+        merk: /(Portaaltoegang|Accès au portail)[\s\S]*(Nieuw tijdelijk wachtwoord|Nouveau mot de passe temporaire)/,
+        nl: 'Met de knop Portaal geeft u hem een eigen aanmelding. U krijgt één keer een tijdelijk wachtwoord te zien, en dat geeft u door. Bij zijn eerste aanmelding kiest hij zelf een nieuw.',
+        fr: 'Avec le bouton Portail, vous lui donnez son propre accès. Un mot de passe temporaire s’affiche une seule fois, et vous le lui transmettez. À sa première connexion, il en choisit un nouveau.' },
+
+      { naam: 'rechten', kop: { nl: 'U bepaalt wat hij ziet', fr: 'Vous décidez de ce qu’il voit' },
+        doe: async (p) => { await beweegNaar(p, p.getByText(/^(Ziet ook hun commissie en cijfers|Voit aussi leurs commissions et leurs chiffres)$/).first()); },
+        merk: /(Portaalrechten|Droits du portail)[\s\S]*(Wat deze aanmelding ziet|Ce que cette connexion voit)/,
+        nl: 'In hetzelfde venster bepaalt u wat hij ziet: zijn commissies, de documenten, de dossiers van zijn medewerkers. Wat die medewerkers verdienen, is een apart recht.',
+        fr: 'Dans la même fenêtre, vous décidez de ce qu’il voit : ses commissions, les documents, les dossiers de ses collaborateurs. Ce que gagnent ces collaborateurs est un droit distinct.' },
+
+      { naam: 'voorbeeld', kop: { nl: 'Bekijk als aanbrenger', fr: 'Voir comme l’apporteur' },
+        doe: async (p) => {
+          await p.keyboard.press('Escape'); await p.waitForTimeout(700);
+          await beweegNaar(p, p.locator('.aanbrenger-bekijk-als').first()); await p.waitForTimeout(700);
+          await p.goto(`${BASIS}/aanbrenger-voorbeeld/start/${ID.aanbrengerMetPortaal}`); await p.waitForLoadState('networkidle');
+          await p.locator('.portaal-voorbeeld-band').waitFor({ timeout: 20000 });
+          await beweegNaar(p, p.locator('.portaal-voorbeeld-band span').first());
+        },
+        merk: /(Afgesloten kredieten|Crédits conclus)[\s\S]*(€\s?\d|\d\s?€)/,
+        nl: 'Wilt u zien wat hij ziet? Klik op Bekijk als aanbrenger. U krijgt zijn portaal als voorbeeld, en u kunt er niets wijzigen. Bovenaan staan zijn cijfers van dit jaar.',
+        fr: 'Vous voulez voir ce qu’il voit ? Cliquez sur Voir comme l’apporteur. Vous obtenez un aperçu de son portail, où vous ne pouvez rien modifier. En haut figurent ses chiffres de l’année.' },
+
+      { naam: 'opvolgen', kop: { nl: 'Op te volgen', fr: 'À suivre' },
+        doe: async (p) => {
+          const rij = p.locator('[data-blok="op-te-volgen"] li').first();
+          await rij.waitFor({ timeout: 15000 }); await beweegNaar(p, rij);
+        },
+        merk: /(Op te volgen|À suivre)[\s\S]*DEMO-\d+[\s\S]*(te bezorgen|à fournir)/,
+        nl: 'Daaronder staat wat er nu te doen is, per dossier: een termijn die verstreken is, of stukken die nog te bezorgen zijn.',
+        fr: 'En dessous figure ce qu’il y a à faire maintenant, par dossier : une échéance dépassée, ou des pièces encore à fournir.' },
+
+      { naam: 'dossiers', kop: { nl: 'Mijn dossiers', fr: 'Mes dossiers' },
+        doe: async (p) => {
+          await klik(p, p.getByRole('link', { name: /^(Mijn dossiers|Mes dossiers)$/ }).first());
+          await p.locator('.dxbl-grid-table tbody tr td').first().waitFor({ timeout: 20000 });
+          await beweegNaar(p, p.locator('th', { hasText: /Status|Statut/ }).first());
+        },
+        merk: /(Dossiernummer|Numéro de dossier)[\s\S]*DEMO-\d+/,
+        nl: 'Bij Mijn dossiers volgt hij elk dossier zelf: de status, de kredietinstelling en het bedrag. Daar hoeft hij u dus niet meer voor te bellen.',
+        fr: 'Dans Mes dossiers, il suit lui-même chaque dossier : le statut, l’institution de crédit et le montant. Il ne doit donc plus vous appeler pour cela.' },
+
+      { naam: 'aanbrengen', kop: { nl: 'Een klant aanbrengen', fr: 'Apporter un client' },
+        doe: async (p) => {
+          await klik(p, p.getByRole('link', { name: /^(Aangebracht|Apportés)$/ }).first());
+          await p.locator('.dxbl-grid-table tbody tr td').first().waitFor({ timeout: 20000 });
+          await beweegNaar(p, p.getByText(/^(Klant aanbrengen|Apporter un client)$/).first());
+        },
+        merk: /(Doorgegeven op|Transmis le)[\s\S]*\d{2}\/\d{2}\/\d{4}[\s\S]*(In behandeling|En cours)/,
+        nl: 'Een nieuwe klant geeft hij door met Klant aanbrengen. Die komt bij u binnen als lead, en in deze lijst ziet hij hoe ver u ermee staat.',
+        fr: 'Il transmet un nouveau client avec Apporter un client. Vous le recevez comme lead, et cette liste lui montre où vous en êtes.' },
+
+      { naam: 'commissies', kop: { nl: 'Mijn commissies', fr: 'Mes commissions' },
+        doe: async (p) => {
+          await klik(p, p.getByRole('link', { name: /^(Mijn commissies|Mes commissions)$/ }).first());
+          const som = p.getByText(/nog te ontvangen|encore à recevoir/).first();
+          await som.waitFor({ timeout: 20000 }); await beweegNaar(p, som);
+        },
+        merk: /(€\s?\d|\d\s?€)[\s\S]*(nog te ontvangen|encore à recevoir)/,
+        nl: 'En bij Mijn commissies ziet hij wat hij nog te ontvangen heeft, en wat er per maand geboekt is. Van een afgerekende maand opent hij zelf het borderel.',
+        fr: 'Et dans Mes commissions, il voit ce qu’il doit encore recevoir, et ce qui est comptabilisé par mois. Pour un mois décompté, il ouvre lui-même le bordereau.' },
+
+      { naam: 'slot', kop: { nl: 'Tot slot', fr: 'Pour conclure' },
+        // Het voorbeeld sluiten met de knop in de band: terug op de fiche van de aanbrenger.
+        doe: async (p) => {
+          await klik(p, p.locator('.portaal-voorbeeld-sluiten').first());
+          await p.waitForURL(/\/contributors\//, { timeout: 15000 }); await p.waitForLoadState('networkidle');
+          await p.locator('.aanbrenger-bekijk-als').waitFor({ timeout: 20000 });
+        },
+        merk: /Horizon Makelaars Oostende[\s\S]*(Bekijk als aanbrenger|Voir comme l'apporteur)/,
+        nl: 'Zo volgt uw aanbrenger zijn dossiers zelf, en beslist u wat hij te zien krijgt.',
+        fr: 'Votre apporteur suit ainsi lui-même ses dossiers, et c’est vous qui décidez de ce qu’il voit.' },
+    ],
+  }],
+
   // ─────────────────────────────────────────────────────────────────────────────────────────────────────
   // FILM 7 van de reeks (§14 nummer 9). Commissie INSTELLEN — het schema, niet de uitbetaling.
   //
@@ -2134,6 +2265,144 @@ export const FILMS = [
         merk: /Opvolging na de akte[\s\S]*DEMO-\d+|Suivi après l'acte[\s\S]*DEMO-\d+/,
         nl: 'Zo stopt uw werk niet bij de akte. U belt uw klant op het juiste moment, en met een goede reden.',
         fr: 'Votre travail ne s’arrête donc pas à l’acte. Vous appelez votre client au bon moment, et avec une bonne raison.' },
+    ],
+  }],
+
+  // ── DE PRECONTRACTUELE DOCUMENTEN (23/12/2026, gevraagd door Dominique) ─────────────────────────────────────
+  // De weg: één keer instellen (Platformbeheer), daarna maken in het dossier. De demotoestand staat in adm-creditsoft
+  // dev/beeldronde/precontractueel-demo.sql. Het dossier volgt de taal van de film (adviesDossier): het document komt in de taal
+  // van de eerste aanvrager.
+  // ⚠️ GEEN SCÈNE KLIKT OP "MAKEN" OF "MAKEN EN LATEN ONDERTEKENEN": het eerste zet een document in de demo, het tweede is een echte
+  //    OKSign-handeling met een echte mail.
+  // ⚠️ VÓÓR DE OPNAME, in de tijdelijke demo en vóór het starten van de app: versie 2 van de ssv-analyse weg. Die staat bewust op het
+  //    oude model (voor het handleidingsbeeld precontractueel-nieuw-model) en geeft een oranje melding boven de scène `keuzes`. De app
+  //    maakt bij de start dan zelf een versie 2 "Bijgewerkt door CreditSoft"; zet die datum op 31/08/2026, en die van het
+  //    opdrachtdocument en de privacyverklaring (28/11/2026) op 17/08/2026: de klok van de opname staat op 01/09/2026.
+  ['precontractueel', {
+    pagina: 'administration/precontractual-documents',
+    titel: {
+      nl: 'Precontractuele documenten maken',
+      fr: 'Créer les documents précontractuels',
+    },
+    omschrijving: {
+      nl: 'De voorstelling van uw kantoor, de bemiddelingsfiche en de analyse schuldsaldoverzekering: één keer instellen, daarna maken vanuit het dossier en digitaal laten ondertekenen',
+      fr: 'La présentation du bureau, la fiche d’intermédiation et l’analyse assurance solde restant dû : à régler une fois, puis à créer depuis le dossier et à faire signer en ligne',
+    },
+    dossier: ID.dossierAdvies,
+    uitvoeringen: { handleiding: { stem: true } },
+    scenes: [
+      { naam: 'lijst', kop: { nl: 'De documenten voor de klant', fr: 'Les documents pour le client' },
+        doe: async (p) => {
+          await p.goto(`${BASIS}/administration/precontractuele-documenten`); await p.waitForLoadState('networkidle');
+          const rij = p.locator('.dxbl-grid tbody tr').filter({ hasText: /NL v\d+ · FR v\d+/ });
+          await rij.nth(2).waitFor({ timeout: 20000 });
+          await beweegNaar(p, p.getByRole('gridcell', { name: /^(Voorstelling van het kantoor|Présentation du bureau)$/ }).first());
+        },
+        merk: /(Bemiddelingsfiche|Fiche d.intermédiation)[\s\S]*NL v\d+ · FR v\d+/,
+        nl: 'Vóór u een krediet bemiddelt, geeft u uw klant een aantal documenten. CreditSoft maakt er drie voor u, op basis van het standaardmodel van FVF, in het Nederlands en het Frans.',
+        fr: 'Avant d’intervenir dans un crédit, vous remettez plusieurs documents à votre client. CreditSoft en crée trois pour vous, sur la base du modèle standard de la FVF, en néerlandais et en français.' },
+
+      { naam: 'versies', kop: { nl: 'De versies van een document', fr: 'Les versions d’un document' },
+        doe: async (p) => {
+          await p.goto(`${BASIS}/administration/precontractuele-documenten/${ID.sjabloonVoorstelling}`); await p.waitForLoadState('networkidle');
+          await klik(p, p.getByRole('tab', { name: await taalUitCookie(p) === 'fr' ? /^Français$/ : /^Nederlands$/ }).first());
+          await p.getByText(/^(Versie|Version) 2$/).first().waitFor({ timeout: 15000 });
+          await beweegNaar(p, p.getByText(/^(Terugzetten|Rétablir)$/).first());
+        },
+        merk: /(Versie|Version) 2[\s\S]*Lotte Cools[\s\S]*(Versie|Version) 1/,
+        nl: 'Elk document heeft versies per taal. U ziet wie wat aanpaste, en met Terugzetten haalt u een vorige versie terug. Er gaat niets verloren.',
+        fr: 'Chaque document a des versions par langue. Vous voyez qui a modifié quoi, et avec Rétablir, vous reprenez une version précédente. Rien ne se perd.' },
+
+      { naam: 'editor', kop: { nl: 'De tekst aanpassen', fr: 'Adapter le texte' },
+        doe: async (p) => {
+          await beweegNaar(p, p.getByText(/^(Document bewerken|Modifier le document)$/).first()); await p.waitForTimeout(500);
+          await p.goto(`${BASIS}/administration/precontractuele-documenten/${ID.sjabloonVoorstelling}/${await taalUitCookie(p)}`);
+          await p.waitForLoadState('networkidle');
+          const paneel = p.locator('.adm-sjabloon-veldenpaneel');
+          await paneel.waitFor({ timeout: 20000 });
+          await p.waitForTimeout(3000);                       // de briefmotor tekent het document na het paneel
+          await beweegNaar(p, paneel.getByText('KantoorNaam', { exact: true }).first());
+        },
+        merk: /(Velden|Champs)[\s\S]*KantoorNaam/,
+        nl: 'U past de tekst aan in een editor die werkt zoals Word. De namen tussen dubbele haakjes zijn velden: daar vult CreditSoft de gegevens van uw kantoor en uw klant in.',
+        fr: 'Vous adaptez le texte dans un éditeur qui fonctionne comme Word. Les noms entre guillemets sont des champs : CreditSoft y place les données de votre bureau et de votre client.' },
+
+      { naam: 'keuzes', kop: { nl: 'Vaste keuzes van uw kantoor', fr: 'Choix fixes de votre bureau' },
+        doe: async (p) => {
+          await p.goto(`${BASIS}/administration/precontractuele-documenten/${ID.sjabloonSsv}`); await p.waitForLoadState('networkidle');
+          const blok = p.locator('[data-ssv-vaste-keuzes]');
+          await blok.waitFor({ timeout: 20000 });
+          await blok.evaluate(e => e.scrollIntoView({ block: 'end' })); await p.waitForTimeout(400);
+          await beweegNaar(p, blok.getByText(/^(Hoe wordt uw kantoor vergoed\?|Comment votre bureau est-il rémunéré \?)$/).first());
+        },
+        merk: /Vaste keuzes van uw kantoor|Choix fixes de votre bureau/,
+        nl: 'Voor de analyse schuldsaldoverzekering legt u enkele keuzes één keer vast, zoals de basis van uw advies en hoe uw kantoor vergoed wordt. Ze gelden daarna in elk dossier.',
+        fr: 'Pour l’analyse assurance solde restant dû, vous fixez quelques choix une seule fois, comme la base de votre conseil et la rémunération de votre bureau. Ils valent ensuite dans chaque dossier.' },
+
+      { naam: 'dossier', kop: { nl: 'Maken vanuit het dossier', fr: 'Créer depuis le dossier' },
+        doe: async (p) => {
+          await p.goto(`${BASIS}/credit-files/${await adviesDossier(p)}`); await p.waitForLoadState('networkidle');
+          await klik(p, p.getByRole('tab', { name: /^(Advies|Conseil)$/ }).first());
+          const blok = p.locator('[data-precontractueel]');
+          await blok.waitFor({ timeout: 20000 });
+          // Het hele blok in beeld, met de lijst eronder: de scène gaat over de knoppen én wat ze opleveren.
+          await blok.getByText(/^(Openen|Ouvrir)$/).last().scrollIntoViewIfNeeded(); await p.waitForTimeout(400);
+          await beweegNaar(p, blok.getByText(/^(Bemiddelingsfiche maken|Créer la fiche d.intermédiation)$/).first());
+        },
+        merk: /(Precontractuele documenten|Documents précontractuels)[\s\S]*Lotte Cools/,
+        nl: 'In het dossier, op het tabblad Advies, maakt u de documenten. CreditSoft neemt vanzelf de taal van de eerste aanvrager.',
+        fr: 'Dans le dossier, sous l’onglet Conseil, vous créez les documents. CreditSoft prend automatiquement la langue du premier demandeur.' },
+
+      { naam: 'invullen', kop: { nl: 'De bemiddelingsfiche voorbereiden', fr: 'Préparer la fiche d’intermédiation' },
+        doe: async (p) => {
+          await p.goto(`${BASIS}/credit-files/${await adviesDossier(p)}/precontractueel/bemiddelingsfiche`); await p.waitForLoadState('networkidle');
+          const veld = p.getByText(/^(Doel van het krediet|But du crédit)/).first();
+          await veld.waitFor({ timeout: 20000 }); await beweegNaar(p, veld);
+        },
+        merk: /(In het dossier|Dans le dossier)[\s\S]*(Beroepssituatie|Situation professionnelle)/,
+        nl: 'Voor de bemiddelingsfiche vraagt CreditSoft enkel wat het niet uit het dossier haalt, zoals het doel van het krediet en de beroepssituatie. Wat u bewaart, staat er de volgende keer nog.',
+        fr: 'Pour la fiche d’intermédiation, CreditSoft demande seulement ce qu’il ne trouve pas dans le dossier, comme le but du crédit et la situation professionnelle. Ce que vous enregistrez y sera encore la prochaine fois.' },
+
+      { naam: 'ontbreekt', kop: { nl: 'Wat nog ontbreekt', fr: 'Ce qui manque encore' },
+        doe: async (p) => { await beweegNaar(p, p.getByText(/^(Wat nog ontbreekt|Ce qui manque encore)$/).first()); },
+        merk: /(Wat nog ontbreekt|Ce qui manque encore)[\s\S]*(Maken en laten ondertekenen|Créer et faire signer)/,
+        nl: 'Onderaan leest u wat nog ontbreekt, en waar u dat aanvult. Een fiche op papier kunt u altijd maken. Digitaal ondertekenen kan pas als alles ingevuld is.',
+        fr: 'En bas, vous lisez ce qui manque encore, et où le compléter. Vous pouvez toujours créer une fiche sur papier. La signature électronique n’est possible que si tout est complété.' },
+
+      { naam: 'ondertekenen', kop: { nl: 'Digitaal laten ondertekenen', fr: 'Faire signer en ligne' },
+        // ⚠️ Zonder OKSign-contract MAAKT de knop het document meteen. Eerst dus nakijken dat de kolom Ondertekening er staat.
+        doe: async (p) => {
+          await p.goto(`${BASIS}/credit-files/${await adviesDossier(p)}`); await p.waitForLoadState('networkidle');
+          await klik(p, p.getByRole('tab', { name: /^(Advies|Conseil)$/ }).first());
+          const blok = p.locator('[data-precontractueel]');
+          await blok.filter({ hasText: /Ondertekening|Signature/ }).waitFor({ timeout: 20000 });
+          await klik(p, blok.locator('[data-maak-voorstelling]'));
+          const venster = p.locator('.dxbl-popup').filter({ hasText: /Wie tekent|Qui signe/ }).first();
+          await venster.waitFor({ timeout: 15000 });
+          await beweegNaar(p, venster.getByText(/^(Wie tekent|Qui signe)/).first());
+        },
+        merk: /(Wie tekent|Qui signe)[\s\S]*(Maken en laten ondertekenen|Créer et faire signer)/,
+        nl: 'Heeft uw kantoor een contract met OKSign, dan laat u het document meteen digitaal ondertekenen. U ziet wie tekent, en elke klant krijgt een mail met zijn eigen link.',
+        fr: 'Si votre bureau a un contrat avec OKSign, vous faites signer le document en ligne immédiatement. Vous voyez qui signe, et chaque client reçoit un e-mail avec son propre lien.' },
+
+      { naam: 'bewaard', kop: { nl: 'Alles blijft bij het dossier', fr: 'Tout reste dans le dossier' },
+        doe: async (p) => {
+          await sluitZonderBewaren(p, p.locator('.dxbl-popup').filter({ hasText: /Wie tekent|Qui signe/ }).first());
+          await p.waitForTimeout(600);
+          await beweegNaar(p, p.locator('[data-precontractueel]').getByText(/^(Openen|Ouvrir)$/).first());
+        },
+        merk: /(Gemaakt op|Créé le)[\s\S]*\d{2}\/\d{2}\/\d{4}[\s\S]*Lotte Cools/,
+        nl: 'Elk document blijft bij het dossier, met de datum en wie het maakte. Verandert er iets, dan maakt u een nieuw document en blijft het vorige staan. Zo kunt u altijd tonen wat uw klant kreeg.',
+        fr: 'Chaque document reste dans le dossier, avec la date et son auteur. Si quelque chose change, vous créez un nouveau document et le précédent est conservé. Vous pouvez donc toujours montrer ce que votre client a reçu.' },
+
+      { naam: 'slot', kop: { nl: 'Tot slot', fr: 'Pour conclure' },
+        doe: async (p) => {
+          await p.goto(`${BASIS}/administration/precontractuele-documenten`); await p.waitForLoadState('networkidle');
+          await p.locator('.dxbl-grid tbody tr').filter({ hasText: /NL v\d+ · FR v\d+/ }).nth(2).waitFor({ timeout: 20000 });
+        },
+        merk: /(Bemiddelingsfiche|Fiche d.intermédiation)[\s\S]*NL v\d+ · FR v\d+/,
+        nl: 'U stelt de documenten één keer goed in. Daarna maakt u ze voor elk dossier, met de juiste gegevens en in de juiste taal.',
+        fr: 'Vous réglez les documents une bonne fois. Ensuite, vous les créez pour chaque dossier, avec les bonnes données et dans la bonne langue.' },
     ],
   }],
 

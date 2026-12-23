@@ -511,7 +511,7 @@ bestaat al; dat een latere film eerst gemaakt is, verandert niets aan waar hij h
 | 5 | `documentketen` | klantportaal · document-validation · document-library | 180 s |
 | 6 | `journaal` | journaal/overzicht · gesprekken · taken · bijlagen · mailverkeer | 150 s |
 | 7 | `afspraken` | crm/meetings · online-afspraken | 150 s |
-| 8 | ~~`aanbrengers`~~ ⏸️ **UITGESTELD** | crm/contributors · het aanbrengersportaal | — |
+| 8 | `aanbrengers` *(draaiboek 23/12/2026, nog niet opgenomen)* | crm/contributors · het aanbrengersportaal | ± 150 s |
 | 9 | `commissie-instellen` | commission-schemes · financial-institutions | 120 s |
 | 10 | `commissie-uitbetalen` | commission-statements · commission-forecast · restanten | 180 s |
 | 11 | ~~`fiche-281-50`~~ ✅ **OPGENOMEN IN 10** | credit-management/fiche-281-50 | — |
@@ -521,6 +521,7 @@ bestaat al; dat een latere film eerst gemaakt is, verandert niets aan waar hij h
 | 15 | `mailketen` | kantoorprofiel · sender-addresses · mailverkeer | 120 s |
 | 16 | `klantenportaal` | portaal/index · portaal/overzicht — dóór de ogen van de klant | 120 s |
 | 17 | `na-de-akte` *(opgenomen 23/12/2026)* | after-deed · beheersignalen · herfinanciering — de weg ná de akte | 137 s |
+| 18 | `precontractueel` *(draaiboek 23/12/2026, nog niet opgenomen)* | precontractual-documents: één keer instellen, maken in het dossier, laten ondertekenen | ± 150 s |
 
 ### ✅ Vervallen: `fiche-281-50` als eigen film (01/09/2026)
 Bij het uitschrijven van film 10 (`commissie-uitbetalen`) bleek de fiche 281.50 daar natuurlijk in te
@@ -532,7 +533,13 @@ gebeuren vóór je de documenten opmaakt.
 
 ⚠️ **De handleidingpagina blijft bestaan** en houdt haar eigen beelden — enkel de aparte FILM vervalt.
 
-### ⏸️ Uitgesteld: `aanbrengers` (01/09/2026)
+### Hervat: `aanbrengers` (23/12/2026)
+Dominique vroeg de film op 23/12/2026: *"Kan je een film maken voor punt 1 en punt 2?"* (de aanbrengers met hun portaal, en de
+precontractuele documenten). Het portaal is intussen uitgewerkt en de demo draagt een aanbrenger met tien kantoren, dossiers,
+aangebrachte klanten en borderellen. Het portaal komt in beeld via **Bekijk als aanbrenger**, dus zonder aanmelding als aanbrenger en
+zonder wachtwoord; het voorbeeld kan niets wijzigen.
+
+### Eerder uitgesteld (01/09/2026)
 Dominique: *"Aanbrengers zou ik persoonlijk overlaten nu, daar moet nog een gans luik van uitgewerkt worden
 (portaal)."*
 
