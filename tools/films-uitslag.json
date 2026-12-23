@@ -3,14 +3,14 @@
     "film": "kredietdossiers-basis",
     "taal": "nl-BE",
     "pagina": "credit-management/credit-files",
-    "lengte": 98.64,
+    "lengte": 97.28,
     "uitvoering": "handleiding",
     "routes": [
       "/credit-files",
       "/credit-files/{id}"
     ],
     "app": {
-      "sha": "e9eece41725f951cd1b642ae68498ae088b5ebec",
+      "sha": "7e8e51a88c61b3e249729993bab1773a47322fc5",
       "vuil": false
     },
     "titel": "Het kredietdossier in CreditSoft: van lijst tot journaal",
@@ -20,78 +20,78 @@
     "hoofdstukken": [
       {
         "titel": "De dossierlijst",
-        "start": 2.12,
-        "eind": 9.18
+        "start": 2.06,
+        "eind": 8.89
       },
       {
         "titel": "De kolommen",
-        "start": 11.46,
-        "eind": 17.87
+        "start": 11.15,
+        "eind": 17.43
       },
       {
         "titel": "Zoeken in de lijst",
-        "start": 22.69,
-        "eind": 27.71
+        "start": 22.26,
+        "eind": 27.18
       },
       {
         "titel": "Een dossier openen",
-        "start": 30.94,
-        "eind": 32.85
+        "start": 30.41,
+        "eind": 32.17
       },
       {
         "titel": "De dossiergegevens",
-        "start": 34.76,
-        "eind": 42.98
+        "start": 34.08,
+        "eind": 42.07
       },
       {
         "titel": "De kredietaanvragers",
-        "start": 45.25,
-        "eind": 51.33
+        "start": 44.39,
+        "eind": 50.33
       },
       {
         "titel": "Het pand",
-        "start": 55.73,
-        "eind": 64.27
+        "start": 54.74,
+        "eind": 63.06
       },
       {
         "titel": "De gevraagde documenten",
-        "start": 68.66,
-        "eind": 74.14
+        "start": 67.59,
+        "eind": 72.82
       },
       {
         "titel": "Het journaal",
-        "start": 76.83,
-        "eind": 83.51
+        "start": 76.3,
+        "eind": 82.77
       },
       {
         "titel": "Het commissieschema",
-        "start": 87.09,
-        "eind": 91.5
+        "start": 86.63,
+        "eind": 90.87
       },
       {
         "titel": "Tot slot",
-        "start": 93.41,
-        "eind": 96.75
+        "start": 92.1,
+        "eind": 95.35
       }
     ],
     "gepubliceerdOp": "2026-11-28T18:39:21.87",
     "thumbnail": "https://vz-dc03dc92-718.b-cdn.net/af722b3f-d330-407f-9633-fea3ac5b0e16/thumbnail.jpg",
     "embed": "https://iframe.mediadelivery.net/embed/741183/af722b3f-d330-407f-9633-fea3ac5b0e16",
     "vorigeGuid": "8c283ed9-407e-4088-968e-430018e96584",
-    "gepubliceerdeHash": "f1bfd81d0d0f4be1"
+    "tekst": "nl"
   },
   "kredietdossiers-basis-fr": {
     "film": "kredietdossiers-basis",
     "taal": "fr-BE",
     "pagina": "credit-management/credit-files",
-    "lengte": 92.28,
+    "lengte": 87.84,
     "uitvoering": "handleiding",
     "routes": [
       "/credit-files",
       "/credit-files/{id}"
     ],
     "app": {
-      "sha": "e9eece41725f951cd1b642ae68498ae088b5ebec",
+      "sha": "7e8e51a88c61b3e249729993bab1773a47322fc5",
       "vuil": false
     },
     "titel": "Le dossier de crédit dans CreditSoft : de la liste au journal",
@@ -101,65 +101,65 @@
     "hoofdstukken": [
       {
         "titel": "La liste des dossiers",
-        "start": 2.08,
-        "eind": 7.79
+        "start": 2.22,
+        "eind": 7.6
       },
       {
         "titel": "Les colonnes",
-        "start": 10.07,
-        "eind": 15.65
+        "start": 9.88,
+        "eind": 15.1
       },
       {
         "titel": "Rechercher dans la liste",
-        "start": 20.45,
-        "eind": 24.58
+        "start": 20.06,
+        "eind": 23.84
       },
       {
         "titel": "Ouvrir un dossier",
-        "start": 27.73,
-        "eind": 29.41
+        "start": 27.12,
+        "eind": 28.41
       },
       {
         "titel": "Les données du dossier",
-        "start": 31.32,
-        "eind": 38.29
+        "start": 30.32,
+        "eind": 36.93
       },
       {
         "titel": "Les demandeurs de crédit",
-        "start": 40.56,
-        "eind": 46.37
+        "start": 39.22,
+        "eind": 44.77
       },
       {
         "titel": "Le bien",
-        "start": 50.76,
-        "eind": 59.39
+        "start": 49.16,
+        "eind": 57.47
       },
       {
         "titel": "Les documents demandés",
-        "start": 63.78,
-        "eind": 68.75
+        "start": 61.87,
+        "eind": 66.48
       },
       {
         "titel": "Le journal",
-        "start": 71.46,
-        "eind": 77.64
+        "start": 69.29,
+        "eind": 74.93
       },
       {
         "titel": "Le schéma de commission",
-        "start": 81.16,
-        "eind": 85.43
+        "start": 78.42,
+        "eind": 82.17
       },
       {
         "titel": "Pour conclure",
-        "start": 87.34,
-        "eind": 90.36
+        "start": 83.31,
+        "eind": 85.94
       }
     ],
     "gepubliceerdOp": "2026-11-28T18:39:36.164",
     "thumbnail": "https://vz-dc03dc92-718.b-cdn.net/88902823-b1dc-4363-b360-84ede8460ad6/thumbnail.jpg",
     "embed": "https://iframe.mediadelivery.net/embed/741183/88902823-b1dc-4363-b360-84ede8460ad6",
     "vorigeGuid": "276bd7b5-654d-4972-b1a0-d97a7265e1a2",
-    "gepubliceerdeHash": "43880b82fccbd1ad"
+    "tekst": "fr"
   },
   "kredietdossiers-basis-website-nl": {
     "film": "kredietdossiers-basis",
@@ -696,14 +696,14 @@
     "film": "relaties",
     "taal": "nl-BE",
     "pagina": "crm/relations",
-    "lengte": 161.69,
+    "lengte": 158.54,
     "uitvoering": "handleiding",
     "routes": [
       "/crm/relaties",
       "/crm/relaties/{id}"
     ],
     "app": {
-      "sha": "e9eece41725f951cd1b642ae68498ae088b5ebec",
+      "sha": "7e8e51a88c61b3e249729993bab1773a47322fc5",
       "vuil": false
     },
     "titel": "Relaties in CreditSoft: de fiche waar alles aan hangt",
@@ -713,78 +713,78 @@
     "hoofdstukken": [
       {
         "titel": "De relatielijst",
-        "start": 3.6,
-        "eind": 12.47
+        "start": 3.56,
+        "eind": 12.2
       },
       {
         "titel": "Zoeken in de lijst",
-        "start": 17.87,
-        "eind": 27.11
+        "start": 17.56,
+        "eind": 26.54
       },
       {
         "titel": "Een fiche openen",
-        "start": 32.21,
-        "eind": 41.5
+        "start": 31.25,
+        "eind": 40.25
       },
       {
         "titel": "De algemene gegevens",
-        "start": 44.98,
-        "eind": 57.34
+        "start": 43.71,
+        "eind": 55.87
       },
       {
         "titel": "De documenttaal",
-        "start": 61.06,
-        "eind": 71.23
+        "start": 59.55,
+        "eind": 69.5
       },
       {
         "titel": "Bijkomende gegevens",
-        "start": 75.3,
-        "eind": 83.61
+        "start": 73.6,
+        "eind": 81.64
       },
       {
         "titel": "De gevraagde documenten",
-        "start": 88.12,
-        "eind": 101.21
+        "start": 86.1,
+        "eind": 98.99
       },
       {
         "titel": "De kredietdossiers",
-        "start": 105.5,
-        "eind": 115.35
+        "start": 103.25,
+        "eind": 112.95
       },
       {
         "titel": "Het journaal",
-        "start": 122.02,
-        "eind": 135.53
+        "start": 119.65,
+        "eind": 132.92
       },
       {
         "titel": "Twee fiches samenvoegen",
-        "start": 141.66,
-        "eind": 151.13
+        "start": 138.87,
+        "eind": 148.09
       },
       {
         "titel": "Tot slot",
-        "start": 153.85,
-        "eind": 159.19
+        "start": 150.81,
+        "eind": 156.03
       }
     ],
     "gepubliceerdOp": "2026-11-28T18:41:58.596",
     "thumbnail": "https://vz-dc03dc92-718.b-cdn.net/334af070-136c-4f62-b2bb-01cf417f4f5a/thumbnail.jpg",
     "embed": "https://iframe.mediadelivery.net/embed/741183/334af070-136c-4f62-b2bb-01cf417f4f5a",
     "vorigeGuid": "d70c8803-2ba1-4e22-a05e-d9a43d6ba7ec",
-    "gepubliceerdeHash": "00a41cd16837079a"
+    "tekst": "nl"
   },
   "relaties-fr": {
     "film": "relaties",
     "taal": "fr-BE",
     "pagina": "crm/relations",
-    "lengte": 150.79,
+    "lengte": 146.8,
     "uitvoering": "handleiding",
     "routes": [
       "/crm/relaties",
       "/crm/relaties/{id}"
     ],
     "app": {
-      "sha": "e9eece41725f951cd1b642ae68498ae088b5ebec",
+      "sha": "7e8e51a88c61b3e249729993bab1773a47322fc5",
       "vuil": false
     },
     "titel": "Les relations dans CreditSoft : la fiche à laquelle tout se rattache",
@@ -795,64 +795,64 @@
       {
         "titel": "La liste des relations",
         "start": 3.53,
-        "eind": 11.48
+        "eind": 10.96
       },
       {
         "titel": "Rechercher dans la liste",
-        "start": 16.89,
-        "eind": 26.09
+        "start": 16.4,
+        "eind": 24.91
       },
       {
         "titel": "Ouvrir une fiche",
-        "start": 30.61,
-        "eind": 39.15
+        "start": 29.56,
+        "eind": 37.6
       },
       {
         "titel": "Les données générales",
-        "start": 42.63,
-        "eind": 52.7
+        "start": 41.06,
+        "eind": 50.81
       },
       {
         "titel": "La langue des documents",
-        "start": 56.36,
-        "eind": 66.77
+        "start": 54.48,
+        "eind": 64.55
       },
       {
         "titel": "Données complémentaires",
-        "start": 70.84,
-        "eind": 79.11
+        "start": 68.62,
+        "eind": 76.57
       },
       {
         "titel": "Les documents demandés",
-        "start": 83.61,
-        "eind": 95.04
+        "start": 81.06,
+        "eind": 92.08
       },
       {
         "titel": "Les dossiers de crédit",
-        "start": 99.32,
-        "eind": 107.86
+        "start": 96.38,
+        "eind": 104.62
       },
       {
         "titel": "Le journal",
-        "start": 114.55,
-        "eind": 126.15
+        "start": 111.25,
+        "eind": 122.18
       },
       {
         "titel": "Fusionner deux fiches",
-        "start": 132.2,
-        "eind": 140.09
+        "start": 128.96,
+        "eind": 136.51
       },
       {
         "titel": "Pour conclure",
-        "start": 142.8,
-        "eind": 148.28
+        "start": 139.23,
+        "eind": 144.3
       }
     ],
     "gepubliceerdOp": "2026-11-28T18:42:07.896",
     "thumbnail": "https://vz-dc03dc92-718.b-cdn.net/5b499f93-75df-4614-97d3-0a068d6d3147/thumbnail.jpg",
     "embed": "https://iframe.mediadelivery.net/embed/741183/5b499f93-75df-4614-97d3-0a068d6d3147",
     "vorigeGuid": "9b4993c7-2ce6-4b6d-89d6-baee8459e8fa",
-    "gepubliceerdeHash": "f3e444cce386ffcf"
+    "tekst": "fr"
   },
   "leads-nl": {
     "film": "leads",
@@ -2062,14 +2062,14 @@
     "film": "lijsten-en-rapporten",
     "taal": "nl-BE",
     "pagina": "credit-management/filteren-in-lijsten",
-    "lengte": 136.37,
+    "lengte": 134.02,
     "uitvoering": "handleiding",
     "routes": [
       "/credit-files/overview",
       "/rapporten"
     ],
     "app": {
-      "sha": "e9eece41725f951cd1b642ae68498ae088b5ebec",
+      "sha": "7e8e51a88c61b3e249729993bab1773a47322fc5",
       "vuil": false
     },
     "titel": "Lijsten en rapporten: zoeken, filteren en meenemen",
@@ -2079,68 +2079,68 @@
     "hoofdstukken": [
       {
         "titel": "Het globaal overzicht",
-        "start": 4.87,
-        "eind": 16.85
+        "start": 4.88,
+        "eind": 16.64
       },
       {
         "titel": "De keuzelijsten bovenaan",
-        "start": 21,
-        "eind": 34.88
+        "start": 20.73,
+        "eind": 34.37
       },
       {
         "titel": "Het trechtertje",
-        "start": 39.98,
-        "eind": 49.41
+        "start": 39.46,
+        "eind": 48.72
       },
       {
         "titel": "Toepassen",
-        "start": 53.42,
-        "eind": 61.78
+        "start": 52.74,
+        "eind": 60.92
       },
       {
         "titel": "Groeperen",
-        "start": 66.63,
-        "eind": 75.82
+        "start": 65.68,
+        "eind": 74.65
       },
       {
         "titel": "Afdrukken en exporteren",
-        "start": 79.99,
-        "eind": 89.84
+        "start": 78.74,
+        "eind": 88.34
       },
       {
         "titel": "De rapporten",
-        "start": 94.46,
-        "eind": 102.31
+        "start": 92.96,
+        "eind": 100.52
       },
       {
         "titel": "Kiezen wat u nodig heeft",
-        "start": 106.48,
-        "eind": 119.58
+        "start": 104.69,
+        "eind": 117.53
       },
       {
         "titel": "Tot slot",
-        "start": 124.44,
-        "eind": 133.86
+        "start": 122.28,
+        "eind": 131.52
       }
     ],
     "gepubliceerdOp": "2026-11-28T18:46:19.589",
     "thumbnail": "https://vz-dc03dc92-718.b-cdn.net/42f81ae2-1ec4-4d5c-a10e-a6f2521ff5cb/thumbnail.jpg",
     "embed": "https://iframe.mediadelivery.net/embed/741183/42f81ae2-1ec4-4d5c-a10e-a6f2521ff5cb",
     "vorigeGuid": "c8456ec5-5ef0-4188-bd2b-b578ddd1be3a",
-    "gepubliceerdeHash": "1bbe19b1f6cd139c"
+    "tekst": "nl"
   },
   "lijsten-en-rapporten-fr": {
     "film": "lijsten-en-rapporten",
     "taal": "fr-BE",
     "pagina": "credit-management/filteren-in-lijsten",
-    "lengte": 132.08,
+    "lengte": 128.45,
     "uitvoering": "handleiding",
     "routes": [
       "/credit-files/overview",
       "/rapporten"
     ],
     "app": {
-      "sha": "e9eece41725f951cd1b642ae68498ae088b5ebec",
+      "sha": "7e8e51a88c61b3e249729993bab1773a47322fc5",
       "vuil": false
     },
     "titel": "Listes et rapports : chercher, filtrer et emporter",
@@ -2150,55 +2150,55 @@
     "hoofdstukken": [
       {
         "titel": "L’aperçu global",
-        "start": 4.81,
-        "eind": 15.86
+        "start": 4.87,
+        "eind": 15.57
       },
       {
         "titel": "Les listes déroulantes du haut",
-        "start": 20,
-        "eind": 32.17
+        "start": 19.69,
+        "eind": 31.45
       },
       {
         "titel": "L’entonnoir",
-        "start": 37.26,
-        "eind": 45.9
+        "start": 36.55,
+        "eind": 44.83
       },
       {
         "titel": "Appliquer",
-        "start": 49.95,
-        "eind": 59.01
+        "start": 48.82,
+        "eind": 57.39
       },
       {
         "titel": "Regrouper",
-        "start": 63.83,
-        "eind": 72.56
+        "start": 62.18,
+        "eind": 70.6
       },
       {
         "titel": "Imprimer et exporter",
-        "start": 76.68,
-        "eind": 85.14
+        "start": 74.72,
+        "eind": 82.56
       },
       {
         "titel": "Les rapports",
-        "start": 89.79,
-        "eind": 97.4
+        "start": 87.25,
+        "eind": 94.36
       },
       {
         "titel": "Choisir ce dont vous avez besoin",
-        "start": 101.58,
-        "eind": 113.89
+        "start": 98.51,
+        "eind": 110.48
       },
       {
         "titel": "Pour conclure",
-        "start": 118.85,
-        "eind": 129.58
+        "start": 115.52,
+        "eind": 125.95
       }
     ],
     "gepubliceerdOp": "2026-11-28T18:46:34.43",
     "thumbnail": "https://vz-dc03dc92-718.b-cdn.net/99bc9b24-b165-4734-a0e7-54531b3c011e/thumbnail.jpg",
     "embed": "https://iframe.mediadelivery.net/embed/741183/99bc9b24-b165-4734-a0e7-54531b3c011e",
     "vorigeGuid": "ad0ca299-e642-465c-98a4-2d44cf584008",
-    "gepubliceerdeHash": "169070b87bb9e5a0"
+    "tekst": "fr"
   },
   "mailketen-nl": {
     "film": "mailketen",
