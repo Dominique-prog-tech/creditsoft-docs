@@ -16,7 +16,7 @@
     "titel": "Het kredietdossier in CreditSoft: van lijst tot journaal",
     "omschrijving": "Een rondleiding door het kredietdossier: de lijst filteren en doorzoeken, een dossier openen, de dossiergegevens, de kredietaanvragers, het pand, de gevraagde documenten, en het journaal met de taken, notities, gesprekken en commissieschema’s die bij dat ene dossier horen.",
     "hash": "f1bfd81d0d0f4be1",
-    "guid": "af722b3f-d330-407f-9633-fea3ac5b0e16",
+    "guid": "67d02d2a-9212-4c42-bd09-1737c16b9803",
     "hoofdstukken": [
       {
         "titel": "De dossierlijst",
@@ -74,11 +74,15 @@
         "eind": 95.35
       }
     ],
-    "gepubliceerdOp": "2026-11-28T18:39:21.87",
-    "thumbnail": "https://vz-dc03dc92-718.b-cdn.net/af722b3f-d330-407f-9633-fea3ac5b0e16/thumbnail.jpg",
-    "embed": "https://iframe.mediadelivery.net/embed/741183/af722b3f-d330-407f-9633-fea3ac5b0e16",
-    "vorigeGuid": "8c283ed9-407e-4088-968e-430018e96584",
-    "tekst": "nl"
+    "gepubliceerdOp": "2026-12-23T05:29:10.915",
+    "thumbnail": "https://vz-dc03dc92-718.b-cdn.net/67d02d2a-9212-4c42-bd09-1737c16b9803/thumbnail.jpg",
+    "embed": "https://iframe.mediadelivery.net/embed/741183/67d02d2a-9212-4c42-bd09-1737c16b9803",
+    "vorigeGuid": "af722b3f-d330-407f-9633-fea3ac5b0e16",
+    "tekst": "nl",
+    "gepubliceerdeHash": "f1bfd81d0d0f4be1",
+    "opTeRuimen": [
+      "8c283ed9-407e-4088-968e-430018e96584"
+    ]
   },
   "kredietdossiers-basis-fr": {
     "film": "kredietdossiers-basis",
@@ -97,7 +101,7 @@
     "titel": "Le dossier de crédit dans CreditSoft : de la liste au journal",
     "omschrijving": "Une visite guidée du dossier de crédit : filtrer et rechercher dans la liste, ouvrir un dossier, les données du dossier, les demandeurs de crédit, le bien, les documents demandés, et le journal avec les tâches, notes, appels et schémas de commission liés à ce dossier.",
     "hash": "43880b82fccbd1ad",
-    "guid": "88902823-b1dc-4363-b360-84ede8460ad6",
+    "guid": "bdcfd74a-745a-45c9-ad32-4a57c0d23391",
     "hoofdstukken": [
       {
         "titel": "La liste des dossiers",
@@ -155,11 +159,15 @@
         "eind": 85.94
       }
     ],
-    "gepubliceerdOp": "2026-11-28T18:39:36.164",
-    "thumbnail": "https://vz-dc03dc92-718.b-cdn.net/88902823-b1dc-4363-b360-84ede8460ad6/thumbnail.jpg",
-    "embed": "https://iframe.mediadelivery.net/embed/741183/88902823-b1dc-4363-b360-84ede8460ad6",
-    "vorigeGuid": "276bd7b5-654d-4972-b1a0-d97a7265e1a2",
-    "tekst": "fr"
+    "gepubliceerdOp": "2026-12-23T05:30:22.229",
+    "thumbnail": "https://vz-dc03dc92-718.b-cdn.net/bdcfd74a-745a-45c9-ad32-4a57c0d23391/thumbnail.jpg",
+    "embed": "https://iframe.mediadelivery.net/embed/741183/bdcfd74a-745a-45c9-ad32-4a57c0d23391",
+    "vorigeGuid": "88902823-b1dc-4363-b360-84ede8460ad6",
+    "tekst": "fr",
+    "gepubliceerdeHash": "43880b82fccbd1ad",
+    "opTeRuimen": [
+      "276bd7b5-654d-4972-b1a0-d97a7265e1a2"
+    ]
   },
   "kredietdossiers-basis-website-nl": {
     "film": "kredietdossiers-basis",
@@ -709,7 +717,7 @@
     "titel": "Relaties in CreditSoft: de fiche waar alles aan hangt",
     "omschrijving": "De relatiefiche van dichtbij: de lijst doorzoeken, een fiche openen, de algemene en bijkomende gegevens, de documenttaal die bepaalt in welke taal uw klant post krijgt, de gevraagde documenten met hun drie toestanden, de kredietdossiers van die klant, en het journaal met notities en gesprekken. Plus het samenvoegen van twee fiches die dezelfde persoon blijken te zijn.",
     "hash": "00a41cd16837079a",
-    "guid": "334af070-136c-4f62-b2bb-01cf417f4f5a",
+    "guid": "2c3e279a-b759-4294-8ac9-1f6dd0659971",
     "hoofdstukken": [
       {
         "titel": "De relatielijst",
@@ -767,11 +775,15 @@
         "eind": 156.03
       }
     ],
-    "gepubliceerdOp": "2026-11-28T18:41:58.596",
-    "thumbnail": "https://vz-dc03dc92-718.b-cdn.net/334af070-136c-4f62-b2bb-01cf417f4f5a/thumbnail.jpg",
-    "embed": "https://iframe.mediadelivery.net/embed/741183/334af070-136c-4f62-b2bb-01cf417f4f5a",
-    "vorigeGuid": "d70c8803-2ba1-4e22-a05e-d9a43d6ba7ec",
-    "tekst": "nl"
+    "gepubliceerdOp": "2026-12-23T05:27:22.287",
+    "thumbnail": "https://vz-dc03dc92-718.b-cdn.net/2c3e279a-b759-4294-8ac9-1f6dd0659971/thumbnail.jpg",
+    "embed": "https://iframe.mediadelivery.net/embed/741183/2c3e279a-b759-4294-8ac9-1f6dd0659971",
+    "vorigeGuid": "334af070-136c-4f62-b2bb-01cf417f4f5a",
+    "tekst": "nl",
+    "gepubliceerdeHash": "00a41cd16837079a",
+    "opTeRuimen": [
+      "d70c8803-2ba1-4e22-a05e-d9a43d6ba7ec"
+    ]
   },
   "relaties-fr": {
     "film": "relaties",
@@ -790,7 +802,7 @@
     "titel": "Les relations dans CreditSoft : la fiche à laquelle tout se rattache",
     "omschrijving": "La fiche de relation de près : parcourir la liste, ouvrir une fiche, les données générales et complémentaires, la langue des documents qui détermine dans quelle langue votre client reçoit son courrier, les documents demandés avec leurs trois statuts, les dossiers de crédit de ce client, et le journal avec les notes et les appels. Ainsi que la fusion de deux fiches.",
     "hash": "f3e444cce386ffcf",
-    "guid": "5b499f93-75df-4614-97d3-0a068d6d3147",
+    "guid": "b9aead68-659b-45a5-94b8-a29f6dba2ea8",
     "hoofdstukken": [
       {
         "titel": "La liste des relations",
@@ -848,11 +860,15 @@
         "eind": 144.3
       }
     ],
-    "gepubliceerdOp": "2026-11-28T18:42:07.896",
-    "thumbnail": "https://vz-dc03dc92-718.b-cdn.net/5b499f93-75df-4614-97d3-0a068d6d3147/thumbnail.jpg",
-    "embed": "https://iframe.mediadelivery.net/embed/741183/5b499f93-75df-4614-97d3-0a068d6d3147",
-    "vorigeGuid": "9b4993c7-2ce6-4b6d-89d6-baee8459e8fa",
-    "tekst": "fr"
+    "gepubliceerdOp": "2026-12-23T05:28:18.432",
+    "thumbnail": "https://vz-dc03dc92-718.b-cdn.net/b9aead68-659b-45a5-94b8-a29f6dba2ea8/thumbnail.jpg",
+    "embed": "https://iframe.mediadelivery.net/embed/741183/b9aead68-659b-45a5-94b8-a29f6dba2ea8",
+    "vorigeGuid": "5b499f93-75df-4614-97d3-0a068d6d3147",
+    "tekst": "fr",
+    "gepubliceerdeHash": "f3e444cce386ffcf",
+    "opTeRuimen": [
+      "9b4993c7-2ce6-4b6d-89d6-baee8459e8fa"
+    ]
   },
   "leads-nl": {
     "film": "leads",
@@ -2075,7 +2091,7 @@
     "titel": "Lijsten en rapporten: zoeken, filteren en meenemen",
     "omschrijving": "Elke lijst in CreditSoft werkt hetzelfde, en dit is hoe u ze naar uw hand zet: de keuzelijsten bovenaan, het trechtertje op een kolomkop, groeperen door een kolom te verslepen, en wat u meeneemt. Afdrukken en exporteren volgen altijd uw filters. Plus de negen rapporten, waar u een periode kiest en een voorbeeld krijgt dat u kan downloaden of doorsturen.",
     "hash": "1bbe19b1f6cd139c",
-    "guid": "42f81ae2-1ec4-4d5c-a10e-a6f2521ff5cb",
+    "guid": "e2db9a6f-e249-4dcb-9016-5fc11a81db66",
     "hoofdstukken": [
       {
         "titel": "Het globaal overzicht",
@@ -2123,11 +2139,15 @@
         "eind": 131.52
       }
     ],
-    "gepubliceerdOp": "2026-11-28T18:46:19.589",
-    "thumbnail": "https://vz-dc03dc92-718.b-cdn.net/42f81ae2-1ec4-4d5c-a10e-a6f2521ff5cb/thumbnail.jpg",
-    "embed": "https://iframe.mediadelivery.net/embed/741183/42f81ae2-1ec4-4d5c-a10e-a6f2521ff5cb",
-    "vorigeGuid": "c8456ec5-5ef0-4188-bd2b-b578ddd1be3a",
-    "tekst": "nl"
+    "gepubliceerdOp": "2026-12-23T05:25:46.551",
+    "thumbnail": "https://vz-dc03dc92-718.b-cdn.net/e2db9a6f-e249-4dcb-9016-5fc11a81db66/thumbnail.jpg",
+    "embed": "https://iframe.mediadelivery.net/embed/741183/e2db9a6f-e249-4dcb-9016-5fc11a81db66",
+    "vorigeGuid": "42f81ae2-1ec4-4d5c-a10e-a6f2521ff5cb",
+    "tekst": "nl",
+    "gepubliceerdeHash": "1bbe19b1f6cd139c",
+    "opTeRuimen": [
+      "c8456ec5-5ef0-4188-bd2b-b578ddd1be3a"
+    ]
   },
   "lijsten-en-rapporten-fr": {
     "film": "lijsten-en-rapporten",
@@ -2146,7 +2166,7 @@
     "titel": "Listes et rapports : chercher, filtrer et emporter",
     "omschrijving": "Toutes les listes de CreditSoft fonctionnent de la même manière, et voici comment les adapter : les listes déroulantes du haut, l’entonnoir sur un en-tête de colonne, le regroupement en déplaçant une colonne, et ce que vous emportez. L’impression et l’export suivent toujours vos filtres. Ainsi que les neuf rapports, où vous choisissez une période et obtenez un aperçu.",
     "hash": "169070b87bb9e5a0",
-    "guid": "99bc9b24-b165-4734-a0e7-54531b3c011e",
+    "guid": "4623eb12-9f0a-43de-94b1-82384905f78d",
     "hoofdstukken": [
       {
         "titel": "L’aperçu global",
@@ -2194,11 +2214,15 @@
         "eind": 125.95
       }
     ],
-    "gepubliceerdOp": "2026-11-28T18:46:34.43",
-    "thumbnail": "https://vz-dc03dc92-718.b-cdn.net/99bc9b24-b165-4734-a0e7-54531b3c011e/thumbnail.jpg",
-    "embed": "https://iframe.mediadelivery.net/embed/741183/99bc9b24-b165-4734-a0e7-54531b3c011e",
-    "vorigeGuid": "ad0ca299-e642-465c-98a4-2d44cf584008",
-    "tekst": "fr"
+    "gepubliceerdOp": "2026-12-23T05:26:38.697",
+    "thumbnail": "https://vz-dc03dc92-718.b-cdn.net/4623eb12-9f0a-43de-94b1-82384905f78d/thumbnail.jpg",
+    "embed": "https://iframe.mediadelivery.net/embed/741183/4623eb12-9f0a-43de-94b1-82384905f78d",
+    "vorigeGuid": "99bc9b24-b165-4734-a0e7-54531b3c011e",
+    "tekst": "fr",
+    "gepubliceerdeHash": "169070b87bb9e5a0",
+    "opTeRuimen": [
+      "ad0ca299-e642-465c-98a4-2d44cf584008"
+    ]
   },
   "mailketen-nl": {
     "film": "mailketen",
