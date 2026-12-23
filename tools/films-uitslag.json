@@ -3600,7 +3600,7 @@
     "titel": "Na de akte: geen klant en geen kans vergeten",
     "omschrijving": "Wat na de akte nog open staat op één lijst, de taken die CreditSoft zelf klaarzet voor een renteherziening of een jaarlijkse check, en de klanten voor wie herfinancieren de moeite loont",
     "hash": "c4529c07160b8643",
-    "guid": null,
+    "guid": "8fa85db2-514d-4131-b768-64861b4f899a",
     "hoofdstukken": [
       {
         "titel": "De lijst Na de akte",
@@ -3652,7 +3652,11 @@
         "start": 128.46,
         "eind": 134.4
       }
-    ]
+    ],
+    "thumbnail": "https://vz-dc03dc92-718.b-cdn.net/8fa85db2-514d-4131-b768-64861b4f899a/thumbnail.jpg",
+    "gepubliceerdOp": "2026-12-23T05:46:44.73",
+    "gepubliceerdeHash": "c4529c07160b8643",
+    "embed": "https://iframe.mediadelivery.net/embed/741183/8fa85db2-514d-4131-b768-64861b4f899a"
   },
   "na-de-akte-fr": {
     "film": "na-de-akte",
@@ -3674,7 +3678,7 @@
     "titel": "Après l’acte : aucun client ni aucune opportunité oubliés",
     "omschrijving": "Ce qui reste ouvert après l’acte sur une liste, les tâches que CreditSoft prépare pour une révision du taux ou un contrôle annuel, et les clients qui ont intérêt à refinancer",
     "hash": "d28ed1832d9b7871",
-    "guid": null,
+    "guid": "cc373787-c1c1-49bc-82a0-954bfab09d55",
     "hoofdstukken": [
       {
         "titel": "La liste Après l’acte",
@@ -3726,6 +3730,10 @@
         "start": 122.21,
         "eind": 128.23
       }
-    ]
+    ],
+    "thumbnail": "https://vz-dc03dc92-718.b-cdn.net/cc373787-c1c1-49bc-82a0-954bfab09d55/thumbnail.jpg",
+    "gepubliceerdOp": "2026-12-23T05:47:58.862",
+    "gepubliceerdeHash": "d28ed1832d9b7871",
+    "embed": "https://iframe.mediadelivery.net/embed/741183/cc373787-c1c1-49bc-82a0-954bfab09d55"
   }
 }
