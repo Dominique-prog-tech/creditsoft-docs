@@ -208,7 +208,8 @@ l'onglet, ce sont les montants enregistrés qui figurent.
 
 Sous l'achat figurent deux champs qui déterminent ensemble les droits d'enregistrement : **Seule habitation
 propre** (*Oui*, *Non* ou *Inconnu*) et la **Date du compromis**. Le taux réduit ne vaut que pour la seule
-habitation propre, et en Flandre la date du compromis compte à partir de 2027.
+habitation propre. En Flandre, il est de 2 % pour un compromis jusqu'au 31 décembre 2026 inclus, et de 3 % pour un
+compromis à partir du 1er janvier 2027. C'est la date du compromis qui compte, même si l'acte n'est passé que plus tard.
 
 #### Estimer les frais d'achat
 
@@ -252,8 +253,8 @@ terrain, pour un bien à l'étranger, pour un objet que l'estimation ne connaît
     l'estimation calcule avec ce crédit plus élevé, adaptez le crédit dans la fenêtre.
 
 !!! info "Le décompte du notaire fait foi"
-    Ceci est une estimation de CreditSoft. Une remarque l'accompagne parfois, par exemple que le taux réduit flamand
-    pourrait changer pour un compromis à partir de 2027.
+    Ceci est une estimation de CreditSoft. Une remarque l'accompagne parfois. Pour une seule habitation propre en
+    Flandre, elle indique par exemple si le calcul applique 2 % ou 3 %, et la différence avec l'autre taux.
 
 ### Demandeurs de crédit
 

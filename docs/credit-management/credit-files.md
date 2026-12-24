@@ -205,8 +205,9 @@ uw eigen inbreng, en ze rekenen meteen mee wanneer u een bedrag wijzigt. Het gev
 investering min de eigen inbreng. Zolang u op het tabblad niets wijzigt, staan er de bewaarde bedragen.
 
 Onder de aankoop staan twee velden die samen het verkooprecht bepalen: **Enige eigen woning** (*Ja*, *Nee* of
-*Onbekend*) en de **Datum compromis**. Het verlaagde tarief geldt enkel voor de enige eigen woning, en in
-Vlaanderen telt vanaf 2027 de datum van het compromis.
+*Onbekend*) en de **Datum compromis**. Het verlaagde tarief geldt enkel voor de enige eigen woning. In
+Vlaanderen is dat 2 % voor een compromis tot en met 31 december 2026, en 3 % voor een compromis vanaf 1 januari 2027.
+De datum van het compromis telt, ook als de akte pas later volgt.
 
 #### De aankoopkosten ramen
 
@@ -250,8 +251,8 @@ kosten dan zelf in.
     hogere krediet rekent, pas het krediet dan aan in het venster.
 
 !!! info "De afrekening van de notaris geldt"
-    Dit is een raming van CreditSoft. Soms staat er een melding bij, bijvoorbeeld dat het verlaagde Vlaamse tarief
-    voor een compromis vanaf 2027 kan wijzigen.
+    Dit is een raming van CreditSoft. Soms staat er een melding bij. Bij een enige eigen woning in
+    Vlaanderen zegt ze bijvoorbeeld of er met 2 % of met 3 % gerekend is, en hoeveel het andere tarief scheelt.
 
 ### Kredietaanvragers
 
