@@ -1,111 +1,103 @@
 ---
-title: Handleiding voor kredietmakelaars
 hide:
   - navigation
   - toc
+title: Handleiding voor kredietmakelaars
+# Per tabblad van het menu één zin. De lijst met pagina's komt vanzelf uit het menu (_appkit/tools/docs-site/onthaal_onderwerpen.py).
+onderwerpen:
+  "Aan de slag":
+    icoon: rocket-launch-outline
+    zin: "Uw weg vinden in het scherm, zoeken, werken met lijsten, en CreditSoft op uw telefoon en in Outlook."
+  "Journaal":
+    icoon: notebook-outline
+    zin: "Alles wat rond een fiche gebeurt: taken, notities, gesprekken, bijlagen en mails."
+  "Kredieten":
+    icoon: file-document-outline
+    zin: "Het kredietdossier van aanvraag tot na de akte, met advies, simulatie, ondertekening en borderel."
+  "Lijsten":
+    icoon: format-list-checks
+    zin: "Taken, schattingen, verzekeringen, contracten en commissies, over al uw dossiers heen."
+  "Facturatie":
+    icoon: receipt-text-outline
+    zin: "De facturen en creditnota's van uw kantoor, en de dossiers die nog te factureren zijn."
+  "Relatiebeheer":
+    icoon: account-group-outline
+    zin: "Leads, relaties, professionals en aanbrengers, met uw afspraken."
+  "Aanbrengersportaal":
+    icoon: account-tie-outline
+    zin: "Wat uw aanbrengers zelf zien wanneer ze aanmelden: hun dossiers, commissies en afrekeningen."
+  "Beheer":
+    icoon: cog-outline
+    zin: "De bedrijfsfiche, gebruikers en rollen, mailsjablonen, commissies en keuzelijsten."
+  "Video's":
+    icoon: play-circle-outline
+    kort: true
+    zin: "De instructiefilms van deze handleiding op één plaats."
 ---
 
-<div class="cs-onthaal" markdown>
-<div class="cs-onthaal__tekst" markdown>
+<div class="onthaal" markdown>
+<div class="onthaal__tekst" markdown>
 
 # Elk kredietdossier van aanvraag tot commissie
 
-CreditSoft brengt uw dossiers, aanvragers, panden, documenten en commissies samen
-in één toepassing. Wat u vandaag in mappen, mails en rekenbladen bijhoudt, staat
-hier bij het dossier waar het thuishoort.
+De handleiding van CreditSoft. Elke pagina beschrijft wat u op uw scherm ziet: van de eerste aanvraag tot de akte, de commissie en de opvolging nadien.
 
-<div class="cs-knoppen" markdown>
-[Aan de slag](getting-started/navigatie.md){ .cs-knop .cs-knop--vol }
-[Alle onderwerpen](#alle-onderwerpen){ .cs-knop .cs-knop--rand }
+<button class="onthaal__zoek" type="button" onclick="document.querySelector('.md-search__input').focus()">Waar zoekt u naar?</button>
+
+<div class="onthaal__knoppen" markdown>
+
+[Aan de slag](getting-started/navigatie.md){ .onthaal__knop .onthaal__knop--vol }
+[Alle onderwerpen](#alle-onderwerpen){ .onthaal__knop }
+
 </div>
 </div>
-<div class="cs-onthaal__beeld" markdown>
-![Het dashboard van CreditSoft: het aantal dossiers per fase, met daaronder de dossiers die aandacht vragen.](images/dashboard-startscherm.png "Het dashboard van CreditSoft"){ .off-glb }
-</div>
-</div>
+<div class="onthaal__beeld" markdown>
 
-<div class="cs-pijlers" markdown>
-<div class="cs-pijler" markdown>
-<span class="cs-pijler__merk">:material-folder-open-outline:</span>
+![Het dashboard van CreditSoft: het aantal dossiers per fase, met daaronder de dossiers die aandacht vragen.](images/dashboard-startscherm.png){ .off-glb }
 
-### Alles bij het dossier
-
-Aanvragers, panden, contracten, documenten en het volledige journaal staan bij het
-kredietdossier zelf. Niemand hoeft nog te zoeken waar een stuk bewaard is.
-</div>
-<div class="cs-pijler" markdown>
-<span class="cs-pijler__merk">:material-account-multiple-check-outline:</span>
-
-### Uw klant levert zelf aan
-
-Via het klantenportaal laadt uw klant zijn documenten op met een persoonlijke link.
-U beoordeelt ze; wat u afkeurt, vraagt de toepassing automatisch opnieuw.
-</div>
-<div class="cs-pijler" markdown>
-<span class="cs-pijler__merk">:material-calculator-variant-outline:</span>
-
-### Commissie die zichzelf rekent
-
-Leg per aanbrenger vast wat er afgesproken is — direct, gespreid of in termijnen —
-en CreditSoft zet de maandbedragen klaar voor het borderel en de fiche 281.50.
 </div>
 </div>
 
-## Alle onderwerpen
+## Nieuw hier? Begin met deze drie
 
-<div class="grid cards" markdown>
+<div class="begin" markdown>
 
--   :material-rocket-launch-outline:{ .lg .middle } **Aan de slag**
+1.  **[Navigeren in CreditSoft](getting-started/navigatie.md)**
 
-    ---
+    Het menu links, de balk bovenaan en uw persoonlijke voorkeuren.
 
-    Uw weg vinden in het scherm, het dashboard lezen en tweestapsverificatie
-    instellen.
+2.  **[Werken met lijsten](getting-started/lijsten.md)**
 
-    [:octicons-arrow-right-24: Navigeren in CreditSoft](getting-started/navigatie.md)
+    Bijna elk scherm is een lijst, en ze werken allemaal op dezelfde manier.
 
--   :material-file-document-outline:{ .lg .middle } **Kredieten**
+3.  **[Kredietdossiers](credit-management/credit-files.md)**
 
-    ---
+    Het hart van CreditSoft: alles wat bij één kredietaanvraag hoort, op één pagina.
 
-    Kredietdossiers opvolgen, en de kredietinstellingen en verzekeraars waarmee
-    uw kantoor samenwerkt.
+</div>
 
-    [:octicons-arrow-right-24: Kredietdossiers](credit-management/credit-files.md)
+Liever kijken? De films staan samen op [Video's](videos.md).
 
--   :material-format-list-checks:{ .lg .middle } **Lijsten**
+Werkte uw kantoor met de vorige CreditSoft? Lees eerst [wat er meekomt bij de overstap](getting-started/overstappen.md).
 
-    ---
+## Alle onderwerpen { #alle-onderwerpen }
 
-    Taken, dossieropvolging, schattingen en verzekeringscontracten — elk in een
-    eigen overzicht.
+<!-- alle-onderwerpen -->
 
-    [:octicons-arrow-right-24: Taken](credit-management/tasks.md)
+## Geen antwoord gevonden?
 
--   :material-account-group-outline:{ .lg .middle } **Relatiebeheer**
+<div class="hulp" markdown>
 
-    ---
+-   **Uitleg bij uw scherm**
 
-    Relaties, professionals en aanbrengers, met hun afspraken en groepen.
+    Klik in CreditSoft rechtsboven op het vraagteken. U krijgt de uitleg bij het scherm waar u op staat. Ernaast staat **Vraag het de handleiding**, voor een vraag in gewone taal.
 
-    [:octicons-arrow-right-24: Relaties](crm/relations.md)
+-   **Stel uw vraag**
 
--   :material-cog-outline:{ .lg .middle } **Beheer**
+    Klik rechtsboven op het tekstballonnetje (**Feedback**). Uw bericht komt rechtstreeks bij ons terecht.
 
-    ---
+-   **Bel of mail ons**
 
-    Bedrijfsfiche, gebruikers en rollen, mailsjablonen, keuzelijsten, prullenbak
-    en het actielogboek.
-
-    [:octicons-arrow-right-24: Bedrijfsfiche](administration/company-profile.md)
-
--   :material-lifebuoy:{ .lg .middle } **Hulp nodig?**
-
-    ---
-
-    Gebruik de **zoekbalk** bovenaan om snel een onderwerp te vinden. Wissel
-    tussen lichte en donkere modus via het icoon rechtsboven.
-
-    [:octicons-arrow-right-24: Aan de slag](getting-started/navigatie.md)
+    Het telefoonnummer en het e-mailadres van ADM-Concept staan op de pagina [Contact](https://www.adm-concept.be/contact/).
 
 </div>

@@ -228,7 +228,8 @@ het plugin-systeem en herschrijft het theming-systeem.** Twee dingen waar deze h
 
 - **`mkdocs-static-i18n`** — dat is de héle tweetaligheid. Zonder plugins geen `nl`/`fr`-opbouw, geen
   `nav_translations`, geen taalwissel bovenaan.
-- **theme-overrides** — de eigen opmaak van de onthaalpagina en de kaartrasters.
+- **theme-overrides** — de eigen opmaak. De onthaalpagina steunt sinds 24/12/2026 op een gedeelde hook (`onthaal_onderwerpen.py`), en hooks
+  horen bij hetzelfde plugin-systeem.
 
 **Wat er wél al aan gedaan is.** `deploy.yml` installeerde de plugins zónder versienummer — elke bouw haalde
 binnen wat er die dag nieuw stond. De dag van de 2.0-release had de eerstvolgende push de tweetaligheid dus
@@ -264,6 +265,10 @@ af is, verwijder je het TODO-blok.
 5. **Verwijs naar de screenshot** in de tekst.
 6. **Lokaal previewen**: `mkdocs serve` op de Mac.
 7. **Commit + push** — auto-deploy naar docs.creditsoft.be.
+
+⚠️ **De openingspagina vult zichzelf** (24/12/2026): *Alle onderwerpen* komt bij elke bouw uit de `nav:`. Een nieuwe pagina hoeft er dus
+niet bij; een nieuw **tabblad** vraagt een `icoon` en een `zin` in de kop van `index.md` en `index.fr.md`, onder `onderwerpen:`, anders
+weigert de bouw. Uitleg: `adm-appkit/docs/docs-site-vormgeving.md`, *Het onthaal*.
 
 ## Een pagina schrijven
 

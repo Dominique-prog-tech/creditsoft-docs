@@ -307,6 +307,10 @@ hooks:
   # eerst Franse pagina's. De hook woont in adm-appkit (gedeeld door de vier handleidingen). Lokaal: een symlink
   # _appkit → ~/projects/adm-appkit; in de uitrol checkt deploy.yml adm-appkit mee uit.
   - _appkit/tools/docs-site/zoeken_per_taal.py
+  # Het onthaal (24/12/2026): elk tabblad en elke pagina van het menu staan op de openingspagina. De lijst komt bij elke bouw uit
+  # de nav in dit bestand; per tabblad hoort er een zin in de kop van docs/index.md en docs/index.fr.md,
+  # anders weigert de bouw. Gedeeld door de vijf handleidingen: adm-appkit/docs/docs-site-vormgeving.md, "Het onthaal".
+  - _appkit/tools/docs-site/onthaal_onderwerpen.py
 
 nav:
   - Home: index.md
