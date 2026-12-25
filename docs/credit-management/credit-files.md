@@ -591,7 +591,7 @@ Boven de lijst ziet u waar het dossier staat: wanneer de volgende herinnering ve
 !!! note "Wat telt als ontbrekend"
     Een stuk met de status *Gevraagd* of *Opnieuw sturen*. Een stuk dat uw klant al aanleverde en dat op uw beoordeling wacht (*Ontvangen*), telt niet mee: dan wacht hij op u.
 
-De herinneringen vertrekken elke ochtend om 6 uur. De tekst komt uit het mailsjabloon *Herinnering ontbrekende stukken (klantenportaal)*, en de mail staat daarna bij het mailverkeer van het dossier.
+De herinneringen vertrekken elke ochtend om 6 uur. De tekst komt uit het mailsjabloon *Herinnering ontbrekende stukken (klantenportaal)*, en de mail staat daarna bij het mailverkeer van het dossier. Nodigde een aanbrenger de klant uit vanuit zijn portaal, dan vertrekken de herinneringen van het adres van die aanbrenger.
 
 Met **Bestanden** beheert u de bijlagen zelf — handig wanneer een stuk per post of per mail binnenkomt in plaats van via het portaal. Met **Document toevoegen** zet u een extra gevraagd stuk op de lijst. Die keuzelijst is gegroepeerd per **categorie**: eenzelfde stuk bestaat vaak voor meerdere soorten dossiers — *Gegevens notaris* apart voor Aankoop, Erfenis, Herfinanciering en nog vijf andere — en de kop erboven zegt telkens over welke het gaat.
 

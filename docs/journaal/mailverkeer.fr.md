@@ -11,7 +11,8 @@ pouvez aussi y rédiger immédiatement un nouveau message.
 Cliquez sur **Nouveau courrier**. Dans la fenêtre qui s'ouvre :
 
 - **À** — l'adresse e-mail du destinataire. Obligatoire.
-- **Cc** — qui reçoit une copie. Séparez plusieurs adresses par une virgule.
+- **Cc** — qui reçoit une copie. Séparez plusieurs adresses par une virgule ou un point-virgule. Si une adresse
+  n'est pas correcte, cela s'affiche aussitôt sous le champ.
 - **Adresse d'envoi** — depuis quelle adresse le message part. Si vous laissez ce champ vide, CreditSoft utilise
   l'adresse par défaut. Les adresses proposées ici se gèrent sous
   [Adresses d'envoi](../administration/sender-addresses.md).
@@ -20,7 +21,7 @@ Cliquez sur **Nouveau courrier**. Dans la fenêtre qui s'ouvre :
 - **Pièces jointes** — vous cochez parmi les [pièces jointes](bijlagen.md) de cette fiche, et vous pouvez en
   outre ajouter des fichiers isolés qui n'ont pas à rester dans le dossier.
 
-CreditSoft demande une confirmation avant le départ du message, avec l'adresse à l'appui. Ensuite, il est parti
+CreditSoft demande une confirmation avant le départ du message, avec toutes les adresses, y compris celles en copie. Ensuite, il est parti
 — un e-mail ne revient pas.
 
 ## Un e-mail groupé

@@ -71,8 +71,9 @@ Le courriel ne part **pas tout seul**. Vous le relisez, ajoutez éventuellement 
 
 Le texte lui-même se modifie dans **Administration → Modèles d'e-mail**, modèle *Confirmation de rendez-vous*. Les espaces réservés `{{meeting.subject}}`, `{{meeting.date}}`, `{{meeting.from}}`, `{{meeting.to}}`, `{{meeting.location}}` et `{{meeting.video}}` (le lien vidéo) sont remplis par CreditSoft avec les données du rendez-vous. Si vous préférez ne pas composer vous-même, utilisez `{{meeting.details}}` : c'est un bloc prêt à l'emploi indiquant quand et où, et le lien vidéo s'il y en a un.
 
-## Modifier un rendez-vous
+## Consulter ou modifier un rendez-vous
 
+- **Consulter** : cliquez une fois sur le rendez-vous. Une petite fenêtre montre quand et où il a lieu, qui en assure le suivi, la description et le **client**. Cliquez sur le nom du client pour ouvrir sa fiche.
 - **Déplacer** — glissez le rendez-vous vers un autre moment.
 - **Modifier la durée** — tirez le bord inférieur ou supérieur.
 - **Ouvrir** — double-cliquez sur le rendez-vous.

@@ -45,3 +45,7 @@ bordereaux concernent le même mois, ils figurent tous, chacun avec son numéro.
     droit aux chiffres de vos collaborateurs, cette liste inclut la leur. Ce droit est distinct de celui de
     voir leurs *dossiers* — vous pouvez donc voir sur quoi quelqu'un travaille sans savoir ce que cela lui
     rapporte.
+
+    Si l'un de ces bureaux reverse lui-même une commission à un autre bureau sous votre responsabilité, ce montant n'est pas
+    compté une seconde fois : il figure déjà dans la commission du premier bureau. Sous le total, vous lisez alors de quel
+    montant il s'agit.

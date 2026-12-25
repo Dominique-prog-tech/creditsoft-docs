@@ -85,6 +85,8 @@ CreditSoft ne demande que ce que le lead ignore :
 
 Le nom, l'e-mail et le téléphone proviennent du lead. Vous complétez le reste sur la fiche client, vers laquelle vous êtes dirigé immédiatement.
 
+**Les appels, les notes et les e-mails du lead passent** dans le journal du client, même si vous rattachez le lead à un client existant. Les tâches et les pièces jointes restent sur la fiche du lead.
+
 !!! warning "Cette personne existe-t-elle déjà ?"
     Si CreditSoft reconnaît une relation portant le même nom, la même adresse e-mail ou le même numéro de téléphone, la fenêtre change : cette relation s'affiche et le bouton devient **Rattacher**. Le lead est alors rattaché au client existant, sans deuxième fiche. Vous pouvez malgré tout en créer un nouveau — mais c'est délibérément le second choix.
 

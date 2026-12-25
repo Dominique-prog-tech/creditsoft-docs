@@ -43,7 +43,7 @@ avez, et ce que vous n'avez pas, sous les yeux.
 
 ## À suivre
 
-Sous les quatre chiffres figure ce qu'il y a à faire **maintenant**, par dossier :
+Sous les quatre chiffres figure ce qu'il y a à faire **maintenant**, par dossier, avec le nom du client à côté :
 
 - les **échéances** dépassées (en rouge) ou qui tombent dans la fenêtre de votre bureau : signer l'offre, acte, conditions suspensives, PEB ;
 - les **pièces** encore à fournir, et celles qui ont été refusées.

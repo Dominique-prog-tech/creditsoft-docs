@@ -11,7 +11,8 @@ Dans le portail, cliquez en haut sur **Mes dossiers**.
 ## La liste
 
 Par dossier, vous voyez le **numéro**, le **demandeur**,
-le **statut**, l'**organisme** et le **montant du crédit**.
+le **statut**, l'**organisme** et le **montant du crédit**. La colonne **Dernière modification** indique quand le dossier a
+changé pour la dernière fois ; le plus récent figure en haut.
 
 En haut à droite se trouve un **champ de recherche**. Tapez une partie d'un numéro de dossier, du nom d'un
 demandeur ou d'un organisme et la liste se réduit immédiatement. Vous pouvez également trier et filtrer par colonne, et
@@ -127,11 +128,12 @@ Ces données valent pour ce client sur tous ses dossiers. Votre bureau voit dans
 
 **Remarques** — les remarques qui accompagnent le dossier.
 
-**Documents** — l'état de la liste de contrôle : quelle pièce est **présente**, **validée**, **refusée** ou
+**Demandés** — l'état des pièces demandées : quelle pièce est **présente**, **validée**, **refusée** ou
 **encore à fournir**.
 
 **Demander des documents** — pour réclamer directement à votre client les pièces manquantes. Voir
-[Demander des documents](#demander-des-documents-a-votre-client) ci-dessous.
+[Demander des documents](#demander-des-documents-a-votre-client) ci-dessous. Si votre bureau a désactivé les documents pour
+vous, **Demandés** et cet onglet n'apparaissent pas.
 
 **Reverser une commission** — uniquement si vous percevez vous-même une commission sur ce dossier et que
 vous travaillez avec vos propres courtiers. Vous y voyez aussi ce que vous avez **reçu** sur ce dossier selon les bordereaux,
@@ -173,6 +175,12 @@ Le lien apparaît aussi à l'écran — pratique pour qui préfère le communiqu
     Si votre adresse relève du domaine de votre bureau, cela fonctionne immédiatement. Si elle relève d'un
     domaine propre ou d'une adresse générique comme Gmail, vous lisez brièvement pourquoi ce n'est pas
     possible. Votre bureau peut faire enregistrer ce domaine.
+
+Si vous pouvez modifier les dossiers, l'onglet **Demandés** contient aussi le bouton **Inviter le client** : votre client
+reçoit un lien vers le portail client. Avec **Rappeler maintenant**, vous lui envoyez un rappel pour ce qui manque encore.
+Ces e-mails partent eux aussi de votre propre adresse. Si votre bureau envoie des rappels automatiques, ceux-ci partent
+également de votre adresse après votre invitation. Si ce n'est pas possible chez vous, les boutons sont absents et vous
+lisez pourquoi.
 
 ## Un dossier d'un collègue que vous remplacez
 

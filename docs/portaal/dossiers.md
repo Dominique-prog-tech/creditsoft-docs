@@ -11,7 +11,8 @@ Klik in het portaal bovenaan op **Mijn dossiers**.
 ## De lijst
 
 Per dossier ziet u het **dossiernummer**, de **aanvrager**,
-de **status**, de **instelling** en het **kredietbedrag**.
+de **status**, de **instelling** en het **kredietbedrag**. De kolom **Laatst gewijzigd** toont wanneer er het laatst iets
+aan het dossier veranderde; het recentste staat bovenaan.
 
 Rechtsboven staat een **zoekveld**. Typ een stuk van een dossiernummer, van de naam van een aanvrager of van een
 instelling en de lijst beperkt zich meteen. U kunt ook per kolom sorteren en filteren, en de lijst exporteren.
@@ -124,11 +125,12 @@ Rechts op het dossier staan tabbladen. Welke u ziet, hangt af van het dossier en
 
 **Opmerkingen** — de opmerkingen die bij het dossier horen.
 
-**Documenten** — de stand van de documentenchecklist: welk stuk **aanwezig**, **gevalideerd**, **geweigerd**
+**Gevraagd** — de stand van de gevraagde stukken: welk stuk **aanwezig**, **gevalideerd**, **geweigerd**
 of **nog te bezorgen** is.
 
 **Documenten opvragen** — hiermee vraagt u ontbrekende stukken rechtstreeks bij uw klant op. Zie
-[Documenten opvragen](#documenten-opvragen-bij-uw-klant) hieronder.
+[Documenten opvragen](#documenten-opvragen-bij-uw-klant) hieronder. Heeft uw kantoor de documenten voor u uitgezet, dan
+staan **Gevraagd** en dit tabblad er niet.
 
 **Commissie doorgeven** — alleen wanneer u zelf commissie op dit dossier ontvangt en met eigen makelaars
 werkt. Daar ziet u ook wat u op dit dossier **ontving** volgens de borderellen, wat u **nog te ontvangen** heeft, en of
@@ -170,6 +172,11 @@ De link verschijnt ook op uw scherm — wie hem liever telefonisch doorgeeft, he
     Staat uw adres op het domein van uw kantoor, dan werkt het meteen. Staat het op een eigen domein of op
     een algemeen adres zoals Gmail, dan leest u in plaats van de knop kort waarom het niet kan. Uw kantoor
     kan dat domein laten registreren.
+
+Mag u de dossiers bijwerken, dan staat op het tabblad **Gevraagd** ook de knop **Klant uitnodigen**: uw klant krijgt een link
+naar het klantenportaal. Met **Nu herinneren** stuurt u hem een herinnering voor wat nog ontbreekt. Ook die mails vertrekken
+van uw eigen adres. Stuurt uw kantoor vanzelf herinneringen, dan vertrekken die na uw uitnodiging eveneens van uw adres.
+Kan dat bij u niet, dan staan de knoppen er niet en leest u waarom.
 
 ## Een dossier van een collega die u vervangt
 

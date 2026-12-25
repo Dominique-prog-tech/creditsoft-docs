@@ -44,3 +44,6 @@ in dezelfde maand, dan staan ze er alle, elk met hun nummer.
     Standaard enkel de uwe. Bent u hoofdaanbrenger én heeft uw kantoor u het recht op de cijfers van uw
     medewerkers gegeven, dan telt deze lijst die van hen mee. Dat recht staat los van het recht om hun
     *dossiers* te zien — u kunt dus wel zien waaraan iemand werkt zonder te weten wat het hem opbrengt.
+
+    Geeft een van die kantoren zelf commissie door aan een ander kantoor onder u, dan telt dat bedrag niet nog eens mee: het
+    zit al in de commissie van het eerste kantoor. Onder het totaal leest u dan om welk bedrag het gaat.

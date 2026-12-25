@@ -85,6 +85,8 @@ CreditSoft vraagt alleen wat de lead niet weet:
 
 Naam, e-mailadres en telefoonnummer komen uit de lead. De rest vult u aan op de klantenfiche, waar u meteen naartoe springt.
 
+**De gesprekken, notities en mails van de lead gaan mee** naar het journaal van de klant, ook als u de lead aan een bestaande klant koppelt. De taken en bijlagen blijven op de fiche van de lead staan.
+
 !!! warning "Bestaat die persoon al?"
     Herkent CreditSoft een relatie met dezelfde naam, hetzelfde e-mailadres of hetzelfde telefoonnummer, dan verandert het venster: u ziet die relatie staan en de knop heet **Koppelen**. De lead wordt dan aan de bestaande klant gehangen, zonder tweede fiche. Wilt u toch een nieuwe, dan kan dat — maar het is bewust de tweede keuze.
 

@@ -42,7 +42,7 @@ heeft.
 
 ## Op te volgen
 
-Onder de vier cijfers staat wat er **nu** te doen is, per dossier:
+Onder de vier cijfers staat wat er **nu** te doen is, per dossier, met de naam van de klant ernaast:
 
 - de **termijnen** die verstreken zijn (in het rood) of binnen het venster van uw kantoor vallen: offerte tekenen, akte, opschortende voorwaarden, EPC;
 - de **stukken** die nog te bezorgen zijn, en die geweigerd werden.

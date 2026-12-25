@@ -594,7 +594,7 @@ Au-dessus de la liste, vous voyez où en est le dossier : quand part le prochain
 !!! note "Ce qui compte comme manquant"
     Une pièce au statut *Demandé* ou *À renvoyer*. Une pièce que votre client a déjà fournie et qui attend votre évaluation (*Reçu*) ne compte pas : c'est alors lui qui vous attend.
 
-Les rappels partent chaque matin à 6 h. Le texte provient du modèle d'e-mail *Rappel pièces manquantes (portail client)*, et l'e-mail figure ensuite dans le courrier du dossier.
+Les rappels partent chaque matin à 6 h. Le texte provient du modèle d'e-mail *Rappel pièces manquantes (portail client)*, et l'e-mail figure ensuite dans le courrier du dossier. Si un apporteur a invité le client depuis son portail, les rappels partent de l'adresse de cet apporteur.
 
 Le bouton **Fichiers** vous permet de gérer les pièces jointes vous-même — pratique lorsqu'un document arrive par courrier ou par e-mail plutôt que via le portail. Le bouton **Ajouter un document** ajoute une pièce demandée à la liste. Cette liste de choix est groupée par **catégorie** : une même pièce existe souvent pour plusieurs types de dossiers — *Données du notaire* séparément pour Achat, Succession, Refinancement et cinq autres — et l'en-tête indique chaque fois de laquelle il s'agit.
 

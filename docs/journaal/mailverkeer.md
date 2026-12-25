@@ -11,7 +11,8 @@ een nieuw bericht opstellen.
 Klik **Nieuwe mail**. In het venster dat opent:
 
 - **Aan** — het e-mailadres van de bestemmeling. Verplicht.
-- **Cc** — wie een kopie krijgt. Meerdere adressen scheidt u met een komma.
+- **Cc** — wie een kopie krijgt. Meerdere adressen scheidt u met een komma of een puntkomma. Klopt een adres niet,
+  dan staat dat meteen onder het veld.
 - **Verzendadres** — vanaf welk adres het vertrekt. Laat u dit leeg, dan gebruikt CreditSoft het standaard
   adres. Welke adressen hier in de keuzelijst staan, beheert u bij
   [Verzendadressen](../administration/sender-addresses.md).
@@ -20,7 +21,7 @@ Klik **Nieuwe mail**. In het venster dat opent:
 - **Bijlagen** — u kiest met een vinkje uit de [bijlagen](bijlagen.md) van deze fiche, en u kunt daarnaast nog
   losse bestanden toevoegen die niet in het dossier hoeven te blijven.
 
-CreditSoft vraagt een bevestiging vóór het bericht vertrekt, met het adres erbij. Daarna is het weg — een mail
+CreditSoft vraagt een bevestiging vóór het bericht vertrekt, met alle adressen erbij, ook die in kopie. Daarna is het weg — een mail
 komt niet terug.
 
 ## Een groepsmail

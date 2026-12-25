@@ -71,8 +71,9 @@ De mail vertrekt **niet vanzelf**. U leest ze na, voegt eventueel een zin toe, e
 
 De tekst zelf past u aan bij **Platformbeheer → Mailsjablonen**, sjabloon *Bevestiging afspraak*. De plaatshouders `{{meeting.subject}}`, `{{meeting.date}}`, `{{meeting.from}}`, `{{meeting.to}}`, `{{meeting.location}}` en `{{meeting.video}}` (de videolink) vult CreditSoft in met de gegevens van de afspraak. Wilt u het niet zelf samenstellen, gebruik dan `{{meeting.details}}`: dat is een kant-en-klaar blokje met wanneer en waar, en de videolink als die er is.
 
-## Een afspraak wijzigen
+## Een afspraak bekijken of wijzigen
 
+- **Bekijken**: klik één keer op de afspraak. Een klein venster toont wanneer en waar ze doorgaat, wie ze opvolgt, de omschrijving en de **klant**. Klik op de naam van de klant om zijn fiche te openen.
 - **Verplaatsen** — sleep de afspraak naar een ander moment.
 - **Duur wijzigen** — trek aan de onder- of bovenrand.
 - **Openen** — dubbelklik op de afspraak.
