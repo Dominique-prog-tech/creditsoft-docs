@@ -32,11 +32,28 @@ Klik op **Bewaren**.
 
 ## Een nieuw wachtwoord geven
 
-Klik bij een gebruiker op de drie puntjes. Daar staan drie mogelijkheden:
+Klik bij een gebruiker op de drie puntjes. Daar staan deze mogelijkheden:
 
 - **Uitnodigen…** stuurt opnieuw een uitnodiging per mail. Een nieuwe uitnodiging maakt de vorige ongeldig.
-- **Tijdelijk** maakt een leesbaar tijdelijk wachtwoord dat u zelf doorgeeft. De gebruiker wijzigt het bij de eerste aanmelding.
+- **Tijdelijk wachtwoord geven…** maakt een leesbaar tijdelijk wachtwoord dat u zelf doorgeeft. De gebruiker wijzigt het bij de eerste aanmelding.
+- **Wachtwoord** laat u zelf een wachtwoord intikken. Ook dat is tijdelijk: de gebruiker kiest daarna een eigen wachtwoord.
 - **Reset-link** geeft een link die u kopieert en zelf doorgeeft. Ze werkt één keer.
+
+!!! note "Een tijdelijk wachtwoord werkt niet in de mobiele app of in Outlook"
+    De gebruiker meldt zich eerst één keer aan in de browser en kiest daar een eigen wachtwoord. Daarna kan hij zich
+    ook in de [mobiele app](../getting-started/mobiele-app.md) en in [Outlook](../getting-started/outlook.md) aanmelden.
+
+## Tweestapsverificatie van een collega uitzetten
+
+De kolom **2FA** toont wie [tweestapsverificatie](../getting-started/tweestapsverificatie.md) aan heeft. Is een collega
+zijn telefoon én zijn herstelcodes kwijt, dan kan hij zich niet meer aanmelden. U helpt hem zo:
+
+1. Ga na dat de vraag echt van die collega komt, bijvoorbeeld door zelf te bellen.
+2. Klik bij de gebruiker op de drie puntjes en kies **Tweestapsverificatie uitzetten…**.
+3. Lees de vraag onderaan en klik op **Tweestapsverificatie uitzetten**.
+
+De collega meldt zich daarna aan met enkel zijn wachtwoord. De koppeling met zijn telefoon, zijn herstelcodes en zijn
+passkeys zijn weg. Hij krijgt er een mail over. Vraag hem om tweestapsverificatie meteen weer aan te zetten.
 
 ## Een gebruiker verwijderen
 

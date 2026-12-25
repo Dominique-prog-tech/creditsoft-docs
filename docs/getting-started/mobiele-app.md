@@ -26,6 +26,9 @@ Een account aanmaken kan niet in de app zelf. Heeft u er nog geen, vraag het dan
 U blijft daarna aangemeld op dat toestel. Moet u zich toch opnieuw aanmelden, dan staat uw gebruikersnaam al ingevuld
 en typt u enkel uw wachtwoord.
 
+Kreeg u een **tijdelijk wachtwoord**, meld u dan eerst één keer aan in de browser en kies daar uw eigen wachtwoord. Met een
+tijdelijk wachtwoord laat de app u niet binnen; ze zegt dat ook.
+
 ### Met tweestapsverificatie
 
 Heeft u [tweestapsverificatie](tweestapsverificatie.md) aangezet, dan vraagt de app na uw wachtwoord een **code**:

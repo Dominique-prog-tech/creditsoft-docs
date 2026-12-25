@@ -42,6 +42,8 @@ niet meer hebt.
 - De link is **één uur** geldig en werkt **één keer**. Is hij verlopen, vraag dan gewoon een nieuwe aan.
 - U krijgt **altijd hetzelfde antwoord**, ook als het adres niet bij een account hoort. Zo kan niemand uitproberen
   wie een account heeft.
+- Typte u te vaak een fout wachtwoord, dan is uw account even geblokkeerd. Ook dan krijgt u de mail, en met uw nieuwe
+  wachtwoord kunt u meteen weer binnen.
 - Geen mail ontvangen? Kijk in uw spam, of vraag het aan uw beheerder.
 
 ## Nog een slot erbij

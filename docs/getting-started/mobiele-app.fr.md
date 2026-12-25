@@ -28,6 +28,9 @@ bureau.
 Vous restez ensuite connecté sur cet appareil. Si vous devez malgré tout vous reconnecter, votre nom d'utilisateur est
 déjà rempli et vous ne saisissez que votre mot de passe.
 
+Si vous avez reçu un **mot de passe temporaire**, connectez-vous d'abord une fois dans le navigateur et choisissez-y votre
+propre mot de passe. L'application n'accepte pas un mot de passe temporaire ; elle vous le signale.
+
 ### Avec la vérification en deux étapes
 
 Si vous avez activé la [vérification en deux étapes](tweestapsverificatie.md), l'application demande un **code** après

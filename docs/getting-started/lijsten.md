@@ -9,7 +9,7 @@ op dezelfde manier. Wat u hier leert, geldt dus overal — u hoeft het niet per 
 
 Rechtsboven staat een **zoekveld**. Wat u typt, wordt in **alle kolommen tegelijk** gezocht — u hoeft dus niet
 te weten in welke kolom iets staat. Zoeken op een stuk van een woord werkt: *bruy* vindt zowel *De Bruyne* als
-*Bruyninckx*.
+*Bruyninckx*. Accenten en hoofdletters tellen niet: *lefevre* vindt ook *Lefèvre*.
 
 ## Sorteren
 

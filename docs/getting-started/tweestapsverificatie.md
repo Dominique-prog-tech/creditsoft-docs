@@ -25,6 +25,8 @@ Staat tweestapsverificatie aan, dan vraagt CreditSoft na uw gebruikersnaam en wa
 
 Hebt u uw app niet bij de hand? Klik dan op **App niet beschikbaar? Gebruik een herstelcode** en voer een van uw bewaarde herstelcodes in.
 
+Bent u ook uw herstelcodes kwijt? Vraag dan aan uw beheerder om tweestapsverificatie voor u uit te zetten, bij [Gebruikers](../administration/users.md#tweestapsverificatie-van-een-collega-uitzetten). U meldt zich daarna aan met uw wachtwoord en zet ze zelf weer aan.
+
 ## Aanmelden met een passkey
 
 Met een **passkey** meldt u zich aan met de vingerafdruk, het gezicht of de pincode van uw toestel — zonder

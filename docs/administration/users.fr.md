@@ -32,11 +32,30 @@ Cliquez sur **Enregistrer**.
 
 ## Donner un nouveau mot de passe
 
-À côté d'un utilisateur, cliquez sur les trois points. Vous y trouvez trois possibilités :
+À côté d'un utilisateur, cliquez sur les trois points. Vous y trouvez ces possibilités :
 
 - **Inviter…** envoie une nouvelle invitation par e-mail. Une nouvelle invitation annule la précédente.
-- **Temporaire** crée un mot de passe temporaire lisible que vous transmettez vous-même. L'utilisateur le modifie à la première connexion.
+- **Donner un mot de passe temporaire…** crée un mot de passe temporaire lisible que vous transmettez vous-même. L'utilisateur le modifie à la première connexion.
+- **Mot de passe** vous permet de taper vous-même un mot de passe. Il est lui aussi temporaire : l'utilisateur choisit ensuite le sien.
 - **Lien de réinit.** donne un lien que vous copiez et transmettez vous-même. Il ne fonctionne qu'une fois.
+
+!!! note "Un mot de passe temporaire ne fonctionne pas dans l'application mobile ni dans Outlook"
+    L'utilisateur se connecte d'abord une fois dans le navigateur et y choisit son propre mot de passe. Il peut ensuite
+    se connecter aussi dans l'[application mobile](../getting-started/mobiele-app.md) et dans
+    [Outlook](../getting-started/outlook.md).
+
+## Désactiver la vérification en deux étapes d'un collègue
+
+La colonne **2FA** montre qui a activé la [vérification en deux étapes](../getting-started/tweestapsverificatie.md). Si un
+collègue a perdu son téléphone et ses codes de récupération, il ne peut plus se connecter. Vous l'aidez ainsi :
+
+1. Vérifiez que la demande vient bien de ce collègue, par exemple en l'appelant vous-même.
+2. À côté de l'utilisateur, cliquez sur les trois points et choisissez **Désactiver la vérification en deux étapes…**.
+3. Lisez la question en bas et cliquez sur **Désactiver la vérification en deux étapes**.
+
+Le collègue se connecte ensuite avec son seul mot de passe. Le lien avec son téléphone, ses codes de récupération et ses
+clés d'accès sont supprimés. Il en est informé par e-mail. Demandez-lui de réactiver aussitôt la vérification en deux
+étapes.
 
 ## Supprimer un utilisateur
 

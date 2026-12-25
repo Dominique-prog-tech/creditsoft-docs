@@ -25,6 +25,8 @@ Lorsque la vérification en deux étapes est active, CreditSoft demande une éta
 
 Vous n'avez pas votre application à portée de main ? Cliquez alors sur **Application indisponible ? Utilisez un code de récupération** et saisissez l'un de vos codes de récupération conservés.
 
+Vous avez aussi perdu vos codes de récupération ? Demandez à votre administrateur de désactiver la vérification en deux étapes pour vous, sous [Utilisateurs](../administration/users.md#desactiver-la-verification-en-deux-etapes-dun-collegue). Vous vous connectez ensuite avec votre mot de passe et vous la réactivez vous-même.
+
 ## Se connecter avec une clé d'accès
 
 Avec une **clé d'accès** (passkey), vous vous connectez avec l'empreinte digitale, le visage ou le code PIN de votre

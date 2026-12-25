@@ -34,7 +34,8 @@ adres.
 ## Aanmelden
 
 De eerste keer dat u **CreditSoft** opent in Outlook, vraagt het paneel uw **gebruikersnaam of e-mail** en **wachtwoord** van
-CreditSoft. Klik **Aanmelden**.
+CreditSoft. Klik **Aanmelden**. Kreeg u een **tijdelijk wachtwoord**, meld u dan eerst één keer aan in de browser en kies
+daar uw eigen wachtwoord.
 
 Hebt u [tweestapsverificatie](tweestapsverificatie.md) aangezet, dan vraagt het paneel daarna een **code**: die uit uw
 authenticator-app, of de code die CreditSoft per mail stuurt (met **Stuur een nieuwe code** vraagt u een nieuwe). Klik

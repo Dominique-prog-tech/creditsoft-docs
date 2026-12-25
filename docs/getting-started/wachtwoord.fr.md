@@ -48,6 +48,8 @@ précisément ce dont vous ne disposez plus.
   nouveau.
 - La réponse est **toujours la même**, même si l'adresse ne correspond à aucun compte. Ainsi, personne ne peut
   tester qui possède un compte.
+- Si vous avez saisi trop souvent un mot de passe erroné, votre compte est bloqué un moment. Vous recevez l'e-mail malgré
+  tout, et votre nouveau mot de passe vous permet de vous reconnecter aussitôt.
 - Pas reçu d'e-mail ? Vérifiez vos courriers indésirables, ou adressez-vous à votre administrateur.
 
 ## Un verrou de plus

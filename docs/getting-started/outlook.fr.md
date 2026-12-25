@@ -34,7 +34,8 @@ adresse.
 ## Se connecter
 
 La première fois que vous ouvrez **CreditSoft** dans Outlook, le volet demande votre **nom d'utilisateur ou e-mail** et votre **mot
-de passe** CreditSoft. Cliquez sur **Se connecter**.
+de passe** CreditSoft. Cliquez sur **Se connecter**. Si vous avez reçu un **mot de passe temporaire**, connectez-vous d'abord
+une fois dans le navigateur et choisissez-y votre propre mot de passe.
 
 Si vous avez activé la [vérification en deux étapes](tweestapsverificatie.md), le volet demande ensuite un **code** :
 celui de votre application d'authentification, ou le code que CreditSoft envoie par e-mail (avec **Envoyer un nouveau

@@ -10,7 +10,8 @@ redécouvrir écran par écran.
 
 En haut à droite se trouve un **champ de recherche**. Ce que vous tapez est cherché dans **toutes les colonnes
 à la fois** — vous ne devez donc pas savoir dans quelle colonne se trouve l'information. Chercher sur une
-partie d'un mot fonctionne : *bruy* trouve aussi bien *De Bruyne* que *Bruyninckx*.
+partie d'un mot fonctionne : *bruy* trouve aussi bien *De Bruyne* que *Bruyninckx*. Les accents et les majuscules ne comptent pas :
+*lefevre* trouve aussi *Lefèvre*.
 
 ## Trier
 
