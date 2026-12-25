@@ -93,7 +93,8 @@ La facture ne peut ensuite plus être modifiée ni supprimée. Une erreur se cor
 ![Une facture définitive F-2026-0002 avec l'étiquette Définitive : le client, le dossier et les lignes sont en lecture seule ; en dessous, le bloc Paiement et correction avec la communication structurée, 400,00 payé, 90,75 crédité avec le lien vers la note de crédit CN-2026-0001 et 295,75 ouvert ; puis le bloc Paiements avec l'étiquette Partiellement payée, les boutons Payée intégralement et Saisir un paiement… et un paiement de 400,00 par virement avec les boutons Modifier et Supprimer ; en bas, les boutons PDF, Envoyer par e-mail et Créer une note de crédit.](../images/factuur-fiche-fr.png "Une facture définitive, partiellement payée et partiellement corrigée"){ .volle-breedte }
 
 !!! warning "Ce qui empêche de rendre une facture définitive"
-    CreditSoft refuse, et dit pourquoi, quand :
+    CreditSoft le vérifie avant de demander votre confirmation. S'il manque quelque chose, la raison figure près des
+    boutons et la facture reste un brouillon. C'est le cas quand :
 
     - la facture n'a **pas de lignes**, ou une ligne **sans code TVA** ;
     - un code TVA demande une **mention légale** qui est vide — complétez-la dans [Codes TVA et articles](../beheer/btw-codes-en-artikelen.md) ;

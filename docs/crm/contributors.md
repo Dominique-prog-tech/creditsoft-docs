@@ -184,7 +184,11 @@ liever eerst overneemt.
 
 Ná het samenvoegen krijgt u een overzicht van **wat er verhuisd is**, per soort: dossiers, commissies, taken,
 notities, bijlagen en mailverkeer. Ook de onderliggende kantoren en medewerkers uit de boom, de
-bankrekeningen, de geplande betalingen en de gevraagde documenten gaan mee.
+bankrekeningen, de geplande betalingen, de gevraagde documenten, de gesprekken, de aangebrachte leads en de
+afwezigheden gaan mee.
+
+Een [online boekingspagina](online-afspraken.md) verhuist ook mee, met dezelfde link. Heeft de fiche die blijft er
+zelf al een, dan gaat de andere dicht. Het venster zegt vooraf dat er een pagina is.
 
 !!! warning "De behouden fiche houdt haar eigen velden"
     Naam, adres, e-mail, commissie-afspraak: die blijven zoals ze op de **behouden** fiche staan. Wil u iets
@@ -269,3 +273,5 @@ zelden en per ongeluk nooit graag.
 Ontbreekt er iets, zoals de naam of de documenttaal, of klopt een gegeven niet, dan zegt de band bovenaan de fiche wat er nog na te kijken is: *Nog 1 punt na te kijken:* met het veld erbij. Er wordt pas bewaard als alles in orde is. Een **ongeldig e-mailadres** wordt live onder het veld gemeld terwijl u typt. **Telefoonnummers worden opgemaakt** in de officiële notatie: typt u `09/3724829`, dan staat er na het bewaren `09 372 48 29`.
 
 **Verwijderen** vraagt eerst bevestiging, met de naam van de aanbrenger erbij. De fiche verhuist dan naar de prullenbak, waar u ze desnoods terughaalt.
+
+Heeft de aanbrenger een [online boekingspagina](online-afspraken.md), dan gaat die mee dicht: klanten kunnen er niet meer boeken. De vraag zegt dat vooraf, met het aantal afspraken dat nog komt; die blijven in uw agenda staan. Kan CreditSoft de pagina op dat moment niet sluiten, dan wordt de aanbrenger niet verwijderd en leest u dat. Probeer het dan na enkele minuten opnieuw.

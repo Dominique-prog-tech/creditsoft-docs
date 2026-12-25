@@ -361,7 +361,7 @@ Een nieuw contract begint met de **financiële instelling** en het **kredietbedr
 
 Een contract heeft altijd een product. Werkt uw kantoor zonder productenlijst, dan kunt u geen contract toevoegen en kiest u de aard van het krediet met **Type krediet** bovenaan het dossier.
 
-Het contractvenster past zich aan de **productsoort** aan: bij een gewoon krediet vraagt het producttype, rentevoet, variabiliteit en maandlast, bij een schuldsaldoverzekering komen daar premie, type en periodiciteit bij, plus het aanvinken van wie verzekerd is.
+Het contractvenster past zich aan de **productsoort** aan: bij een gewoon krediet vraagt het producttype, rentevoet, variabiliteit en maandlast, bij een schuldsaldoverzekering komen daar premie, type en periodiciteit bij, plus het aanvinken van wie verzekerd is. Bij een schuldsaldoverzekering kiest u de **verzekeraar** in plaats van de bank, en begint u met een leeg bedrag: de bank en het kredietbedrag van het dossier horen bij het krediet.
 
 Naast het contractnummer staat het **voorlopig dossiernummer**: het nummer dat de instelling geeft zolang er nog geen definitief contractnummer is. Bij een krediet vult u ook de **datum ingediend** en de **datum klaar voor akte** in, onder de startdatum.
 
@@ -617,7 +617,7 @@ verwijderde, blijft in de Prullenbak.
 
 ## Afdrukken
 
-De knop **Afdruk overzicht** maakt een pdf van dit dossier, met uw eigen briefhoofd erboven. Erop staan, in deze volgorde: de dossiergegevens, de kredietaanvragers, hun inkomsten, hun leningen en lasten, het pand, de investeringsfiche, de contracten, de partijen en de opmerkingen. U kan die pdf downloaden of meteen doorsturen per e-mail.
+De knop **Afdruk overzicht** maakt een pdf van dit dossier, met uw eigen briefhoofd erboven. Erop staan, in deze volgorde: de dossiergegevens, de kredietaanvragers, hun inkomsten, hun leningen en lasten, het pand, de investeringsfiche, de contracten, de partijen en de opmerkingen. U kan die pdf downloaden of meteen doorsturen per e-mail. **Doorsturen per mail** staat er enkel voor wie mails mag versturen.
 
 - De afdruk toont wat **bewaard** is. Hebt u net iets gewijzigd, bewaar het dan eerst.
 - Bij het pand en de investeringsfiche staat enkel wat ingevuld is. De investeringsfiche eindigt met de totale investering, de eigen inbreng en het gevraagde krediet.

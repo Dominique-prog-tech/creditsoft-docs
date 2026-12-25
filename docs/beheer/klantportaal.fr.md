@@ -42,7 +42,7 @@ Cette image provient de **Voir comme le client**, d'où le bandeau jaune en haut
 
 Sous chaque pièce figurent les fichiers qu'il a envoyés. Il clique sur un nom de fichier pour l'**ouvrir** et vérifier qu'il a choisi le bon.
 
-Tant que vous n'avez ni approuvé ni refusé la pièce, **Retirer** figure à côté de son propre fichier. Il confirme, et le fichier disparaît de sa liste et du dossier de crédit. S'il s'agissait de son seul fichier pour cette pièce, elle redevient **demandée**. Si vous avez déjà évalué la pièce, il ne peut plus retirer : après un refus, il envoie simplement un nouveau fichier.
+Tant que vous n'avez ni approuvé ni refusé la pièce, **Retirer** figure à côté de son propre fichier. Il confirme, et le fichier disparaît de sa liste et du dossier de crédit. S'il s'agissait de son seul fichier pour cette pièce, elle redevient **demandée**. Si vous avez déjà évalué la pièce, il ne peut plus retirer : après un refus, il envoie simplement un nouveau fichier. Il en va de même si vous avez déjà approuvé ce fichier pour une autre pièce, par exemple dans un second dossier. S'il retire son nouveau fichier après un refus, la pièce redevient **demandée**.
 
 Au-dessus de la zone de dépôt, il peut taper une **remarque**, par exemple *la page 2 suit demain*. Cette remarque accompagne chaque fichier qu'il dépose à ce moment-là, et vous la lisez sous le nom du fichier lorsque vous [évaluez](../credit-management/document-validation.md#evaluer-une-piece) la pièce.
 

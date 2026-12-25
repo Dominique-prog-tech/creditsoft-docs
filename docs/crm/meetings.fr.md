@@ -30,13 +30,17 @@ Cliquez une seule fois sur une plage libre. Un double-clic n'ouvre rien ici : il
 - **Objet et description** — le sujet du rendez-vous.
 - **Contact** — la relation que vous rencontrez.
 - **Apporteur** — si le rendez-vous passe par un apporteur.
-- **Lieu** — le bureau, chez le client, ou une adresse.
+- **Lieu** — le bureau, chez le client, ou une adresse. Choisissez un lieu dans la liste ou tapez-en un vous-même.
 - **Lien vidéo** — le lien de l'appel vidéo, si vous vous rencontrez en ligne (voir [Un appel vidéo](#un-appel-video)).
 - **Responsables** — un responsable principal (qui détermine la couleur) et éventuellement des collègues supplémentaires.
 
 ![La fenêtre d’un rendez-vous, ici existant : titre, responsable principal et responsables supplémentaires, dates et heures de début et de fin, journée entière, récurrence, lieu, lien vidéo, contact, apporteur, les deux cases pour la confirmation, et une description.](../images/afspraak-venster-fr.png "Tout ce qui concerne un rendez-vous, sur un seul écran")
 
 Cliquez sur **Enregistrer** pour enregistrer le rendez-vous. Si vous cliquez sur **Annuler** ou appuyez sur Échap après avoir modifié quelque chose, CreditSoft vous demande d'abord si vous voulez fermer sans enregistrer : choisissez **Rester** pour continuer, ou **Fermer** pour abandonner la modification.
+
+## Un rendez-vous qui revient
+
+Sous **Récurrent**, choisissez à quelle fréquence le rendez-vous revient. S'il revient chaque semaine, vérifiez quel jour est coché. S'il diffère du jour du rendez-vous, CreditSoft demande à l'enregistrement **Répéter quel jour ?** Choisissez le bon jour.
 
 ## Un appel vidéo
 

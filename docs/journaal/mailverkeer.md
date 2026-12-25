@@ -56,6 +56,11 @@ groepsmails meer. Gewone mails over het eigen dossier blijven wel komen.
 Elke mail staat daarna in het mailverkeer van haar dossier, relatie of aanbrenger. Het venster toont hoeveel er vertrokken,
 hoeveel er overgeslagen werden en, als de mailserver er een weigerde, welke en waarom.
 
+!!! info "Antwoordt de mailserver niet?"
+    Dan stopt de groepsmail en zegt het venster hoeveel mails **onzeker** zijn: ze kunnen toch vertrokken zijn. Laat het
+    venster open en klik wat later op **Opnieuw proberen**. Wie de mail al kreeg, krijgt er geen tweede. In het
+    mailverkeer staat bij zo'n mail intussen *Onzeker: geen antwoord van de mailserver*.
+
 ## Een mail uit Outlook toevoegen
 
 Een mail die u in Outlook ontving of verstuurde, bewaart u bij de fiche met **Mail toevoegen**. Ze staat daarna in

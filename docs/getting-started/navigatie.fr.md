@@ -144,6 +144,14 @@ l'onglet, c'est le navigateur lui-même qui pose la question.
 
 Sans modification, CreditSoft ne demande rien, et après **Enregistrer** non plus. **Annuler** sur une fiche pose aussi la même question lorsque quelque chose n'est pas enregistré ; sans modification, il revient immédiatement. Un bouton qui crée quelque chose de nouveau et vous y emmène aussitôt — **Nouveau dossier de crédit** sur une relation, **En faire un client** sur un lead — pose la même question avant de créer quoi que ce soit.
 
+## Un collègue travaille sur la même chose
+
+Si un lead, un rendez-vous, une tâche ou un contrat est ouvert chez vous pendant qu'un collègue y modifie quelque chose,
+CreditSoft n'enregistre que ce que **vous** avez changé. La modification de votre collègue est conservée.
+
+Si vous avez tous deux modifié le même champ, **Modifié par un collègue** apparaît, avec le champ et la valeur de votre
+collègue. Choisissez **Garder mes valeurs**, ou **Retour** pour vérifier d'abord.
+
 ## Vos préférences
 
 Cliquez sur votre **avatar** en haut à droite pour ouvrir le panneau des préférences : votre photo de profil,

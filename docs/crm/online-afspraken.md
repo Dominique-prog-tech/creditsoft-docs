@@ -54,7 +54,9 @@ De duur wordt per kantoor bewaard. Zet u hem op 30, dan staat hij daar de volgen
 
 Werkt u op één plaats, dan laat u dit leeg — het kantoor ís dan de plek en de bezoeker kiest meteen een moment.
 
-Werkt u op meerdere plaatsen, voeg ze dan toe onder **Instellingen → Locaties**. De bezoeker kiest dan eerst wáár, en daarna wanneer. In de agenda werkt u per locatie: bovenaan kiest u voor welke locatie u uren openzet.
+Werkt u op meerdere plaatsen, voeg ze dan toe onder **Instellingen → Locaties**. De bezoeker kiest dan eerst wáár, en daarna wanneer. In de agenda werkt u per locatie: bovenaan kiest u voor welke locatie u uren openzet, en u ziet meteen de momenten van die locatie. Versleept u een moment, dan houdt het zijn eigen locatie.
+
+Boekt een bezoeker, dan staan de naam en het adres van de locatie bij de afspraak in uw agenda.
 
 ## De boekingspagina opmaken
 

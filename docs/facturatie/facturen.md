@@ -93,7 +93,8 @@ Daarna kan de factuur niet meer gewijzigd of verwijderd worden. Een fout zet u r
 ![Een definitieve factuur F-2026-0002 met het label Definitief: de klant, het dossier en de lijnen zijn alleen te lezen; daaronder het blok Betaling en rechtzetting met de gestructureerde mededeling, 400,00 betaald, 90,75 gecrediteerd met de link naar creditnota CN-2026-0001 en 295,75 open; dan het blok Betalingen met het label Deels betaald, de knoppen Volledig betaald en Betaling ingeven… en één betaling van 400,00 per overschrijving met de knoppen Wijzigen en Verwijderen; onderaan de knoppen Pdf, Mailen en Creditnota maken.](../images/factuur-fiche.png "Een definitieve factuur, deels betaald en deels rechtgezet"){ .volle-breedte }
 
 !!! warning "Wat Definitief maken tegenhoudt"
-    CreditSoft weigert, en zegt waarom, wanneer:
+    CreditSoft kijkt dit na vóór het om uw bevestiging vraagt. Ontbreekt er iets, dan staat de reden bij de knoppen
+    en blijft de factuur een klad. Dat gebeurt wanneer:
 
     - de factuur **geen lijnen** heeft, of een lijn **zonder btw-code**;
     - een btw-code een **wettelijke vermelding** vraagt die leeg is — vul ze in bij [Btw-codes en artikelen](../beheer/btw-codes-en-artikelen.md);

@@ -80,13 +80,13 @@ Wordt er iets van, dan klikt u op de fiche op **Klant van maken**.
 CreditSoft vraagt alleen wat de lead niet weet:
 
 - **Soort** — particulier of bedrijf. Staat er een bedrijfsnaam op de lead, dan staat dit al op *Bedrijf*.
-- **Documenttaal** — verplicht op elke klantenfiche: ze bepaalt in welke taal die klant zijn brieven en mails krijgt. Staat er een taal op de lead, dan is ze al ingevuld.
+- **Documenttaal** — verplicht op elke klantenfiche: ze bepaalt in welke taal die klant zijn brieven en mails krijgt. Ze staat al ingevuld met de taal van de lead, of met de taal van uw kantoor als de lead er geen heeft.
 - **Rechtsvorm** — enkel bij een bedrijf.
 
 Naam, e-mailadres en telefoonnummer komen uit de lead. De rest vult u aan op de klantenfiche, waar u meteen naartoe springt.
 
 !!! warning "Bestaat die persoon al?"
-    Herkent CreditSoft een relatie met dezelfde naam of hetzelfde e-mailadres, dan verandert het venster: u ziet die relatie staan en de knop heet **Koppelen**. De lead wordt dan aan de bestaande klant gehangen, zonder tweede fiche. Wilt u toch een nieuwe, dan kan dat — maar het is bewust de tweede keuze.
+    Herkent CreditSoft een relatie met dezelfde naam, hetzelfde e-mailadres of hetzelfde telefoonnummer, dan verandert het venster: u ziet die relatie staan en de knop heet **Koppelen**. De lead wordt dan aan de bestaande klant gehangen, zonder tweede fiche. Wilt u toch een nieuwe, dan kan dat — maar het is bewust de tweede keuze.
 
 **De lead verdwijnt niet.** Hij blijft in de lijst staan als *Gewonnen*, met bovenaan zijn fiche een link naar zijn klant. Zo blijft na een jaar zichtbaar welk kanaal klanten opleverde en welk kanaal enkel ruis — en dat is de hele reden om leads apart bij te houden.
 
@@ -119,7 +119,7 @@ Maakt u van zo'n lead een klant, dan staat op de fiche van die klant, op het tab
 
 De kolom **Wacht al** kleurt rood, maar dat helpt enkel zolang iemand de lijst opent. Wie het druk heeft opent hem niet, en dat zijn net de dagen waarop er leads binnenkomen. Daarom kan CreditSoft u elke ochtend één mail sturen over wat blijft liggen.
 
-U zet dat aan bij **Platformbeheer → Communicatie → Leadmeldingen**: vul daar in na hoeveel dagen een lead moet opvallen. Laat u dat veld leeg, dan komt er geen bericht. Het gaat naar dezelfde adressen als de melding bij een binnengekomen lead.
+U zet dat aan bij **Platformbeheer → Communicatie → Leadmeldingen**: vul daar in na hoeveel dagen een lead moet opvallen. Laat u dat veld leeg, dan komt er geen bericht. Het gaat naar dezelfde adressen als de melding bij een binnengekomen lead. Neemt een van die adressen geen mail aan, dan zegt een balk boven de lijst van de leads welk adres u moet nakijken.
 
 In die mail staan drie groepen:
 

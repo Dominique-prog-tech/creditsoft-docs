@@ -80,13 +80,13 @@ Si cela aboutit, cliquez sur la fiche sur **En faire un client**.
 CreditSoft ne demande que ce que le lead ignore :
 
 - **Type** — particulier ou société. Si le lead porte un nom de société, ce champ est déjà sur *Société*.
-- **Langue des documents** — obligatoire sur toute fiche client : elle détermine dans quelle langue ce client reçoit ses courriers et ses e-mails. Si le lead porte une langue, elle est déjà remplie.
+- **Langue des documents** — obligatoire sur toute fiche client : elle détermine dans quelle langue ce client reçoit ses courriers et ses e-mails. Elle est déjà remplie avec la langue du lead, ou avec celle de votre bureau si le lead n'en a pas.
 - **Forme juridique** — uniquement pour une société.
 
 Le nom, l'e-mail et le téléphone proviennent du lead. Vous complétez le reste sur la fiche client, vers laquelle vous êtes dirigé immédiatement.
 
 !!! warning "Cette personne existe-t-elle déjà ?"
-    Si CreditSoft reconnaît une relation portant le même nom ou la même adresse e-mail, la fenêtre change : cette relation s'affiche et le bouton devient **Rattacher**. Le lead est alors rattaché au client existant, sans deuxième fiche. Vous pouvez malgré tout en créer un nouveau — mais c'est délibérément le second choix.
+    Si CreditSoft reconnaît une relation portant le même nom, la même adresse e-mail ou le même numéro de téléphone, la fenêtre change : cette relation s'affiche et le bouton devient **Rattacher**. Le lead est alors rattaché au client existant, sans deuxième fiche. Vous pouvez malgré tout en créer un nouveau — mais c'est délibérément le second choix.
 
 **Le lead ne disparaît pas.** Il reste dans la liste en *Gagné*, avec en haut de sa fiche un lien vers son client. Un an plus tard, vous voyez ainsi toujours quel canal a apporté des clients et lequel n'a apporté que du bruit — c'est toute la raison de tenir les leads à part.
 
@@ -119,7 +119,7 @@ Si vous faites d'un tel lead un client, la fiche de ce client indique, dans l'on
 
 La colonne **En attente depuis** passe au rouge, mais cela n'aide que tant que quelqu'un ouvre la liste. Qui est débordé ne l'ouvre pas, et ce sont précisément les jours où des leads arrivent. CreditSoft peut donc vous envoyer chaque matin un seul e-mail sur ce qui reste en plan.
 
-Vous l'activez sous **Administration → Communication → Notifications de leads** : indiquez-y après combien de jours un lead doit se signaler. Si vous laissez ce champ vide, aucun message n'est envoyé. Il part vers les mêmes adresses que l'avis d'arrivée d'un lead.
+Vous l'activez sous **Administration → Communication → Notifications de leads** : indiquez-y après combien de jours un lead doit se signaler. Si vous laissez ce champ vide, aucun message n'est envoyé. Il part vers les mêmes adresses que l'avis d'arrivée d'un lead. Si l'une d'elles n'accepte pas l'e-mail, un bandeau au-dessus de la liste des leads indique quelle adresse vérifier.
 
 Cet e-mail comporte trois groupes :
 

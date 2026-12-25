@@ -39,7 +39,9 @@ U ziet dat er een aanvraag wacht:
 
 Kies bij de filter **Alle standen** de stand **Te beoordelen** om enkel de wachtende aanvragen te zien. Open een aanvraag
 en klik **Goedkeuren**, of vul een **reden** in en klik **Weigeren**. Zonder reden kunt u niet weigeren: de medewerker
-leest ze op zijn Mijn gegevens. Een datum rechtzetten mag eerst; klik dan op **Bewaren**.
+leest ze op zijn Mijn gegevens. Een datum rechtzetten mag eerst: **Goedkeuren** bewaart ze mee, en de medewerker leest
+dan welke periode hij gevraagd had. Een aanvraag van een medewerker kan geen kantoorsluiting worden; voer een sluiting
+apart in.
 
 De medewerker krijgt de beslissing een week lang te zien in zijn belletje. Een geweigerde aanvraag blijft in de lijst
 staan met de stand **Geweigerd**, maar telt nergens meer mee.

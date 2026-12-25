@@ -57,6 +57,11 @@ ne reçoit plus d'e-mails groupés. Les e-mails ordinaires concernant son propre
 Chaque e-mail figure ensuite dans le courrier de son dossier, de sa relation ou de son apporteur. La fenêtre indique combien sont
 partis, combien ont été ignorés et, si le serveur de messagerie en a refusé un, lequel et pourquoi.
 
+!!! info "Le serveur de messagerie ne répond pas ?"
+    L'e-mail groupé s'arrête alors et la fenêtre indique combien d'e-mails sont **incertains** : ils sont peut-être quand
+    même partis. Laissez la fenêtre ouverte et cliquez un peu plus tard sur **Réessayer**. Qui a déjà reçu l'e-mail n'en
+    reçoit pas un second. Entre-temps, le courrier indique *Incertain : pas de réponse du serveur* pour un tel e-mail.
+
 ## Ajouter un courrier depuis Outlook
 
 Un e-mail que vous avez reçu ou envoyé dans Outlook se conserve sur la fiche avec **Ajouter un courrier**. Il figure

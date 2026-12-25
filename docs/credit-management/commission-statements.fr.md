@@ -105,7 +105,7 @@ Envoie ce même pdf à l'apporteur, avec le texte du modèle d'e-mail **Borderea
 Deux choses peuvent empêcher l'envoi, et dans les deux cas CreditSoft dit ce qui ne va pas plutôt que de ne rien faire en silence :
 
 - l'apporteur n'a **pas d'adresse e-mail** — complétez d'abord sa fiche ;
-- le **modèle d'e-mail n'existe pas encore** — créez-le sous Modèles d'e-mail.
+- le **modèle d'e-mail n'existe pas encore** — le bordereau l'indique déjà, avec un lien vers Modèles d'e-mail, et **Envoyer** n'est alors pas utilisable.
 
 Imprimer et envoyer restent possibles à tout moment, même sur un bordereau déjà payé. Un apporteur qui a égaré son décompte doit pouvoir le recevoir à nouveau.
 

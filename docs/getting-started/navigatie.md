@@ -139,6 +139,14 @@ intikte; **Weggaan** laat de wijzigingen vallen. Herlaadt of sluit u het tabblad
 
 Zonder wijziging vraagt CreditSoft niets, en na **Bewaren** ook niet. Ook **Annuleren** op een fiche stelt dezelfde vraag wanneer er iets niet bewaard is; zonder wijziging gaat het meteen terug. Een knop die iets nieuws aanmaakt en u er meteen naartoe brengt — **Nieuw kredietdossier** op een relatie, **Klant van maken** op een lead — stelt dezelfde vraag vóór hij iets aanmaakt.
 
+## Een collega werkt aan hetzelfde
+
+Staat een lead, een afspraak, een taak of een contract bij u open terwijl een collega er iets aan wijzigt, dan bewaart
+CreditSoft enkel wat **u** aanpaste. De wijziging van uw collega blijft staan.
+
+Wijzigden jullie allebei hetzelfde veld, dan verschijnt **Gewijzigd door een collega**, met het veld en de waarde van uw
+collega. Kies **Mijn waarden bewaren**, of **Terug** om eerst na te kijken.
+
 ## Uw voorkeuren
 
 Klik op uw **avatar** rechtsboven om het voorkeuren-paneel te openen: uw profielfoto, de accentkleur, de

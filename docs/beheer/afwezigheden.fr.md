@@ -40,7 +40,9 @@ Vous voyez qu'une demande attend :
 
 Dans le filtre **Tous les états**, choisissez **À décider** pour ne voir que les demandes en attente. Ouvrez une demande
 et cliquez sur **Approuver**, ou indiquez un **motif** et cliquez sur **Refuser**. Sans motif, vous ne pouvez pas
-refuser : le collaborateur le lit dans ses Mes données. Corriger une date reste possible ; cliquez alors sur **Enregistrer**.
+refuser : le collaborateur le lit dans ses Mes données. Corriger une date reste possible : **Approuver** l'enregistre en
+même temps, et le collaborateur lit alors quelle période il avait demandée. La demande d'un collaborateur ne peut pas
+devenir une fermeture du bureau ; encodez une fermeture séparément.
 
 Le collaborateur voit la décision pendant une semaine dans sa cloche. Une demande refusée reste dans la liste avec
 l'état **Refusé**, mais ne compte plus nulle part.

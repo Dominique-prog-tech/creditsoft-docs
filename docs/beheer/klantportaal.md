@@ -42,7 +42,7 @@ Dit beeld komt uit **Bekijk als klant**, vandaar de gele balk bovenaan en de kno
 
 Onder elk stuk staan de bestanden die hij stuurde. Hij klikt een bestandsnaam om het te **openen** en na te kijken of hij het juiste bestand koos.
 
-Zolang u het stuk nog niet goedkeurde of afkeurde, staat naast zijn eigen bestand **Intrekken**. Hij bevestigt, en het bestand verdwijnt van zijn lijst én van het kredietdossier. Was dat zijn enige bestand voor dat stuk, dan staat het weer als **gevraagd**. Hebt u het stuk al beoordeeld, dan kan hij niet meer intrekken: na een afkeuring stuurt hij gewoon een nieuw bestand.
+Zolang u het stuk nog niet goedkeurde of afkeurde, staat naast zijn eigen bestand **Intrekken**. Hij bevestigt, en het bestand verdwijnt van zijn lijst én van het kredietdossier. Was dat zijn enige bestand voor dat stuk, dan staat het weer als **gevraagd**. Hebt u het stuk al beoordeeld, dan kan hij niet meer intrekken: na een afkeuring stuurt hij gewoon een nieuw bestand. Dat geldt ook als u hetzelfde bestand al goedkeurde bij een ander stuk, bijvoorbeeld in een tweede dossier. Trekt hij na een afkeuring zijn nieuwe bestand weer in, dan staat het stuk opnieuw als **gevraagd**.
 
 Boven de zone om op te laden kan hij een **opmerking** typen, bijvoorbeeld *pagina 2 volgt morgen*. Die opmerking staat bij elk bestand dat hij op dat moment oplaadt, en u leest ze onder de bestandsnaam wanneer u het stuk [beoordeelt](../credit-management/document-validation.md#een-stuk-beoordelen).
 

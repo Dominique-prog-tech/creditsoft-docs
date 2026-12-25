@@ -83,6 +83,7 @@ Indiquez en haut, dans **Remarque pour cette version**, ce que vous avez modifi�
 | Signature | La commune de votre bureau et la date |
 
 - **Les montants** sont mensuels. Un revenu encodé par an compte pour un douzième. Un montant qui n'existe pas, comme l'absence de revenus locatifs, devient une barre oblique (/).
+- **Ce qui est terminé ne compte plus** : un crédit dont la date de fin est dépassée et qui n'a plus de solde dû, un revenu antérieur, et un loyer ou une pension alimentaire qui a pris fin. La page de préparation indique combien de crédits n'y figurent pas pour cette raison. Pour un crédit dont le type n'est pas renseigné, la fiche indique *Autre* ; la page de préparation le signale aussi.
 - **Un crédit** est *à rembourser* (Oui) s'il est repris par le nouveau crédit. L'échéance finale provient de la date de fin du crédit. S'il n'y a aucun crédit dans le dossier, vous confirmez sur la page de préparation qu'il n'y en a pas ; sinon, des lignes vides restent.
 - **Partie II** : la première case est cochée dès que le conseil compte au moins une offre recommandée. La deuxième est cochée pour un conseil sans offre recommandée. Sans conseil, les deux restent vides.
 - **La fiche a deux colonnes.** La première colonne est le premier demandeur du dossier, la deuxième le deuxième. Avec un seul demandeur, la deuxième colonne reste vide. Avec trois ou quatre demandeurs, CreditSoft crée une deuxième fiche pour les demandeurs 3 et 4. Si un demandeur est une entreprise, CreditSoft ne complète que son identité.

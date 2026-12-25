@@ -30,13 +30,17 @@ Klik één keer op een leeg tijdvak. Een dubbelklik opent hier niets: die dient 
 - **Onderwerp en omschrijving** — waar de afspraak over gaat.
 - **Contact** — de relatie waarmee u afspreekt.
 - **Aanbrenger** — als de afspraak via een aanbrenger loopt.
-- **Locatie** — kantoor, bij de klant, of een adres.
+- **Locatie** — kantoor, bij de klant, of een adres. Kies een locatie uit de lijst of typ er zelf een.
 - **Videolink** — de link naar het videogesprek, als u online afspreekt (zie [Een videogesprek](#een-videogesprek)).
 - **Verantwoordelijken** — één hoofdverantwoordelijke (die de kleur bepaalt) en eventueel bijkomende collega's.
 
 ![Het venster van een afspraak, hier een bestaande: titel, hoofdverantwoordelijke en bijkomende verantwoordelijken, begin- en einddatum met uur, hele dag, terugkerend, locatie, videolink, contact, aanbrenger, de twee vinkjes voor de bevestiging, en een omschrijving.](../images/afspraak-venster.png "Alles wat bij één afspraak hoort, op één scherm")
 
 Klik op **Bewaren** om de afspraak te bewaren. Klikt u op **Annuleren** of drukt u op Escape nadat u iets gewijzigd hebt, dan vraagt CreditSoft eerst of u wil sluiten zonder te bewaren: kies **Blijven** om verder te werken, of **Sluiten** om de wijziging te laten vallen.
+
+## Een afspraak die terugkomt
+
+Kies bij **Terugkerend** hoe vaak de afspraak terugkomt. Komt ze elke week terug, kijk dan na welke dag aangevinkt staat. Staat die op een andere dag dan de afspraak zelf, dan vraagt CreditSoft bij het bewaren **Op welke dag herhalen?** Kies de juiste dag.
 
 ## Een videogesprek
 

@@ -184,7 +184,11 @@ trouve quelque chose que vous préférez reprendre au préalable.
 
 **Après** la fusion, vous obtenez un aperçu de **ce qui a été déplacé**, par type : dossiers, commissions,
 tâches, notes, pièces jointes et courriers. Les bureaux et collaborateurs situés en dessous dans
-l'arborescence, les comptes bancaires, les paiements planifiés et les documents demandés suivent également.
+l'arborescence, les comptes bancaires, les paiements planifiés, les documents demandés, les appels, les leads apportés
+et les absences suivent également.
+
+Une [page de réservation en ligne](online-afspraken.md) suit aussi, avec le même lien. Si la fiche conservée en a déjà
+une, l'autre est fermée. La fenêtre signale au préalable qu'il y a une page.
 
 !!! warning "La fiche conservée garde ses propres champs"
     Nom, adresse, e-mail, accord de commission : ils restent tels quels sur la fiche **conservée**. Si vous
@@ -271,3 +275,5 @@ rarement et jamais volontiers par erreur.
 S'il manque quelque chose, comme le nom ou la langue des documents, ou si une donnée n'est pas correcte, la bande en haut de la fiche indique ce qu'il reste à vérifier : *Encore 1 point à vérifier :* avec le champ concerné. Rien n'est enregistré tant que tout n'est pas en ordre. Une **adresse e-mail invalide** est signalée en direct sous le champ pendant que vous tapez. Les **numéros de téléphone sont mis en forme** dans la notation officielle : si vous tapez `09/3724829`, vous lirez `09 372 48 29` après l'enregistrement.
 
 **Supprimer** demande d'abord confirmation, en rappelant le nom de l'apporteur. La fiche part alors à la corbeille, où vous pouvez au besoin la récupérer.
+
+Si l'apporteur a une [page de réservation en ligne](online-afspraken.md), elle est fermée en même temps : les clients ne peuvent plus y réserver. La question l'annonce, avec le nombre de rendez-vous à venir ; ceux-ci restent dans votre agenda. Si CreditSoft ne peut pas fermer la page à ce moment, l'apporteur n'est pas supprimé et l'écran vous le dit. Réessayez alors après quelques minutes.

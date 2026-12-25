@@ -105,7 +105,7 @@ Stuurt diezelfde pdf naar de aanbrenger, met de tekst uit het mailsjabloon **Com
 Twee dingen kunnen het versturen tegenhouden, en CreditSoft zegt in beide gevallen wat er scheelt in plaats van stil niets te doen:
 
 - de aanbrenger heeft **geen e-mailadres** — vul zijn fiche eerst aan;
-- het **mailsjabloon bestaat nog niet** — maak het aan onder Mailsjablonen.
+- het **mailsjabloon bestaat nog niet** — dat staat al op het borderel, met een link naar Mailsjablonen, en **Mailen** is dan niet te gebruiken.
 
 Afdrukken en mailen kan altijd, ook op een borderel dat al betaald is. Een aanbrenger die zijn afrekening kwijt is, moet ze opnieuw kunnen krijgen.
 

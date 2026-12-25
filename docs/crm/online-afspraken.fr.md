@@ -54,7 +54,9 @@ La durée est conservée par bureau. Si vous la mettez sur 30, elle y sera encor
 
 Si vous travaillez à un seul endroit, laissez vide — le bureau *est* alors le lieu et le visiteur choisit directement un moment.
 
-Si vous travaillez à plusieurs endroits, ajoutez-les sous **Paramètres → Lieux**. Le visiteur choisit alors d'abord *où*, ensuite quand. Dans l'agenda, vous travaillez par lieu : en haut, vous choisissez pour quel lieu vous ouvrez des heures.
+Si vous travaillez à plusieurs endroits, ajoutez-les sous **Paramètres → Lieux**. Le visiteur choisit alors d'abord *où*, ensuite quand. Dans l'agenda, vous travaillez par lieu : en haut, vous choisissez pour quel lieu vous ouvrez des heures, et vous voyez aussitôt les moments de ce lieu. Si vous déplacez un moment, il garde son propre lieu.
+
+Quand un visiteur réserve, le nom et l'adresse du lieu figurent sur le rendez-vous dans votre agenda.
 
 ## Mettre en forme la page de réservation
 

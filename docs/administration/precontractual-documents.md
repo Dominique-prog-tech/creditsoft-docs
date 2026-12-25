@@ -83,6 +83,7 @@ Vul bovenaan bij **Opmerking bij deze versie** kort in wat u veranderde, en klik
 | Ondertekening | De gemeente van uw kantoor en de datum |
 
 - **Bedragen** zijn per maand. Een inkomen dat per jaar ingevuld is, telt voor een twaalfde. Een bedrag dat er niet is, zoals geen huurinkomsten, wordt een schuine streep (/).
+- **Wat afgelopen is, telt niet mee**: een lening waarvan de einddatum voorbij is en waarop geen saldo meer openstaat, een vorig inkomen, en een huur of alimentatie die gestopt is. De invulpagina zegt hoeveel kredieten er zo niet op komen. Bij een lening waarvan de soort niet ingevuld is, staat op de fiche *Andere*; ook dat meldt de invulpagina.
 - **Een lening** is *terug te betalen* (Ja) als ze door het nieuwe krediet overgenomen wordt. Staan er geen leningen in het dossier, dan bevestigt u op de invulpagina dat er geen zijn; anders blijven er lege rijen.
 - **Deel II**: het eerste vakje staat aangekruist zodra het advies minstens één aanbevolen aanbieding heeft. Het tweede staat aangekruist bij een advies zonder aanbevolen aanbieding. Zonder advies blijven beide leeg.
 - **De fiche heeft twee kolommen.** De eerste kolom is de eerste aanvrager van het dossier, de tweede kolom de tweede. Heeft het dossier maar één aanvrager, dan blijft de tweede kolom leeg. Heeft het drie of vier aanvragers, dan maakt CreditSoft een tweede fiche voor aanvragers 3 en 4. Is een aanvrager een bedrijf, dan vult CreditSoft enkel zijn identiteit in.

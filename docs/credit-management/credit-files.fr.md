@@ -363,7 +363,7 @@ Un nouveau contrat commence avec l'**institution financière** et le **montant d
 
 Un contrat a toujours un produit. Si votre bureau travaille sans liste de produits, vous ne pouvez pas ajouter de contrat et vous choisissez la nature du crédit avec **Type de crédit** en haut du dossier.
 
-La fenêtre du contrat s'adapte au **type de produit** : pour un crédit ordinaire elle demande le type de produit, le taux, la variabilité et la charge mensuelle ; pour une assurance solde restant dû s'y ajoutent la prime, le type et la périodicité, ainsi que la désignation des personnes assurées.
+La fenêtre du contrat s'adapte au **type de produit** : pour un crédit ordinaire elle demande le type de produit, le taux, la variabilité et la charge mensuelle ; pour une assurance solde restant dû s'y ajoutent la prime, le type et la périodicité, ainsi que la désignation des personnes assurées. Pour une assurance solde restant dû, vous choisissez l'**assureur** au lieu de la banque et le montant est vide au départ : la banque et le montant du crédit du dossier appartiennent au crédit.
 
 À côté du numéro de contrat figure le **n° de dossier provisoire** : le numéro attribué par l'institution tant qu'il n'y a pas encore de numéro de contrat définitif. Pour un crédit, vous complétez aussi la **date d'introduction** et la **date prêt pour l'acte**, sous la date de début.
 
@@ -620,7 +620,7 @@ aviez déjà supprimée séparément reste dans la Corbeille.
 
 ## Impression
 
-Le bouton **Imprimer l'aperçu** génère un pdf de ce dossier, surmonté de votre propre en-tête. Il reprend, dans cet ordre : les données du dossier, les demandeurs de crédit, leurs revenus, leurs prêts et charges, le bien, la fiche d'investissement, les contrats, les parties et les remarques. Vous pouvez télécharger ce pdf ou l'envoyer directement par courriel.
+Le bouton **Imprimer l'aperçu** génère un pdf de ce dossier, surmonté de votre propre en-tête. Il reprend, dans cet ordre : les données du dossier, les demandeurs de crédit, leurs revenus, leurs prêts et charges, le bien, la fiche d'investissement, les contrats, les parties et les remarques. Vous pouvez télécharger ce pdf ou l'envoyer directement par courriel. **Envoyer par e-mail** ne figure que pour qui peut envoyer des e-mails.
 
 - L'impression montre ce qui est **enregistré**. Si vous venez de modifier quelque chose, enregistrez-le d'abord.
 - Pour le bien et la fiche d'investissement, seul ce qui est complété apparaît. La fiche d'investissement se termine par l'investissement total, l'apport propre et le crédit demandé.
