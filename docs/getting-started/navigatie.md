@@ -67,10 +67,10 @@ instellingen die u het best als eerste doet.
 
 ### Het belletje: uw achterstallige taken
 
-Het belletje telt de **taken die bij u openstaan en waarvan de vervaldatum voorbij is**. Nadrukkelijk enkel
-die van u — niet die van het hele kantoor, want dan zegt het getal niets over wat u moet doen.
+Het belletje telt de **taken die bij u openstaan en waarvan de vervaldatum voorbij is**, en de taken waarvan de datum
+bij **Herinnering** bereikt is. Bij zo'n taak staat er *Herinnering* voor de naam. Nadrukkelijk enkel die van u — niet die van het hele kantoor, want dan zegt het getal niets over wat u moet doen.
 
-Klik erop en u ziet welke taken het zijn. Staat er niets, dan is er niets over tijd.
+Klik erop en u ziet welke taken het zijn. Staat er niets, dan is er niets over tijd en niets om u aan te herinneren.
 
 !!! note "Waarom *Alles gelezen* niets doet"
     Een achterstallige taak is geen bericht dat u kunt wegklikken: ze verdwijnt door ze **af te werken of te
@@ -146,6 +146,15 @@ CreditSoft enkel wat **u** aanpaste. De wijziging van uw collega blijft staan.
 
 Wijzigden jullie allebei hetzelfde veld, dan verschijnt **Gewijzigd door een collega**, met het veld en de waarde van uw
 collega. Kies **Mijn waarden bewaren**, of **Terug** om eerst na te kijken.
+
+## Als er iets misgaat { #als-er-iets-misgaat }
+
+Lukt iets niet, dan zegt CreditSoft in een gewone zin wat er aan de hand is, met een **nummer** erbij, bijvoorbeeld
+*Er ging iets onverwachts mis. Probeer het opnieuw. Lukt het nog niet, geef ons dan dit nummer door: 4F2A9C.* Met dat
+nummer vinden wij de fout terug. Een venster dat openstond, blijft open met wat u intikte.
+
+Bereikt CreditSoft de gegevens van uw kantoor niet, dan ziet u de pagina **Even geen verbinding**. Uw gegevens staan er
+nog. Klik na een ogenblik op **Opnieuw proberen**.
 
 ## Uw voorkeuren
 

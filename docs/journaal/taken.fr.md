@@ -25,7 +25,9 @@ Le reste est facultatif :
 - **Description** — l'explication qui ne tient pas dans le titre.
 - **Statut** — *À faire*, *En cours*, *Terminé* ou *Annulé*.
 - **Priorité** — *Basse*, *Normale* ou *Haute*.
-- **Rappel** — une date à laquelle vous souhaitez qu'on vous le rappelle.
+- **Rappel** — une date à laquelle vous souhaitez qu'on vous le rappelle. À partir de ce jour, la tâche figure dans la
+  [cloche](../getting-started/navigatie.md#la-cloche-vos-taches-en-retard) de la personne qui doit la faire, jusqu'à ce
+  qu'elle soit terminée ou que vous reportiez la date. Aucun e-mail ne part.
 
 !!! warning "L'échéance ne peut précéder la date de début"
     Si vous les inversez, la tâche n'est pas enregistrée et CreditSoft vous dit pourquoi. Il en va de même

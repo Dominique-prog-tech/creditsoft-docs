@@ -37,7 +37,8 @@ U ziet dat er een aanvraag wacht:
 - aan een balk bovenaan **Platformbeheer**;
 - in de klassieke werkwijze aan een **teller** naast *Verlof en feestdagen* in het menu.
 
-Kies bij de filter **Alle standen** de stand **Te beoordelen** om enkel de wachtende aanvragen te zien. Open een aanvraag
+Kies bij de filter **Alle standen** de stand **Te beoordelen** om enkel de wachtende aanvragen te zien. Een
+wachtende aanvraag staat er altijd bij, ook als ze in een ander jaar valt dan het jaar dat u koos. Open een aanvraag
 en klik **Goedkeuren**, of vul een **reden** in en klik **Weigeren**. Zonder reden kunt u niet weigeren: de medewerker
 leest ze op zijn Mijn gegevens. Een datum rechtzetten mag eerst: **Goedkeuren** bewaart ze mee, en de medewerker leest
 dan welke periode hij gevraagd had. Een aanvraag van een medewerker kan geen kantoorsluiting worden; voer een sluiting

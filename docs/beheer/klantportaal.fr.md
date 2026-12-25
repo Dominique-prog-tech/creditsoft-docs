@@ -48,6 +48,8 @@ Au-dessus de la zone de dépôt, il peut taper une **remarque**, par exemple *la
 
 S'il choisit plusieurs **photos** à la fois, par exemple une par page, CreditSoft en fait **un seul pdf**, avec une page par photo. Un pdf ou un fichier Word envoyé en même temps reste un fichier distinct. Une photo que CreditSoft ne peut pas convertir, comme une photo HEIC d'un iPhone, arrive telle quelle.
 
+Si un pdf ou un fichier Word ou Excel est vide ou endommagé au point de ne pas être reconnu, le portail le signale aussitôt. La pièce ne compte alors pas comme fournie.
+
 !!! info "Un fichier retiré n'est pas perdu"
     CreditSoft ne le supprime pas vraiment : il reste conservé, et le journal des actions note que le client l'a retiré.
 

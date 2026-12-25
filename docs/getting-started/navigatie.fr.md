@@ -70,10 +70,10 @@ commencer*, avec les trois réglages à faire en priorité.
 
 ### La cloche : vos tâches en retard
 
-La cloche compte les **tâches qui vous sont attribuées et dont la date d'échéance est dépassée**. Uniquement
-les vôtres — pas celles de tout le bureau, sans quoi le chiffre ne dirait rien de ce que vous devez faire.
+La cloche compte les **tâches qui vous sont attribuées et dont la date d'échéance est dépassée**, ainsi que les tâches
+dont la date sous **Rappel** est atteinte. Pour celles-ci, *Rappel* précède le nom. Uniquement les vôtres — pas celles de tout le bureau, sans quoi le chiffre ne dirait rien de ce que vous devez faire.
 
-Cliquez dessus pour voir de quelles tâches il s'agit. S'il n'y a rien, c'est que rien n'est en retard.
+Cliquez dessus pour voir de quelles tâches il s'agit. S'il n'y a rien, c'est que rien n'est en retard et qu'il n'y a rien à vous rappeler.
 
 !!! note "Pourquoi *Tout marquer comme lu* ne fait rien"
     Une tâche en retard n'est pas un message que l'on écarte d'un clic : elle disparaît lorsqu'on la
@@ -151,6 +151,15 @@ CreditSoft n'enregistre que ce que **vous** avez changé. La modification de vot
 
 Si vous avez tous deux modifié le même champ, **Modifié par un collègue** apparaît, avec le champ et la valeur de votre
 collègue. Choisissez **Garder mes valeurs**, ou **Retour** pour vérifier d'abord.
+
+## En cas de problème { #als-er-iets-misgaat }
+
+Si quelque chose échoue, CreditSoft l'explique dans une phrase simple, avec un **numéro**, par exemple *Un problème
+inattendu s'est produit. Réessayez. Si cela ne fonctionne toujours pas, communiquez-nous ce numéro : 4F2A9C.* Ce numéro
+nous permet de retrouver l'erreur. Une fenêtre ouverte le reste, avec ce que vous avez saisi.
+
+Si CreditSoft n'arrive pas à joindre les données de votre bureau, vous voyez la page **Connexion momentanément
+interrompue**. Vos données sont toujours là. Cliquez après un instant sur **Réessayer**.
 
 ## Vos préférences
 

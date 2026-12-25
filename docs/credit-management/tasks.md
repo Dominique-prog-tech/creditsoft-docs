@@ -53,11 +53,15 @@ Dubbelklik een regel om de taak te openen en te wijzigen. Rechts van elke taak s
 
 ## Uw achterstand: het belletje
 
-Het **belletje** rechtsboven telt de taken die **aan u** zijn toegewezen en waarvan de vervaldatum voorbij is.
+Het **belletje** rechtsboven telt de taken die **aan u** zijn toegewezen en waarvan de vervaldatum voorbij is, of
+waarvan de datum bij **Herinnering** bereikt is.
 Enkel die van u — het is een teller van uw eigen achterstand, niet van die van het kantoor. Klik erop om te
 zien welke het zijn.
 
-Een taak verdwijnt uit die teller door ze **af te werken of te verzetten**. Zie
+Opent u uw taken vanuit het belletje, dan staat boven de lijst *Mijn taken: achterstallig of te herinneren*. Met
+**Toon alle taken** ziet u weer de hele lijst.
+
+Een taak verdwijnt uit die teller door ze **af te werken of te verzetten**, ook de datum bij *Herinnering*. Zie
 [Navigeren in CreditSoft](../getting-started/navigatie.md#het-belletje-uw-achterstallige-taken).
 
 ## Werken met de lijst

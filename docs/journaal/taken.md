@@ -25,7 +25,9 @@ De rest is optioneel:
 - **Omschrijving** — de uitleg die niet in de titel past.
 - **Status** — *Open*, *Bezig*, *Afgewerkt* of *Geannuleerd*.
 - **Prioriteit** — *Laag*, *Normaal* of *Hoog*.
-- **Herinnering** — een datum waarop u eraan herinnerd wil worden.
+- **Herinnering** — een datum waarop u eraan herinnerd wil worden. Vanaf die dag staat de taak in het
+  [belletje](../getting-started/navigatie.md#het-belletje-uw-achterstallige-taken) van wie ze moet doen, tot ze af is of u
+  de datum verzet. Er vertrekt geen e-mail.
 
 !!! warning "De vervaldatum kan niet vóór de startdatum"
     Zet u ze toch omgekeerd, dan wordt de taak niet bewaard en zegt CreditSoft waarom. Hetzelfde geldt wanneer

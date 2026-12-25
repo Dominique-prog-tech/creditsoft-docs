@@ -48,6 +48,8 @@ Boven de zone om op te laden kan hij een **opmerking** typen, bijvoorbeeld *pagi
 
 Kiest hij meerdere **foto's** tegelijk, bijvoorbeeld één per bladzijde, dan maakt CreditSoft er samen **één pdf** van, met een bladzijde per foto. Een pdf of Word-bestand dat hij in dezelfde keer meestuurt, blijft een apart bestand. Een foto die CreditSoft niet kan omzetten, zoals een HEIC-foto van een iPhone, komt ongewijzigd binnen.
 
+Is een pdf of een Word- of Excel-bestand leeg of zo beschadigd dat het niet te herkennen is, dan zegt het portaal dat meteen. Het stuk telt dan niet als aangeleverd.
+
 !!! info "Een ingetrokken bestand is niet weg"
     CreditSoft verwijdert het niet echt: het blijft bewaard, en het actielogboek noteert dat de klant het introk.
 

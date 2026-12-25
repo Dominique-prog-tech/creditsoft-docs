@@ -54,10 +54,13 @@ vers la [Corbeille](../administration/recycle-bin.md).
 ## Votre retard : la cloche
 
 La **cloche** en haut à droite compte les tâches qui **vous** sont attribuées et dont la date d'échéance est
-dépassée. Uniquement les vôtres — c'est un compteur de votre propre retard, pas de celui du bureau. Cliquez
+dépassée, ou dont la date sous **Rappel** est atteinte. Uniquement les vôtres — c'est un compteur de votre propre retard, pas de celui du bureau. Cliquez
 dessus pour voir de quelles tâches il s'agit.
 
-Une tâche quitte ce compteur lorsqu'elle est **terminée ou reportée**. Voir
+Si vous ouvrez vos tâches depuis la cloche, la liste porte la mention *Mes tâches : en retard ou à rappeler*. Avec
+**Afficher toutes les tâches**, vous revoyez la liste complète.
+
+Une tâche quitte ce compteur lorsqu'elle est **terminée ou reportée**, y compris la date sous *Rappel*. Voir
 [Naviguer dans CreditSoft](../getting-started/navigatie.md#la-cloche-vos-taches-en-retard).
 
 ## Travailler avec la liste
