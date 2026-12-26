@@ -11,12 +11,13 @@ Dans le menu de gauche, cliquez sur **Bordereau**, sous *Crédit*.
 
 ![L'écran Bordereau sur l'onglet Aperçu : par ligne un apporteur avec l'année, le mois, le statut En attente, le nombre d'écritures et le montant total, avec en haut les filtres Statut et Toutes les années.](../images/borderel-overzicht-fr.png "Ce qui reste à payer par apporteur"){ .volle-breedte }
 
-En haut se trouvent deux onglets, et la différence entre les deux est importante :
+En haut se trouvent trois onglets :
 
 | Onglet | Ce que vous voyez |
 |---|---|
 | **Aperçu** | Ce qui est **comptabilisé**, par apporteur et par période. Cela évolue : si vous modifiez un schéma de commission et le recalculez, cet aperçu change |
 | **Bordereaux** | Ce qui est **décompté**. Un bordereau est un document — il reste tel qu'il était à ce moment-là |
+| **Séries de bordereaux** | Les mêmes bordereaux **par série**, pour les envoyer, les imprimer ou les payer [tous ensemble](#traiter-une-serie-entiere) |
 
 ## Onglet Aperçu : ce qui reste à payer
 
@@ -57,7 +58,7 @@ Cliquez ensuite sur **Afficher l'aperçu**. Vous voyez par apporteur combien de 
 
 Rien ne s'affiche ? CreditSoft vous le dit : *aucune commission non décomptée dans cette période*. Cela signifie le plus souvent que vous aviez déjà décompté cette période.
 
-Ce n'est qu'en cliquant sur **Créer les bordereaux** que quelque chose se passe : chaque apporteur reçoit son bordereau, et les lignes de commission qui y figurent sont dès lors **protégées**.
+Ce n'est qu'en cliquant sur **Créer les bordereaux** que quelque chose se passe : chaque apporteur reçoit son bordereau, et les lignes de commission qui y figurent sont dès lors **protégées**. Vous arrivez aussitôt sur la page de la nouvelle série.
 
 !!! warning "Ce que « protégées » signifie"
     Une ligne portée sur un bordereau ne change plus. Si vous modifiez ensuite le schéma de commission de ce dossier et le recalculez, cette ligne reste telle qu'elle était. C'est voulu : vous avez décompté ce montant, et un décompte dont le montant change après coup n'est pas un décompte.
@@ -73,6 +74,41 @@ Une [récupération pour remboursement anticipé](commission-clawback.md) figure
 - le manque figure en ligne *Solde reporté du bordereau …* sur son bordereau suivant, et y est compensé avec ce qui s'ajoute alors.
 
 Si rien ne s'ajoute la période suivante, le solde avance d'une période, sans bordereau.
+
+## Traiter une série entière
+
+L'onglet **Séries de bordereaux** reprend chaque série avec sa période, le nombre de bordereaux, le total, et combien sont déjà envoyés et payés. Ouvrez une série : vous voyez tous ses bordereaux avec le montant, l'adresse e-mail et le numéro de compte de l'apporteur. En bas se trouvent quatre boutons.
+
+### Tout imprimer
+
+Réunit tous les bordereaux dans un seul pdf, triés par nom. Chaque bordereau commence sur une nouvelle page et garde sa propre numérotation, afin que vous puissiez les envoyer séparément.
+
+### Tout envoyer
+
+Envoie à chaque apporteur son propre bordereau. La fenêtre indique d'avance combien d'e-mails partiront et **qui n'en recevra pas** parce que l'adresse manque ou n'est pas valable. Cliquez sur un nom pour compléter la fiche.
+
+Les apporteurs qui ont déjà reçu leur bordereau sont ignorés. Pour le leur envoyer à nouveau, cochez **Les renvoyer également**.
+
+Laissez la page ouverte jusqu'à la fin de l'envoi. Si vous la fermez, l'envoi s'arrête ; cliquez plus tard à nouveau sur **Tout envoyer** et CreditSoft continue avec ceux qui n'ont encore rien reçu.
+
+### Fichier de paiement
+
+Crée un **fichier SEPA** avec un virement par bordereau, que vous chargez et approuvez vous-même auprès de votre banque. Vous choisissez le compte à débiter (de votre [fiche d'entreprise](../administration/company-profile.md)) et la date d'exécution.
+
+- Le versement se fait sur le **premier compte** de la fiche de l'apporteur.
+- Les bordereaux de 0,00 € n'y figurent pas.
+- Si un numéro de compte manque ou n'est pas valable, l'apporteur est **mentionné séparément** avec son montant. Complétez la fiche et créez un deuxième fichier : il ne reprend que ce qui ne figurait encore dans aucun fichier.
+
+Le fichier reste auprès de la série, avec le bouton **Télécharger**.
+
+!!! warning "Ne chargez un fichier qu'une seule fois"
+    CreditSoft ne sait pas ce que votre banque fait du fichier. Un bordereau qui figure déjà dans un fichier n'est donc pas repris automatiquement dans le suivant. Ne cochez **Les reprendre quand même** que si vous n'avez pas utilisé le fichier précédent.
+
+### Tout marquer payé
+
+Marque tous les bordereaux en attente de la série comme payés, à la date que vous choisissez. **Cela ne se fait jamais automatiquement**, pas même après la création d'un fichier de paiement : vous le faites lorsque votre banque a exécuté le paiement. Les bordereaux déjà payés gardent leur propre date.
+
+Si des bordereaux ne peuvent pas figurer dans un fichier de paiement, la fenêtre vous le rappelle. En cas d'erreur, vous annulez le paiement sur le bordereau même.
 
 ## Ouvrir un bordereau
 

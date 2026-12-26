@@ -11,12 +11,13 @@ Klik in het menu links op **Borderel**, onder *Krediet*.
 
 ![Het scherm Borderel op het tabblad Overzicht: per rij een aanbrenger met jaar, maand, de toestand Openstaand, het aantal boekingen en het totaalbedrag, met bovenaan de filters Toestand en Alle jaren.](../images/borderel-overzicht.png "Wat er per aanbrenger nog uitbetaald moet worden"){ .volle-breedte }
 
-Bovenaan staan twee tabbladen, en het verschil ertussen is belangrijk:
+Bovenaan staan drie tabbladen:
 
 | Tabblad | Wat u ziet |
 |---|---|
 | **Overzicht** | Wat er **geboekt** staat, per aanbrenger en per periode. Dit beweegt mee: past u een commissieschema aan en herberekent u het, dan verandert dit overzicht |
 | **Borderellen** | Wat er **afgerekend** is. Een borderel is een document — het blijft staan zoals het op dat moment was |
+| **Afrekenrondes** | Dezelfde borderellen **per ronde**, om ze [allemaal samen](#een-hele-ronde-samen-afwerken) te mailen, af te drukken of te betalen |
 
 ## Tabblad Overzicht: wat er nog uitbetaald moet worden
 
@@ -57,7 +58,7 @@ Klik daarna op **Voorbeeld tonen**. U krijgt per aanbrenger te zien hoeveel lijn
 
 Staat er niets? Dan zegt CreditSoft dat: *er staat geen enkele niet-afgerekende commissie in deze periode*. Meestal betekent dat dat u die periode al afgerekend had.
 
-Pas wanneer u op **Borderellen aanmaken** klikt, gebeurt er iets: elke aanbrenger krijgt zijn borderel, en de commissielijnen die erop staan zijn vanaf dat moment **beschermd**.
+Pas wanneer u op **Borderellen aanmaken** klikt, gebeurt er iets: elke aanbrenger krijgt zijn borderel, en de commissielijnen die erop staan zijn vanaf dat moment **beschermd**. U komt meteen op de pagina van de nieuwe ronde.
 
 !!! warning "Wat 'beschermd' betekent"
     Een lijn die op een borderel staat, verandert niet meer. Past u nadien het commissieschema van dat dossier aan en herberekent u het, dan blijft die lijn staan zoals ze was. Dat is de bedoeling: u hebt dat bedrag afgerekend, en een afrekening die achteraf van bedrag verandert is geen afrekening.
@@ -73,6 +74,41 @@ Een [terugvordering bij vervroegde terugbetaling](commission-clawback.md) staat 
 - het tekort komt als lijn *Overgedragen saldo van borderel …* op zijn volgende borderel, en wordt daar verrekend met wat er dan bijkomt.
 
 Komt er de volgende periode niets bij, dan schuift het saldo één periode verder, zonder borderel.
+
+## Een hele ronde samen afwerken
+
+Op het tabblad **Afrekenrondes** staat elke ronde met haar periode, het aantal borderellen, het totaal, en hoeveel er al gemaild en betaald zijn. Open een ronde: u ziet al haar borderellen met het bedrag, het e-mailadres en het rekeningnummer van de aanbrenger. Onderaan staan vier knoppen.
+
+### Samen afdrukken
+
+Zet alle borderellen in één pdf, op naam gesorteerd. Elk borderel begint op een nieuw blad en houdt zijn eigen paginanummers, zodat u ze afzonderlijk kunt versturen.
+
+### Alles mailen
+
+Stuurt elke aanbrenger zijn eigen borderel. Het venster zegt vooraf hoeveel mails er vertrekken en **wie er geen krijgt** omdat het e-mailadres ontbreekt of niet klopt. Klik op een naam om de fiche aan te vullen.
+
+Wie zijn borderel al kreeg, wordt overgeslagen. Wilt u het toch nog eens versturen, vink dan **Ook die opnieuw versturen** aan.
+
+Laat de pagina open tot alles verstuurd is. Sluit u ze toch, dan stopt het versturen; klik later opnieuw op **Alles mailen** en CreditSoft gaat verder met wie nog niets kreeg.
+
+### Betaalbestand
+
+Maakt een **SEPA-bestand** met één overschrijving per borderel, dat u zelf bij uw bank oplaadt en goedkeurt. U kiest de rekening waarvan u betaalt (uit uw [bedrijfsfiche](../administration/company-profile.md)) en de uitvoeringsdatum.
+
+- Er wordt gestort op de **eerste rekening** op de fiche van de aanbrenger.
+- Borderellen van € 0,00 staan er niet in.
+- Ontbreekt een rekeningnummer of klopt het niet, dan staat die aanbrenger **apart vermeld** met zijn bedrag. Vul de fiche aan en maak een tweede bestand: dat neemt enkel wat nog in geen bestand zat.
+
+Het bestand blijft bij de ronde staan, met de knop **Downloaden**.
+
+!!! warning "Laad een bestand maar één keer op"
+    CreditSoft weet niet wat uw bank met het bestand doet. Een borderel dat al in een bestand zit, komt daarom niet vanzelf in een volgend. Vink **Toch opnieuw opnemen** enkel aan als u het vorige bestand niet gebruikt hebt.
+
+### Alles betaald
+
+Zet alle openstaande borderellen van de ronde op betaald, op de datum die u kiest. **Dat gebeurt nooit vanzelf**, ook niet na het maken van een betaalbestand: u doet het wanneer uw bank de betaling uitvoerde. Wat al betaald was, houdt zijn eigen datum.
+
+Zijn er borderellen die niet in een betaalbestand kunnen, dan herinnert het venster u eraan. Vergiste u zich, dan zet u de betaling terug op het borderel zelf.
 
 ## Eén borderel openen
 
