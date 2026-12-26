@@ -34,6 +34,8 @@ encodez vous-même ici est aussi approuvé d'emblée.
 
 Vous voyez qu'une demande attend :
 
+- à un **e-mail** indiquant l'auteur de la demande, la période et s'il s'agit d'un congé ou d'une formation. Chaque
+  responsable des congés le reçoit, dans sa langue. La note du collaborateur n'y figure pas ;
 - à la **cloche** en haut à droite, avec une notification par demande ;
 - à un bandeau en haut de l'**Administration** ;
 - dans le mode de travail classique, à un **compteur** à côté de *Congés et jours fériés* dans le menu.
@@ -65,6 +67,10 @@ l'état **Refusé**, mais ne compte plus nulle part.
     Vous pouvez toujours placer un rendez-vous sur un jour hachuré — c'est parfois nécessaire. Et un client qui
     réserve **en ligne** ne voit pas vos congés : cette page de réservation ne connaît pas encore vos absences.
     Si vous fermez le bureau une semaine, fermez également vos heures d'ouverture en ligne pour cette semaine.
+
+Si un collaborateur a associé son [propre agenda](../getting-started/mijn-gegevens.md#agenda-koppelen) à Outlook ou à
+Google, son absence approuvée y figure comme **Absent**, sans la raison. S'il la supprime ou la déplace dans son agenda,
+rien ne change ici.
 
 ## Vous ne devez pas encoder les jours fériés légaux
 

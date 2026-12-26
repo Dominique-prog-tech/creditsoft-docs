@@ -46,8 +46,12 @@ Uw afspraken verschijnen in een **aparte agenda CreditSoft**, naast uw eigen age
 u verantwoordelijke bent, van de voorbije maand tot twaalf maanden vooruit. Van elke afspraak gaan de titel, de
 klantnaam, de locatie en een link mee. Telefoonnummers, e-mailadressen en dossierbedragen niet.
 
+Ook uw **goedgekeurde afwezigheden** staan erin, als een hele dag met de titel **Afwezig**. De reden gaat nooit mee:
+verlof, ziekte en opleiding zien er in uw agenda hetzelfde uit. Een aanvraag die nog wacht en een sluitingsdag van uw
+kantoor staan er niet in.
+
 Is uw agenda gekoppeld, dan toont het blok met welk account, wanneer de laatste synchronisatie was en hoeveel
-afspraken er in de agenda staan. CreditSoft werkt de agenda elk kwartier bij. Met **Nu synchroniseren** doet u dat
+afspraken en afwezigheden er in de agenda staan. CreditSoft werkt de agenda elk kwartier bij. Met **Nu synchroniseren** doet u dat
 meteen. Met **Ontkoppelen** stopt de synchronisatie; de agenda CreditSoft blijft in uw account staan tot u ze zelf
 verwijdert.
 
@@ -69,7 +73,8 @@ In deze gevallen zet CreditSoft uw afspraak terug zoals ze was:
 - een **herhaalde afspraak**: die wijzigt u enkel in CreditSoft;
 - een afspraak waarvan u niet de **hoofdverantwoordelijke** bent;
 - een afspraak die intussen ook in CreditSoft gewijzigd werd;
-- u mag in CreditSoft zelf geen afspraken wijzigen.
+- u mag in CreditSoft zelf geen afspraken wijzigen;
+- een **afwezigheid**: wist of verplaatst u ze in uw agenda, dan verandert er niets aan uw verlof.
 
 Bovenaan de [agenda](../crm/meetings.md) leest u dan waarom. Klik op **Begrepen** om de melding te sluiten. De laatste
 wijzigingen uit uw agenda staan ook in het blok op Mijn gegevens.
@@ -111,6 +116,7 @@ aanvragen**, kies het soort, vul de periode in (van tot en met) en klik **Aanvra
 
 - **Verlof** en **Opleiding** wachten op wie verlof beheert in uw kantoor. U ziet de stand in de lijst: *Aangevraagd*,
   *Goedgekeurd* of *Geweigerd*, met de reden bij een weigering. De beslissing verschijnt ook een week lang in uw belletje.
+- Wie verlof beheert, krijgt een **mail** over uw aanvraag. Uw notitie staat niet in die mail, enkel in CreditSoft.
 - **Ziekte** geldt meteen; u hoeft niet op een akkoord te wachten.
 - Zolang een aanvraag wacht, kunt u ze **intrekken**. Is er al beslist en wilt u iets wijzigen, vraag het dan aan wie
   verlof beheert.

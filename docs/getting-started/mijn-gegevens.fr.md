@@ -51,6 +51,10 @@ des rendez-vous dont vous êtes responsable, du mois écoulé jusqu'à douze moi
 titre, le nom du client, le lieu et un lien sont transmis. Les numéros de téléphone, les adresses e-mail et les
 montants des dossiers ne le sont pas.
 
+Vos **absences approuvées** y figurent aussi, comme une journée entière avec le titre **Absent**. La raison n'est jamais
+transmise : un congé, une maladie et une formation ont le même aspect dans votre agenda. Une demande en attente et un
+jour de fermeture de votre bureau n'y figurent pas.
+
 Une fois votre agenda associé, le bloc indique avec quel compte, quand a eu lieu la dernière synchronisation et
 combien de rendez-vous figurent dans l'agenda. CreditSoft met l'agenda à jour tous les quarts d'heure. Avec
 **Synchroniser maintenant**, vous le faites tout de suite. Avec **Dissocier**, la synchronisation s'arrête ; l'agenda
@@ -73,7 +77,8 @@ Dans les cas suivants, CreditSoft rétablit votre rendez-vous tel qu'il était :
 - un **rendez-vous périodique** : il se modifie uniquement dans CreditSoft ;
 - un rendez-vous dont vous n'êtes pas le **responsable principal** ;
 - un rendez-vous modifié entre-temps dans CreditSoft ;
-- vous ne pouvez pas modifier de rendez-vous dans CreditSoft.
+- vous ne pouvez pas modifier de rendez-vous dans CreditSoft ;
+- une **absence** : si vous la supprimez ou la déplacez dans votre agenda, votre congé ne change pas.
 
 En haut de l'[agenda](../crm/meetings.md), vous lisez alors pourquoi. Cliquez sur **Compris** pour fermer le message.
 Les dernières modifications depuis votre agenda figurent aussi dans le bloc de Mes données.
@@ -117,6 +122,7 @@ Cliquez sur **Demander un congé**, choisissez le type, indiquez la période (du
 
 - Un **congé** et une **formation** attendent le responsable des congés de votre bureau. Vous voyez l'état dans la liste :
   *Demandé*, *Approuvé* ou *Refusé*, avec le motif en cas de refus. La décision apparaît aussi une semaine dans votre cloche.
+- Le responsable des congés reçoit un **e-mail** au sujet de votre demande. Votre note ne figure pas dans cet e-mail, uniquement dans CreditSoft.
 - Une **maladie** vaut immédiatement ; vous n'attendez pas d'accord.
 - Tant qu'une demande attend, vous pouvez la **retirer**. Si une décision est déjà prise et que vous voulez changer
   quelque chose, demandez-le au responsable des congés.

@@ -23,6 +23,7 @@ Kies bovenaan bij **Sjabloon** welk sjabloon u wilt aanpassen. Elk sjabloon hoor
 | **Bevestiging afspraak** | U bevestigt een afspraak |
 | **Commissieborderel** | U mailt een [borderel](../credit-management/commission-statements.md) naar de aanbrenger |
 | **Nieuwe lead binnengekomen** | Er komt een lead binnen via uw website, het aanbrengersportaal of de mobiele app — deze mail gaat naar uw kantoor |
+| **Verlofaanvraag om te beoordelen** | Een medewerker vraagt verlof of opleiding aan. Deze mail gaat naar wie verlof beheert |
 | **Dagelijks leadoverzicht** | Het overzicht van de leads die aandacht vragen — ook naar uw kantoor |
 | **Factuur of creditnota** | U mailt een [factuur of creditnota](../facturatie/facturen.md#mailen) naar uw klant |
 

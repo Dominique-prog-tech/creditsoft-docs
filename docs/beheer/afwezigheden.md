@@ -33,6 +33,8 @@ ook meteen goedgekeurd.
 
 U ziet dat er een aanvraag wacht:
 
+- aan een **mail** met wie de aanvraag deed, de periode en of het om verlof of opleiding gaat. Iedereen die verlof
+  beheert krijgt hem, in zijn eigen taal. De nota van de medewerker staat er niet in;
 - aan het **belletje** rechtsboven, met een melding per aanvraag;
 - aan een balk bovenaan **Platformbeheer**;
 - in de klassieke werkwijze aan een **teller** naast *Verlof en feestdagen* in het menu.
@@ -63,6 +65,10 @@ staan met de stand **Geweigerd**, maar telt nergens meer mee.
     U kunt op een gearceerde dag nog altijd een afspraak zetten — soms moet dat. En een klant die **online**
     een afspraak boekt, ziet uw verlof niet: die boekingspagina kent uw afwezigheden nog niet. Sluit u het
     kantoor een week, sluit dan ook uw online openingsuren voor die week.
+
+Koppelde een medewerker zijn [eigen agenda](../getting-started/mijn-gegevens.md#agenda-koppelen) bij Outlook of Google,
+dan staat zijn goedgekeurde afwezigheid daar als **Afwezig**, zonder de reden. Wist of verplaatst hij die in zijn agenda,
+dan verandert er hier niets.
 
 ## Wettelijke feestdagen hoeft u niet in te voeren
 
