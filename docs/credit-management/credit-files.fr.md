@@ -532,7 +532,7 @@ CreditSoft remplit deux champs pour vous. L'**apporteur** est celui du dossier, 
 [règle lui-même ses apporteurs](../crm/contributors.md#commission) ; les apporteurs de ce bureau ne figurent alors pas dans
 la liste. La **date de début** est la date de l'acte, ou aujourd'hui s'il n'y a pas encore d'acte.
 
-Un nouveau schéma est d'abord *pas encore actif* : rien n'est encore comptabilisé. Ce n'est qu'à l'activation que CreditSoft prépare les montants mensuels.
+Un nouveau schéma est d'abord un *brouillon* : rien n'est encore comptabilisé. Ce n'est qu'à l'activation que CreditSoft prépare les montants mensuels.
 
 ![La fiche d'un schéma de commission : en haut le numéro de dossier avec, à côté, l'état Actif ; en dessous la section Données générales avec l'apporteur, la commission totale et la date de début, et le choix du paiement entre étalé, paiements planifiés et montant fixe. Étalé est sélectionné, de sorte que figurent en dessous Immédiat (%) et Nombre de mois avec l'explication que la part qui n'est pas payée immédiatement est répartie également sur ce nombre de mois, ainsi qu'un champ pour une remarque.](../images/commissieschema-fiche-fr.png "Un schéma de commission avec un paiement étalé"){ .volle-breedte }
 
@@ -544,7 +544,7 @@ encore aujourd'hui.
 
 Ce que vous pouvez faire ensuite dépend de l'état du schéma :
 
-- **Pas encore actif** — vous pouvez le **modifier** ou l'**activer**. CreditSoft prépare alors tous les montants mensuels en une fois, jusqu'à la fin de la durée. Tant que rien n'est payé, vous pouvez aussi le **supprimer**.
+- **Brouillon** — vous pouvez le **modifier** ou l'**activer**. CreditSoft prépare alors tous les montants mensuels en une fois, jusqu'à la fin de la durée. Tant que rien n'est payé, vous pouvez aussi le **supprimer**.
 - **Actif** — vous pouvez le **modifier**, le **recalculer** ou l'**arrêter**. Si vous modifiez un schéma actif, CreditSoft recalcule immédiatement les mois qui ne sont pas encore payés. Le recalcul montre d'abord ce qui changerait : par mois l'ancien et le nouveau montant, combien de mois déjà payés restent inchangés, et le total après. Cela ne se produit qu'après votre confirmation.
 - **Arrêté** — seule la date reste affichée ; la modification n'est plus possible. À l'arrêt, vous indiquez vous-même à partir de quelle date le schéma s'arrête, et pourquoi. À partir de ce mois, les mois non encore payés disparaissent ; ce qui précède ce mois reste. Si votre bureau a un [e-mail lors de l'arrêt](../beheer/mail-momenten.md#lors-dune-commission), la case **Prévenir le bureau** apparaît aussi : le bénéficiaire de la commission reçoit alors un e-mail avec la date d'arrêt et votre motif.
 

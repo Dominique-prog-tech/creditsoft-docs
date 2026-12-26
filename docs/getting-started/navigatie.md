@@ -72,10 +72,9 @@ bij **Herinnering** bereikt is. Bij zo'n taak staat er *Herinnering* voor de naa
 
 Klik erop en u ziet welke taken het zijn. Staat er niets, dan is er niets over tijd en niets om u aan te herinneren.
 
-!!! note "Waarom *Alles gelezen* niets doet"
+!!! note "Een taak klikt u hier niet weg"
     Een achterstallige taak is geen bericht dat u kunt wegklikken: ze verdwijnt door ze **af te werken of te
-    verzetten**. De teller volgt dus de werkelijkheid en niet een leesstatus. De knop *Alles gelezen* staat er
-    wel — die hoort bij het meldingenpaneel zelf — maar heeft hier geen effect.
+    verzetten**. De teller volgt dus de werkelijkheid en niet wat u al gelezen hebt.
 
 ### Vraag het de handleiding
 

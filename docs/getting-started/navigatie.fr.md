@@ -75,11 +75,9 @@ dont la date sous **Rappel** est atteinte. Pour celles-ci, *Rappel* précède le
 
 Cliquez dessus pour voir de quelles tâches il s'agit. S'il n'y a rien, c'est que rien n'est en retard et qu'il n'y a rien à vous rappeler.
 
-!!! note "Pourquoi *Tout marquer comme lu* ne fait rien"
+!!! note "Une tâche ne s'écarte pas d'un clic"
     Une tâche en retard n'est pas un message que l'on écarte d'un clic : elle disparaît lorsqu'on la
-    **termine ou la reporte**. Le compteur suit donc la réalité, et non un statut de lecture. Le bouton
-    *Tout marquer comme lu* est bien présent — il appartient au panneau de notifications lui-même — mais reste
-    sans effet ici.
+    **termine ou la reporte**. Le compteur suit donc la réalité, et non ce que vous avez déjà lu.
 
 ### Demander au manuel
 

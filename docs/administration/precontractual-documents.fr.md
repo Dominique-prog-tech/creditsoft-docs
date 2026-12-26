@@ -103,7 +103,7 @@ Le modèle de la FVF est une feuille Excel. CreditSoft en fait un document Word,
 | Partie III | L'information complémentaire, la fiche client et la rémunération |
 | Signature | La commune de votre bureau et la date |
 
-- **Les assurés** sont les demandeurs assurés sur un contrat d'assurance solde restant dû du dossier (onglet *Contrats*), ou qui figurent sur une ligne de *Cautions, ASRD & réductions*. Le modèle prévoit de la place pour deux.
+- **Les assurés** sont les demandeurs assurés sur un contrat d'assurance solde restant dû du dossier (onglet *Contrats*), ou qui figurent sur une ligne de *Cautions, SSV & réductions*. Le modèle prévoit de la place pour deux.
 - **Le numéro de registre national** provient de la fiche de la relation. S'il n'y figure pas, la page de préparation le signale.
 - **Le décès** et *dans le cadre d'un crédit : Oui* sont toujours cochés. Les autres cases suivent la page de préparation.
 
