@@ -495,7 +495,7 @@ De kolom **Status** zegt in één woord waar elk stuk staat: *Gevraagd* (nog nie
 - **Goedkeuren** — het stuk staat in orde en telt mee in de teller bovenaan.
 - **Afkeuren** — u geeft een reden op. Die is verplicht: uw klant leest ze in zijn portaal en weet zo wat er scheelt. Standaard vertrekt er ook een e-mail met een **nieuwe portaallink**, zodat hij meteen opnieuw kan aanleveren. Wat hij eerder stuurde, blijft bewaard.
 
-Is het stuk een loonfiche, klik dan **Lezen als loonfiche** naast een bestand. De AI stelt de tewerkstelling en de inkomsten van de aanvrager voor, en u kiest wat u overneemt. Zie [Een loonfiche laten lezen door AI](ai-loonfiche.md).
+Is het stuk een loonfiche, klik dan **Lezen als loonfiche** naast een bestand. De AI stelt de tewerkstelling en de inkomsten van de aanvrager voor, en u kiest wat u overneemt. Zie [Een loonfiche laten lezen door AI](ai-loonfiche.md). Een lopende lening of een offerte van de bank laat u op dezelfde manier lezen, met **als lening** en **als offerte**. Zie [Een lening of een offerte laten lezen door AI](ai-lening-offerte.md).
 
 Vraagt u een stuk toch niet, dan haalt **Verwijderen** in datzelfde venster het van de lijst. Het komt niet in de [prullenbak](../administration/recycle-bin.md): hebt u het later toch nodig, dan vraagt u het opnieuw. De teller bovenaan telt er meteen één minder.
 

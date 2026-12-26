@@ -31,7 +31,7 @@ Met het **speldje** bovenaan het paneel zet u het vast, zodat het openblijft ter
 
 De knop **Dossier openen** brengt u vanuit het paneel naar het volledige dossier. Bij een stuk op een relatie heet hij **Relatie openen**.
 
-Is het stuk een loonfiche, dan staat naast elk bestand ook **Lezen als loonfiche**. CreditSoft laat het bestand dan lezen door AI en stelt de gegevens voor; u kiest wat u overneemt. Zie [Een loonfiche laten lezen door AI](ai-loonfiche.md).
+Is het stuk een loonfiche, dan staat naast elk bestand ook **Lezen als loonfiche**. CreditSoft laat het bestand dan lezen door AI en stelt de gegevens voor; u kiest wat u overneemt. Zie [Een loonfiche laten lezen door AI](ai-loonfiche.md). Bij een stuk van een dossier staan daarnaast **als lening** en **als offerte**, voor een lopende lening en een offerte van de bank. Zie [Een lening of een offerte laten lezen door AI](ai-lening-offerte.md).
 
 Daarna kiest u:
 

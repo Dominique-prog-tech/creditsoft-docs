@@ -238,6 +238,7 @@ plugins:
             Digitaal ondertekenen: Signature électronique
             Te valideren documenten: Documents à valider
             Loonfiche laten lezen door AI: Faire lire une fiche de paie par l'IA
+            Lening of offerte laten lezen door AI: Faire lire un prêt ou une offre par l'IA
             Advies: Conseil
             Opvolging na de akte: Suivi après l'acte
             Herfinanciering: Refinancement
@@ -363,6 +364,7 @@ nav:
     - Advies: credit-management/advice.md
     - Te valideren documenten: credit-management/document-validation.md
     - Loonfiche laten lezen door AI: credit-management/ai-loonfiche.md
+    - Lening of offerte laten lezen door AI: credit-management/ai-lening-offerte.md
     - Opvolging na de akte: credit-management/after-deed.md
     - Herfinanciering: credit-management/herfinanciering.md
     - Simulatie: credit-management/simulation.md

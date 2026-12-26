@@ -118,5 +118,6 @@ Si quelqu'un d'autre a modifié un champ après la lecture du fichier, ce champ 
 
 ## Voir aussi
 
+- [Faire lire un prêt ou une offre par l'IA](ai-lening-offerte.md)
 - [Documents à valider](document-validation.md)
 - [Dossiers de crédit](credit-files.md)

@@ -118,5 +118,6 @@ Wijzigde iemand anders een veld nadat u het bestand liet lezen, dan wordt dat ve
 
 ## Zie ook
 
+- [Een lening of een offerte laten lezen door AI](ai-lening-offerte.md)
 - [Te valideren documenten](document-validation.md)
 - [Kredietdossiers](credit-files.md)
