@@ -110,7 +110,7 @@ Le fichier reste auprès de la série, avec le bouton **Télécharger**. Si un f
 
 Marque comme payés les bordereaux en attente qui figurent dans un fichier de paiement, à la date que vous choisissez. **Cela ne se fait jamais automatiquement**, pas même après la création d'un fichier de paiement : vous le faites lorsque votre banque a exécuté le paiement. Les bordereaux déjà payés gardent leur propre date.
 
-Les bordereaux qui ne figurent pas dans un fichier de paiement valable sont mentionnés à part, avec leur montant. Cela vaut aussi pour les bordereaux d'un fichier **périmé**, par exemple parce que vous en avez retiré un autre bordereau : CreditSoft ne sait alors pas si vous avez déjà chargé ce fichier. S'ils sont payés, cochez **Oui, les marquer payés également**. En cas d'erreur, vous annulez le paiement sur le bordereau même.
+Les bordereaux qui ne figurent pas dans un fichier de paiement valable sont mentionnés à part, avec leur montant. Cela vaut aussi pour les bordereaux d'un fichier marqué **Plus d'actualité**, par exemple parce que vous en avez retiré un autre bordereau : CreditSoft ne sait alors pas si vous avez déjà chargé ce fichier. S'ils sont payés, cochez **Oui, les marquer payés également**. En cas d'erreur, vous annulez le paiement sur le bordereau même.
 
 ## Ouvrir un bordereau
 

@@ -110,7 +110,7 @@ Het bestand blijft bij de ronde staan, met de knop **Downloaden**. Staat er **Ac
 
 Zet de openstaande borderellen die in een betaalbestand zitten op betaald, op de datum die u kiest. **Dat gebeurt nooit vanzelf**, ook niet na het maken van een betaalbestand: u doet het wanneer uw bank de betaling uitvoerde. Wat al betaald was, houdt zijn eigen datum.
 
-Zijn er borderellen die niet in een geldig betaalbestand zitten, dan staan ze apart, met hun bedrag. Dat geldt ook voor borderellen uit een bestand dat **achterhaald** is, bijvoorbeeld omdat u een ander borderel eruit introk: CreditSoft weet dan niet of u dat bestand al oplaadde. Zijn ze betaald, vink dan **Ja, zet ook deze op betaald** aan. Vergiste u zich, dan zet u de betaling terug op het borderel zelf.
+Zijn er borderellen die niet in een geldig betaalbestand zitten, dan staan ze apart, met hun bedrag. Dat geldt ook voor borderellen uit een bestand met het label **Achterhaald**, bijvoorbeeld omdat u een ander borderel eruit introk: CreditSoft weet dan niet of u dat bestand al oplaadde. Zijn ze betaald, vink dan **Ja, zet ook deze op betaald** aan. Vergiste u zich, dan zet u de betaling terug op het borderel zelf.
 
 ## Eén borderel openen
 
