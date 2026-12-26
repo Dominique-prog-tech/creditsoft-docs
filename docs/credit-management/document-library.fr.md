@@ -22,7 +22,7 @@ Un dossier porte un nom en **néerlandais et en français**, et éventuellement 
 
 ### L'ordre des dossiers
 
-Les dossiers apparaissent dans l'ordre que vous déterminez vous-même. Sélectionnez un dossier et utilisez les boutons **↑** et **↓** en haut à droite pour le déplacer d'une place. Si un dossier se trouve déjà tout en haut ou tout en bas, le bouton correspondant est désactivé.
+Les dossiers apparaissent dans l'ordre que vous déterminez vous-même. **Faites glisser** un dossier à l'aide des six points à gauche de son nom : une ligne indique où il arrivera. Vous pouvez aussi sélectionner un dossier et le déplacer d'une place avec les boutons **↑** et **↓** en haut à droite. Si un dossier se trouve déjà tout en haut ou tout en bas, le bouton correspondant est désactivé.
 
 Un dossier se déplace uniquement **au sein de son propre niveau** : un sous-dossier reste rattaché à son dossier principal et n'en sort pas. Pour rattacher un dossier à un autre dossier principal, utilisez *Modifier le dossier* et choisissez-y un autre dossier parent.
 

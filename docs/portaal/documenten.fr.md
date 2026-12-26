@@ -27,6 +27,8 @@ Deux possibilités par fichier :
   suite s'il s'agit bien de ce que vous cherchez.
 - **Cliquez sur la flèche** à côté et le fichier est enregistré sur votre ordinateur.
 
+À côté du nom figure la **date** à laquelle votre bureau a chargé le fichier. Vous voyez ainsi tout de suite si une fiche tarifaire est encore récente.
+
 !!! info "Tous les fichiers ne s'affichent pas à l'écran"
     Les PDF et les images, votre navigateur les ouvre lui-même. Un fichier Word ou Excel, non : dans ce cas
     le nom déclenche directement le téléchargement. Vous le voyez à l'icône — un document avec une loupe

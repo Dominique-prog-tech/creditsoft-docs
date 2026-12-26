@@ -22,7 +22,7 @@ Een map draagt een naam in het **Nederlands en het Frans**, en optioneel een oms
 
 ### De volgorde van de mappen
 
-De mappen staan in de volgorde die u zelf bepaalt. Kies een map en gebruik de knoppen **↑** en **↓** rechtsboven om ze een plaats op te schuiven. Staat een map al bovenaan of onderaan, dan is de bijhorende knop uitgeschakeld.
+De mappen staan in de volgorde die u zelf bepaalt. **Versleep** een map met de zes puntjes links van haar naam: een lijn toont waar ze komt. U kunt ook een map kiezen en ze met de knoppen **↑** en **↓** rechtsboven een plaats opschuiven. Staat een map al bovenaan of onderaan, dan is de bijhorende knop uitgeschakeld.
 
 Een map schuift enkel op **binnen haar eigen niveau**: een submap blijft bij haar hoofdmap en verhuist er niet uit. Wilt u een map onder een andere hoofdmap hangen, gebruik dan *Map bewerken* en kies daar een andere bovenliggende map.
 

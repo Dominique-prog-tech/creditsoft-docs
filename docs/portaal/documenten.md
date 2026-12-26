@@ -27,6 +27,8 @@ Per bestand staan twee manieren:
   u zoekt.
 - **Klik op het pijltje** ernaast en het bestand wordt bewaard op uw computer.
 
+Naast de naam staat de **datum** waarop uw kantoor het bestand oplaadde. Zo ziet u meteen of een tariefkaart nog recent is.
+
 !!! info "Niet elk bestand kan in beeld"
     PDF's en afbeeldingen opent uw browser zelf. Een Word- of Excel-bestand kan dat niet: daar is de naam
     meteen de download. U merkt dat aan het icoon — een document met een vergrootglas betekent *bekijken*,
