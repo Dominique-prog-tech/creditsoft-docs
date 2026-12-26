@@ -74,7 +74,9 @@ In deze gevallen zet CreditSoft uw afspraak terug zoals ze was:
 - een afspraak waarvan u niet de **hoofdverantwoordelijke** bent;
 - een afspraak die intussen ook in CreditSoft gewijzigd werd;
 - u mag in CreditSoft zelf geen afspraken wijzigen;
-- een **afwezigheid**: wist of verplaatst u ze in uw agenda, dan verandert er niets aan uw verlof.
+- een **afwezigheid**: wist of verplaatst u ze in uw agenda, dan verandert er niets aan uw verlof;
+- **de meeste afspraken** zijn in één keer uit uw agenda verdwenen: CreditSoft verwijdert er dan geen enkele. Wilt u ze
+  echt weg, verwijder ze dan in CreditSoft.
 
 Bovenaan de [agenda](../crm/meetings.md) leest u dan waarom. Klik op **Begrepen** om de melding te sluiten. De laatste
 wijzigingen uit uw agenda staan ook in het blok op Mijn gegevens.
@@ -87,7 +89,7 @@ wijzigingen uit uw agenda staan ook in het blok op Mijn gegevens.
     Verplaatst of verwijdert u in uw agenda een afspraak die een klant online boekte, dan krijgt die klant daar geen
     bericht van. CreditSoft wijst u daarop. Verwittig de klant zelf.
 
-**Uw kantoor neemt wijzigingen niet over.** Dan werkt de koppeling in één richting. Wijzigt u een afspraak in de agenda
+**Uw kantoor neemt wijzigingen niet over.** Dan werkt de koppeling in één richting. Wijzigt of verwijdert u een afspraak in de agenda
 CreditSoft, dan zet de volgende synchronisatie ze terug zoals ze in CreditSoft staat.
 
 !!! note "Microsoft vraagt de goedkeuring van een beheerder"

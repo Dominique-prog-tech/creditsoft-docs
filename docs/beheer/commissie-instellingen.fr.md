@@ -34,4 +34,4 @@ Choisissez le bureau principal parmi vos intermédiaires. Si vous laissez le cha
 
 ## Ce qui ne figure pas ici
 
-Le **statut initial d'un nouveau dossier** est également un paramètre valable pour tout le bureau, mais il se trouve sous [Phases du tableau de bord](dashboard-fases.md). Il y utilise la même liste de statuts que la répartition en phases, et ces deux éléments vont de pair.
+Le **statut de départ d'un nouveau dossier** est également un paramètre valable pour tout le bureau, mais il se trouve sous [Phases du tableau de bord](dashboard-fases.md). Il y utilise la même liste de statuts que la répartition en phases, et ces deux éléments vont de pair.

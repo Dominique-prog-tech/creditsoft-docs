@@ -11,7 +11,7 @@ panneau s'ouvre avec tout ce que vous décidez vous-même de votre environnement
   barre du haut, à la place de vos initiales.
 - **Couleur d'accent** — la couleur des boutons, des liens et des accents dans toute l'application. Onze
   couleurs au choix.
-- **Taille de l'environnement** — **Compact**, **Normal** ou **Confortable**. Cela modifie la taille du texte
+- **Taille de l'interface** — **Compact**, **Normal** ou **Confortable**. Cela modifie la taille du texte
   et l'espace entre les lignes. Sur un petit écran, *Compact* fait tenir sensiblement plus de choses ; sur un
   grand écran, ou si vous préférez lire plus au large, choisissez *Confortable*.
 - **Langue** — **Nederlands** ou **Français**. Toute l'application suit immédiatement : menus, boutons,

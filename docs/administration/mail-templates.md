@@ -33,6 +33,8 @@ Het sjabloon *Factuur of creditnota* heeft eigen variabelen, zoals `{{invoice.nu
 
 Een sjabloon kan **variabelen** bevatten die bij het versturen automatisch ingevuld worden, bijvoorbeeld `{{company.name}}` of `{{employee.firstname}}`. Het **variabelen-palet** toont enkel de variabelen die bij de gekozen soort mail echt ingevuld worden: **sleep** een variabele naar het onderwerp of de body, of **klik** erop om ze te kopiëren. Het **Voorbeeld** rechts toont het sjabloon met voorbeeldwaarden, zodat u meteen ziet hoe het eruitziet.
 
+De ingevulde gegevens volgen de taal van de ontvanger: een Franstalige klant leest ook de datums, de bedragen, de status en de aanspreking in het Frans. Heeft de ontvanger geen documenttaal, dan telt de taal van uw kantoor.
+
 Staat er in uw tekst een variabele die bij die soort mail leeg blijft, dan zegt het scherm welke. Vervang ze door een uit het palet, of haal ze weg.
 
 ### Telefoon en e-mail van de medewerker op één regel

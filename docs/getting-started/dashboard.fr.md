@@ -53,7 +53,7 @@ sera conservé, et l'envoi d'e-mails est activé à ce moment-là.
 
 ## Les quatre tuiles du haut
 
-Les tuiles colorées comptent des **contrats**, pas des dossiers. Chaque tuile combine deux éléments : ce que **signifie** un statut de contrat, et de quelle **catégorie de produit** il s'agit.
+Les tuiles colorées comptent des **contrats**, pas des dossiers. Chaque tuile combine deux éléments : ce que **signifie** un statut de contrat, et de quel **type de produit** il s'agit.
 
 | Tuile | Ce qui y est compté | Période |
 |---|---|---|

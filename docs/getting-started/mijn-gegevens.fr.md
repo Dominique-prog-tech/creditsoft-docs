@@ -78,7 +78,9 @@ Dans les cas suivants, CreditSoft rétablit votre rendez-vous tel qu'il était :
 - un rendez-vous dont vous n'êtes pas le **responsable principal** ;
 - un rendez-vous modifié entre-temps dans CreditSoft ;
 - vous ne pouvez pas modifier de rendez-vous dans CreditSoft ;
-- une **absence** : si vous la supprimez ou la déplacez dans votre agenda, votre congé ne change pas.
+- une **absence** : si vous la supprimez ou la déplacez dans votre agenda, votre congé ne change pas ;
+- **la plupart des rendez-vous** ont disparu d'un coup de votre agenda : CreditSoft n'en supprime alors aucun. Pour les
+  supprimer réellement, faites-le dans CreditSoft.
 
 En haut de l'[agenda](../crm/meetings.md), vous lisez alors pourquoi. Cliquez sur **Compris** pour fermer le message.
 Les dernières modifications depuis votre agenda figurent aussi dans le bloc de Mes données.
@@ -92,7 +94,7 @@ Les dernières modifications depuis votre agenda figurent aussi dans le bloc de 
     pas averti. CreditSoft vous le signale. Prévenez le client vous-même.
 
 **Votre bureau ne reprend pas les modifications.** L'association fonctionne alors dans un seul sens. Si vous modifiez
-un rendez-vous dans l'agenda CreditSoft, la synchronisation suivante le rétablit tel qu'il figure dans CreditSoft.
+ou supprimez un rendez-vous dans l'agenda CreditSoft, la synchronisation suivante le rétablit tel qu'il figure dans CreditSoft.
 
 !!! note "Microsoft demande l'approbation d'un administrateur"
     Si Microsoft indique qu'une approbation de l'administrateur est nécessaire, votre organisation n'autorise ce type

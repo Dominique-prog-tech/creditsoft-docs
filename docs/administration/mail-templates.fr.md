@@ -33,6 +33,8 @@ Le modèle *Facture ou note de crédit* a ses propres variables, comme `{{invoic
 
 Un modèle peut contenir des **variables** remplies automatiquement à l'envoi, par exemple `{{company.name}}` ou `{{employee.firstname}}`. Le **panneau de variables** n'affiche que les variables réellement remplies pour le type d'e-mail choisi : **glissez** une variable vers l'objet ou le corps, ou **cliquez** dessus pour la copier. L'**Aperçu** à droite montre le modèle avec des valeurs d'exemple, pour voir immédiatement le rendu.
 
+Les données complétées suivent la langue du destinataire : un client francophone lit aussi les dates, les montants, le statut et la formule d'appel en français. Si le destinataire n'a pas de langue des documents, c'est la langue de votre bureau qui compte.
+
 Si votre texte contient une variable qui reste vide pour ce type d'e-mail, l'écran indique laquelle. Remplacez-la par une variable du panneau, ou retirez-la.
 
 ### Téléphone et e-mail du collaborateur sur une ligne

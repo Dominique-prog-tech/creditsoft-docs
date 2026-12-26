@@ -25,7 +25,7 @@ Par dossier, vous voyez qui en fait la demande, par qui il passe et où il en es
 | **Date de dépôt** | Quand le dossier a été introduit |
 | **Date d'effet** | Quand le crédit prend effet |
 
-Via le **sélecteur de colonnes**, vous en ajoutez six autres : *Sales*, *Crédit demandé*, *Investissement total*, *Fonds propres*, *Quotité* et *Bien*. Elles sont masquées par défaut, car tous les bureaux ne les remplissent pas, et parce que la liste ne tiendrait plus à côté du journal. Votre choix est mémorisé pour la fois suivante.
+Via **Choisir les colonnes**, vous en ajoutez six autres : *Sales*, *Crédit demandé*, *Investissement total*, *Fonds propres*, *Quotité* et *Bien*. Elles sont masquées par défaut, car tous les bureaux ne les remplissent pas, et parce que la liste ne tiendrait plus à côté du journal. Votre choix est mémorisé pour la fois suivante.
 
 ### Créer un dossier
 
@@ -483,7 +483,7 @@ Si votre bureau a configuré un [e-mail lors d'une désignation](../beheer/mail-
 
 ### Garants, ASRD & réductions
 
-Derrière le bouton **Garants, ASRD & réductions…**, trois listes sont réunies : les garants et prêteurs, les assurances solde restant dû (avec l'assureur, le pourcentage de capital assuré, le volet fiscal et fumeur) et les réductions accordées.
+Derrière le bouton **Cautions, SSV & réductions…**, trois listes sont réunies : les garants et prêteurs, les assurances solde restant dû (avec l'assureur, le pourcentage de capital assuré, le volet fiscal et fumeur) et les réductions accordées.
 
 ### Documents demandés
 

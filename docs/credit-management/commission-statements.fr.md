@@ -89,6 +89,8 @@ Envoie à chaque apporteur son propre bordereau. La fenêtre indique d'avance co
 
 Les apporteurs qui ont déjà reçu leur bordereau sont ignorés. Pour le leur envoyer à nouveau, cochez **Les renvoyer également**.
 
+Si le serveur de messagerie n'a pas répondu, le bordereau porte la mention **Incertain** : l'e-mail est peut-être quand même parti. Demandez à l'apporteur s'il l'a reçu. Sinon, cochez **Renvoyer quand même**.
+
 Laissez la page ouverte jusqu'à la fin de l'envoi. Si vous la fermez, l'envoi s'arrête ; cliquez plus tard à nouveau sur **Tout envoyer** et CreditSoft continue avec ceux qui n'ont encore rien reçu.
 
 ### Fichier de paiement
@@ -99,16 +101,16 @@ Crée un **fichier SEPA** avec un virement par bordereau, que vous chargez et ap
 - Les bordereaux de 0,00 € n'y figurent pas.
 - Si un numéro de compte manque ou n'est pas valable, l'apporteur est **mentionné séparément** avec son montant. Complétez la fiche et créez un deuxième fichier : il ne reprend que ce qui ne figurait encore dans aucun fichier.
 
-Le fichier reste auprès de la série, avec le bouton **Télécharger**.
+Le fichier reste auprès de la série, avec le bouton **Télécharger**. Si un fichier porte la mention **Plus d'actualité**, vous ne pouvez plus le télécharger : ses paiements ne sont plus corrects. Si vous l'aviez déjà, ne le chargez plus auprès de votre banque et créez un nouveau fichier.
 
 !!! warning "Ne chargez un fichier qu'une seule fois"
     CreditSoft ne sait pas ce que votre banque fait du fichier. Un bordereau qui figure déjà dans un fichier n'est donc pas repris automatiquement dans le suivant. Ne cochez **Les reprendre quand même** que si vous n'avez pas utilisé le fichier précédent.
 
 ### Tout marquer payé
 
-Marque tous les bordereaux en attente de la série comme payés, à la date que vous choisissez. **Cela ne se fait jamais automatiquement**, pas même après la création d'un fichier de paiement : vous le faites lorsque votre banque a exécuté le paiement. Les bordereaux déjà payés gardent leur propre date.
+Marque comme payés les bordereaux en attente qui figurent dans un fichier de paiement, à la date que vous choisissez. **Cela ne se fait jamais automatiquement**, pas même après la création d'un fichier de paiement : vous le faites lorsque votre banque a exécuté le paiement. Les bordereaux déjà payés gardent leur propre date.
 
-Si des bordereaux ne peuvent pas figurer dans un fichier de paiement, la fenêtre vous le rappelle. En cas d'erreur, vous annulez le paiement sur le bordereau même.
+Les bordereaux qui ne figuraient dans aucun fichier de paiement sont mentionnés à part, avec leur montant. Si vous les avez payés autrement, cochez **Oui, les marquer payés également**. En cas d'erreur, vous annulez le paiement sur le bordereau même.
 
 ## Ouvrir un bordereau
 
@@ -130,7 +132,7 @@ Le bordereau est établi dans la **langue des documents** de la fiche de l'appor
 
 Chaque ligne de commission indique la **date d'acte**, **votre référence**, le **client**, le **bien**, le **prêteur**, le **montant du crédit** et la **commission**. Les lignes sont triées par date d'acte. Une commission libre n'a pas de dossier : vous y lisez la description à la place. Le total figure en bas, et les en-têtes de colonnes se répètent sur chaque page avec un numéro de page.
 
-Depuis cette fenêtre, vous pouvez **télécharger** le fichier ou le **transférer par e-mail** à qui vous voulez. C'est autre chose que le bouton *Envoyer* voisin : celui-ci adresse le bordereau à l'apporteur lui-même, accompagné de votre texte type.
+Depuis cette fenêtre, vous pouvez **télécharger** le fichier ou l'**envoyer par e-mail** à qui vous voulez. C'est autre chose que le bouton *Envoyer* voisin : celui-ci adresse le bordereau à l'apporteur lui-même, accompagné de votre texte type.
 
 CreditSoft retient la date d'impression — vous la relisez sous *Imprimé le*.
 

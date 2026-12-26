@@ -237,7 +237,7 @@ coordonnées ; sur le second, vous indiquez si l'entreprise est un **client** et
 
 Chaque fiche porte une **langue des documents**. Elle détermine la langue dans laquelle cette relation reçoit ses courriers et e-mails — indépendamment de la langue dans laquelle vous travaillez vous-même. Un client francophone reçoit donc des documents en français, même si votre écran est en néerlandais.
 
-Ce champ est **obligatoire**. Si vous le laissez vide, le programme ne sait pas quelle langue de modèle utiliser.
+Ce champ est **obligatoire**. S'il est encore vide sur une fiche plus ancienne, les e-mails partent dans la langue de votre bureau.
 S'il est encore vide sur une fiche existante, un avertissement en haut de la fiche le signale, et vous pouvez quand
 même enregistrer ; voir [Ce qui n'était déjà pas correct sur une fiche existante](#bestaand-gebrek).
 

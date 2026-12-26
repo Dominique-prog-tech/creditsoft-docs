@@ -8,6 +8,9 @@ Cet écran rassemble toutes vos tâches, **tous modules confondus** : les tâche
 
 Dans la barre latérale, cliquez sur **Listes**, puis sur **Tâches**.
 
+Si **Tâches** n'apparaît pas, vous n'avez pas le droit **Voir les tâches**. Votre gestionnaire l'accorde via
+[Rôles & droits](../administration/roles.md).
+
 ## Créer une tâche
 
 Il y a deux voies, et la différence tient à l'endroit où la tâche se retrouve ensuite.

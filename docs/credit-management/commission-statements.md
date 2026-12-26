@@ -89,6 +89,8 @@ Stuurt elke aanbrenger zijn eigen borderel. Het venster zegt vooraf hoeveel mail
 
 Wie zijn borderel al kreeg, wordt overgeslagen. Wilt u het toch nog eens versturen, vink dan **Ook die opnieuw versturen** aan.
 
+Antwoordde de mailserver niet, dan staat er **Onzeker** bij het borderel: de mail is misschien toch vertrokken. Vraag de aanbrenger of hij toekwam. Zo niet, vink dan **Toch opnieuw versturen** aan.
+
 Laat de pagina open tot alles verstuurd is. Sluit u ze toch, dan stopt het versturen; klik later opnieuw op **Alles mailen** en CreditSoft gaat verder met wie nog niets kreeg.
 
 ### Betaalbestand
@@ -99,16 +101,16 @@ Maakt een **SEPA-bestand** met één overschrijving per borderel, dat u zelf bij
 - Borderellen van € 0,00 staan er niet in.
 - Ontbreekt een rekeningnummer of klopt het niet, dan staat die aanbrenger **apart vermeld** met zijn bedrag. Vul de fiche aan en maak een tweede bestand: dat neemt enkel wat nog in geen bestand zat.
 
-Het bestand blijft bij de ronde staan, met de knop **Downloaden**.
+Het bestand blijft bij de ronde staan, met de knop **Downloaden**. Staat er **Achterhaald** naast een bestand, dan kunt u het niet meer downloaden: de betalingen erin kloppen niet meer. Laad het ook niet meer op bij uw bank als u het al had, en maak een nieuw bestand.
 
 !!! warning "Laad een bestand maar één keer op"
     CreditSoft weet niet wat uw bank met het bestand doet. Een borderel dat al in een bestand zit, komt daarom niet vanzelf in een volgend. Vink **Toch opnieuw opnemen** enkel aan als u het vorige bestand niet gebruikt hebt.
 
 ### Alles betaald
 
-Zet alle openstaande borderellen van de ronde op betaald, op de datum die u kiest. **Dat gebeurt nooit vanzelf**, ook niet na het maken van een betaalbestand: u doet het wanneer uw bank de betaling uitvoerde. Wat al betaald was, houdt zijn eigen datum.
+Zet de openstaande borderellen die in een betaalbestand zitten op betaald, op de datum die u kiest. **Dat gebeurt nooit vanzelf**, ook niet na het maken van een betaalbestand: u doet het wanneer uw bank de betaling uitvoerde. Wat al betaald was, houdt zijn eigen datum.
 
-Zijn er borderellen die niet in een betaalbestand kunnen, dan herinnert het venster u eraan. Vergiste u zich, dan zet u de betaling terug op het borderel zelf.
+Zijn er borderellen die in geen enkel betaalbestand zaten, dan staan ze apart, met hun bedrag. Betaalde u ze op een andere manier, vink dan **Ja, zet ook deze op betaald** aan. Vergiste u zich, dan zet u de betaling terug op het borderel zelf.
 
 ## Eén borderel openen
 

@@ -231,7 +231,7 @@ duidt u aan of het bedrijf een **klant** en/of een **leverancier** is.
 
 Op elke fiche staat een **documenttaal**. Die bepaalt in welke taal deze relatie haar brieven en e-mails krijgt — los van de taal waarin u zelf werkt. Een Franstalige klant krijgt dus Franse documenten, ook als uw scherm in het Nederlands staat.
 
-Dit veld is **verplicht**. Laat u het leeg, dan weet het programma niet welke sjabloontaal het moet gebruiken.
+Dit veld is **verplicht**. Is het op een oudere fiche nog leeg, dan gaan de mails in de taal van uw kantoor.
 Staat het op een bestaande fiche nog leeg, dan zegt een waarschuwing bovenaan de fiche dat, en kunt u toch bewaren;
 zie [Wat er op een bestaande fiche al niet klopte](#bestaand-gebrek).
 

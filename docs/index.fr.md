@@ -90,7 +90,7 @@ Votre bureau travaillait avec l'ancien CreditSoft ? Lisez d'abord [ce qui est re
 
 -   **L'explication de votre écran**
 
-    Dans CreditSoft, cliquez en haut à droite sur le point d'interrogation. Vous obtenez l'explication de l'écran où vous vous trouvez. À côté, vous pouvez **interroger le manuel** en langage courant.
+    Dans CreditSoft, cliquez en haut à droite sur le point d'interrogation. Vous obtenez l'explication de l'écran où vous vous trouvez. À côté, vous pouvez **demander au manuel** en langage courant.
 
 -   **Posez votre question**
 

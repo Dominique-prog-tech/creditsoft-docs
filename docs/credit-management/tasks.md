@@ -8,6 +8,9 @@ Op dit scherm staan al uw taken samen, **over alle modules heen**: taken op een 
 
 Klik in de zijbalk op **Lijsten** en dan op **Taken**.
 
+Ziet u **Taken** niet staan, dan hebt u het recht **Taken bekijken** niet. Uw beheerder geeft het via
+[Rollen & rechten](../administration/roles.md).
+
 ## Een taak aanmaken
 
 Er zijn twee wegen, en het verschil zit hem in waar de taak nadien te vinden is.
