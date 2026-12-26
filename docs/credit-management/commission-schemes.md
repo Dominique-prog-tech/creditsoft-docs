@@ -45,6 +45,10 @@ Heeft uw kantoor een [commissiebarema](../beheer/commissiebarema.md), dan staan 
 - **Te bevestigen commissies** — dossiers waarvan de commissie nog over het kantoor en het hoofdkantoor verdeeld moet worden. Zie [Te bevestigen commissies](commission-to-confirm.md).
 - **Te bevestigen terugvorderingen** — enkel als er een wacht: dossiers die vervroegd eindigden. Zie [Te bevestigen terugvorderingen](commission-clawback.md).
 
+## Aktes zonder commissie
+
+De link **Aktes zonder commissie** boven de lijst opent een controlelijst: dossiers waarvan de akte verleden is, maar waar het commissiebedrag of het schema ontbreekt. Zie [Aktes zonder commissie](deeds-without-commission.md).
+
 ## Waar dit scherm mee samenhangt
 
 - Wat deze afspraken de komende maanden **opleveren**, staat bij [Vooruitzicht](commission-forecast.md).

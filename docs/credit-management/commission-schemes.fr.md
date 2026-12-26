@@ -45,6 +45,10 @@ Si votre bureau a un [barème des commissions](../beheer/commissiebarema.md), de
 - **Commissions à confirmer** — les dossiers dont la commission doit encore être répartie entre le bureau et le bureau principal. Voir [Commissions à confirmer](commission-to-confirm.md).
 - **Récupérations à confirmer** — uniquement s'il y en a une en attente : les dossiers terminés anticipativement. Voir [Récupérations à confirmer](commission-clawback.md).
 
+## Actes sans commission
+
+Le lien **Actes sans commission** au-dessus de la liste ouvre une liste de contrôle : les dossiers dont l'acte est passé, mais où le montant de la commission ou le schéma manque. Voir [Actes sans commission](deeds-without-commission.md).
+
 ## Les écrans liés
 
 - Ce que ces accords **rapporteront** dans les prochains mois figure sous [Perspective](commission-forecast.md).

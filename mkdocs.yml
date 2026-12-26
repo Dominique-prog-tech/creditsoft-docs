@@ -200,6 +200,7 @@ plugins:
             Restanten commissie: Reliquats de commission
             # Commissiebarema (fase 1 en 2, oktober 2026) — de Franse termen uit de app zelf.
             Commissiebarema: Barème des commissions
+            Aktes zonder commissie: Actes sans commission
             Te bevestigen commissies: Commissions à confirmer
             Te bevestigen terugvorderingen: Récupérations à confirmer
             # Facturatie (06/10/2026) — de Franse termen uit de app zelf.
@@ -386,6 +387,7 @@ nav:
     - Rapporten: credit-management/reports.md
     - Documentbibliotheek: credit-management/document-library.md
     - Commissieschema's: credit-management/commission-schemes.md
+    - Aktes zonder commissie: credit-management/deeds-without-commission.md
     - Te bevestigen commissies: credit-management/commission-to-confirm.md
     - Te bevestigen terugvorderingen: credit-management/commission-clawback.md
     - Vooruitzicht: credit-management/commission-forecast.md
