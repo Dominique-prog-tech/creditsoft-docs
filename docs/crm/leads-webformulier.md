@@ -56,6 +56,8 @@ Twee dingen die bewust zo werken:
 - **Voegt u zelf een lead toe** in het scherm, dan volgt er géén mail. U staat er op dat moment al naar te kijken, en een melding over iets wat u net zelf deed, leert u meldingen wegklikken.
 - **Stelt dezelfde persoon een tweede vraag**, dan krijgt u wél bericht, maar met de vermelding dat ze bij een bestaande lead gezet is. Anders zou u een nieuwe rij zoeken die er niet is.
 
+**De prospect zelf** kan ook meteen een antwoord krijgen: zie [Nieuwe leads automatisch opvolgen](leads.md#nieuwe-leads-automatisch-opvolgen).
+
 ## Wat er in de lead terechtkomt
 
 | Op de leadfiche | Waar het vandaan komt |

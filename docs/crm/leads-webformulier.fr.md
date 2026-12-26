@@ -56,6 +56,8 @@ Deux points fonctionnent délibérément ainsi :
 - **Si vous ajoutez vous-même un lead** dans l'écran, aucun e-mail ne suit. Vous l'avez déjà sous les yeux, et une notification pour quelque chose que vous venez de faire vous apprend à ignorer les notifications.
 - **Si la même personne pose une deuxième question**, vous êtes averti, mais avec la mention qu'elle a été rattachée à un lead existant. Sinon, vous chercheriez une nouvelle ligne qui n'existe pas.
 
+**Le prospect lui-même** peut aussi recevoir une réponse immédiate : voir [Suivre automatiquement les nouveaux leads](leads.md#suivre-automatiquement-les-nouveaux-leads).
+
 ## Ce qui aboutit dans le lead
 
 | Sur la fiche du lead | D'où cela provient |

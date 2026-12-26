@@ -143,6 +143,49 @@ Si un groupe compte plus de dix leads, l'e-mail cite les dix qui attendent le pl
 
 Le contenu de cet e-mail se modifie dans les [modèles d'e-mail](../administration/mail-templates.md), sous le modèle *Aperçu quotidien des leads*.
 
+## Suivre automatiquement les nouveaux leads
+
+Quand quelqu'un pose une question via votre site web, CreditSoft peut lui répondre tout de suite et rappeler à votre
+collaborateur de l'appeler. Vous l'activez sous **Administration → Communication → Suivi des nouveaux leads**. Par défaut,
+c'est désactivé.
+
+Vous commencez avec une proposition de cinq étapes, que vous adaptez comme vous le souhaitez (six étapes au maximum) :
+
+| Jour | Ce qui se passe |
+|---|---|
+| 0 | Un e-mail au prospect : *Nous avons bien reçu votre demande* |
+| 1 | Une tâche pour votre collaborateur : appeler ce lead |
+| 3 | Un deuxième e-mail |
+| 7 | Une tâche : dernière tentative |
+| 14 | Un dernier e-mail |
+
+Le premier e-mail part tout de suite, à toute heure. Les autres étapes se font à 6 h du matin, uniquement un jour ouvrable :
+si une étape tombe un week-end, un jour férié ou un jour de fermeture, elle est reportée.
+
+**Le suivi s'arrête de lui-même** dès qu'il y a un contact : un appel, un e-mail d'un collaborateur, un rendez-vous, une tâche
+terminée, un autre statut ou **Contact établi**. Il s'arrête aussi si le prospect se désinscrit ou si un e-mail revient. Sur
+la fiche du lead, le bloc *Suivi* montre les étapes déjà passées et la raison de l'arrêt. Avec **Arrêter le suivi**, vous
+l'arrêtez vous-même.
+
+!!! warning "Le prospect répond par e-mail ?"
+    Cette réponse arrive dans votre propre boîte, et CreditSoft ne la voit pas. Cliquez alors sur **Contact établi** sur la
+    fiche du lead, sinon il reçoit encore l'e-mail suivant.
+
+- **Les e-mails suivants** ne sont envoyés qu'aux personnes qui ont coché, sur votre formulaire, une case pour être suivies.
+  Demandez au constructeur de votre site d'envoyer cette case comme champ `consentement_suivi`, avec la valeur `oui`. Sans
+  cette case, le prospect ne reçoit que le premier e-mail ; les tâches pour votre collaborateur restent créées.
+- **La tâche** va à la personne qui suit le lead. Si le lead n'a pas encore de responsable, elle va au collaborateur que vous
+  choisissez sur cet écran.
+- **Chaque formulaire participe**, sauf si vous le décochez.
+- **La langue** des e-mails est celle dans laquelle le visiteur a vu votre site, si votre site la transmet. Sinon, c'est la
+  langue de votre bureau.
+- **Après la dernière étape**, une personne qui a coché la case passe à [Suivre chaque mois](#suivre-chaque-mois), si votre
+  bureau envoie ces e-mails.
+- **Les leads existants** au moment de l'activation ne reçoivent rien.
+
+Vous adaptez les textes dans les [modèles d'e-mail](../administration/mail-templates.md) : *Nouveau lead : réponse à sa
+demande*, *Nouveau lead : deuxième e-mail* et *Nouveau lead : dernier e-mail*. Chaque e-mail porte un lien de désinscription.
+
 ## Suivre chaque mois
 
 Tous les leads ne sont pas prêts tout de suite. Celui qui dit *« peut-être l'an prochain »*, vous l'oubliez après quelques

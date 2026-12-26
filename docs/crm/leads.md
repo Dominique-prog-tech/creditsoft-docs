@@ -143,6 +143,48 @@ Staan er meer dan tien leads in één groep, dan noemt de mail de tien die het l
 
 Wat er in die mail staat, past u aan bij de [mailsjablonen](../administration/mail-templates.md), onder het sjabloon *Dagelijks leadoverzicht*.
 
+## Nieuwe leads automatisch opvolgen
+
+Stelt iemand een vraag via uw website, dan kan CreditSoft hem meteen antwoorden en uw medewerker aan het bellen herinneren.
+U zet dat aan bij **Platformbeheer → Communicatie → Opvolging van nieuwe leads**. Standaard staat het uit.
+
+U begint met een voorstel van vijf stappen, en past het aan zoals u wilt (hoogstens zes stappen):
+
+| Dag | Wat er gebeurt |
+|---|---|
+| 0 | Een mail aan de prospect: *Wij hebben uw vraag goed ontvangen* |
+| 1 | Een taak voor uw medewerker: bel deze lead |
+| 3 | Een tweede mail |
+| 7 | Een taak: laatste poging |
+| 14 | Een laatste mail |
+
+De eerste mail vertrekt meteen, op elk uur. De andere stappen gebeuren om 6 uur 's ochtends, enkel op een werkdag: valt een
+stap in het weekend, op een feestdag of op een sluitingsdag, dan schuift ze door.
+
+**De opvolging stopt vanzelf** zodra er contact is: een gesprek, een mail van een medewerker, een afspraak, een afgewerkte
+taak, een andere status of **Contact gehad**. Ze stopt ook als de prospect zich afmeldt of als een mail terugkomt. Op de
+leadfiche ziet u in het blok *Opvolging* welke stappen geweest zijn en waarom de opvolging stopte. Met **Opvolging stoppen**
+stopt u ze zelf.
+
+!!! warning "Antwoordt de prospect per mail?"
+    Dat antwoord komt in uw eigen mailbox aan, en CreditSoft ziet het niet. Klik dan op de leadfiche op **Contact gehad**,
+    anders krijgt hij de volgende mail nog.
+
+- **De latere mails** krijgt enkel wie op uw formulier een vakje aankruiste om opgevolgd te worden. Vraag uw webbouwer om dat
+  vakje mee te sturen als het veld `toestemming_opvolging`, met de waarde `ja`. Zonder dat vakje krijgt de prospect enkel de
+  eerste mail; de taken voor uw medewerker blijven wel komen.
+- **De taak** gaat naar wie de lead opvolgt. Heeft de lead nog geen opvolger, dan gaat ze naar de medewerker die u op dat
+  scherm kiest.
+- **Elk formulier doet mee**, tenzij u het uitvinkt.
+- **De taal** van de mails is die waarin de bezoeker uw website zag, als uw website ze meestuurt. Anders is het de taal van
+  uw kantoor.
+- **Na de laatste stap** gaat wie het vakje aankruiste over naar [Maandelijks opvolgen](#maandelijks-opvolgen), als uw kantoor
+  die mails verstuurt.
+- **Leads die er al staan** wanneer u dit aanzet, krijgen niets.
+
+De teksten past u aan bij de [mailsjablonen](../administration/mail-templates.md): *Nieuwe lead: antwoord op zijn vraag*,
+*Nieuwe lead: tweede mail* en *Nieuwe lead: laatste mail*. Onder elke mail staat een afmeldlink.
+
 ## Maandelijks opvolgen
 
 Niet elke lead is meteen klaar. Wie zegt *"misschien volgend jaar"*, vergeet u na een paar weken — en hij u ook. Met
