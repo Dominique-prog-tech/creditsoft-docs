@@ -293,6 +293,32 @@ De tabel **Per medewerker** zet dezelfde cijfers naast elkaar per medewerker van
 !!! tip "Cijfers over uw personeel"
     Deze tabel toont cijfers per persoon. Ga na of u uw medewerkers moet laten weten dat deze cijfers bestaan en wie ze kan zien.
 
+### Doelen per medewerker
+
+Wilt u weten of een medewerker op schema zit? Zet dan zijn doelen bij **Platformbeheer → Doelen per medewerker**: per maand een aantal akten, een kredietvolume, of allebei. Kwartaal en jaar zijn de som van de maanden.
+
+1. Kies de **medewerker** en het **jaar**.
+2. Is het doel elke maand hetzelfde? Vul het één keer in en klik op **Op elke maand zetten**. Een veld dat u leeg laat, wijzigt die kolom niet.
+3. Pas een maand aan waar nodig. Een leeg veld betekent: geen doel.
+4. Klik op **Bewaren**.
+
+De tabel *Per medewerker* krijgt dan twee kolommen: **Doel akten** en **Doel volume**, met tussen haakjes hoever de medewerker staat. U ziet ze als u een jaar of de laatste 12 maanden kiest, met alle productsoorten samen. Een maand die nog loopt, telt voor haar hele doel. Bij *Kantoor* staat enkel de som van de doelen. Ook de export naar Excel neemt ze mee.
+
+!!! note "Wie mag wat?"
+    Doelen zetten kan met het recht **Doelen van medewerkers beheren**. Standaard heeft enkel de Tenant-beheerder dat. Een medewerker ziet in de tabel zijn eigen doel; de doelen van collega's ziet enkel wie de prestaties van alle medewerkers mag bekijken.
+
+### Van lead tot akte
+
+De kaart **Van lead tot akte** volgt de [leads](../crm/leads.md) die in de gekozen periode binnenkwamen, en toont hoever ze intussen geraakten: gecontacteerd, een afspraak, een dossier, een getekend aanbod, een akte. Valt de akte pas na de periode, dan telt ze toch mee bij de lead waar ze mee begon.
+
+- **Gecontacteerd binnen 24 uur** telt de leads die op tijd een eerste contact kregen. De uren van weekends, feestdagen en [sluitingsdagen](../beheer/afwezigheden.md) tellen niet mee: een lead van vrijdag 17 uur is op tijd tot maandag 17 uur. Uw kantoor kan een andere termijn kiezen bij **Platformbeheer → Leadmeldingen**. Een lead waarvan de termijn nog loopt, telt nog niet mee.
+- **Lopen nog** zegt van hoeveel leads de afloop nog niet vaststaat. Bij een recente periode zijn dat er veel, en dan kan het aantal akten nog stijgen. *Akte op afgelopen* rekent daarom enkel op de leads die afgelopen zijn: met een akte, verloren, of met een dossier dat afviel.
+- **Dossiers zonder lead** telt de dossiers van dezelfde periode waar geen lead achter zit. Die komen van aanbrengers of van bestaande klanten. De trechter gaat dus niet over uw hele productie.
+- De tabel eronder verdeelt de leads volgens de **eigenaar van de lead**. Dat is niet altijd dezelfde persoon als de eigenaar van het dossier dat eruit kwam.
+- Een percentage verschijnt in de tabel pas vanaf vijf leads. Een productsoort kiezen verandert hier niets: een lead heeft er nog geen.
+
+De kaart verschijnt enkel voor wie leads mag bekijken, en volgt verder dezelfde regel als de tabel *Per medewerker*: zonder het recht op alle prestaties ziet u uw eigen leads, naast die van het kantoor.
+
 ## Iedereen ziet hetzelfde kantoor
 
-Het dashboard toont de cijfers van het hele kantoor. Iedereen die het mag openen, ziet dezelfde aantallen. Hoe het volume over uw medewerkers verdeeld is, ziet u in de grafiek per verantwoordelijke. Op het tabblad *Productie* zijn er twee uitzonderingen: de twee lijsten met aanbrengers ziet u enkel als u ook aanbrengers mag bekijken, en in de tabel [Per medewerker](#per-medewerker) ziet u de rijen van uw collega's enkel met het recht *Prestaties van alle medewerkers bekijken*.
+Het dashboard toont de cijfers van het hele kantoor. Iedereen die het mag openen, ziet dezelfde aantallen. Hoe het volume over uw medewerkers verdeeld is, ziet u in de grafiek per verantwoordelijke. Op het tabblad *Productie* zijn er twee uitzonderingen: de twee lijsten met aanbrengers ziet u enkel als u ook aanbrengers mag bekijken, en in de tabel [Per medewerker](#per-medewerker) en de kaart [Van lead tot akte](#van-lead-tot-akte) ziet u de rijen van uw collega's enkel met het recht *Prestaties van alle medewerkers bekijken*.

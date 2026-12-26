@@ -43,6 +43,10 @@ Sur le [tableau de bord](../getting-started/dashboard.md#par-collaborateur), un 
 **Voir les performances de tous les collaborateurs**. Il permet de voir, dans le tableau *Par collaborateur*, les chiffres de tous
 les collègues. Sans ce droit, chaque collaborateur n'y voit que sa propre ligne. Attribuez-le par un rôle à qui peut l'exercer.
 
+**Gérer les objectifs des collaborateurs** est un droit distinct : il permet de fixer les
+[objectifs par collaborateur](../getting-started/dashboard.md#objectifs-par-collaborateur), et de voir sur cet écran les objectifs
+de tous. Un utilisateur ordinaire n'a pas non plus ce droit.
+
 ## Attribuer un rôle à des utilisateurs
 
 Lorsqu'un rôle est ouvert, vous voyez la liste **Utilisateurs ayant ce rôle**. Cochez les utilisateurs qui doivent recevoir le rôle (ou décochez pour le retirer).

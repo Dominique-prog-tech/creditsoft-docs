@@ -297,6 +297,32 @@ Le tableau **Par collaborateur** place les mêmes chiffres côte à côte par co
 !!! tip "Des chiffres sur votre personnel"
     Ce tableau montre des chiffres par personne. Vérifiez si vous devez informer vos collaborateurs que ces chiffres existent et qui peut les voir.
 
+### Objectifs par collaborateur
+
+Vous voulez savoir si un collaborateur est dans les temps ? Fixez ses objectifs sous **Administration → Objectifs par collaborateur** : par mois un nombre d'actes, un volume de crédit, ou les deux. Le trimestre et l'année sont la somme des mois.
+
+1. Choisissez le **collaborateur** et l'**année**.
+2. L'objectif est le même chaque mois ? Remplissez-le une fois et cliquez sur **Appliquer à chaque mois**. Un champ laissé vide ne modifie pas cette colonne.
+3. Adaptez un mois si nécessaire. Un champ vide signifie : pas d'objectif.
+4. Cliquez sur **Enregistrer**.
+
+Le tableau *Par collaborateur* reçoit alors deux colonnes : **Objectif actes** et **Objectif volume**, avec entre parenthèses où en est le collaborateur. Vous les voyez si vous choisissez une année ou les 12 derniers mois, tous types de produits confondus. Un mois en cours compte pour son objectif entier. À la ligne *Bureau* figure uniquement la somme des objectifs. L'export vers Excel les reprend aussi.
+
+!!! note "Qui peut faire quoi ?"
+    Pour fixer des objectifs, il faut le droit **Gérer les objectifs des collaborateurs**. Par défaut, seul l'Administrateur du client l'a. Dans le tableau, un collaborateur voit son propre objectif ; seules les personnes qui peuvent voir les performances de tous les collaborateurs voient ceux des collègues.
+
+### Du lead à l'acte
+
+La carte **Du lead à l'acte** suit les [leads](../crm/leads.md) arrivés pendant la période choisie, et montre jusqu'où ils sont allés depuis : contactés, un rendez-vous, un dossier, une offre signée, un acte. Si l'acte tombe après la période, il compte quand même pour le lead dont il est issu.
+
+- **Contactés dans les 24 heures** compte les leads qui ont eu à temps un premier contact. Les heures des week-ends, jours fériés et [jours de fermeture](../beheer/afwezigheden.md) ne comptent pas : un lead du vendredi 17 h est à temps jusqu'au lundi 17 h. Votre bureau peut choisir un autre délai sous **Administration → Notifications de leads**. Un lead dont le délai court encore ne compte pas encore.
+- **Encore en cours** indique pour combien de leads l'issue n'est pas encore connue. Pour une période récente, ils sont nombreux, et le nombre d'actes peut encore augmenter. *Acte sur terminés* ne compte donc que les leads terminés : avec un acte, perdus, ou avec un dossier abandonné.
+- **Dossiers sans lead** compte les dossiers de la même période qui ne viennent pas d'un lead. Ils viennent d'apporteurs ou de clients existants. L'entonnoir ne couvre donc pas toute votre production.
+- Le tableau en dessous répartit les leads selon le **propriétaire du lead**. Ce n'est pas toujours la même personne que le propriétaire du dossier qui en est issu.
+- Dans le tableau, un pourcentage n'apparaît qu'à partir de cinq leads. Choisir un type de produit ne change rien ici : un lead n'en a pas encore.
+
+La carte n'apparaît que pour les personnes qui peuvent voir les leads, et suit pour le reste la même règle que le tableau *Par collaborateur* : sans le droit sur toutes les performances, vous voyez vos propres leads, à côté de ceux du bureau.
+
 ## Tout le monde voit le même bureau
 
 Le tableau de bord affiche les chiffres de l'ensemble du bureau. Toute personne autorisée à l'ouvrir voit les mêmes nombres. La répartition du volume entre vos collaborateurs, vous la voyez dans le graphique par responsable. L'onglet *Production* connaît deux exceptions : les deux listes d'apporteurs ne sont visibles que si vous pouvez aussi consulter les apporteurs, et dans le tableau [Par collaborateur](#par-collaborateur), vous ne voyez les lignes de vos collègues qu'avec le droit *Voir les performances de tous les collaborateurs*.

@@ -50,6 +50,9 @@ Wilt u wél een mail zodra er iemand aanklopt, dan stelt u dat in bij **Platform
 
 Op datzelfde scherm stelt u ook het **dagelijkse bericht** in over leads die blijven liggen — zie [Het dagelijkse bericht](leads.md#het-dagelijkse-bericht) — en zet u de **maandelijkse opvolgmail** aan leads aan — zie [Maandelijks opvolgen](leads.md#maandelijks-opvolgen).
 
+U kiest er ook **binnen hoeveel uur** u een lead wilt contacteren. Die termijn, standaard 24 uur, gebruikt de kaart
+[Van lead tot akte](../getting-started/dashboard.md#van-lead-tot-akte) op het dashboard.
+
 Twee dingen die bewust zo werken:
 
 - **Geeft een aanbrenger een klant door** via het [aanbrengersportaal](../portaal/aangebracht.md) of de mobiele app, dan krijgt u hetzelfde bericht. Als bron staat er dan *Aanbrengersportaal* of *Mobiele app*.

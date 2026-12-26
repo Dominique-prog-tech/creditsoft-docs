@@ -42,6 +42,10 @@ Op het [dashboard](../getting-started/dashboard.md#per-medewerker) is er een rec
 **Prestaties van alle medewerkers bekijken**. Daarmee ziet iemand in de tabel *Per medewerker* de cijfers van alle collega's.
 Zonder dat recht ziet elke medewerker daar enkel de eigen rij. Geef het via een rol aan wie het mag.
 
+**Doelen van medewerkers beheren** is een apart recht: daarmee zet iemand de
+[doelen per medewerker](../getting-started/dashboard.md#doelen-per-medewerker), en ziet hij op dat scherm de doelen van iedereen.
+Ook dit recht heeft een gewone gebruiker niet.
+
 ## Gebruikers aan een rol toewijzen
 
 Bij een geopende rol ziet u de lijst **Gebruikers met deze rol**. Vink de gebruikers aan die de rol moeten krijgen (of uit om ze weer weg te halen).

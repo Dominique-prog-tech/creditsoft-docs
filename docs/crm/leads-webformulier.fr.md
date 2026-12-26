@@ -50,6 +50,9 @@ Si vous souhaitez tout de même un e-mail dès que quelqu'un se manifeste, régl
 
 Sur ce même écran, vous réglez aussi l'**avis quotidien** sur les leads qui restent en plan — voir [L'avis quotidien](leads.md#lavis-quotidien) — et vous activez l'**e-mail de suivi mensuel** aux leads — voir [Suivre chaque mois](leads.md#suivre-chaque-mois).
 
+Vous y choisissez aussi **dans combien d'heures** vous voulez contacter un lead. Ce délai, 24 heures par défaut, est utilisé par la
+carte [Du lead à l'acte](../getting-started/dashboard.md#du-lead-a-lacte) du tableau de bord.
+
 Deux points fonctionnent délibérément ainsi :
 
 - **Si un apporteur transmet un client** via le [portail des apporteurs](../portaal/aangebracht.md) ou l'application mobile, vous recevez le même message. La source indique alors *Portail apporteurs* ou *Application mobile*.
