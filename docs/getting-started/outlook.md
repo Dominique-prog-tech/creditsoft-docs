@@ -54,8 +54,9 @@ U blijft daarna aangemeld. Het paneel toont met welk account u aangemeld bent; m
     - **Enkel de bijlagen** — de bestanden komen bij de [bijlagen](../journaal/bijlagen.md). U vinkt aan welke.
     - **De mail en de bijlagen** — allebei. Duidt u geen enkele bijlage aan, dan wordt enkel de mail gekoppeld.
 4. Kies bij **Waar hoort ze?** het dossier of de relatie. Bovenaan staan de **voorgestelde**: de relatie met het
-   e-mailadres van de afzender, en de kredietdossiers waarin die relatie aanvrager is. Staat het juiste er niet bij,
-   zoek dan op naam of dossiernummer.
+   e-mailadres van de afzender, en de kredietdossiers waarin die relatie aanvrager is. Opent u een mail die u **zelf verstuurde**,
+   bijvoorbeeld uit *Verzonden items*, dan kijkt CreditSoft naar de ontvangers: eerst wie in **Aan** staat, dan wie in
+   **Cc** staat, zonder uw collega's. Staat het juiste er niet bij, zoek dan op naam of dossiernummer.
 5. Klik **Koppelen**.
 
 Het paneel zegt daarna wat er gebeurde, bijvoorbeeld *Gekoppeld aan …* of *2 bijlagen gekoppeld aan …*. Met de link

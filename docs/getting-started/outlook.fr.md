@@ -57,8 +57,10 @@ déconnecte.
       Vous cochez lesquelles.
     - **L'e-mail et les pièces jointes** — les deux. Si vous ne cochez aucune pièce jointe, seul l'e-mail est lié.
 4. Sous **Où va-t-il ?**, choisissez le dossier ou la relation. En haut figurent les éléments **suggérés** : la
-   relation qui a l'adresse e-mail de l'expéditeur, et les dossiers de crédit dont cette relation est demandeur. Si le
-   bon n'y est pas, recherchez par nom ou par numéro de dossier.
+   relation qui a l'adresse e-mail de l'expéditeur, et les dossiers de crédit dont cette relation est demandeur. Si vous
+   ouvrez un e-mail que vous avez **envoyé vous-même**, par exemple dans *Éléments envoyés*, CreditSoft regarde les
+   destinataires : d'abord ceux du champ **À**, puis ceux en **Cc**, sans vos collègues. Si le bon n'y est pas,
+   recherchez par nom ou par numéro de dossier.
 5. Cliquez sur **Lier**.
 
 Le volet indique ensuite ce qui s'est passé, par exemple *Lié à …* ou *2 pièces jointes liées à …*. Le lien en dessous
