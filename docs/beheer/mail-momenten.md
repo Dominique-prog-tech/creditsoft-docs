@@ -1,6 +1,6 @@
 # Mails per moment
 
-Op dit scherm bepaalt u welke mail uw klant, de **aanbrenger**, de **notaris**, de **schatter** of het **immokantoor** krijgt wanneer een **contract** of het **dossier** een bepaalde status krijgt — bijvoorbeeld een bericht dat de aanvraag ingediend is, of dat het aanbod beschikbaar is —, wanneer de **datum akte** ingevuld wordt, wanneer een **partij aangesteld** wordt, wanneer een **uiterste datum** nadert, tijdens de looptijd van het krediet: vóór een **renteherziening** en op de **verjaardag van de akte**, of wanneer u een **commissieschema stopzet** of **commissie terugvordert**.
+Op dit scherm bepaalt u welke mail uw klant, de **aanbrenger**, de **notaris**, de **schatter** of het **immokantoor** krijgt wanneer een **contract** of het **dossier** een bepaalde status krijgt — bijvoorbeeld een bericht dat de aanvraag ingediend is, of dat het aanbod beschikbaar is —, wanneer de **datum akte** ingevuld wordt, wanneer een **partij aangesteld** wordt, wanneer een **uiterste datum** nadert, tijdens de looptijd van het krediet: vóór een **renteherziening** en op de **verjaardag van de akte**, **enkele weken na de akte**, of wanneer u een **commissieschema stopzet** of **commissie terugvordert**.
 
 ![Het scherm Mails per moment: een lijst met per moment de kolommen Wanneer, Status, Naar, Tekst en Hoe, met bijvoorbeeld Een contract krijgt de status Ingediend, naar De aanvragers, op Voorstellen.](../images/mail-momenten.png "De mails per moment van uw kantoor")
 
@@ -16,7 +16,7 @@ Met **Nieuw moment** — of een dubbelklik op een bestaand moment — opent het 
 
 | Veld | Waarvoor |
 |---|---|
-| **Wanneer** | *Een contract krijgt de status* of *Het dossier krijgt de status* — werkt uw kantoor met contractstatussen, dan kiest u de eerste. Of *De datum akte wordt ingevuld*: zie [De datum akte](#de-datum-akte). Of *Een partij wordt aangesteld*: zie [Bij een aanstelling](#bij-een-aanstelling). Of *De uiterste datum van het aanbod nadert* of *… van de akte nadert*: zie [Bij een uiterste datum](#bij-een-uiterste-datum). Of *De renteherziening van een contract nadert* of *De akte verjaart*: zie [Tijdens de looptijd van het krediet](#tijdens-de-looptijd-van-het-krediet). Of *Een commissieschema wordt stopgezet* of *Commissie wordt teruggevorderd*: zie [Bij commissie](#bij-commissie). |
+| **Wanneer** | *Een contract krijgt de status* of *Het dossier krijgt de status* — werkt uw kantoor met contractstatussen, dan kiest u de eerste. Of *De datum akte wordt ingevuld*: zie [De datum akte](#de-datum-akte). Of *Een partij wordt aangesteld*: zie [Bij een aanstelling](#bij-een-aanstelling). Of *De uiterste datum van het aanbod nadert* of *… van de akte nadert*: zie [Bij een uiterste datum](#bij-een-uiterste-datum). Of *Een aantal dagen na de akte*: zie [Enkele weken na de akte](#enkele-weken-na-de-akte). Of *De renteherziening van een contract nadert* of *De akte verjaart*: zie [Tijdens de looptijd van het krediet](#tijdens-de-looptijd-van-het-krediet). Of *Een commissieschema wordt stopgezet* of *Commissie wordt teruggevorderd*: zie [Bij commissie](#bij-commissie). |
 | **Status** | De status waarbij de mail vertrekt. |
 | **Naar** | *De aanvragers* of *De aanbrenger* van het dossier: zie [Naar de aanbrenger](#naar-de-aanbrenger). Of *De notaris*, *De schatter* of *Het immokantoor*: zie [Naar een notaris, schatter of immokantoor](#naar-een-notaris-schatter-of-immokantoor). |
 | **Tekst** | De mail zelf. Met *Nieuwe tekst* krijgt u een standaardtekst; met **Tekst aanpassen** past u die aan bij [Mailsjablonen](../administration/mail-templates.md). |
@@ -44,7 +44,7 @@ Bij **Verborgen kopie (BCC)** vult u een mailadres in dat elke mail van dit mome
 - Gaat het moment naar **de aanvragers**, dan krijgt met een kopie **elke aanvrager een eigen mail**, aangesproken op zijn eigen naam. Zonder kopie gaat er, zoals altijd, één mail naar alle aanvragers samen. Twee aanvragers met hetzelfde adres krijgen samen één mail.
 - Bij **Voorstellen** opent het mailvenster dan één keer per aanvrager, met de kopie ingevuld. Wist u het veld, dan vertrekt die ene mail zonder kopie.
 - Mislukt de mail aan één aanvrager, dan noemt de melding zijn adres. Wie de mail wel kreeg, krijgt bij een volgende wissel geen tweede.
-- Bij *De renteherziening van een contract nadert* en *De akte verjaart* kan er geen kopie mee: die mails dragen een afmeldlink.
+- Bij *De renteherziening van een contract nadert*, *De akte verjaart* en *Een aantal dagen na de akte* kan er geen kopie mee: die mails dragen een afmeldlink.
 
 !!! warning "Privacy"
     Met de kopie gaan de naam en het mailadres van uw klant naar de dienst achter dat adres. Vermeld dat in uw privacyverklaring en maak er afspraken over met die dienst, bijvoorbeeld in een verwerkersovereenkomst.
@@ -126,6 +126,20 @@ zonder er zelf een mail voor te schrijven. Het kantoor kan dan zijn eigen doorbe
 - De mail noemt het dossier, de klant, de stopdatum, de reden die u invulde, wat het kantoor op dat dossier al ontving (volgens
   de borderellen), bij een terugvordering het bedrag, en de makelaars aan wie het kantoor op dat dossier nog commissie doorgeeft.
 - Ze vertrekt **hoogstens één keer per schema**, en staat daarna bij het **mailverkeer** van het dossier.
+
+## Enkele weken na de akte
+
+Kiest u bij **Wanneer** *Een aantal dagen na de akte*, dan vraagt CreditSoft uw klant of alles goed verliep. U kiest hoeveel **dagen na de akte** de mail vertrekt (standaard 28). Er staat geen zo'n moment klaar: zolang u er geen aanmaakt, vertrekt er niets.
+
+- Enkel voor een **akte vanaf de dag waarop u het moment aanmaakt**. Oude dossiers krijgen niets.
+- **Hoogstens één keer per dossier**, ook als u de datum van de akte nadien verbetert.
+- Vult u de datum van de akte pas later in, dan vertrekt de mail nog tot 30 dagen na de voorziene dag. Daarna niet meer.
+- Het is een **commerciële mail**, met dezelfde regels als hieronder bij [Tijdens de looptijd van het krediet](#tijdens-de-looptijd-van-het-krediet): elke aanvrager een eigen mail met een afmeldlink, en niets voor wie *Geen groepsmail* heeft.
+
+**Een review vragen.** Vul bij **Link om een review te schrijven** het volledige adres in van uw reviewpagina, bijvoorbeeld bij Google. Het moet met `https://` beginnen. De mail nodigt de klant dan uit om een review te schrijven, op de plaats van `{{review.invitation}}` in de tekst. Laat u het veld leeg, dan valt die zin weg. De link geldt voor uw hele kantoor.
+
+!!! warning "Vraag iedereen hetzelfde"
+    Nodig niet enkel tevreden klanten uit en beloof niets in ruil voor een review: Google laat dat niet toe. De standaardtekst stelt de vraag daarom aan elke klant op dezelfde manier.
 
 ## Tijdens de looptijd van het krediet
 

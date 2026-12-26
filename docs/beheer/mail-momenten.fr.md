@@ -1,6 +1,6 @@
 # E-mails par moment
 
-Sur cet écran, vous déterminez quel e-mail votre client, l'**apporteur**, le **notaire**, l'**expert** ou l'**agence immobilière** reçoit lorsqu'un **contrat** ou le **dossier** reçoit un certain statut — par exemple un message indiquant que la demande a été introduite, ou que l'offre est disponible —, lorsque la **date de l'acte** est complétée, lorsqu'une **partie est désignée**, lorsqu'une **date limite** approche, pendant la durée du crédit : avant une **révision du taux** et à l'**anniversaire de l'acte**, ou lorsque vous **arrêtez un schéma de commission** ou **récupérez une commission**.
+Sur cet écran, vous déterminez quel e-mail votre client, l'**apporteur**, le **notaire**, l'**expert** ou l'**agence immobilière** reçoit lorsqu'un **contrat** ou le **dossier** reçoit un certain statut — par exemple un message indiquant que la demande a été introduite, ou que l'offre est disponible —, lorsque la **date de l'acte** est complétée, lorsqu'une **partie est désignée**, lorsqu'une **date limite** approche, pendant la durée du crédit : avant une **révision du taux** et à l'**anniversaire de l'acte**, **quelques semaines après l'acte**, ou lorsque vous **arrêtez un schéma de commission** ou **récupérez une commission**.
 
 ![L'écran E-mails par moment : une liste avec pour chaque moment les colonnes Quand, Statut, À, Texte et Comment, avec par exemple Un contrat reçoit le statut Introduit, aux demandeurs, en mode Proposer.](../images/mail-momenten-fr.png "Les e-mails par moment de votre bureau")
 
@@ -16,7 +16,7 @@ Avec **Nouveau moment** — ou un double-clic sur un moment existant — la fen�
 
 | Champ | Utilité |
 |---|---|
-| **Quand** | *Un contrat reçoit le statut* ou *Le dossier reçoit le statut* — si votre bureau travaille avec des statuts de contrat, choisissez le premier. Ou *La date de l'acte est complétée* : voir [La date de l'acte](#la-date-de-lacte). Ou *Une partie est désignée* : voir [Lors d'une désignation](#lors-dune-designation). Ou *La date limite de l'offre approche* ou *… de l'acte approche* : voir [Lors d'une date limite](#lors-dune-date-limite). Ou *La révision du taux d'un contrat approche* ou *L'acte a son anniversaire* : voir [Pendant la durée du crédit](#pendant-la-duree-du-credit). Ou *Un schéma de commission est arrêté* ou *Une commission est récupérée* : voir [Lors d'une commission](#lors-dune-commission). |
+| **Quand** | *Un contrat reçoit le statut* ou *Le dossier reçoit le statut* — si votre bureau travaille avec des statuts de contrat, choisissez le premier. Ou *La date de l'acte est complétée* : voir [La date de l'acte](#la-date-de-lacte). Ou *Une partie est désignée* : voir [Lors d'une désignation](#lors-dune-designation). Ou *La date limite de l'offre approche* ou *… de l'acte approche* : voir [Lors d'une date limite](#lors-dune-date-limite). Ou *Quelques jours après l'acte* : voir [Quelques semaines après l'acte](#quelques-semaines-apres-lacte). Ou *La révision du taux d'un contrat approche* ou *L'acte a son anniversaire* : voir [Pendant la durée du crédit](#pendant-la-duree-du-credit). Ou *Un schéma de commission est arrêté* ou *Une commission est récupérée* : voir [Lors d'une commission](#lors-dune-commission). |
 | **Statut** | Le statut auquel l'e-mail part. |
 | **À** | *Les demandeurs* ou *L'apporteur* du dossier : voir [À l'apporteur](#a-lapporteur). Ou *Le notaire*, *L'expert* ou *L'agence immobilière* : voir [À un notaire, un expert ou une agence immobilière](#a-un-notaire-un-expert-ou-une-agence-immobiliere). |
 | **Texte** | L'e-mail lui-même. Avec *Nouveau texte*, vous recevez un texte standard ; avec **Adapter le texte**, vous l'adaptez sous [Modèles d'e-mail](../administration/mail-templates.md). |
@@ -44,7 +44,7 @@ Sous **Copie cachée (CCI)**, vous indiquez une adresse e-mail qui reçoit, sans
 - Si le moment s'adresse **aux demandeurs**, avec une copie **chaque demandeur reçoit son propre e-mail**, à son propre nom. Sans copie, un seul e-mail part, comme toujours, à tous les demandeurs ensemble. Deux demandeurs avec la même adresse reçoivent un seul e-mail.
 - En mode **Proposer**, la fenêtre d'e-mail s'ouvre alors une fois par demandeur, avec la copie complétée. Si vous videz le champ, cet e-mail-là part sans copie.
 - Si l'e-mail à un demandeur échoue, le message cite son adresse. Celui qui a reçu l'e-mail n'en reçoit pas un deuxième lors d'un changement suivant.
-- Pour *La révision du taux d'un contrat approche* et *L'acte a son anniversaire*, aucune copie n'est possible : ces e-mails portent un lien de désinscription.
+- Pour *La révision du taux d'un contrat approche*, *L'acte a son anniversaire* et *Quelques jours après l'acte*, aucune copie n'est possible : ces e-mails portent un lien de désinscription.
 
 !!! warning "Vie privée"
     Avec la copie, le nom et l'adresse e-mail de votre client partent vers le service derrière cette adresse. Mentionnez-le dans votre déclaration de confidentialité et convenez-en avec ce service, par exemple dans un contrat de sous-traitance.
@@ -128,6 +128,20 @@ sans devoir écrire vous-même un e-mail. Le bureau peut alors adapter ses propr
   dossier (selon les bordereaux), pour une récupération le montant, et les courtiers auxquels le bureau reverse encore une
   commission sur ce dossier.
 - Il part **au plus une fois par schéma**, et figure ensuite dans les **e-mails** du dossier.
+
+## Quelques semaines après l'acte
+
+Si vous choisissez sous **Quand** *Quelques jours après l'acte*, CreditSoft demande à votre client si tout s'est bien passé. Vous choisissez combien de **jours après l'acte** l'e-mail part (28 par défaut). Aucun moment de ce type n'est prêt d'avance : tant que vous n'en créez pas, rien ne part.
+
+- Uniquement pour un **acte à partir du jour où vous créez le moment**. Les anciens dossiers ne reçoivent rien.
+- **Au plus une fois par dossier**, même si vous corrigez ensuite la date de l'acte.
+- Si vous complétez la date de l'acte plus tard, l'e-mail part encore jusqu'à 30 jours après le jour prévu. Ensuite, plus rien.
+- C'est un **e-mail commercial**, avec les mêmes règles que ci-dessous sous [Pendant la durée du crédit](#pendant-la-duree-du-credit) : un e-mail personnel par demandeur avec un lien de désinscription, et rien pour qui porte la coche *Pas d'e-mail groupé*.
+
+**Demander un avis.** Sous **Lien pour écrire un avis**, indiquez l'adresse complète de votre page d'avis, par exemple chez Google. Elle doit commencer par `https://`. L'e-mail invite alors le client à écrire un avis, à l'endroit de `{{review.invitation}}` dans le texte. Si vous laissez le champ vide, cette phrase disparaît. Le lien vaut pour tout votre bureau.
+
+!!! warning "Demandez la même chose à tous"
+    N'invitez pas uniquement les clients satisfaits et ne promettez rien en échange d'un avis : Google ne l'autorise pas. Le texte standard pose donc la question à chaque client de la même manière.
 
 ## Pendant la durée du crédit
 

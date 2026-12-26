@@ -1,6 +1,6 @@
 # Beheersignalen
 
-Een krediet dat geakteerd is, vraagt later nog aandacht: een renteherziening die eraan komt, de verjaardag van de akte, een dossier dat u wou herbekijken. Op dit scherm bepaalt u voor welke van die gelegenheden CreditSoft **zelf een taak maakt** voor de eigenaar van het dossier. Dat gebeurt elke ochtend om 6 uur, één keer per gelegenheid.
+Een krediet dat geakteerd is, vraagt later nog aandacht: een renteherziening die eraan komt, de verjaardag van de akte, een akte die vijf jaar oud wordt, een dossier dat u wou herbekijken. Op dit scherm bepaalt u voor welke van die gelegenheden CreditSoft **zelf een taak maakt** voor de eigenaar van het dossier. Dat gebeurt elke ochtend om 6 uur, één keer per gelegenheid.
 
 ![Het scherm Beheersignalen: bovenaan de kaart Wat de ronde vandaag zou doen met het aantal nieuwe taken voor een renteherziening, de jaarlijkse checks van vandaag, de akten die de komende 30 dagen verjaren, het aantal dossiers om te herbekijken en de nieuwe herfinancieringskansen. Daaronder een kaart per signaal met een vinkje Aan en de stand: Renteherziening nadert met het veld Hoeveel dagen vooraf, Jaarlijkse check, Herbekijken op, en Herfinancieringskans met de Drempels en de Marktrente. Onderaan de keuze van de verantwoordelijke bij een dossier zonder eigenaar.](../images/beheersignalen.png "Welke signalen een taak worden, en wat dat vandaag zou geven"){ .volle-breedte }
 
@@ -14,6 +14,7 @@ De kaart bovenaan rekent uit wat de ronde van vandaag zou opleveren:
 
 - hoeveel **nieuwe taken voor een renteherziening**;
 - hoeveel **jaarlijkse checks** er vandaag zijn, en hoeveel akten de komende 30 dagen verjaren;
+- hoeveel akten vandaag **vijf jaar oud** zijn, en hoeveel de komende 30 dagen;
 - hoeveel dossiers er **te herbekijken** zijn;
 - hoeveel nieuwe **herfinancieringskansen** er zijn. Is er geen marktrente, of is ze ouder dan 60 dagen, dan staat er dat er **niet gerekend** is, en niet "0": zonder recente marktrente weet CreditSoft het niet.
 
@@ -21,7 +22,7 @@ Het is een berekening: er wordt niets aangemaakt. Ook een signaal dat uit staat,
 
 Staat er een gele melding onder, dan zijn er signalen zonder eigenaar met een account en zonder standaardverantwoordelijke. Die worden geen taak. Hoe u dat oplost, leest u bij [Wie de taak krijgt](#wie-de-taak-krijgt).
 
-## De vier signalen
+## De vijf signalen
 
 Elk signaal heeft een vinkje **Aan**. Daaronder staat de stand:
 
@@ -48,6 +49,14 @@ Een taak op de **verjaardag van de akte**, zolang het krediet loopt, voor een do
 Dit signaal staat standaard **uit**: het maakt elke maand taken, voor elk geakteerd dossier. Zet u het aan, dan vraagt CreditSoft eerst een bevestiging en zegt het hoeveel akten de komende 30 dagen verjaren.
 
 Staat de jaarlijkse check aan, dan toont het dashboard er een eigen kaart voor, naast *Herbekijken* en *Renteherziening*.
+
+### Vijf jaar na de akte
+
+Eén taak wanneer de **akte vijf jaar oud** is en het krediet nog loopt, voor een dossier in een geslaagde eindfase. Het is een contactmoment: is de situatie van de klant veranderd, passen de lening en de verzekeringen nog, zijn er nieuwe plannen? Er vertrekt geen mail naar de klant.
+
+Dit signaal staat standaard **uit**. Zet u het aan, dan vraagt CreditSoft eerst een bevestiging en zegt het hoeveel akten de komende 30 dagen vijf jaar oud worden. Een akte die al langer dan vijf jaar oud is op de dag dat u het aanzet, krijgt geen taak.
+
+Staat ook de jaarlijkse check aan, dan komt deze taak die dag in de plaats: één gesprek, geen twee taken.
 
 ### Herbekijken op
 
@@ -79,7 +88,7 @@ Een signaal gaat enkel naar een dossier dat er nog iets aan heeft. CreditSoft ki
 | Signaal | Enkel voor |
 |---|---|
 | **Renteherziening nadert** | een dossier met een akte, in een eindfase met het vinkje **Geslaagd**, en een contract met de [betekenis](dashboard-fases.md#wat-betekent-elke-contractstatus) **Gerealiseerd** |
-| **Jaarlijkse check** | een dossier met een akte, in een eindfase met het vinkje **Geslaagd** |
+| **Jaarlijkse check** en **Vijf jaar na de akte** | een dossier met een akte, in een eindfase met het vinkje **Geslaagd** |
 | **Herbekijken op** | elk dossier, behalve een dossier in een eindfase **zonder** het vinkje *Geslaagd* |
 
 Het blok [Opvolging van lopende kredieten](../getting-started/dashboard.md#opvolging-van-lopende-kredieten) op het dashboard en *Vraagt aandacht* bovenaan een [kredietdossier](../credit-management/credit-files.md) volgen dezelfde regel.
@@ -91,7 +100,7 @@ Het blok [Opvolging van lopende kredieten](../getting-started/dashboard.md#opvol
 
 Een taak gaat naar de **eigenaar van het dossier**, als die bij CreditSoft kan aanmelden. Heeft de eigenaar geen account, of heeft het dossier geen eigenaar, dan gaat de taak naar de medewerker die u kiest onder **Verantwoordelijke bij een dossier zonder eigenaar**. Klik daarna op **Bewaren**.
 
-Kiest u daar niemand, dan komt er voor zo'n dossier geen taak. Het signaal blijft wel zichtbaar op het dashboard.
+Kiest u daar niemand, dan komt er voor zo'n dossier geen taak. Een renteherziening, een jaarlijkse check die aanstaat of een datum *Herbekijken op* blijft wel zichtbaar op het dashboard.
 
 ## De taken zelf
 
@@ -99,6 +108,7 @@ Een taak van een beheersignaal hangt aan het kredietdossier. U vindt ze in het j
 
 - *Renteherziening op* een datum;
 - *Jaarlijkse check*;
+- *Vijf jaar na de akte*;
 - *Herbekijken*.
 
 De beschrijving zegt wat er te doen is. Als maker staat er *CreditSoft (beheersignalen)*.
@@ -113,7 +123,7 @@ Bij een vaste rente klopt dat. Bij een variabele rente vult u de jaren in onder 
 
 ## Een mail aan de klant
 
-De signalen hierboven maken een **taak voor uw medewerker**. Wilt u de klant zelf ook een mail sturen vóór een renteherziening of op de verjaardag van de akte, stel dat dan in bij [Mails per moment](mail-momenten.md#tijdens-de-looptijd-van-het-krediet). Zo'n mail volgt dezelfde regels (enkel bij een lopend krediet, hoogstens één keer per herziening of verjaardag), gaat naar elke aanvrager apart en draagt een afmeldlink. Standaard staat er geen.
+De signalen hierboven maken een **taak voor uw medewerker**. Wilt u de klant zelf ook een mail sturen vóór een renteherziening, op de verjaardag van de akte of enkele weken na de akte, stel dat dan in bij [Mails per moment](mail-momenten.md#tijdens-de-looptijd-van-het-krediet). Zo'n mail volgt dezelfde regels (enkel bij een lopend krediet, hoogstens één keer per herziening of verjaardag), gaat naar elke aanvrager apart en draagt een afmeldlink. Standaard staat er geen.
 
 ## Veelgemaakte fouten
 

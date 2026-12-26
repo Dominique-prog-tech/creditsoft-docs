@@ -1,6 +1,6 @@
 # Signaux de gestion
 
-Un crédit dont l'acte est passé demande encore de l'attention par la suite : une révision du taux qui approche, l'anniversaire de l'acte, un dossier que vous vouliez revoir. Sur cet écran, vous déterminez pour lesquelles de ces occasions CreditSoft **crée lui-même une tâche** pour le responsable du dossier. Cela se fait chaque matin à 6 h, une seule fois par occasion.
+Un crédit dont l'acte est passé demande encore de l'attention par la suite : une révision du taux qui approche, l'anniversaire de l'acte, un acte qui atteint cinq ans, un dossier que vous vouliez revoir. Sur cet écran, vous déterminez pour lesquelles de ces occasions CreditSoft **crée lui-même une tâche** pour le responsable du dossier. Cela se fait chaque matin à 6 h, une seule fois par occasion.
 
 ![L'écran Signaux de gestion : en haut la carte Ce que la tournée ferait aujourd'hui avec le nombre de nouvelles tâches pour une révision du taux, les contrôles annuels du jour, les actes qui ont leur anniversaire dans les 30 prochains jours, le nombre de dossiers à revoir et les nouvelles opportunités de refinancement. En dessous une carte par signal avec une case Activé et l'état : Révision du taux à venir avec le champ Combien de jours à l'avance, Contrôle annuel, À revoir le, et Opportunité de refinancement avec les Seuils et le Taux du marché. En bas le choix du responsable pour un dossier sans responsable.](../images/beheersignalen-fr.png "Quels signaux deviennent une tâche, et ce que cela donnerait aujourd'hui"){ .volle-breedte }
 
@@ -14,6 +14,7 @@ La carte du haut calcule ce que la tournée du jour donnerait :
 
 - combien de **nouvelles tâches pour une révision du taux** ;
 - combien de **contrôles annuels** il y a aujourd'hui, et combien d'actes ont leur anniversaire dans les 30 prochains jours ;
+- combien d'actes ont **cinq ans** aujourd'hui, et combien dans les 30 prochains jours ;
 - combien de dossiers sont **à revoir** ;
 - combien de nouvelles **opportunités de refinancement** il y a. S'il n'y a pas de taux du marché, ou s'il date de plus de 60 jours, la carte indique qu'elles ne sont **pas calculées**, et non « 0 » : sans taux du marché récent, CreditSoft ne le sait pas.
 
@@ -21,7 +22,7 @@ C'est un calcul : rien n'est créé. Un signal désactivé compte aussi, pour qu
 
 Si un avertissement jaune figure en dessous, certains signaux n'ont ni responsable avec un compte, ni responsable par défaut. Ils ne deviennent pas une tâche. La solution se trouve sous [Qui reçoit la tâche](#qui-recoit-la-tache).
 
-## Les quatre signaux
+## Les cinq signaux
 
 Chaque signal a une case **Activé**. En dessous figure l'état :
 
@@ -48,6 +49,14 @@ Une tâche à l'**anniversaire de l'acte**, tant que le crédit court, pour un d
 Ce signal est **désactivé** par défaut : il crée des tâches chaque mois, pour chaque dossier dont l'acte est passé. Si vous l'activez, CreditSoft demande d'abord une confirmation et indique combien d'actes ont leur anniversaire dans les 30 prochains jours.
 
 Quand le contrôle annuel est activé, le tableau de bord lui consacre sa propre carte, à côté de *À revoir* et *Révision du taux*.
+
+### Cinq ans après l'acte
+
+Une seule tâche quand l'**acte a cinq ans** et que le crédit court encore, pour un dossier dans une phase finale réussie. C'est un moment de contact : la situation du client a-t-elle changé, son prêt et ses assurances lui conviennent-ils toujours, a-t-il de nouveaux projets ? Aucun e-mail ne part vers le client.
+
+Ce signal est **désactivé** par défaut. Si vous l'activez, CreditSoft demande d'abord une confirmation et indique combien d'actes atteignent cinq ans dans les 30 prochains jours. Un acte qui a déjà plus de cinq ans le jour où vous l'activez ne reçoit pas de tâche.
+
+Si le contrôle annuel est aussi activé, cette tâche le remplace ce jour-là : un seul entretien, pas deux tâches.
 
 ### À revoir le
 
@@ -79,7 +88,7 @@ Un signal ne va qu'à un dossier qui en a encore l'utilité. CreditSoft se base 
 | Signal | Uniquement pour |
 |---|---|
 | **Révision du taux à venir** | un dossier avec un acte, dans une phase finale cochée **Réussi**, et un contrat avec la [signification](dashboard-fases.md#que-signifie-chaque-statut-de-contrat) **Réalisé** |
-| **Contrôle annuel** | un dossier avec un acte, dans une phase finale cochée **Réussi** |
+| **Contrôle annuel** et **Cinq ans après l'acte** | un dossier avec un acte, dans une phase finale cochée **Réussi** |
 | **À revoir le** | tout dossier, sauf un dossier dans une phase finale **sans** la case *Réussi* |
 
 Le bloc [Le suivi des crédits en cours](../getting-started/dashboard.md#le-suivi-des-credits-en-cours) du tableau de bord et *Demande attention* en haut d'un [dossier de crédit](../credit-management/credit-files.md) suivent la même règle.
@@ -91,7 +100,7 @@ Le bloc [Le suivi des crédits en cours](../getting-started/dashboard.md#le-suiv
 
 Une tâche va au **responsable du dossier**, s'il peut se connecter à CreditSoft. Si le responsable n'a pas de compte, ou si le dossier n'a pas de responsable, la tâche va au collaborateur que vous choisissez sous **Responsable pour un dossier sans responsable**. Cliquez ensuite sur **Enregistrer**.
 
-Si vous ne choisissez personne, un tel dossier ne reçoit pas de tâche. Le signal reste toutefois visible sur le tableau de bord.
+Si vous ne choisissez personne, un tel dossier ne reçoit pas de tâche. Une révision du taux, un contrôle annuel activé ou une date *À revoir le* reste toutefois visible sur le tableau de bord.
 
 ## Les tâches elles-mêmes
 
@@ -99,6 +108,7 @@ Une tâche issue d'un signal de gestion est rattachée au dossier de crédit. Vo
 
 - *Révision du taux le* suivi d'une date ;
 - *Contrôle annuel* ;
+- *Cinq ans après l'acte* ;
 - *À revoir*.
 
 La description dit ce qu'il y a à faire. Comme auteur figure *CreditSoft (beheersignalen)*.
@@ -113,7 +123,7 @@ Pour un taux fixe, c'est correct. Pour un taux variable, complétez les années 
 
 ## Un e-mail au client
 
-Les signaux ci-dessus créent une **tâche pour votre collaborateur**. Vous souhaitez aussi envoyer un e-mail au client lui-même avant une révision du taux ou à l'anniversaire de l'acte ? Configurez-le sous [E-mails par moment](mail-momenten.md#pendant-la-duree-du-credit). Un tel e-mail suit les mêmes règles (uniquement pour un crédit en cours, au maximum une fois par révision ou anniversaire), part vers chaque demandeur séparément et porte un lien de désinscription. Par défaut, il n'y en a aucun.
+Les signaux ci-dessus créent une **tâche pour votre collaborateur**. Vous souhaitez aussi envoyer un e-mail au client lui-même avant une révision du taux, à l'anniversaire de l'acte ou quelques semaines après l'acte ? Configurez-le sous [E-mails par moment](mail-momenten.md#pendant-la-duree-du-credit). Un tel e-mail suit les mêmes règles (uniquement pour un crédit en cours, au maximum une fois par révision ou anniversaire), part vers chaque demandeur séparément et porte un lien de désinscription. Par défaut, il n'y en a aucun.
 
 ## Erreurs fréquentes
 
