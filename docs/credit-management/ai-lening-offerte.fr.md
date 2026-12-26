@@ -51,7 +51,8 @@ La même chose que pour une fiche de paie : uniquement un champ encore **vide** 
 
 | Message | Ce qu'il signifie | Ce que vous faites |
 |---|---|---|
-| *Ceci ne semble pas être un document sur un prêt en cours.* ou *Ceci ne semble pas être une offre d'une banque.* | L'IA a reconnu un autre type de document | Choisissez le bon bouton, ou vérifiez la proposition avec une attention particulière |
+| *Ceci ne semble pas être un document sur un prêt en cours.* ou *Ceci ne semble pas être une offre d'une banque.* | L'IA a reconnu un autre type de document | Choisissez le bon bouton. Si une proposition s'affiche malgré tout, vérifiez-la avec une attention particulière |
+| *N° … : un prêt avec ce numéro de contrat figure déjà chez …* | Le prêt figure déjà chez un autre demandeur de ce dossier | Rien, ou modifiez-le chez ce demandeur. Il n'est ainsi compté qu'une seule fois |
 | *… figurait, mais n'était pas lisible.* | Quelque chose figurait, mais pas de montant utilisable, pas de date, ou une durée sans « mois » ou « ans » | Remplissez le champ vous-même |
 | *… ne figure pas dans vos organismes de crédit.* | Le nom de la banque n'apparaît pas dans votre liste | Choisissez vous-même le contrat |
 | *La variabilité … ne figure pas dans votre liste.* | La formule de la banque n'apparaît pas, ou plus d'une fois | Choisissez-la vous-même sur le contrat |

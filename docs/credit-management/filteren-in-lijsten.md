@@ -16,6 +16,8 @@ Rechtsboven staat een zoekveld. Wat u daar typt, wordt gezocht in **alles wat u 
 
 De meeste lijsten hebben bovenaan een rij keuzelijsten: status, instelling, verantwoordelijke, product. Die zijn per scherm anders en staan beschreven op de pagina van dat scherm. Ze tonen alleen waarden die in uw gegevens voorkomen, dus u krijgt geen keuzes die niets opleveren.
 
+Blijft de lijst leeg met de tekst *Niets gevonden met de filters bovenaan*, dan zijn er wel rijen, maar niet voor deze keuze. Kies ruimer om meer te zien.
+
 ## 3. Het trechtertje op een kolomkop
 
 Beweeg met de muis over een kolomkop en er verschijnt een klein **trechtertje**. Klik erop en u krijgt de waarden die in die kolom voorkomen, met een vinkje per waarde. Handig om snel op één of enkele waarden te filteren.

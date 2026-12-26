@@ -302,6 +302,8 @@ Wilt u weten of een medewerker op schema zit? Zet dan zijn doelen bij **Platform
 3. Pas een maand aan waar nodig. Een leeg veld betekent: geen doel.
 4. Klik op **Bewaren**.
 
+Heeft een collega intussen dezelfde maand gewijzigd, dan wordt er niets bewaard en zegt een melding om welke maand het gaat. Bewaar opnieuw als uw waarden moeten gelden.
+
 De tabel *Per medewerker* krijgt dan twee kolommen: **Doel akten** en **Doel volume**, met tussen haakjes hoever de medewerker staat. U ziet ze als u een jaar of de laatste 12 maanden kiest, met alle productsoorten samen. Een maand die nog loopt, telt voor haar hele doel. Bij *Kantoor* staat enkel de som van de doelen. Ook de export naar Excel neemt ze mee.
 
 !!! note "Wie mag wat?"

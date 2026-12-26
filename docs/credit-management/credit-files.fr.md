@@ -582,7 +582,7 @@ Avec **Voir comme le client** à côté, vous ouvrez le portail dans un nouvel o
 
 ### Rappels à votre client
 
-S'il manque encore des pièces, votre client reçoit automatiquement un **rappel par e-mail** : la liste de ce qui manque — avec le motif pour une pièce refusée — et un nouveau lien vers son portail. Cela se fait si vous avez activé les rappels sous [Administration → Types de documents](../beheer/documenttypes.md#rappel-au-client), et uniquement pour un client qui a reçu une **invitation par e-mail** pour ce dossier. Avec *Créer uniquement le lien*, aucun rappel ne part.
+S'il manque encore des pièces, votre client reçoit automatiquement un **rappel par e-mail** : la liste de ce qui manque — avec le motif pour une pièce refusée — et un nouveau lien vers son portail. Cela se fait si vous avez activé les rappels sous [Administration → Types de documents](../beheer/documenttypes.md#rappel-au-client), et uniquement pour un client qui a reçu une **invitation par e-mail** pour ce dossier. Avec *Créer uniquement le lien*, aucun rappel ne part. Si vous avez entre-temps modifié l'adresse e-mail sur la fiche du client, le rappel part vers la nouvelle adresse.
 
 Au-dessus de la liste, vous voyez où en est le dossier : quand part le prochain rappel, et combien ont déjà été envoyés. Un dossier en reçoit au maximum trois. Ils s'arrêtent d'eux-mêmes dès qu'il ne manque plus rien ou que le dossier est clôturé.
 

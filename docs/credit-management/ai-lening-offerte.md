@@ -51,7 +51,8 @@ Hetzelfde als bij een loonfiche: enkel een veld dat in CreditSoft nog **leeg** i
 
 | Melding | Wat het betekent | Wat u doet |
 |---|---|---|
-| *Dit lijkt geen document over een lopende lening.* of *Dit lijkt geen offerte van een bank.* | De AI herkende een ander soort document | Kies de juiste knop, of kijk het voorstel extra goed na |
+| *Dit lijkt geen document over een lopende lening.* of *Dit lijkt geen offerte van een bank.* | De AI herkende een ander soort document | Kies de juiste knop. Staat er toch een voorstel, kijk het dan extra goed na |
+| *Nr. …: een lening met dit contractnummer staat al bij …* | De lening staat al bij een andere aanvrager van dit dossier | Niets, of pas ze aan bij die aanvrager. Zo telt ze maar één keer mee |
 | *… stond er, maar was niet te lezen.* | Er stond iets, maar geen bruikbaar bedrag, geen datum, of een looptijd zonder "maanden" of "jaar" | Vul het veld zelf in |
 | *… staat niet bij uw kredietinstellingen.* | De naam van de bank komt niet voor in uw lijst | Kies zelf het contract |
 | *Variabiliteit … staat niet in uw keuzelijst.* | De formule van de bank komt niet of meer dan één keer voor | Kies ze zelf op het contract |

@@ -16,6 +16,8 @@ En haut à droite se trouve un champ de recherche. Ce que vous y tapez est reche
 
 La plupart des listes comportent en haut une rangée de listes de choix : statut, organisme, responsable, produit. Elles diffèrent d'un écran à l'autre et sont décrites sur la page de cet écran. Elles ne proposent que les valeurs présentes dans vos données : pas de choix qui ne donnent rien.
 
+Si la liste reste vide avec le texte *Aucun résultat avec les filtres ci-dessus*, il existe bien des lignes, mais pas pour ce choix. Élargissez les filtres pour en voir plus.
+
 ## 3. L'entonnoir sur un en-tête de colonne
 
 Survolez un en-tête de colonne : un petit **entonnoir** apparaît. Cliquez dessus et vous obtenez les valeurs présentes dans cette colonne, avec une case à cocher par valeur. Pratique pour filtrer rapidement sur une ou quelques valeurs.

@@ -99,7 +99,7 @@ Vous démarrez ensuite un dossier de crédit depuis la fiche de ce client, avec 
 Cliquez sur **Nouveau lead**, complétez ce que vous savez, puis cliquez sur **Enregistrer**.
 
 !!! info "La même personne se manifeste deux fois"
-    Si quelqu'un remplit deux fois votre formulaire, ou téléphone après avoir écrit, cela devient **un seul lead**. Cela ne vaut pas pour un lead d'un apporteur : voir [Leads d'un apporteur](#leads-dun-apporteur). CreditSoft le reconnaît à son adresse e-mail ou à son numéro de téléphone et rattache la nouvelle demande à celle qui existe, avec sa date. Vous recevez alors le message indiquant que la personne figurait déjà.
+    Si quelqu'un remplit deux fois votre formulaire, ou téléphone après avoir écrit, cela devient **un seul lead**. Cela ne vaut pas pour un lead d'un apporteur : voir [Leads d'un apporteur](#leads-dun-apporteur). CreditSoft le reconnaît à son adresse e-mail ou à son numéro de téléphone et rattache la nouvelle demande à celle qui existe, avec sa date. Si elle a indiqué autre chose cette fois, par exemple un autre nom, une autre adresse e-mail ou un autre montant, cela figure aussi en dessous. Les champs du lead restent tels quels : c'est vous qui décidez ce qui est correct. Vous recevez alors le message indiquant que la personne figurait déjà.
 
     Un lead **gagné ou perdu** n'entre pas dans ce calcul. Celui qui revient un an plus tard représente une nouvelle demande, et non la réouverture d'un dossier clôturé.
 

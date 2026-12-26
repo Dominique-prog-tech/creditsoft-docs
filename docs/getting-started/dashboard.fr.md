@@ -306,6 +306,8 @@ Vous voulez savoir si un collaborateur est dans les temps ? Fixez ses objectifs 
 3. Adaptez un mois si nécessaire. Un champ vide signifie : pas d'objectif.
 4. Cliquez sur **Enregistrer**.
 
+Si un collègue a modifié le même mois entre-temps, rien n'est enregistré et un message indique de quel mois il s'agit. Enregistrez à nouveau si vos valeurs doivent s'appliquer.
+
 Le tableau *Par collaborateur* reçoit alors deux colonnes : **Objectif actes** et **Objectif volume**, avec entre parenthèses où en est le collaborateur. Vous les voyez si vous choisissez une année ou les 12 derniers mois, tous types de produits confondus. Un mois en cours compte pour son objectif entier. À la ligne *Bureau* figure uniquement la somme des objectifs. L'export vers Excel les reprend aussi.
 
 !!! note "Qui peut faire quoi ?"

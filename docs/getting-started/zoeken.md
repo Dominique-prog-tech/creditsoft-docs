@@ -8,9 +8,9 @@ Typ een naam, een nummer of een woord. De resultaten verschijnen direct onder he
 gegroepeerd per soort:
 
 - **Relaties** — op naam, e-mailadres of telefoonnummer
-- **Kredietdossiers** — op dossiernummer én op de aanvrager: zijn naam, e-mailadres of telefoonnummer
-- **Aanbrengers** — op naam
-- **Professionals** — op naam of e-mailadres
+- **Kredietdossiers** — op dossiernummer, op het contractnummer van de bank (vanaf vijf tekens) en op de aanvrager: zijn naam, e-mailadres of telefoonnummer
+- **Aanbrengers** — op naam, nummer, e-mailadres of telefoonnummer
+- **Professionals** — op naam, e-mailadres of telefoonnummer
 - **Leads** — op voornaam, familienaam, bedrijfsnaam, e-mailadres of telefoonnummer
 - **Notities** — op titel en inhoud, op welke fiche ze ook staan
 - **Taken** — op titel en omschrijving
@@ -26,7 +26,7 @@ Met **Escape** maakt u het veld weer leeg.
 
 ## Een naam, e-mailadres of telefoonnummer typen
 
-Bij relaties, professionals en leads, en bij kredietdossiers op de aanvrager, zoekt het vak zo:
+Bij relaties, professionals, aanbrengers en leads, en bij kredietdossiers op de aanvrager, zoekt het vak zo:
 
 - **De volgorde van de woorden telt niet.** *Peeters Jan* vindt ook *Jan Peeters*. Elk woord dat u typt, moet
   ergens in de naam of het e-mailadres staan.
@@ -34,7 +34,9 @@ Bij relaties, professionals en leads, en bij kredietdossiers op de aanvrager, zo
 - **Een stuk van een e-mailadres** volstaat, bijvoorbeeld het deel vóór de @.
 - **Een telefoonnummer** vindt u in elke schrijfwijze: *0475 12 34 56*, *0475/12.34.56* en *+32 475 12 34 56*
   geven hetzelfde. Typ enkel cijfers en tekens, geen letters, en minstens zes cijfers zonder de 0 of de 32
-  vooraan. Bij professionals zoekt het vak niet op telefoonnummer.
+  vooraan.
+- **Een btw- of ondernemingsnummer** van een relatie, professional of aanbrenger vindt u met en zonder punten, spaties
+  of landcode: *BE 0403.170.701* en *0403170701* geven hetzelfde. Ook een contractnummer mag u met of zonder streepjes typen.
 
 ## Dossiers vindt u ook op de naam van uw klant
 

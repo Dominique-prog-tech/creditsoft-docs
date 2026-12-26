@@ -99,7 +99,7 @@ Een kredietdossier start u daarna vanaf de fiche van die klant, met de knop **Ni
 Klik op **Nieuwe lead**, vul in wat u weet, en klik op **Bewaren**.
 
 !!! info "Dezelfde persoon meldt zich twee keer aan"
-    Vult iemand twee keer uw formulier in, of belt hij nadat hij al gemaild had, dan wordt dat **één lead**. Dat geldt niet voor een lead van een aanbrenger: zie [Leads van een aanbrenger](#leads-van-een-aanbrenger). CreditSoft herkent hem aan zijn e-mailadres of zijn telefoonnummer en hangt de nieuwe vraag onder de bestaande, met de datum erbij. U krijgt dan de melding dat de persoon er al stond.
+    Vult iemand twee keer uw formulier in, of belt hij nadat hij al gemaild had, dan wordt dat **één lead**. Dat geldt niet voor een lead van een aanbrenger: zie [Leads van een aanbrenger](#leads-van-een-aanbrenger). CreditSoft herkent hem aan zijn e-mailadres of zijn telefoonnummer en hangt de nieuwe vraag onder de bestaande, met de datum erbij. Vulde hij deze keer iets anders in, bijvoorbeeld een andere naam, een ander e-mailadres of een ander bedrag, dan staat dat er ook onder. De velden van de lead zelf blijven zoals ze zijn: u beslist wat klopt. U krijgt dan de melding dat de persoon er al stond.
 
     Een **gewonnen of verloren** lead telt daar niet in mee. Wie een jaar later terugkomt, is een nieuwe vraag en geen heropening van een afgesloten dossier.
 

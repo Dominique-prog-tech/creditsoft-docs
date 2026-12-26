@@ -8,9 +8,9 @@ Saisissez un nom, un numéro ou un mot. Les résultats apparaissent juste sous l
 frappe, regroupés par type :
 
 - **Relations** — par nom, adresse e-mail ou numéro de téléphone
-- **Dossiers de crédit** — par numéro de dossier *et* par le demandeur : son nom, son adresse e-mail ou son numéro de téléphone
-- **Apporteurs** — par nom
-- **Professionnels** — par nom ou adresse e-mail
+- **Dossiers de crédit** — par numéro de dossier, par le numéro de contrat de la banque (à partir de cinq caractères) et par le demandeur : son nom, son adresse e-mail ou son numéro de téléphone
+- **Apporteurs** — par nom, numéro, adresse e-mail ou numéro de téléphone
+- **Professionnels** — par nom, adresse e-mail ou numéro de téléphone
 - **Prospects** — par prénom, nom de famille, nom d'entreprise, adresse e-mail ou numéro de téléphone
 - **Notes** — par titre et contenu, sur quelque fiche qu'elles figurent
 - **Tâches** — par titre et description
@@ -26,7 +26,7 @@ Cliquez sur un résultat pour vous y rendre directement, ou choisissez-en un ave
 
 ## Saisir un nom, une adresse e-mail ou un numéro de téléphone
 
-Pour les relations, les professionnels et les prospects, et pour les dossiers de crédit par le demandeur, la
+Pour les relations, les professionnels, les apporteurs et les prospects, et pour les dossiers de crédit par le demandeur, la
 recherche fonctionne ainsi :
 
 - **L'ordre des mots ne compte pas.** *Peeters Jan* trouve aussi *Jan Peeters*. Chaque mot que vous saisissez
@@ -35,8 +35,10 @@ recherche fonctionne ainsi :
 - **Une partie d'une adresse e-mail** suffit, par exemple la partie avant le @.
 - **Un numéro de téléphone** se trouve quelle que soit sa notation : *0475 12 34 56*, *0475/12.34.56* et
   *+32 475 12 34 56* donnent le même résultat. Saisissez uniquement des chiffres et des signes, pas de lettres,
-  et au moins six chiffres sans le 0 ou le 32 au début. Pour les professionnels, la recherche ne porte pas sur
-  le numéro de téléphone.
+  et au moins six chiffres sans le 0 ou le 32 au début.
+- **Un numéro de TVA ou d'entreprise** d'une relation, d'un professionnel ou d'un apporteur se trouve avec ou sans
+  points, espaces ou code pays : *BE 0403.170.701* et *0403170701* donnent le même résultat. Un numéro de contrat peut
+  aussi être saisi avec ou sans tirets.
 
 
 ## Notes, tâches et remarques

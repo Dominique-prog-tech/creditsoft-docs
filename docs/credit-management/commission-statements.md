@@ -101,7 +101,7 @@ Maakt een **SEPA-bestand** met één overschrijving per borderel, dat u zelf bij
 - Borderellen van € 0,00 staan er niet in.
 - Ontbreekt een rekeningnummer of klopt het niet, dan staat die aanbrenger **apart vermeld** met zijn bedrag. Vul de fiche aan en maak een tweede bestand: dat neemt enkel wat nog in geen bestand zat.
 
-Het bestand blijft bij de ronde staan, met de knop **Downloaden**. Staat er **Achterhaald** naast een bestand, dan kunt u het niet meer downloaden: de betalingen erin kloppen niet meer. Laad het ook niet meer op bij uw bank als u het al had, en maak een nieuw bestand.
+Het bestand blijft bij de ronde staan, met de knop **Downloaden**. Staat er **Achterhaald** naast een bestand, dan kunt u het niet meer downloaden: de betalingen erin kloppen niet meer. Dat gebeurt bijvoorbeeld als u een borderel eruit intrekt, of als het rekeningnummer op de fiche van een aanbrenger intussen wijzigde. De reden staat bij het bestand, en in de lijst staat bij die borderellen **Betaalbestand achterhaald**. Laad het ook niet meer op bij uw bank als u het al had, en maak een nieuw bestand.
 
 !!! warning "Laad een bestand maar één keer op"
     CreditSoft weet niet wat uw bank met het bestand doet. Een borderel dat al in een bestand zit, komt daarom niet vanzelf in een volgend. Vink **Toch opnieuw opnemen** enkel aan als u het vorige bestand niet gebruikt hebt.

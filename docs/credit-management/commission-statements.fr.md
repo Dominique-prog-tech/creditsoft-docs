@@ -101,7 +101,7 @@ Crée un **fichier SEPA** avec un virement par bordereau, que vous chargez et ap
 - Les bordereaux de 0,00 € n'y figurent pas.
 - Si un numéro de compte manque ou n'est pas valable, l'apporteur est **mentionné séparément** avec son montant. Complétez la fiche et créez un deuxième fichier : il ne reprend que ce qui ne figurait encore dans aucun fichier.
 
-Le fichier reste auprès de la série, avec le bouton **Télécharger**. Si un fichier porte la mention **Plus d'actualité**, vous ne pouvez plus le télécharger : ses paiements ne sont plus corrects. Si vous l'aviez déjà, ne le chargez plus auprès de votre banque et créez un nouveau fichier.
+Le fichier reste auprès de la série, avec le bouton **Télécharger**. Si un fichier porte la mention **Plus d'actualité**, vous ne pouvez plus le télécharger : ses paiements ne sont plus corrects. Cela arrive par exemple si vous en retirez un bordereau, ou si le numéro de compte sur la fiche d'un apporteur a changé entre-temps. Le motif figure auprès du fichier et, dans la liste, ces bordereaux portent la mention **Fichier plus d'actualité**. Si vous l'aviez déjà, ne le chargez plus auprès de votre banque et créez un nouveau fichier.
 
 !!! warning "Ne chargez un fichier qu'une seule fois"
     CreditSoft ne sait pas ce que votre banque fait du fichier. Un bordereau qui figure déjà dans un fichier n'est donc pas repris automatiquement dans le suivant. Ne cochez **Les reprendre quand même** que si vous n'avez pas utilisé le fichier précédent.

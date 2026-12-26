@@ -579,7 +579,7 @@ Met **Bekijk als klant** ernaast opent u het portaal in een nieuw tabblad, preci
 
 ### Herinneringen aan uw klant
 
-Ontbreken er nog stukken, dan krijgt uw klant vanzelf een **herinnering per mail**: de lijst van wat nog ontbreekt — bij een afgekeurd stuk met de reden erbij — en een nieuwe link naar zijn portaal. Dat gebeurt als u de herinneringen aanzette bij [Platformbeheer → Documenttypes](../beheer/documenttypes.md#herinnering-aan-de-klant), en enkel voor een klant die voor dit dossier een **uitnodiging per mail** kreeg. Met *Enkel de link maken* vertrekken er geen herinneringen.
+Ontbreken er nog stukken, dan krijgt uw klant vanzelf een **herinnering per mail**: de lijst van wat nog ontbreekt — bij een afgekeurd stuk met de reden erbij — en een nieuwe link naar zijn portaal. Dat gebeurt als u de herinneringen aanzette bij [Platformbeheer → Documenttypes](../beheer/documenttypes.md#herinnering-aan-de-klant), en enkel voor een klant die voor dit dossier een **uitnodiging per mail** kreeg. Met *Enkel de link maken* vertrekken er geen herinneringen. Wijzigde u intussen het e-mailadres op de fiche van de klant, dan gaat de herinnering naar het nieuwe adres.
 
 Boven de lijst ziet u waar het dossier staat: wanneer de volgende herinnering vertrekt, en hoeveel er al verstuurd zijn. Een dossier krijgt er hoogstens drie. Ze stoppen vanzelf zodra er niets meer ontbreekt of het dossier afgesloten is.
 
