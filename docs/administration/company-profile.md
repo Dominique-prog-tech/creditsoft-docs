@@ -88,6 +88,12 @@ vinkje aan staat. Zet u het aan, dan kan een medewerker in de plaats daarvan zij
 en Google zijn twee aparte keuzes, omdat de gegevens naar een andere partij gaan. Zet u Google later weer uit, dan
 krijgt een agenda die met Google gekoppeld is geen afspraken meer.
 
+Met het vinkje **Wijzigingen in de agenda overnemen in CreditSoft** werkt de koppeling in twee richtingen. Krijgt een
+afspraak in de agenda CreditSoft van Outlook of Google een ander uur of een andere titel, dan volgt CreditSoft binnen
+het kwartier. Een afspraak die daar verwijderd wordt, verdwijnt ook in CreditSoft, naar de prullenbak. Het vinkje staat
+standaard uit: dan zet CreditSoft elke wijziging terug. Wat er precies meegaat, leest u bij
+[Mijn gegevens](../getting-started/mijn-gegevens.md#agenda-wijzigen).
+
 Van elke afspraak gaan de titel, de klantnaam, de locatie en een link mee naar Microsoft of Google. Telefoonnummers,
 e-mailadressen en dossierbedragen niet. Daarom beslist uw kantoor dit zelf.
 

@@ -51,9 +51,39 @@ afspraken er in de agenda staan. CreditSoft werkt de agenda elk kwartier bij. Me
 meteen. Met **Ontkoppelen** stopt de synchronisatie; de agenda CreditSoft blijft in uw account staan tot u ze zelf
 verwijdert.
 
-!!! warning "Wijzig afspraken in CreditSoft"
-    De koppeling werkt in één richting. Wijzigt u een afspraak in de agenda CreditSoft, in Outlook of in Google,
-    dan zet de volgende synchronisatie ze terug zoals ze in CreditSoft staat.
+### Wijzigen in Outlook of Google { #agenda-wijzigen }
+
+Of CreditSoft een wijziging uit uw agenda overneemt, beslist uw kantoor. Onder de gegevens van de koppeling leest u
+hoe het bij u staat ingesteld.
+
+**Uw kantoor neemt wijzigingen over.** Dan volgt CreditSoft binnen het kwartier wat u in de aparte agenda CreditSoft
+doet:
+
+- Een **ander uur** of een **andere titel** komt in CreditSoft. De klant, de locatie en de notities blijven zoals ze
+  waren.
+- Een afspraak die u **verwijdert**, verdwijnt ook in CreditSoft. Ze staat daar in de prullenbak.
+- Een **nieuwe afspraak** in de agenda CreditSoft komt ook in CreditSoft, op uw naam.
+
+In deze gevallen zet CreditSoft uw afspraak terug zoals ze was:
+
+- een **herhaalde afspraak**: die wijzigt u enkel in CreditSoft;
+- een afspraak waarvan u niet de **hoofdverantwoordelijke** bent;
+- een afspraak die intussen ook in CreditSoft gewijzigd werd;
+- u mag in CreditSoft zelf geen afspraken wijzigen.
+
+Bovenaan de [agenda](../crm/meetings.md) leest u dan waarom. Klik op **Begrepen** om de melding te sluiten. De laatste
+wijzigingen uit uw agenda staan ook in het blok op Mijn gegevens.
+
+!!! warning "Sleep een afspraak niet naar een andere agenda"
+    Sleept u een afspraak in Outlook van de agenda CreditSoft naar een andere agenda, dan ziet CreditSoft dat als
+    verwijderen. De afspraak verdwijnt dan ook in CreditSoft.
+
+!!! warning "Een klant die online boekte, krijgt geen bericht"
+    Verplaatst of verwijdert u in uw agenda een afspraak die een klant online boekte, dan krijgt die klant daar geen
+    bericht van. CreditSoft wijst u daarop. Verwittig de klant zelf.
+
+**Uw kantoor neemt wijzigingen niet over.** Dan werkt de koppeling in één richting. Wijzigt u een afspraak in de agenda
+CreditSoft, dan zet de volgende synchronisatie ze terug zoals ze in CreditSoft staat.
 
 !!! note "Microsoft vraagt de goedkeuring van een beheerder"
     Toont Microsoft *Beheerdersgoedkeuring vereist*, dan laat uw organisatie zulke koppelingen enkel toe met de

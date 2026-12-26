@@ -89,6 +89,12 @@ première case est cochée. Si vous la cochez, un collaborateur peut associer so
 Google sont deux choix distincts, car les données sont transmises à une autre partie. Si vous décochez Google plus
 tard, un agenda associé à Google ne reçoit plus de rendez-vous.
 
+Avec la case **Reprendre dans CreditSoft les modifications faites dans l'agenda**, l'association fonctionne dans les deux
+sens. Si l'heure ou le titre d'un rendez-vous change dans l'agenda CreditSoft d'Outlook ou de Google, CreditSoft suit
+dans le quart d'heure. Un rendez-vous supprimé dans cet agenda disparaît aussi de CreditSoft, vers la corbeille. La case
+est décochée par défaut : CreditSoft rétablit alors chaque modification. Vous lisez ce qui est repris précisément sous
+[Mes données](../getting-started/mijn-gegevens.md#agenda-wijzigen).
+
 Pour chaque rendez-vous, le titre, le nom du client, le lieu et un lien sont transmis à Microsoft ou à Google. Les
 numéros de téléphone, les adresses e-mail et les montants des dossiers ne le sont pas. C'est pourquoi votre bureau en
 décide lui-même.

@@ -56,9 +56,38 @@ combien de rendez-vous figurent dans l'agenda. CreditSoft met l'agenda à jour t
 **Synchroniser maintenant**, vous le faites tout de suite. Avec **Dissocier**, la synchronisation s'arrête ; l'agenda
 CreditSoft reste dans votre compte jusqu'à ce que vous le supprimiez vous-même.
 
-!!! warning "Modifiez vos rendez-vous dans CreditSoft"
-    L'association fonctionne dans un seul sens. Si vous modifiez un rendez-vous dans l'agenda CreditSoft, dans
-    Outlook ou dans Google, la synchronisation suivante le rétablit tel qu'il figure dans CreditSoft.
+### Modifier dans Outlook ou Google { #agenda-wijzigen }
+
+C'est votre bureau qui décide si CreditSoft reprend une modification faite dans votre agenda. Sous les données de
+l'association, vous lisez le réglage qui vaut pour vous.
+
+**Votre bureau reprend les modifications.** CreditSoft suit alors dans le quart d'heure ce que vous faites dans
+l'agenda distinct CreditSoft :
+
+- Une **autre heure** ou un **autre titre** arrive dans CreditSoft. Le client, le lieu et les notes restent inchangés.
+- Un rendez-vous que vous **supprimez** disparaît aussi de CreditSoft. Il s'y trouve dans la corbeille.
+- Un **nouveau rendez-vous** dans l'agenda CreditSoft arrive aussi dans CreditSoft, à votre nom.
+
+Dans les cas suivants, CreditSoft rétablit votre rendez-vous tel qu'il était :
+
+- un **rendez-vous périodique** : il se modifie uniquement dans CreditSoft ;
+- un rendez-vous dont vous n'êtes pas le **responsable principal** ;
+- un rendez-vous modifié entre-temps dans CreditSoft ;
+- vous ne pouvez pas modifier de rendez-vous dans CreditSoft.
+
+En haut de l'[agenda](../crm/meetings.md), vous lisez alors pourquoi. Cliquez sur **Compris** pour fermer le message.
+Les dernières modifications depuis votre agenda figurent aussi dans le bloc de Mes données.
+
+!!! warning "Ne faites pas glisser un rendez-vous vers un autre agenda"
+    Si, dans Outlook, vous faites glisser un rendez-vous de l'agenda CreditSoft vers un autre agenda, CreditSoft le
+    considère comme supprimé. Le rendez-vous disparaît alors aussi de CreditSoft.
+
+!!! warning "Un client qui a réservé en ligne ne reçoit pas de message"
+    Si vous déplacez ou supprimez dans votre agenda un rendez-vous qu'un client a réservé en ligne, ce client n'en est
+    pas averti. CreditSoft vous le signale. Prévenez le client vous-même.
+
+**Votre bureau ne reprend pas les modifications.** L'association fonctionne alors dans un seul sens. Si vous modifiez
+un rendez-vous dans l'agenda CreditSoft, la synchronisation suivante le rétablit tel qu'il figure dans CreditSoft.
 
 !!! note "Microsoft demande l'approbation d'un administrateur"
     Si Microsoft indique qu'une approbation de l'administrateur est nécessaire, votre organisation n'autorise ce type
