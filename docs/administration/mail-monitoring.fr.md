@@ -20,6 +20,14 @@ Chaque ligne correspond à un e-mail envoyé. Les colonnes :
 - **Objet** — l'objet de l'e-mail.
 - **Type** et **Nom** — le type d'entité à laquelle l'e-mail se rapporte (p. ex. *Établissement de crédit*, *Relation*, *Dossier de crédit*) et son nom. Ces deux colonnes n'apparaissent que si au moins un e-mail de la liste les renseigne. Si l'e-mail concerne un dossier de crédit, le nom est un lien : il ouvre **Dossiers de crédit** avec ce nom ou ce numéro de dossier dans le champ de recherche.
 
+## E-mails dont l'arrivée est incertaine
+
+Il arrive que le serveur de messagerie ne réponde pas au moment où un e-mail part. CreditSoft ne sait alors pas si l'e-mail est arrivé, et ne le renvoie **pas automatiquement** : sinon votre client le recevrait peut-être deux fois.
+
+Ces e-mails des 30 derniers jours figurent en haut dans une liste séparée, avec le destinataire, l'objet et un lien vers la fiche. Demandez au destinataire s'il a reçu l'e-mail. Si ce n'est pas le cas, renvoyez-le depuis la fiche ; il disparaît ensuite de la liste. S'il n'y en a aucun, vous ne voyez pas la liste.
+
+Si le serveur de messagerie ne répond déjà pas avant l'envoi, les e-mails automatiques de ce jour restent en attente. Ils partent lors du passage suivant.
+
 ## Filtrer et rechercher
 
 - **Filtre de statut** (en haut à gauche) — affichez par exemple uniquement **Non livrés**, **Rejetés (bounce)** ou **Échoués** pour repérer rapidement les cas problématiques. Par défaut, il est sur **Tous**.

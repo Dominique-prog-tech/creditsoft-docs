@@ -101,7 +101,8 @@ Daarna kan de factuur niet meer gewijzigd of verwijderd worden. Een fout zet u r
     - de **vervaldag vóór de factuurdatum** ligt;
     - op uw [Bedrijfsfiche](../administration/company-profile.md) **geen geldige IBAN** staat — zonder rekeningnummer kan uw klant niet betalen;
     - het **adres van de klant** onvolledig is: straat, postcode, gemeente en land moeten ingevuld zijn op het hoofdadres van zijn relatiefiche;
-    - er **geen referentie en geen dossier** is — zie [Uw referentie](#uw-referentie).
+    - er **geen referentie en geen dossier** is — zie [Uw referentie](#uw-referentie);
+    - een **collega het klad intussen wijzigde**: u ziet dan wat er nu bewaard is, en bevestigt opnieuw.
 
 ### Betaling en rechtzetting
 

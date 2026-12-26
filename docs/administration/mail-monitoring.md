@@ -20,6 +20,14 @@ Elke rij is één verstuurde mail. De kolommen:
 - **Onderwerp** — het onderwerp van de mail.
 - **Type** en **Naam** — het soort entiteit waar de mail bij hoort (bv. *Kredietinstelling*, *Relatie*, *Kredietdossier*) en haar naam. Deze twee kolommen staan er enkel als minstens één mail in de lijst ze invult. Gaat de mail over een kredietdossier, dan is de naam een link: ze opent **Kredietdossiers** met die naam of dat dossiernummer in het zoekveld.
 
+## Niet zeker of ze aankwamen
+
+Soms antwoordt de mailserver niet op het moment dat een mail vertrekt. CreditSoft weet dan niet of de mail aankwam, en verstuurt hem **niet vanzelf opnieuw**: anders krijgt uw klant hem misschien twee keer.
+
+Zulke mails van de laatste 30 dagen staan bovenaan in een aparte lijst, met de ontvanger, het onderwerp en een link naar de fiche. Vraag bij de ontvanger na of hij de mail kreeg. Zo niet, verstuur hem dan opnieuw vanuit de fiche; daarna verdwijnt hij uit de lijst. Is er geen enkele, dan ziet u de lijst niet.
+
+Antwoordt de mailserver al vóór het versturen niet, dan blijven de automatische mails van die dag gewoon liggen. Ze vertrekken bij de volgende ronde.
+
 ## Filteren en zoeken
 
 - **Statusfilter** (bovenaan links) — toon bijvoorbeeld enkel **Niet afgeleverd**, **Geweigerd (bounce)** of **Mislukt** om snel de probleemgevallen te vinden. Standaard staat hij op **Alle**.

@@ -101,7 +101,8 @@ La facture ne peut ensuite plus être modifiée ni supprimée. Une erreur se cor
     - l'**échéance précède la date de facture** ;
     - votre [Fiche d'entreprise](../administration/company-profile.md) ne contient **pas d'IBAN valide** — sans numéro de compte, votre client ne peut pas payer ;
     - l'**adresse du client** est incomplète : la rue, le code postal, la commune et le pays doivent figurer dans l'adresse principale de sa fiche de relation ;
-    - il n'y a **ni référence ni dossier** — voir [Votre référence](#votre-reference).
+    - il n'y a **ni référence ni dossier** — voir [Votre référence](#votre-reference) ;
+    - un **collègue a modifié le brouillon entre-temps** : vous voyez alors ce qui est enregistré maintenant, et vous confirmez à nouveau.
 
 ### Paiement et correction
 
