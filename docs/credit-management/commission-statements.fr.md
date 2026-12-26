@@ -98,10 +98,15 @@ Laissez la page ouverte jusqu'à la fin de l'envoi. Si vous la fermez, l'envoi s
 Crée un **fichier SEPA** avec un virement par bordereau, que vous chargez et approuvez vous-même auprès de votre banque. Vous choisissez le compte à débiter (de votre [fiche d'entreprise](../administration/company-profile.md)) et la date d'exécution.
 
 - Le versement se fait sur le **premier compte** de la fiche de l'apporteur.
-- Les bordereaux de 0,00 € n'y figurent pas.
+- Les bordereaux de 0,00 € n'y figurent pas. Dans la liste, ils portent la mention **Rien à payer** et ne gardent pas la série ouverte.
 - Si un numéro de compte manque ou n'est pas valable, l'apporteur est **mentionné séparément** avec son montant. Complétez la fiche et créez un deuxième fichier : il ne reprend que ce qui ne figurait encore dans aucun fichier.
 
-Le fichier reste auprès de la série, avec le bouton **Télécharger**. Si un fichier porte la mention **Plus d'actualité**, vous ne pouvez plus le télécharger : ses paiements ne sont plus corrects. Cela arrive par exemple si vous en retirez un bordereau, ou si le numéro de compte sur la fiche d'un apporteur a changé entre-temps. Le motif figure auprès du fichier et, dans la liste, ces bordereaux portent la mention **Fichier plus d'actualité**. Si vous l'aviez déjà, ne le chargez plus auprès de votre banque et créez un nouveau fichier.
+Le fichier reste auprès de la série, avec le bouton **Télécharger**. Si un fichier porte la mention **Plus d'actualité**, vous ne pouvez plus le télécharger : ses paiements ne sont plus corrects. Cela arrive par exemple si vous en retirez un bordereau, ou si le numéro de compte sur la fiche d'un apporteur a changé entre-temps. Le motif figure auprès du fichier et, dans la liste, ces bordereaux portent la mention **Fichier plus d'actualité**.
+
+Vérifiez alors **d'abord auprès de votre banque** si vous avez déjà chargé le fichier :
+
+- **Pas encore chargé ?** Créez un nouveau fichier en cochant **Les reprendre quand même**. Seuls les bordereaux du fichier qui n'est plus d'actualité y figurent ; ce qui se trouve dans un autre fichier valable y reste.
+- **Déjà chargé ?** Ne créez pas de nouveau fichier, sinon vous payez deux fois. Vérifiez ce qui a été payé et choisissez **Tout marquer payé**.
 
 !!! warning "Ne chargez un fichier qu'une seule fois"
     CreditSoft ne sait pas ce que votre banque fait du fichier. Un bordereau qui figure déjà dans un fichier n'est donc pas repris automatiquement dans le suivant. Ne cochez **Les reprendre quand même** que si vous n'avez pas utilisé le fichier précédent.

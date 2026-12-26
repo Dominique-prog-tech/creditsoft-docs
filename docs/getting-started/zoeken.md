@@ -36,7 +36,7 @@ Bij relaties, professionals, aanbrengers en leads, en bij kredietdossiers op de 
   geven hetzelfde. Typ enkel cijfers en tekens, geen letters, en minstens zes cijfers zonder de 0 of de 32
   vooraan.
 - **Een btw- of ondernemingsnummer** van een relatie, professional of aanbrenger vindt u met en zonder punten, spaties
-  of landcode: *BE 0403.170.701* en *0403170701* geven hetzelfde. Ook een contractnummer mag u met of zonder streepjes typen.
+  of landcode: *BE 0403.170.701* en *0403170701* geven hetzelfde. Een contractnummer dat enkel uit cijfers bestaat, mag u ook met of zonder streepjes typen; staan er letters in, typ het dan zoals het op het contract staat.
 
 ## Dossiers vindt u ook op de naam van uw klant
 

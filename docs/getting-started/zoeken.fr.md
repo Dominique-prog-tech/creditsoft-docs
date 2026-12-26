@@ -37,8 +37,9 @@ recherche fonctionne ainsi :
   *+32 475 12 34 56* donnent le même résultat. Saisissez uniquement des chiffres et des signes, pas de lettres,
   et au moins six chiffres sans le 0 ou le 32 au début.
 - **Un numéro de TVA ou d'entreprise** d'une relation, d'un professionnel ou d'un apporteur se trouve avec ou sans
-  points, espaces ou code pays : *BE 0403.170.701* et *0403170701* donnent le même résultat. Un numéro de contrat peut
-  aussi être saisi avec ou sans tirets.
+  points, espaces ou code pays : *BE 0403.170.701* et *0403170701* donnent le même résultat. Un numéro de contrat
+  composé uniquement de chiffres peut aussi être saisi avec ou sans tirets ; s'il contient des lettres, tapez-le tel qu'il
+  figure sur le contrat.
 
 
 ## Notes, tâches et remarques
