@@ -1,6 +1,6 @@
 # Reliquats de commission
 
-Des lignes de commission de périodes **écoulées** qui n'ont jamais figuré sur un bordereau. Elles ne viendront plus d'elles-mêmes ; cet écran indique pourquoi elles sont restées, afin que vous puissiez décider de la suite.
+Des lignes de commission de périodes **écoulées** qui n'ont jamais figuré sur un bordereau. Cet écran indique pourquoi elles sont restées, afin que vous puissiez décider de la suite.
 
 ## Ouvrir l'écran
 
@@ -22,16 +22,14 @@ Chaque ligne porte sa raison. Il y en a trois.
 
 **Double-cliquez** une ligne pour ouvrir le dossier. Vous y voyez les schémas et pouvez retracer ce qui s'est passé. Pour garder la liste affichée, ouvrez la ligne dans un [nouvel onglet](../getting-started/lijsten.md#dans-un-nouvel-onglet) : avec **Ctrl-clic** (Cmd sur un Mac), la molette ou la **flèche** en début de ligne.
 
-## Pourquoi il n'y a pas de bouton de paiement
+## Examinez-les avant de refaire un décompte
 
-C'est un choix délibéré, et c'est la règle la plus importante de cet écran.
+Une ligne de cette liste n'est pas reprise dans la série du mois prochain. Si vous créez à nouveau une série de bordereaux pour **cette même ancienne période**, elle y est **bien** reprise, avec tout ce qui est encore ouvert pour cette période.
 
-Un schéma de commission court **au maximum 24 mois**. Une ligne de 2019 relève donc d'un schéma achevé au plus tard en 2021 — il n'en viendra plus rien. Ce qui figure ici n'est pas un arriéré à rattraper, mais la trace de quelque chose qui a dérapé : un schéma encodé en double, un arrêt survenu à mi-parcours, un dossier resté en suspens.
+Vérifiez donc d'abord si la ligne est encore due. Souvent, elle est la trace de quelque chose qui a dérapé : un schéma encodé en double, un arrêt survenu à mi-parcours, un dossier resté en suspens. C'est pourquoi il n'y a pas ici de bouton pour tout payer d'un coup.
 
-Un bouton pour payer ces lignes malgré tout transformerait cette liste de nettoyage en bouton de paiement. Quelqu'un verserait alors 30 000 € en croyant rattraper un retard.
-
-!!! warning "Ce que vous pouvez faire"
-    Ouvrez le dossier et examinez les schémas de commission. Si la ligne relève d'un schéma qui n'aurait jamais dû exister, c'est le schéma lui-même qu'il faut corriger. S'il s'agit de quelque chose qui revient réellement à l'apporteur, convenez-en avec lui et comptabilisez-le comme **commission libre** sur sa fiche — avec une description qui dit de quoi il s'agit.
+!!! warning "Ne payez pas une ligne deux fois"
+    Si la ligne relève d'un schéma qui n'aurait jamais dû exister, corrigez le schéma de commission du dossier. Si le montant revient réellement à l'apporteur, créez à nouveau une série de bordereaux pour cette période. Si vous le payez autrement, par exemple comme **commission libre**, corrigez **d'abord** le schéma. Sinon, une série ultérieure sur cette période paie encore une fois le même montant.
 
 ## Qui voit cet écran
 
