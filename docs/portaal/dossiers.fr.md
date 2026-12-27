@@ -124,14 +124,20 @@ Ces données valent pour ce client sur tous ses dossiers. Votre bureau voit dans
 
 À droite du dossier se trouvent des onglets. Ceux que vous voyez dépendent du dossier et de vos droits.
 
-**Parties concernées** — notaire, expert, architecte et autres tiers liés à ce dossier.
+**Parties** — notaire, expert, architecte et autres tiers liés à ce dossier.
 
 **Remarques** — les remarques qui accompagnent le dossier.
 
 **Demandés** — l'état des pièces demandées : quelle pièce est **présente**, **validée**, **refusée** ou
 **encore à fournir**.
 
-**Demander des documents** — pour réclamer directement à votre client les pièces manquantes. Voir
+**Prêts et charges** — ce que les demandeurs remboursent ou supportent déjà aujourd'hui, tous ensemble.
+
+**Patrimoine** — les biens que votre client possède déjà.
+
+**Fiche d'investissement & bien** — le bien de ce dossier, avec le coût et les fonds propres.
+
+**Demander des documents au client** — pour réclamer directement à votre client les pièces manquantes. Voir
 [Demander des documents](#demander-des-documents-a-votre-client) ci-dessous. Si votre bureau a désactivé les documents pour
 vous, **Demandés** et cet onglet n'apparaissent pas.
 
@@ -159,7 +165,7 @@ faites envoyer par votre bureau.
 
 ## Demander des documents à votre client
 
-Dans l'onglet **Demander des documents**, vous choisissez le demandeur dans la liste et cliquez sur
+Dans l'onglet **Demander des documents au client**, vous choisissez le demandeur dans la liste et cliquez sur
 **Envoyer la demande**. Votre client reçoit un lien lui permettant de téléverser ses pièces.
 
 Le lien apparaît aussi à l'écran — pratique pour qui préfère le communiquer par téléphone.

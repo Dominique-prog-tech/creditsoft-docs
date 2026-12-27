@@ -23,8 +23,8 @@ Cliquez sur **Ajouter**. Dans la fenêtre qui s'ouvre :
 
 ## Ce que la liste affiche
 
-Sur une fiche, les pièces jointes figurent dans un tableau avec **Nom**, **Description**, **Taille** et
-**Téléversé le**.
+Sur une fiche, les pièces jointes figurent dans un tableau avec **Fichier**, **Description**, **Taille** et
+**Téléversé**.
 
 Si vous travaillez dans le **volet latéral** à côté d'une liste, la place manque pour des colonnes. Chaque
 pièce jointe y forme un bloc : le nom du fichier en haut, puis la taille et la date sur une ligne, puis la

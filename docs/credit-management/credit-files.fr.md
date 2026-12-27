@@ -210,6 +210,9 @@ Sous l'achat figurent deux champs qui déterminent ensemble les droits d'enregis
 propre** (*Oui*, *Non* ou *Inconnu*) et la **Date du compromis**. Le taux réduit ne vaut que pour la seule
 habitation propre. En Flandre, il est de 2 % pour un compromis jusqu'au 31 décembre 2026 inclus, et de 3 % pour un
 compromis à partir du 1er janvier 2027. C'est la date du compromis qui compte, même si l'acte n'est passé que plus tard.
+Si l'acheteur et le vendeur se sont seulement accordé une **option** (une option croisée), ce n'est pas encore un
+compromis : c'est alors la date de l'acte qui compte. Indiquez dans ce cas cette date sous **Date du compromis**. Pour un
+acte passé après le 30 avril 2027, l'administration fiscale flamande demande toujours une preuve de la date du compromis.
 
 #### Estimer les frais d'achat
 
@@ -483,7 +486,7 @@ Si votre bureau a configuré un [e-mail lors d'une désignation](../beheer/mail-
 
 ### Garants, ASRD & réductions
 
-Derrière le bouton **Cautions, SSV & réductions…**, trois listes sont réunies : les garants et prêteurs, les assurances solde restant dû (avec l'assureur, le pourcentage de capital assuré, le volet fiscal et fumeur) et les réductions accordées.
+Derrière le bouton **Cautions, ASRD & réductions…**, trois listes sont réunies : les garants et prêteurs, les assurances solde restant dû (avec l'assureur, le pourcentage de capital assuré, le volet fiscal et fumeur) et les réductions accordées.
 
 ### Documents demandés
 

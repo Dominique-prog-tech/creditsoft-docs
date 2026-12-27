@@ -121,14 +121,20 @@ De gegevens gelden voor deze klant op al zijn dossiers. Uw kantoor ziet in het *
 
 Rechts op het dossier staan tabbladen. Welke u ziet, hangt af van het dossier en van uw rechten.
 
-**Betrokken partijen** — notaris, schatter, architect en andere derden bij dit dossier.
+**Partijen** — notaris, schatter, architect en andere derden bij dit dossier.
 
 **Opmerkingen** — de opmerkingen die bij het dossier horen.
 
 **Gevraagd** — de stand van de gevraagde stukken: welk stuk **aanwezig**, **gevalideerd**, **geweigerd**
 of **nog te bezorgen** is.
 
-**Documenten opvragen** — hiermee vraagt u ontbrekende stukken rechtstreeks bij uw klant op. Zie
+**Leningen en lasten** — wat de aanvragers vandaag al afbetalen of te dragen hebben, van iedereen samen.
+
+**Patrimonium** — de panden die uw klant al bezit.
+
+**Investeringsfiche & pand** — het pand van dit dossier, met de kostprijs en de eigen middelen.
+
+**Documenten opvragen bij de klant** — hiermee vraagt u ontbrekende stukken rechtstreeks bij uw klant op. Zie
 [Documenten opvragen](#documenten-opvragen-bij-uw-klant) hieronder. Heeft uw kantoor de documenten voor u uitgezet, dan
 staan **Gevraagd** en dit tabblad er niet.
 
@@ -156,7 +162,7 @@ kantoor mailen.
 
 ## Documenten opvragen bij uw klant
 
-Op het tabblad **Documenten opvragen** kiest u de aanvrager uit de lijst en klikt u op **Aanvraag
+Op het tabblad **Documenten opvragen bij de klant** kiest u de aanvrager uit de lijst en klikt u op **Aanvraag
 versturen**. Uw klant krijgt een link waarmee hij zijn stukken oplaadt.
 
 De link verschijnt ook op uw scherm — wie hem liever telefonisch doorgeeft, heeft hem bij de hand.

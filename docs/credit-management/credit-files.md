@@ -208,6 +208,9 @@ Onder de aankoop staan twee velden die samen het verkooprecht bepalen: **Enige e
 *Onbekend*) en de **Datum compromis**. Het verlaagde tarief geldt enkel voor de enige eigen woning. In
 Vlaanderen is dat 2 % voor een compromis tot en met 31 december 2026, en 3 % voor een compromis vanaf 1 januari 2027.
 De datum van het compromis telt, ook als de akte pas later volgt.
+Hebben koper en verkoper elkaar enkel een **optie** gegeven (een gekruiste optie), dan is dat nog geen compromis: dan
+telt de datum van de akte. Vul die datum in dat geval in bij **Datum compromis**. Bij een akte na 30 april 2027 vraagt
+de Vlaamse Belastingdienst altijd een bewijs van de datum van het compromis.
 
 #### De aankoopkosten ramen
 

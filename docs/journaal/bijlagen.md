@@ -22,7 +22,7 @@ Klik **Toevoegen**. In het venster dat opent:
 
 ## Wat u in de lijst ziet
 
-Op een fiche staan de bijlagen in een tabel met **Naam**, **Omschrijving**, **Grootte** en **Opgeladen op**.
+Op een fiche staan de bijlagen in een tabel met **Bestand**, **Omschrijving**, **Grootte** en **Opgeladen**.
 
 Werkt u in de **zijlade** naast een lijst, dan is er te weinig plaats voor kolommen. Daar krijgt elke bijlage
 een eigen blok: bovenaan de bestandsnaam, daaronder grootte en datum op één regel, en daaronder de

@@ -2,14 +2,14 @@
 
 Sur cet écran, vous déterminez vous-même comment vos dossiers sont **regroupés et comptés** sur le tableau de bord, et ce qu'il advient d'un dossier dès qu'il est bouclé. Il contient une série de réglages distincts, avec peu de lien entre eux.
 
-![L'écran Phases du tableau de bord dans CreditSoft : en haut le statut initial d'un nouveau dossier ; en dessous Le tableau des dossiers de crédit avec les boutons Statut du dossier et Statut du contrat de crédit ; puis le statut de suivi après l'acte et le nombre de jours que le bloc de signaux regarde en avant. Le statut initial, le suivi et le bloc de signaux ont chacun leur propre bouton Enregistrer. En dessous les phases avec leur nom dans les deux langues, leur ordre et les cases phase finale et réussi, et en dessous le lien entre chaque statut de dossier et une phase, avec son ordre sur le tableau.](../images/dashboard-fases-fr.png "Configurer comment les dossiers sont groupés et comptés sur le tableau de bord"){ .volle-breedte }
+![L'écran Phases du tableau de bord dans CreditSoft : en haut le statut de départ d'un nouveau dossier ; en dessous Le tableau des dossiers de crédit avec les boutons Statut du dossier et Statut du contrat de crédit ; puis le statut de suivi après l'acte et le nombre de jours que le bloc d'alerte regarde en avant. Le statut initial, le suivi et le bloc d'alerte ont chacun leur propre bouton Enregistrer. En dessous les phases avec leur nom dans les deux langues, leur ordre et les cases phase finale et réussi, et en dessous le lien entre chaque statut de dossier et une phase, avec son ordre sur le tableau.](../images/dashboard-fases-fr.png "Configurer comment les dossiers sont groupés et comptés sur le tableau de bord"){ .volle-breedte }
 
 !!! info "Attention à l'endroit où il y a — ou non — un bouton d'enregistrement"
     Les **phases**, les **rattachements**, l'**ordre sur le tableau** et les **cases** du bas sont enregistrés immédiatement : si vous modifiez quelque chose, c'est aussitôt pris en compte. Pour défaire un rattachement, cliquez sur la croix dans la liste de choix.
 
-    Les deux réglages **du haut** — le statut initial et le bloc de signaux — ont chacun leur propre bouton **Enregistrer**. Si vous ne cliquez pas dessus, votre modification n'est pas enregistrée.
+    Les deux réglages **du haut** — le statut de départ et le bloc d'alerte — ont chacun leur propre bouton **Enregistrer**. Si vous ne cliquez pas dessus, votre modification n'est pas enregistrée.
 
-## Le statut initial d'un nouveau dossier
+## Le statut de départ d'un nouveau dossier
 
 Avec quel statut démarre un dossier que vous créez dans CreditSoft ? Cela varie d'un bureau à l'autre, le programme ne le choisit donc pas à votre place.
 
@@ -29,7 +29,7 @@ Tant que rien n'est choisi, le tableau le demande à la première utilisation, a
 
 Dans quel statut se trouve un dossier à suivre après l'acte — l'assurance solde restant dû, des pièces manquantes ? Choisissez ce statut ici ; vous pouvez en choisir plusieurs. Les dossiers dans ces statuts apparaissent dans la liste [Suivi après l'acte](../credit-management/after-deed.md). Si vous ne choisissez rien, cette liste reste vide.
 
-## Le bloc de signaux — jusqu'où le tableau de bord regarde-t-il en avant ?
+## Le bloc d'alerte des délais — jusqu'où le tableau de bord regarde-t-il en avant ?
 
 Le tableau de bord comporte un bloc reprenant les échéances qui arrivent à terme : offres, actes, conditions suspensives et certificats PEB. Vous déterminez ici **combien de jours à l'avance** il regarde.
 
@@ -116,7 +116,7 @@ Pour les contrats de crédit, les statuts qui ne figurent encore sur aucun contr
     Si votre bureau vient d'une version sans contrats, cette liste est vide et les tuiles comptent des **dossiers**.
     Il n'y a alors rien à configurer ici ; les phases ci-dessus, oui.
 
-## Que ne peut-on plus modifier sur un contrat bouclé ?
+## Que ne peut-on plus modifier sur un contrat finalisé ?
 
 En bas, vous cochez les champs qui se verrouillent dès qu'un contrat porte la signification **Réalisé** : numéro de contrat, produit, type de crédit, montant, durée, taux, date de début et établissement de crédit.
 
@@ -125,4 +125,4 @@ Cela protège vos chiffres. Un montant qui change encore après l'acte modifie r
 !!! warning "Sans signification, rien ne se verrouille"
     Le verrou dépend de la signification *Réalisé* de la partie ci-dessus. S'il n'existe encore aucun statut de contrat portant cette signification, ces cases ne font rien — réglez d'abord les significations.
 
-Qui dispose du droit de modifier malgré tout un contrat bouclé peut ouvrir le verrou lorsqu'une correction s'impose réellement.
+Qui dispose du droit de modifier malgré tout un contrat finalisé peut ouvrir le verrou lorsqu'une correction s'impose réellement.
