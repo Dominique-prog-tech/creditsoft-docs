@@ -1,4 +1,10 @@
+---
+search:
+  boost: 2
+---
 # Rendez-vous
+
+<p class="trefwoorden" hidden>agenda calendrier</p>
 
 L'agenda est **partagé** : chacun voit les rendez-vous de tous les collaborateurs, chacun dans sa propre couleur.
 

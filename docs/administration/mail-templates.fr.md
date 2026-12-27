@@ -1,4 +1,10 @@
+---
+search:
+  boost: 2
+---
 # Modèles d'e-mail
+
+<p class="trefwoorden" hidden>template templates</p>
 
 L'écran **Modèles d'e-mail** vous permet d'adapter le texte de vos e-mails sortants. Les modèles sont **fixes** — vous en choisissez un dans la liste et le modifiez ; vous n'en créez pas de nouveaux ici et n'en supprimez pas (ainsi chaque modèle reste lié à son rôle). Chaque modèle est **bilingue** (NL/FR).
 

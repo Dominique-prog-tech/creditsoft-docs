@@ -1,3 +1,7 @@
+---
+search:
+  boost: 0.3
+---
 # Vidéos
 
 Tous les films d'instruction de ce manuel au même endroit. Chaque film figure également en haut de la page

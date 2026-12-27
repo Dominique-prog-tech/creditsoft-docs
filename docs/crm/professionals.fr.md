@@ -1,4 +1,10 @@
+---
+search:
+  boost: 2
+---
 # Professionnels
+
+<p class="trefwoorden" hidden>notaire notaires expert</p>
 
 Les professionnels sont les tiers externes avec lesquels votre bureau collabore : **notaires, comptables, estimateurs et agences immobilières** — regroupés dans une seule liste avec un **type**. Vous y faites référence depuis un dossier de crédit (p. ex. l'estimateur ou le notaire).
 

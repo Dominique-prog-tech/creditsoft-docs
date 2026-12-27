@@ -1,4 +1,10 @@
+---
+search:
+  boost: 2
+---
 # Borderel
+
+<p class="trefwoorden" hidden>bordereel borderellen</p>
 
 CreditSoft rekent bij elk kredietdossier uit welke commissie uw aanbrenger toekomt, en boekt die per maand. Op dit scherm zet u de volgende stap: u **rekent af**. Per aanbrenger maakt u een borderel, drukt het af of mailt het door, en legt vast wanneer het betaald werd.
 

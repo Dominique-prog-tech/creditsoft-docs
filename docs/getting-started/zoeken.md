@@ -7,6 +7,7 @@ naar de juiste lijst te navigeren. U klikt erin en typt meteen. Met de sneltoets
 Typ een naam, een nummer of een woord. De resultaten verschijnen direct onder het veld terwijl u typt,
 gegroepeerd per soort:
 
+- **Schermen** — op hun naam of op een gewoon woord: *borderel*, *vakantie* of *wachtwoord* brengt u meteen naar het juiste scherm. Een tikfout mag, en het Franse woord ook
 - **Relaties** — op naam, e-mailadres of telefoonnummer
 - **Kredietdossiers** — op dossiernummer, op het contractnummer van de bank (vanaf vijf tekens) en op de aanvrager: zijn naam, e-mailadres of telefoonnummer
 - **Aanbrengers** — op naam, nummer, e-mailadres of telefoonnummer

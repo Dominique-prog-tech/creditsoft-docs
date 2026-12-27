@@ -1,4 +1,10 @@
+---
+search:
+  boost: 2
+---
 # Rapporten
+
+<p class="trefwoorden" hidden>statistiek statistieken</p>
 
 Negen vaste rapporten over uw kredietdossiers: hoeveel er per status staan, wat er gerealiseerd werd, per kredietverstrekker, per aanbrenger of per sales verantwoordelijke. U kiest een rapport, geeft een periode op, en krijgt een pdf die u kan **downloaden** of meteen **doorsturen per e-mail**.
 

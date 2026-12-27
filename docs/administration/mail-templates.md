@@ -1,4 +1,10 @@
+---
+search:
+  boost: 2
+---
 # Mailsjablonen
+
+<p class="trefwoorden" hidden>mailtemplate mailtemplates template</p>
 
 Op het scherm **Mailsjablonen** past u de tekst van uw uitgaande e-mails aan. De sjablonen zijn **vast** — u kiest er één uit de lijst en past hem aan; u maakt hier zelf geen nieuwe aan en verwijdert er geen (zo blijft elk sjabloon gekoppeld aan zijn rol). Elk sjabloon is **tweetalig** (NL/FR).
 

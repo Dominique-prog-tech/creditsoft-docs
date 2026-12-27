@@ -1,4 +1,10 @@
+---
+search:
+  boost: 2
+---
 # Bordereau
+
+<p class="trefwoorden" hidden>borderau bordereaux</p>
 
 Pour chaque dossier de crédit, CreditSoft calcule la commission qui revient à votre apporteur et la comptabilise par mois. Sur cet écran, vous passez à l'étape suivante : vous **décomptez**. Par apporteur, vous créez un bordereau, vous l'imprimez ou vous l'envoyez, et vous enregistrez la date de paiement.
 

@@ -1,4 +1,10 @@
+---
+search:
+  boost: 2
+---
 # Relaties
+
+<p class="trefwoorden" hidden>klant klanten</p>
 
 Alle personen en bedrijven waarmee u te maken hebt, staan in één lijst: klanten, borgen, eigenaars en contactpersonen — één scherm met een filter.
 

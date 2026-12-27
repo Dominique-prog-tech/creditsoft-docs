@@ -1,4 +1,10 @@
+---
+search:
+  boost: 2
+---
 # Rapports
+
+<p class="trefwoorden" hidden>statistique statistiques</p>
 
 Neuf rapports fixes sur vos dossiers de crédit : combien de dossiers par statut, ce qui a été réalisé, par prêteur, par apporteur ou par responsable commercial. Vous choisissez un rapport, indiquez une période, et obtenez un pdf que vous pouvez **télécharger** ou **envoyer directement par e-mail**.
 

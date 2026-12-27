@@ -1,4 +1,10 @@
+---
+search:
+  boost: 2
+---
 # Overstappen vanuit de vorige CreditSoft
+
+<p class="trefwoorden" hidden>import importeren conversie</p>
 
 Werkte uw kantoor met de vorige versie van CreditSoft, dan zet ADM Concept uw gegevens voor u over. U hoeft daarvoor
 zelf niets te doen. Op deze pagina leest u wat er meekomt, wat in een volgende stap volgt, en wat u na de overstap

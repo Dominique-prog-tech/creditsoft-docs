@@ -7,6 +7,7 @@ directement. Le raccourci **Ctrl + K** (sur Mac **⌘ + K**) place le curseur da
 Saisissez un nom, un numéro ou un mot. Les résultats apparaissent juste sous le champ au fur et à mesure de la
 frappe, regroupés par type :
 
+- **Écrans** — par leur nom ou par un mot courant : *bordereau*, *congé* ou *mot de passe* vous mène directement au bon écran. Une faute de frappe est permise, le mot néerlandais aussi
 - **Relations** — par nom, adresse e-mail ou numéro de téléphone
 - **Dossiers de crédit** — par numéro de dossier, par le numéro de contrat de la banque (à partir de cinq caractères) et par le demandeur : son nom, son adresse e-mail ou son numéro de téléphone
 - **Apporteurs** — par nom, numéro, adresse e-mail ou numéro de téléphone

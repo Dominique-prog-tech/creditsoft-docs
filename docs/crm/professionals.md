@@ -1,4 +1,10 @@
+---
+search:
+  boost: 2
+---
 # Professionals
+
+<p class="trefwoorden" hidden>notaris notarissen schatter</p>
 
 De professionals zijn de externe partijen waarmee uw kantoor samenwerkt: **notarissen, boekhouders, schatters en makelaarskantoren** — samengebracht in één lijst met een **type**. U verwijst ernaar vanuit een kredietdossier (bv. de schatter of de notaris).
 

@@ -1,4 +1,10 @@
+---
+search:
+  boost: 2
+---
 # Relations
+
+<p class="trefwoorden" hidden>client clients</p>
 
 Toutes les personnes et entreprises avec lesquelles vous êtes en contact figurent dans une seule liste : clients, garants, propriétaires et personnes de contact — un seul écran avec un filtre.
 

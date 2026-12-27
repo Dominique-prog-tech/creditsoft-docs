@@ -1,4 +1,10 @@
+---
+search:
+  boost: 2
+---
 # Afspraken
+
+<p class="trefwoorden" hidden>agenda kalender</p>
 
 De agenda is **gedeeld**: iedereen ziet de afspraken van alle medewerkers, elk in zijn eigen kleur.
 
