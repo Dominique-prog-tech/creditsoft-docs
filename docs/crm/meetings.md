@@ -102,7 +102,7 @@ Die knop schakelt vanzelf naar de **dagweergave**. Een hele week met een kolom p
 
 ## De uren die u ziet
 
-De agenda opent van 8 tot 18 uur. Wilt u andere uren, dan stelt u die zelf in bij [Mijn gegevens](../getting-started/mijn-gegevens.md) onder **Agenda vanaf** en **Agenda tot**. Laat u ze leeg, dan geldt de instelling van uw kantoor.
+De agenda opent van 8 tot 18 uur. Wilt u andere uren, dan stelt u die zelf in bij [Mijn gegevens](../getting-started/mijn-gegevens.md) onder **Agenda vanaf** en **Agenda tot**.
 
 Staat er in de **getoonde periode** een afspraak buiten die uren, dan toont de agenda ruimer. Een vroege of
 late afspraak blijft dus zichtbaar, ook als ze buiten uw eigen uren valt. Bladert u naar een week zonder zo'n

@@ -17,7 +17,7 @@ Vous ouvrez l'écran via votre **avatar** en haut à droite → **Toutes les pr�
   choisit alors une lui-même.
 
 - **Agenda à partir de** et **Agenda jusqu'à** — les heures d'ouverture de l'[agenda](../crm/meetings.md). Si
-  vous les laissez vides, le réglage de votre bureau s'applique. Si un rendez-vous tombe en dehors de ces
+  vous les laissez vides, il s'ouvre de 8 à 18 heures. Si un rendez-vous tombe en dehors de ces
   heures, l'agenda élargit l'affichage ce jour-là : vous ne perdez donc rien de vue en resserrant vos heures.
 
 !!! tip "Pourquoi mieux vaut choisir cette couleur vous-même"

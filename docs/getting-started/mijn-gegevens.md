@@ -15,7 +15,7 @@ U opent het scherm via uw **avatar** rechtsboven → **Alle voorkeuren…**
   Kies er een uit de lijst, of laat het veld leeg: dan kiest CreditSoft zelf een kleur.
 
 - **Agenda vanaf** en **Agenda tot** — de uren waarop de [agenda](../crm/meetings.md) opent. Laat u ze leeg,
-  dan geldt de instelling van uw kantoor. Staat er een afspraak buiten die uren, dan toont de agenda die dag
+  dan opent ze van 8 tot 18 uur. Staat er een afspraak buiten die uren, dan toont de agenda die dag
   vanzelf ruimer: u verliest dus niets uit het oog door uw uren smaller te zetten.
 
 !!! tip "Waarom u die kleur beter zelf kiest"

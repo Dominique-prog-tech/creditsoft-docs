@@ -102,7 +102,7 @@ Ce bouton bascule automatiquement en **affichage journalier**. Une semaine enti�
 
 ## Les heures affichées
 
-L'agenda s'ouvre de 8 à 18 heures. Si vous souhaitez d'autres heures, réglez-les vous-même dans [Mes données](../getting-started/mijn-gegevens.md) sous **Agenda à partir de** et **Agenda jusqu'à**. Si vous les laissez vides, le réglage de votre bureau s'applique.
+L'agenda s'ouvre de 8 à 18 heures. Si vous souhaitez d'autres heures, réglez-les vous-même dans [Mes données](../getting-started/mijn-gegevens.md) sous **Agenda à partir de** et **Agenda jusqu'à**.
 
 Si un rendez-vous de la **période affichée** tombe en dehors de ces heures, l'agenda élargit l'affichage. Un
 rendez-vous matinal ou tardif reste donc visible, même s'il sort de vos propres heures. Si vous naviguez vers une
