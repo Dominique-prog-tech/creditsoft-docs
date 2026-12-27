@@ -58,7 +58,8 @@ Dubbelklik een regel om de taak te openen en te wijzigen. Rechts van elke taak s
 
 Het **belletje** rechtsboven telt de taken die **aan u** zijn toegewezen en waarvan de vervaldatum voorbij is, of
 waarvan de datum bij **Herinnering** bereikt is.
-Enkel die van u — het is een teller van uw eigen achterstand, niet van die van het kantoor. Klik erop om te
+Enkel die van u — het is een teller van uw eigen achterstand, niet van die van het kantoor. Een taak
+op een fiche die u niet mag openen, telt niet mee en staat ook niet in de lijst. Klik erop om te
 zien welke het zijn.
 
 Opent u uw taken vanuit het belletje, dan staat boven de lijst *Mijn taken: achterstallig of te herinneren*. Met

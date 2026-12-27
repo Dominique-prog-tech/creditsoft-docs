@@ -17,7 +17,8 @@ rood sterretje:
 
 - **Titel** — waar de taak over gaat, in één regel.
 - **Verantwoordelijke** — wie ze uitvoert. Dat kan een **medewerker** zijn of een **aanbrenger**; achter de
-  naam ziet u telkens welke van de twee.
+  naam ziet u telkens welke van de twee. Een aanbrenger ziet de taak niet in zijn portaal en krijgt er geen bericht
+  van; het venster zegt dat. Verwittig de aanbrenger dus zelf.
 - **Startdatum** en **Vervaldatum** — vanaf wanneer, en tegen wanneer.
 
 De rest is optioneel:

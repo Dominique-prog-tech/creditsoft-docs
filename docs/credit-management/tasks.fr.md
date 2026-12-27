@@ -57,7 +57,8 @@ vers la [Corbeille](../administration/recycle-bin.md).
 ## Votre retard : la cloche
 
 La **cloche** en haut à droite compte les tâches qui **vous** sont attribuées et dont la date d'échéance est
-dépassée, ou dont la date sous **Rappel** est atteinte. Uniquement les vôtres — c'est un compteur de votre propre retard, pas de celui du bureau. Cliquez
+dépassée, ou dont la date sous **Rappel** est atteinte. Uniquement les vôtres — c'est un compteur de votre propre retard, pas de celui du bureau. Une tâche sur une fiche que vous ne pouvez pas ouvrir
+n'est pas comptée et ne figure pas dans la liste. Cliquez
 dessus pour voir de quelles tâches il s'agit.
 
 Si vous ouvrez vos tâches depuis la cloche, la liste porte la mention *Mes tâches : en retard ou à rappeler*. Avec

@@ -17,7 +17,8 @@ portent un astérisque rouge :
 
 - **Titre** — l'objet de la tâche, en une ligne.
 - **Responsable** — qui l'exécute. Ce peut être un **collaborateur** ou un **apporteur** ; le type figure
-  chaque fois derrière le nom.
+  chaque fois derrière le nom. Un apporteur ne voit pas la tâche dans son portail et n'en est pas averti ; la fenêtre
+  le signale. Prévenez donc l'apporteur vous-même.
 - **Date de début** et **Date d'échéance** — à partir de quand, et pour quand.
 
 Le reste est facultatif :
