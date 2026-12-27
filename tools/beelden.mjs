@@ -1580,7 +1580,7 @@ const VERWACHT = {
   'documenttypes-categorieen':  /Categorie|Catégorie/i,
   'documenttypes-herinnering':  /Herinneren na|Rappeler après/,
   'mail-momenten':              /krijgt de status|reçoit le statut/,
-  'mail-momenten-venster':      /Voorstellen —|Proposer —/,
+  'mail-momenten-venster':      /Voorstellen:|Proposer :/,
   'mail-momenten-termijn':      /Dagen vooraf|Jours avant/,
   // F8 stap 6: de vaste ontvanger met de afmeldlink bestaat enkel bij een klantsignaal (sinds 1.231.0).
   'mail-momenten-klantsignaal': /eigen mail met een afmeldlink|e-mail personnel avec un lien de désinscription/,
@@ -1628,7 +1628,7 @@ const VERWACHT = {
   // Enkel als er een link GETOOND wordt: "Ex-partner" staat in de kolom Soort, niet op een leeg tabblad (dat zegt "Nog geen …").
   'relaties-gelinkt': /Ex-partner|Ex-partenaire/,
   // Sinds 1.239.28 (W-263) staan Begin en Prioriteit standaard verborgen (kolomkiezer); de vervaldatum heet "Tegen".
-  'taken-overzicht':            /^(?=[\s\S]*(Tegen|Échéance))(?=[\s\S]*(Verantwoordelijke|Responsable))/,
+  'taken-overzicht':            /^(?=[\s\S]*(Vervaldatum|Échéance))(?=[\s\S]*(Verantwoordelijke|Responsable))/,
   // mak12: de kolomkop Hangt aan staat op Taken én op Notities; 'Inhoud' enkel op Notities.
   'notities-lijst':             /Inhoud|Contenu/,
   // Een kolomkop: staat er enkel als de lijst getoond wordt, NIET bij de melding "nog geen opvolgstatus ingesteld".

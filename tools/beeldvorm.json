@@ -699,7 +699,7 @@
     "hoogte": 1000,
     "element": {
       "kies": ".dxbl-popup",
-      "bevat": "Nieuwe mail|Nouveau courrier",
+      "bevat": "Nieuwe mail|Nouvel e-mail",
       "minBreed": 400
     }
   },
