@@ -56,21 +56,23 @@ Staat dezelfde persoon of hetzelfde bedrijf twee keer in de lijst, dan voegt u d
 **Samenvoegen** bovenaan. Selecteer eerst de fiche die u wil **behouden**, klik dan op de knop en kies in het
 venster welke fiche daarin moet opgaan.
 
-Voor u bevestigt, toont het venster de **gegevens die verloren gaan**: wat er op de fiche die verdwijnt anders
-staat dan op de fiche die blijft. Bij een particulier zijn dat de voornaam, de familienaam, de geboortedatum, het
-rijksregisternummer en het nummer van de identiteitskaart, bij een bedrijf de bedrijfsnaam. Bij allebei komen
-daar een adres bij van een soort die de behouden fiche al heeft, het e-mailadres, de telefoonnummers, het
-btw-nummer en of er opmerkingen op de fiche staan. Wat op beide fiches hetzelfde is, staat er niet bij. Zo ziet
-u meteen of daar iets bij is dat u liever eerst overneemt.
+Is een veld op de fiche die blijft nog **leeg**, dan vult CreditSoft het aan met wat er op de andere fiche staat:
+een telefoonnummer, de geboorteplaats, de werkgever, de partner. Wat al ingevuld is, blijft staan.
+
+Voor u bevestigt, toont het venster de **gegevens die verloren gaan**: wat op allebei ingevuld is, maar anders.
+De naam, het rijksregisternummer, het adres, de telefoonnummers en het btw-nummer staan er met hun waarde; de
+andere velden staan bij naam onder **Ook anders ingevuld**. Zo ziet u meteen of daar iets bij is dat u liever
+eerst overneemt.
 
 Ná het samenvoegen krijgt u een overzicht van **wat er verhuisd is**, per soort: kredietdossiers, adressen,
 extra e-mailadressen, gelinkte contacten, afspraken, taken, notities, bijlagen en mailverkeer. Een extra e-mailadres
 dat de behouden fiche al heeft, wordt niet dubbel overgenomen.
 
-!!! warning "De behouden fiche houdt haar eigen velden"
-    Naam, adres, e-mail, geboortedatum: die blijven zoals ze op de **behouden** fiche staan. Wil u iets van de
-    andere fiche bewaren — bijvoorbeeld een recenter adres of een rijksregisternummer dat daar wél ingevuld is
-    — neem dat dan **eerst** over. Na het samenvoegen is het weg.
+Had een van de twee fiches het vinkje **Geen groepsmail**, dan heeft de fiche die blijft het ook.
+
+!!! warning "Wat op de behouden fiche staat, blijft staan"
+    Verschilt een gegeven, dan geldt dat van de **behouden** fiche. Wil u toch dat van de andere fiche, bijvoorbeeld
+    een recenter adres, neem dat dan **eerst** over. Na het samenvoegen is het weg.
 
     Samenvoegen kan niet ongedaan gemaakt worden.
 

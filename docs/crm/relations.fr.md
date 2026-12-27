@@ -58,22 +58,23 @@ Si la même personne ou la même entreprise figure deux fois dans la liste, fusi
 **Fusionner** en haut. Sélectionnez d'abord la fiche que vous voulez **conserver**, cliquez sur le bouton,
 puis choisissez dans la fenêtre celle qui doit y être absorbée.
 
-Avant que vous confirmiez, la fenêtre affiche les **données qui seront perdues** : ce qui, sur la fiche appelée
-à disparaître, diffère de la fiche conservée. Pour un particulier, ce sont le prénom, le nom de famille, la date
-de naissance, le numéro de registre national et le numéro de la carte d'identité ; pour une entreprise, la raison
-sociale. Dans les deux cas s'y ajoutent une adresse d'un type que la fiche conservée possède déjà, l'adresse
-e-mail, les numéros de téléphone, le numéro de TVA et la présence éventuelle de remarques sur la fiche. Ce qui est
-identique sur les deux fiches n'y figure pas. Vous voyez ainsi d'emblée s'il s'y trouve quelque chose que vous
-préférez reprendre au préalable.
+Si un champ est encore **vide** sur la fiche conservée, CreditSoft le complète avec ce que contient l'autre fiche : un
+numéro de téléphone, le lieu de naissance, l'employeur, le partenaire. Ce qui est déjà rempli ne change pas.
+
+Avant que vous confirmiez, la fenêtre affiche les **données qui seront perdues** : ce qui est rempli sur les deux fiches,
+mais autrement. Le nom, le numéro de registre national, l'adresse, les numéros de téléphone et le numéro de TVA y figurent
+avec leur valeur ; les autres champs sont cités par leur nom sous **Également rempli autrement**. Vous voyez ainsi
+d'emblée s'il s'y trouve quelque chose que vous préférez reprendre au préalable.
 
 **Après** la fusion, vous obtenez un aperçu de **ce qui a été déplacé**, par type : dossiers de crédit,
 adresses, adresses e-mail supplémentaires, contacts liés, rendez-vous, tâches, notes, pièces jointes et courriers.
 Une adresse e-mail supplémentaire que la fiche conservée possède déjà n'est pas reprise en double.
 
-!!! warning "La fiche conservée garde ses propres champs"
-    Nom, adresse, e-mail, date de naissance : ils restent tels quels sur la fiche **conservée**. Si vous voulez
-    garder quelque chose de l'autre fiche — une adresse plus récente, ou un numéro de registre national qui n'y
-    figure que là — reprenez-le **d'abord**. Après la fusion, il est perdu.
+Si la case **Pas d'e-mail groupé** était cochée sur l'une des deux fiches, elle l'est aussi sur la fiche conservée.
+
+!!! warning "Ce qui figure sur la fiche conservée y reste"
+    Si une donnée diffère, c'est celle de la fiche **conservée** qui compte. Si vous préférez celle de l'autre fiche, une
+    adresse plus récente par exemple, reprenez-la **d'abord**. Après la fusion, elle est perdue.
 
     Une fusion ne peut pas être annulée.
 

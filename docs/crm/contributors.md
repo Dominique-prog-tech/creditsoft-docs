@@ -178,9 +178,12 @@ Staat dezelfde aanbrenger twee keer in de lijst, dan voegt u de fiches samen met
 bovenaan. Selecteer eerst de fiche die u wil **behouden**, klik dan op de knop en kies in het venster welke
 fiche daarin moet opgaan.
 
-Voor u bevestigt, toont het venster de **contactgegevens die verloren gaan**: het e-mailadres, het
-telefoonnummer en het ondernemingsnummer van de fiche die verdwijnt. Zo ziet u meteen of daar iets bij staat dat u
-liever eerst overneemt.
+Is een veld op de fiche die blijft nog **leeg**, dan vult CreditSoft het aan met wat er op de andere fiche staat,
+ook het nummer bij BLUE. De standaardcommissie en de stopdatum neemt CreditSoft nooit over: die kiest u zelf.
+
+Voor u bevestigt, toont het venster de **gegevens die verloren gaan**: wat verschilt van de fiche die blijft. De naam,
+de contactgegevens, het ondernemingsnummer en de standaardcommissie staan er met hun waarde; de andere velden staan
+bij naam onder **Ook anders ingevuld**. Zo ziet u meteen of daar iets bij staat dat u liever eerst overneemt.
 
 Ná het samenvoegen krijgt u een overzicht van **wat er verhuisd is**, per soort: dossiers, commissies, taken,
 notities, bijlagen en mailverkeer. Ook de onderliggende kantoren en medewerkers uit de boom, de
@@ -190,10 +193,9 @@ afwezigheden gaan mee.
 Een [online boekingspagina](online-afspraken.md) verhuist ook mee, met dezelfde link. Heeft de fiche die blijft er
 zelf al een, dan gaat de andere dicht. Het venster zegt vooraf dat er een pagina is.
 
-!!! warning "De behouden fiche houdt haar eigen velden"
-    Naam, adres, e-mail, commissie-afspraak: die blijven zoals ze op de **behouden** fiche staan. Wil u iets
-    van de andere fiche bewaren — bijvoorbeeld een recenter adres — neem dat dan **eerst** over. Na het
-    samenvoegen is het weg.
+!!! warning "Wat op de behouden fiche staat, blijft staan"
+    Verschilt een gegeven, dan geldt dat van de **behouden** fiche. Wil u toch dat van de andere fiche, bijvoorbeeld
+    een recenter adres of haar commissie-afspraak, neem dat dan **eerst** over. Na het samenvoegen is het weg.
 
     Samenvoegen kan niet ongedaan gemaakt worden.
 

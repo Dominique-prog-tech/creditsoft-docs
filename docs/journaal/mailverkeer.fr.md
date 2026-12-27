@@ -41,7 +41,8 @@ demandeur ayant une adresse e-mail reçoit un e-mail ; si deux demandeurs partag
 La fenêtre montre d'abord **qui reçoit l'e-mail et qui ne le reçoit pas**, avec la raison :
 
 - **pas d'adresse e-mail** ou une **adresse non valide** — aussi lorsque *E-mail invalide* est coché sur la fiche ;
-- **pas d'e-mail groupé** — la relation s'est désinscrite, ou quelqu'un a coché *Pas d'e-mail groupé* sur sa fiche ;
+- **ne souhaite pas d'e-mail groupé à cette adresse** — quelqu'un s'est désinscrit avec cette adresse, ou *Pas d'e-mail
+  groupé* est coché sur une fiche qui porte cette adresse. Si deux partenaires partagent une adresse, cela vaut pour les deux ;
 - **adresse en double** — cette adresse reçoit déjà l'e-mail par une autre ligne ;
 - **supprimé** — la fiche se trouve entre-temps dans la corbeille.
 

@@ -178,9 +178,13 @@ Si le même apporteur figure deux fois dans la liste, fusionnez les fiches avec 
 haut. Sélectionnez d'abord la fiche que vous voulez **conserver**, cliquez sur le bouton, puis choisissez dans
 la fenêtre celle qui doit y être absorbée.
 
-Avant que vous confirmiez, la fenêtre affiche les **coordonnées qui seront perdues** : l'adresse e-mail, le
-numéro de téléphone et le numéro d'entreprise de la fiche appelée à disparaître. Vous voyez ainsi d'emblée s'il s'y
-trouve quelque chose que vous préférez reprendre au préalable.
+Si un champ est encore **vide** sur la fiche conservée, CreditSoft le complète avec ce que contient l'autre fiche, y
+compris le numéro chez BLUE. CreditSoft ne reprend jamais la commission par défaut ni la date d'arrêt : c'est vous qui les choisissez.
+
+Avant que vous confirmiez, la fenêtre affiche les **données qui seront perdues** : ce qui diffère de la fiche conservée.
+Le nom, les coordonnées, le numéro d'entreprise et la commission par défaut y figurent avec leur valeur ; les autres
+champs sont cités par leur nom sous **Également rempli autrement**. Vous voyez ainsi d'emblée s'il s'y trouve quelque
+chose que vous préférez reprendre au préalable.
 
 **Après** la fusion, vous obtenez un aperçu de **ce qui a été déplacé**, par type : dossiers, commissions,
 tâches, notes, pièces jointes et courriers. Les bureaux et collaborateurs situés en dessous dans
@@ -190,10 +194,9 @@ et les absences suivent également.
 Une [page de réservation en ligne](online-afspraken.md) suit aussi, avec le même lien. Si la fiche conservée en a déjà
 une, l'autre est fermée. La fenêtre signale au préalable qu'il y a une page.
 
-!!! warning "La fiche conservée garde ses propres champs"
-    Nom, adresse, e-mail, accord de commission : ils restent tels quels sur la fiche **conservée**. Si vous
-    voulez garder quelque chose de l'autre fiche — une adresse plus récente, par exemple — reprenez-la
-    **d'abord**. Après la fusion, elle est perdue.
+!!! warning "Ce qui figure sur la fiche conservée y reste"
+    Si une donnée diffère, c'est celle de la fiche **conservée** qui compte. Si vous préférez celle de l'autre fiche, une
+    adresse plus récente ou son accord de commission par exemple, reprenez-la **d'abord**. Après la fusion, elle est perdue.
 
     Une fusion ne peut pas être annulée.
 

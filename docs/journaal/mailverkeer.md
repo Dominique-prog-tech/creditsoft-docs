@@ -40,7 +40,8 @@ aanvrager met een mailadres een mail; staan twee aanvragers op hetzelfde adres, 
 Het venster toont eerst **wie de mail krijgt en wie niet**, met de reden:
 
 - **geen mailadres** of een **ongeldig adres** — ook als op de fiche *E-mail ongeldig* aangevinkt staat;
-- **geen groepsmail** — de relatie meldde zich af, of iemand vinkte *Geen groepsmail* aan op haar fiche;
+- **wil geen groepsmail op dit adres** — iemand meldde zich af met dit mailadres, of *Geen groepsmail* staat aangevinkt op
+  een fiche met dit adres. Delen twee partners één adres, dan geldt het voor allebei;
 - **dubbel adres** — dat adres krijgt de mail al via een andere rij;
 - **verwijderd** — de fiche staat intussen in de prullenbak.
 
