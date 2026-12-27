@@ -84,4 +84,4 @@ Elke aanbrengersfiche heeft een tabblad **Vooruitzicht** met hetzelfde beeld, da
 ## Wat er niet in staat
 
 !!! info "Openstaande lijnen uit het verleden"
-    Het vooruitzicht telt **vanaf de huidige maand**. Staan er nog commissielijnen open uit afgelopen perioden, dan verschijnt daar bovenaan een melding over — maar ze tellen niet mee in het bedrag. Dat is bewust: zulke lijnen komen niet meer vanzelf, en ze meetellen zou een bedrag beloven dat niemand nog krijgt. Uw beheerder vindt ze terug bij [Restanten commissie](../beheer/commissie-restanten.md).
+    Het vooruitzicht telt **vanaf de huidige maand**. Staan er nog commissielijnen open uit afgelopen perioden, dan verschijnt daar bovenaan een melding over — maar ze tellen niet mee in het bedrag. Dat is bewust: zulke lijnen komen enkel mee als u voor die oude periode opnieuw een afrekenronde maakt, en vaak zijn ze niet meer verschuldigd. Uw beheerder vindt ze terug bij [Restanten commissie](../beheer/commissie-restanten.md).

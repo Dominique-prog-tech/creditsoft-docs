@@ -84,4 +84,4 @@ Chaque fiche d'apporteur comporte un onglet **Perspective** avec la même vue, l
 ## Ce qui n'y figure pas
 
 !!! info "Lignes ouvertes du passé"
-    La perspective compte **à partir du mois en cours**. S'il reste des lignes de commission ouvertes de périodes écoulées, un message apparaît à ce sujet en haut — mais elles ne comptent pas dans le montant. C'est voulu : de telles lignes ne viendront plus d'elles-mêmes, et les inclure promettrait un montant que personne ne recevra. Votre administrateur les retrouve sous [Reliquats de commission](../beheer/commissie-restanten.md).
+    La perspective compte **à partir du mois en cours**. S'il reste des lignes de commission ouvertes de périodes écoulées, un message apparaît à ce sujet en haut — mais elles ne comptent pas dans le montant. C'est voulu : de telles lignes ne sont reprises que si vous créez à nouveau une série de bordereaux pour cette ancienne période, et souvent elles ne sont plus dues. Votre administrateur les retrouve sous [Reliquats de commission](../beheer/commissie-restanten.md).

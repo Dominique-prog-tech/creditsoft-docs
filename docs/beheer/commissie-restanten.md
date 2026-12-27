@@ -1,6 +1,6 @@
 # Restanten commissie
 
-Commissielijnen uit **afgelopen** perioden die nooit op een borderel zijn beland. Ze komen niet meer vanzelf; dit scherm zegt waarom ze zijn blijven staan, zodat u kan beslissen wat ermee moet.
+Commissielijnen uit **afgelopen** perioden die nooit op een borderel zijn beland. Dit scherm zegt waarom ze zijn blijven staan, zodat u kan beslissen wat ermee moet.
 
 ## Het scherm openen
 
@@ -22,16 +22,14 @@ Bij elke regel staat de reden. Er zijn er drie.
 
 **Dubbelklik** een regel om het dossier te openen. Daar ziet u de schema's staan en kan u nagaan wat er gebeurd is. Wilt u de lijst laten staan, open de rij dan in een [nieuw tabblad](../getting-started/lijsten.md#in-een-nieuw-tabblad): met **Ctrl-klik** (Cmd op een Mac), het muiswiel of het **pijltje** vooraan de rij.
 
-## Waarom er geen knop staat om ze uit te betalen
+## Zoek ze uit voor u opnieuw afrekent
 
-Dat is een bewuste keuze, en het is de belangrijkste regel van dit scherm.
+Een lijn uit deze lijst komt niet mee met de ronde van volgende maand. Maakt u voor **diezelfde oude periode** opnieuw een afrekenronde, dan komt ze **wel** mee op het borderel, samen met al wat er voor die periode nog open staat.
 
-Een commissieschema loopt **hoogstens 24 maanden**. Een lijn uit 2019 hoort dus bij een schema dat uiterlijk in 2021 is uitgelopen — daar komt niets meer van. Wat hier staat is geen achterstand die u moet wegwerken, maar een spoor van iets dat is misgelopen: een dubbel ingegeven schema, een stopzetting die halverwege kwam, een dossier dat is blijven hangen.
+Kijk daarom eerst na of de lijn nog verschuldigd is. Vaak is ze een spoor van iets dat is misgelopen: een dubbel ingegeven schema, een stopzetting die halverwege kwam, een dossier dat is blijven hangen. Er staat hier om die reden geen knop om alles ineens te betalen.
 
-Een knop om die lijnen alsnog te betalen, zou van deze opkuislijst een uitbetaalknop maken. Dan betaalt iemand € 30.000 uit in de overtuiging dat hij een achterstand inhaalt.
-
-!!! warning "Wat u wél kan doen"
-    Open het dossier en kijk naar de commissieschema's. Hoort die lijn bij een schema dat nooit had mogen bestaan, dan is het schema zelf de plek om in te grijpen. Gaat het om iets dat de aanbrenger werkelijk toekomt, dan spreekt u dat met hem af en boekt u het als een **vrije commissie** op zijn fiche — met een omschrijving die zegt waarover het gaat.
+!!! warning "Betaal een lijn niet twee keer"
+    Hoort de lijn bij een schema dat nooit had mogen bestaan, zet dan het commissieschema op het dossier recht. Komt het bedrag de aanbrenger werkelijk toe, maak dan voor die periode opnieuw een afrekenronde. Betaalt u het op een andere manier, bijvoorbeeld als **vrije commissie**, zet dan **eerst** het schema recht. Anders betaalt een latere ronde over die periode hetzelfde bedrag nog eens.
 
 ## Wie dit ziet
 
