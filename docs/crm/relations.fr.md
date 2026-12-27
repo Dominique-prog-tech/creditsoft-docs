@@ -128,6 +128,10 @@ fois du même champ — et la barre de boutons reste visible en bas.
   relation, enregistrez d'abord la fiche.
 - **Formule d'appel** et **N° interne**
 - **Adresse principale** — rue, numéro, boîte, code postal, commune, pays
+- **Adresse future** (uniquement pour un particulier) : où le client habitera après l'achat. Cliquez sur **+ Ajouter une
+  adresse future** sous l'adresse principale et complétez-la ; avec **Retirer** puis *Enregistrer*, elle disparaît. Les
+  documents et les listes reprennent toujours l'adresse principale. Une fois le client déménagé, complétez vous-même
+  l'adresse principale avec la nouvelle adresse.
 
 ### Onglet « Complémentaire » (particulier)
 

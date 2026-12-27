@@ -126,6 +126,9 @@ hetzelfde veld — en onderaan blijft de knoppenbalk in beeld.
   bewaart u eerst de fiche.
 - **Aanspreking** en **Intern nr.**
 - **Hoofdadres** — straat, huisnummer, bus, postcode, gemeente, land
+- **Toekomstig adres** (enkel bij een particulier): waar de klant na de aankoop gaat wonen. Klik op **+ Toekomstig adres
+  toevoegen** onder het hoofdadres en vul het in; met **Weghalen** en daarna *Bewaren* verdwijnt het weer. Op documenten en
+  in de lijsten staat altijd het hoofdadres. Is de klant verhuisd, vul dan zelf het hoofdadres in met het nieuwe adres.
 
 ### Tabblad "Bijkomend" (particulier)
 
