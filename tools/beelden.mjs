@@ -2066,6 +2066,21 @@ const LOSSE_KLOK = process.argv.includes('--losse-klok');
   }
 }
 
+// ── De weergave moet "gewoon" zijn ────────────────────────────────────────────────────────────────────
+// Elk beeld erft de weergave van wie aangemeld is. Stond de beheerder op "Compact", dan was élk venster kleiner dan in de handleiding,
+// en de ronde meldde dat als "elementschoten van GROOTTE veranderd", wat leest als een gewijzigde app. Drie rondes gingen er zo verloren
+// (06/11, 21/12 en 27/12/2026). Daarom een weigering, zoals bij de klok. Geen kenmerk gevonden = ook stoppen: dan meet dit niets meer.
+{
+  const maat = await page.evaluate(() => document.documentElement.className.match(/adm-size-(\w+)/)?.[1] ?? null);
+  if (maat !== 'normal') {
+    console.log(maat ? `⛔ De beheerder kijkt in de weergave "${maat}". Elk beeld zou die maat dragen.`
+                     : '⛔ De pagina zegt niet in welke weergave ze staat (klasse adm-size-… ontbreekt). Kijk na of de AppKit ze hernoemde.');
+    console.log('   Zet zijn weergave op "Normaal" (Mijn gegevens) en draai de ronde opnieuw.');
+    await browser.close();
+    process.exit(1);
+  }
+}
+
 let ok = 0; const mislukt = []; const ongecontroleerd = []; const overgeslagenPortaal = []; const zwakGecontroleerd = []; const handwerk = []; const gegroeid = []; const altAfwijkingen = []; const schermteksten = {};
 // ⚠️ De KERN eist de NAMEN, niet een telling: hij controleert dat élk bestand op schijf in precies één
 // uitslaglijst zit. Onze eigen controle hieronder kijkt of er een RECEPT bestaat — dat is iets anders, en
