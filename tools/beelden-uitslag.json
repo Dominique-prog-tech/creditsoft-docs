@@ -170,7 +170,7 @@
   "mailmonitoring": {
     "route": "/administration/mail-monitoring",
     "app": {
-      "sha": "84f4c4829cdb476c0d3ca09ec3faba3088c50cc1",
+      "sha": "cf152fb78b13f1221e35312ecfdafb0e92eb7a43",
       "vuil": false
     }
   },
@@ -786,8 +786,8 @@
   "mailmonitoring-fr": {
     "route": "/administration/mail-monitoring",
     "app": {
-      "sha": "84f4c4829cdb476c0d3ca09ec3faba3088c50cc1",
-      "vuil": false
+      "sha": "b4361fda9ed2cf82e94486bcd24857f618a2dee4",
+      "vuil": true
     }
   },
   "rollen-fr": {
