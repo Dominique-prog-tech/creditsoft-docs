@@ -128,4 +128,9 @@ Ze heeft dan nog geen medewerker. Dat is met opzet: het is uw kantoor dat het uu
     Het e-mailadres, het telefoonnummer en wat de bezoeker erbij schreef, vindt u terug in de omschrijving en bij de contactgegevens van de afspraak.
 
 !!! warning "Zegt de bezoeker af?"
-    Stond er nog niemand op, dan verdwijnt de afspraak. Was ze al toegewezen, dan **blijft ze staan**, doorstreept en in het rood, met het bolletje **Geannuleerd door de bezoeker** in de legende. Zo ziet de collega die haar in zijn agenda had dat er iets veranderd is, in plaats van voor niets te wachten.
+    Stond er nog niemand op, dan verdwijnt de afspraak. Was ze al toegewezen, dan **blijft ze staan**, doorstreept en in het rood, met het bolletje **Geannuleerd door de bezoeker** in de legende. Zo ziet de collega die haar in zijn agenda had dat er iets veranderd is, in plaats van voor niets te wachten. Hij krijgt ook een **taak** met de naam van de bezoeker en het uur.
+
+    Had u de afspraak zelf al naar een ander uur **verplaatst**, dan blijft ze staan. De taak vraagt u dan om na te gaan of de bezoeker het nieuwe uur ook afzegt.
+
+!!! warning "Verplaatst of verwijdert u ze zelf?"
+    De bezoeker krijgt daar **geen bericht** van. Laat het hem zelf weten.

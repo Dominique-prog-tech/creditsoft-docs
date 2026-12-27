@@ -200,6 +200,8 @@ une, l'autre est fermée. La fenêtre signale au préalable qu'il y a une page.
 
     Une fusion ne peut pas être annulée.
 
+Si quelqu'un ouvre plus tard un ancien lien vers la fiche disparue, un bandeau renvoie vers la fiche dans laquelle elle a été intégrée.
+
 Ensuite, la fenêtre indique précisément ce qui a été déplacé, par catégorie. Si cette liste est vide, c'est
 que rien n'était rattaché à la fiche disparue.
 

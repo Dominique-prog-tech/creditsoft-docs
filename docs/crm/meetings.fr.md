@@ -128,4 +128,9 @@ Il n'a alors pas encore de collaborateur. C'est délibéré : c'est votre bureau
     L'adresse e-mail, le numéro de téléphone et ce que le visiteur a écrit se retrouvent dans la description et dans les coordonnées du rendez-vous.
 
 !!! warning "Le visiteur annule ?"
-    Si personne n'y figurait encore, le rendez-vous disparaît. S'il était déjà attribué, il **reste affiché**, barré et en rouge, avec la pastille **Annulé par le visiteur** dans la légende. Ainsi, le collègue qui l'avait dans son agenda voit que quelque chose a changé, plutôt que d'attendre pour rien.
+    Si personne n'y figurait encore, le rendez-vous disparaît. S'il était déjà attribué, il **reste affiché**, barré et en rouge, avec la pastille **Annulé par le visiteur** dans la légende. Ainsi, le collègue qui l'avait dans son agenda voit que quelque chose a changé, plutôt que d'attendre pour rien. Il reçoit aussi une **tâche** avec le nom du visiteur et l'heure.
+
+    Si vous aviez déjà **déplacé** le rendez-vous vous-même, il reste en place. La tâche vous demande alors de vérifier si le visiteur annule aussi la nouvelle heure.
+
+!!! warning "Vous le déplacez ou le supprimez vous-même ?"
+    Le visiteur n'en reçoit **aucun message**. Prévenez-le vous-même.
