@@ -15,7 +15,7 @@ Le tableau affiche par assureur : **nom**, **commune**, **téléphone**, **e-mai
 - **Rechercher** — utilisez le champ de recherche pour chercher dans toutes les colonnes à la fois.
 - **Choisir les colonnes** — affichez ou masquez des colonnes ; votre choix est mémorisé.
 - **Exporter** — exportez la liste via Excel ou CSV.
-- **Nouveau / modifier** — cliquez sur **Nouveau**, ou **double-cliquez** une ligne pour ouvrir la fiche.
+- **Nouveau / modifier** — cliquez sur **Nouvel assureur**, ou **double-cliquez** une ligne pour ouvrir la fiche.
 - **Dans un nouvel onglet** — avec **Ctrl-clic** (Cmd sur un Mac), la molette ou la **flèche** en début de ligne ; la liste reste affichée. Voir [Travailler avec les listes](../getting-started/lijsten.md#dans-un-nouvel-onglet).
 - **Supprimer** — un assureur est **archivé** (suppression douce), pas définitivement effacé ; il disparaît de la liste mais reste conservé.
 
@@ -32,7 +32,7 @@ fonctionnent de manière identique sur chaque écran ; [Le journal](../journaal/
 
 ## La fiche d'un assureur
 
-**Nouveau** et un double-clic ouvrent tous deux la **fiche sur une page entière**. En haut figure un bouton de
+**Nouvel assureur** et un double-clic ouvrent tous deux la **fiche sur une page entière**. En haut figure un bouton de
 retour vers la liste, suivi du nom de la compagnie.
 
 ![La fiche de l'assureur AXA sur toute la page : le bloc Informations générales avec le nom, l'adresse Zuidlaan 47 à 2800 Mechelen, le pays Belgique, le téléphone, l'e-mail et le site web, le numéro d'institution VZ8278 et la langue des documents sur Néerlandais, en dessous le large bloc Remarques et une barre avec les boutons Enregistrer, Annuler et Supprimer.](../images/verzekeraars-fiche-fr.png "La fiche complète d'un assureur, avec les données générales et les remarques"){ .volle-breedte }

@@ -19,7 +19,7 @@ Par défaut, la liste est triée sur **Nom**. Pour une personne, cette colonne c
 - **Trier et filtrer** — cliquez sur un en-tête pour trier ; sous chaque en-tête se trouve un champ de filtre.
 - **Choisir les colonnes** — affichez ou masquez des colonnes ; votre choix est mémorisé.
 - **Exporter** — vers Excel ou CSV, avec les filtres actifs à ce moment-là.
-- **Nouveau / modifier** — cliquez sur **Nouveau**, ou **double-cliquez** une ligne pour ouvrir la fiche.
+- **Nouveau / modifier** — cliquez sur **Nouvelle relation**, ou **double-cliquez** une ligne pour ouvrir la fiche.
 - **Dans un nouvel onglet** — avec **Ctrl-clic** (Cmd sur un Mac), la molette ou la **flèche** en début de ligne ; la liste reste affichée. Voir [Travailler avec les listes](../getting-started/lijsten.md#dans-un-nouvel-onglet).
 - **Fusionner** — fusionner deux fiches de la même partie ; voir ci-dessous.
 - **Supprimer** — une relation est **archivée** (suppression douce), pas définitivement effacée. Si elle est demandeur
@@ -101,7 +101,7 @@ Une relation est soit un **particulier**, soit une **entreprise**. Vous le chois
 
 ## La fiche d'une relation
 
-**Nouveau** et un double-clic ouvrent tous deux la **fiche sur une page entière**. En haut figure un bouton de
+**Nouvelle relation** et un double-clic ouvrent tous deux la **fiche sur une page entière**. En haut figure un bouton de
 retour vers la liste, suivi du type et du nom. Une petite ligne grise indique quand la fiche a été modifiée pour la
 dernière fois et par qui, comme dans l'[historique](../journaal/logboek.md). Une fiche qui n'a plus été modifiée depuis
 le passage à CreditSoft n'affiche pas cette ligne.

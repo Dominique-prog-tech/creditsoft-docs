@@ -19,7 +19,7 @@ Le tableau affiche par apporteur : **nom**, **type**, **qualité**, **groupement
 - **Choisir les colonnes** — affichez ou masquez des colonnes ; les largeurs que vous réglez sont également conservées pour la prochaine fois.
 - **Exporter** — vers Excel ou CSV, avec toutes les colonnes.
 - **Fusionner** — si deux fiches existent pour le même apporteur, vous les fusionnez ; voir ci-dessous.
-- **Nouveau / modifier** — cliquez sur **Nouveau**, ou **double-cliquez** une ligne pour ouvrir la fiche.
+- **Nouveau / modifier** — cliquez sur **Nouvel apporteur**, ou **double-cliquez** une ligne pour ouvrir la fiche.
 
 ### Journal
 
@@ -49,7 +49,7 @@ consulter. Le tiroir et la fiche affichent la même chose et fonctionnent de man
 
 ## La fiche d'un apporteur
 
-**Nouveau** et un double-clic ouvrent tous deux la **fiche sur une page entière**, avec cinq blocs — Identité, Agrément et statut, Contact et adresse, Commission et Remarques — et, en bas, une barre de boutons qui reste visible.
+**Nouvel apporteur** et un double-clic ouvrent tous deux la **fiche sur une page entière**, avec cinq blocs — Identité, Agrément et statut, Contact et adresse, Commission et Remarques — et, en bas, une barre de boutons qui reste visible.
 
 ![La fiche d'un apporteur sur toute la page, avec les cinq blocs Identité (y compris le groupement), Agrément et statut, Contact et adresse, Commission et Remarques, et en bas les boutons Enregistrer, Portail, Voir comme l'apporteur, Annuler et Supprimer.](../images/aanbrengers-fiche-fr.png "La fiche complète d'un apporteur, avec l'identité, l'agrément, le contact et la commission"){ .volle-breedte }
 

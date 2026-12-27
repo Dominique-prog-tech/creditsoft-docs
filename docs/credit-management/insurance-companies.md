@@ -15,7 +15,7 @@ De tabel toont per verzekeraar: **naam**, **gemeente**, **telefoon**, **e-mail**
 - **Zoeken** — gebruik het zoekveld om in alle kolommen tegelijk te zoeken.
 - **Kolommen kiezen** — toon of verberg kolommen; uw keuze wordt onthouden.
 - **Exporteren** — exporteer de lijst naar Excel of CSV.
-- **Nieuw / bewerken** — klik op **Nieuw**, of **dubbelklik** een rij om de fiche te openen.
+- **Nieuw / bewerken** — klik op **Nieuwe verzekeraar**, of **dubbelklik** een rij om de fiche te openen.
 - **In een nieuw tabblad** — met **Ctrl-klik** (Cmd op een Mac), het muiswiel of het **pijltje** vooraan de rij; de lijst blijft staan. Zie [Werken met lijsten](../getting-started/lijsten.md#in-een-nieuw-tabblad).
 - **Verwijderen** — een verzekeraar wordt **gearchiveerd** (soft-delete), niet definitief gewist; ze verdwijnt uit de lijst maar blijft bewaard.
 
@@ -31,7 +31,7 @@ terug naar de lijst om ze te raadplegen. Lade en fiche tonen hetzelfde en werken
 
 ## De fiche van een verzekeraar
 
-**Nieuw** en een dubbelklik openen allebei de **fiche als een volledige pagina**. Bovenaan staat een
+**Nieuwe verzekeraar** en een dubbelklik openen allebei de **fiche als een volledige pagina**. Bovenaan staat een
 terugkeerknop naar de lijst, met daarnaast de naam van de maatschappij.
 
 ![De fiche van verzekeraar AXA over de volle pagina: het blok Algemene informatie met naam, adres Zuidlaan 47 in 2800 Mechelen, land België, telefoon, e-mail en website, het instellingsnummer VZ8278 en de documenttaal op Nederlands, daaronder het brede blok Opmerkingen en een balk met de knoppen Bewaren, Annuleren en Verwijderen.](../images/verzekeraars-fiche.png "De volledige fiche van een verzekeraar, met de algemene gegevens en de opmerkingen"){ .volle-breedte }

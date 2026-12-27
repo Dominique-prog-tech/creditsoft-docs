@@ -15,7 +15,7 @@ Le tableau affiche par institution : **nom**, **commune**, **téléphone**, **e-
 - **Rechercher** — utilisez le champ de recherche pour chercher dans toutes les colonnes à la fois.
 - **Choisir les colonnes** — affichez ou masquez des colonnes ; votre choix est mémorisé.
 - **Exporter** — exportez la liste via Excel ou CSV.
-- **Nouveau / modifier** — cliquez sur **Nouveau**, ou **double-cliquez** une ligne pour ouvrir la fiche.
+- **Nouveau / modifier** — cliquez sur **Nouvelle institution**, ou **double-cliquez** une ligne pour ouvrir la fiche.
 - **Dans un nouvel onglet** — avec **Ctrl-clic** (Cmd sur un Mac), la molette ou la **flèche** en début de ligne ; la liste reste affichée. Voir [Travailler avec les listes](../getting-started/lijsten.md#dans-un-nouvel-onglet).
 - **Supprimer** — une institution est **archivée** (suppression douce), pas définitivement effacée ; elle disparaît de la liste mais reste conservée. La question indique au préalable sur combien de crédits elle figure ; son nom y reste affiché.
 
@@ -32,7 +32,7 @@ fonctionnent de manière identique sur chaque écran ; [Le journal](../journaal/
 
 ## La fiche d'une institution
 
-**Nouveau** et un double-clic ouvrent tous deux la **fiche sur une page entière**. En haut figure un bouton de
+**Nouvelle institution** et un double-clic ouvrent tous deux la **fiche sur une page entière**. En haut figure un bouton de
 retour vers la liste, suivi du nom de l'institution.
 
 ![La fiche de l'institution de crédit Demetris sur toute la page : en haut le bloc Informations générales avec le nom, l'adresse, les coordonnées et la langue des documents, en dessous le bloc Commissionnement par défaut avec un pourcentage direct de 50 % et un paiement échelonné sur 24 mois, en bas le large bloc Remarques et une barre avec les boutons Enregistrer, Annuler et Supprimer.](../images/kredietinstellingen-fiche-fr.png "La fiche complète d'une institution de crédit, avec les données générales, le commissionnement et les remarques"){ .volle-breedte }

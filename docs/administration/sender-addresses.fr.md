@@ -23,7 +23,7 @@ Le tableau indique, par adresse d'envoi, le **nom de l'expéditeur**, l'**adress
 - **Définir par défaut** — cliquez sur ce bouton dans la colonne *Par défaut*. Il n'y a jamais plus d'une adresse par défaut ; la précédente perd automatiquement cette mention.
 - **Rechercher** — utilisez le champ de recherche.
 - **Exporter** — exportez la liste vers Excel ou CSV.
-- **Nouveau / modifier** — cliquez sur **Nouveau**, ou **double-cliquez** une ligne pour la modifier.
+- **Nouveau / modifier** — cliquez sur **Nouvelle adresse d'envoi**, ou **double-cliquez** une ligne pour la modifier.
 - **Supprimer** — une adresse d'envoi est **archivée**, et non définitivement effacée.
 
 ## Ajouter ou modifier une adresse d'envoi

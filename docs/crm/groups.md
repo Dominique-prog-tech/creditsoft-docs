@@ -14,7 +14,7 @@ De tabel toont per groep de **naam** en het aantal **aanbrengers** dat ze draagt
 
 - **Zoeken** — het zoekveld zoekt op naam.
 - **Exporteren** — naar Excel of CSV.
-- **Nieuw / bewerken** — klik op **Nieuw**, of **dubbelklik** een rij om ze te hernoemen.
+- **Nieuw / bewerken** — klik op **Nieuwe groep**, of **dubbelklik** een rij om ze te hernoemen.
 - **Verwijderen** — een groep wordt **gearchiveerd**, niet definitief gewist. De aanbrengers die ze droegen blijven gewoon bestaan.
 
 ## Een groep toevoegen of bewerken

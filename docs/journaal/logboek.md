@@ -45,6 +45,12 @@ de lijst **Contracten** terugvindt.
 - Op de dossierfiche **opent een klik** op die regel het contract.
 - Een verwijderd contract krijgt *(verwijderd)* achter zijn naam. Zijn wijzigingen blijven in het logboek staan.
 
+## Op een relatie: ook de adressen
+
+Het logboek van een relatie toont ook wat er met haar **adressen** en haar **extra e-mailadressen** gebeurde. Onder
+het tijdstip staat om welk het gaat, bijvoorbeeld *Hoofdadres*, *Toekomstig adres* of *Extra e-mailadres* met het
+adres erachter. Een verwijderd adres krijgt *(verwijderd)*, en wat erin stond blijft leesbaar.
+
 ## Notities, taken en gesprekken
 
 Het logboek toont ook wat er met de [notities](notities.md), [taken](taken.md) en [gesprekken](gesprekken.md)
@@ -66,9 +72,8 @@ er niet in.
 - **Technische stempels.** Velden die de toepassing zelf bijhoudt — wanneer er laatst bewaard werd, en door wie
   — staan niet als wijziging in de lijst. Dat tijdstip staat immers al rechts naast elke regel. Zonder die
   filter zou elke regel ermee beginnen en zou de échte wijziging eronder verdwijnen.
-- **Onderliggende regels.** Het logboek gaat over de fiche zelf, haar notities, taken en gesprekken, en bij een
-  kredietdossier ook over zijn contracten. Wijzigt u bij een relatie een **adres**, of bij een dossier een
-  **aanvrager**, dan is dat een eigen record en verschijnt het hier niet.
+- **De aanvragers en andere onderdelen van een dossier.** Voegt u bij een dossier een **aanvrager**, een inkomst of
+  een last toe, of haalt u er een weg, dan is dat een eigen record en verschijnt het hier niet.
 - **Mails.** Wie een mail uit het [mailverkeer](mailverkeer.md) verwijdert, ziet u in het
   [Actielogboek](../administration/activity-log.md), met het onderwerp en de datum van de mail.
 

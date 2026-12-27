@@ -19,7 +19,7 @@ De lijst staat standaard gesorteerd op **Naam**. Bij een persoon staat daar de f
 - **Sorteren en filteren** — klik op een kolomkop om te sorteren; onder elke kop staat een filterveld.
 - **Kolommen kiezen** — toon of verberg kolommen; uw keuze wordt onthouden.
 - **Exporteren** — naar Excel of CSV, met de filters die op dat moment aan staan.
-- **Nieuw / bewerken** — klik op **Nieuw**, of **dubbelklik** een rij om de fiche te openen.
+- **Nieuw / bewerken** — klik op **Nieuwe relatie**, of **dubbelklik** een rij om de fiche te openen.
 - **In een nieuw tabblad** — met **Ctrl-klik** (Cmd op een Mac), het muiswiel of het **pijltje** vooraan de rij; de lijst blijft staan. Zie [Werken met lijsten](../getting-started/lijsten.md#in-een-nieuw-tabblad).
 - **Samenvoegen** — twee fiches voor dezelfde partij samenvoegen; zie hieronder.
 - **Verwijderen** — een relatie wordt **gearchiveerd** (soft-delete), niet definitief gewist. Is ze aanvrager in een
@@ -100,7 +100,7 @@ Een relatie is ofwel een **particulier** ofwel een **bedrijf**. Dat kiest u bove
 
 ## De fiche van een relatie
 
-**Nieuw** en een dubbelklik openen allebei de **fiche als een volledige pagina**. Bovenaan staat een
+**Nieuwe relatie** en een dubbelklik openen allebei de **fiche als een volledige pagina**. Bovenaan staat een
 terugkeerknop naar de lijst, met daarnaast de soort en de naam. Een kleine grijze regel zegt wanneer de fiche het
 laatst gewijzigd werd en door wie, zoals in het [logboek](../journaal/logboek.md). Een fiche die sinds de overzet naar
 CreditSoft niet meer gewijzigd werd, toont die regel niet.

@@ -16,7 +16,7 @@ Le tableau affiche par professionnel : **nom**, **type**, **commune**, **télép
 - **Rechercher** — utilisez le champ de recherche pour chercher dans toutes les colonnes à la fois.
 - **Choisir les colonnes** — affichez ou masquez des colonnes ; votre choix est mémorisé.
 - **Exporter** — exportez la liste via Excel ou CSV.
-- **Nouveau / modifier** — cliquez sur **Nouveau**, ou **double-cliquez** une ligne pour ouvrir la fiche.
+- **Nouveau / modifier** — cliquez sur **Nouveau professionnel**, ou **double-cliquez** une ligne pour ouvrir la fiche.
 - **Dans un nouvel onglet** — avec **Ctrl-clic** (Cmd sur un Mac), la molette ou la **flèche** en début de ligne ; la liste reste affichée. Voir [Travailler avec les listes](../getting-started/lijsten.md#dans-un-nouvel-onglet).
 - **Supprimer** — un professionnel est **archivé** (suppression douce), pas définitivement effacé ; il disparaît de la liste mais reste conservé.
 
@@ -33,7 +33,7 @@ fonctionnent de manière identique sur chaque écran ; [Le journal](../journaal/
 
 ## La fiche d'un professionnel
 
-**Nouveau** et un double-clic ouvrent tous deux la **fiche sur une page entière**. En haut figure un bouton de
+**Nouveau professionnel** et un double-clic ouvrent tous deux la **fiche sur une page entière**. En haut figure un bouton de
 retour vers la liste, suivi du type et du nom.
 
 ![La fiche de l'agence immobilière Baken Immo Aalst sur toute la page : le bloc Général avec le type, le nom, l'adresse Beukenlaan 50 à 1000 Brussel, le téléphone et l'e-mail, le numéro de TVA avec le bouton Récupérer et la langue des documents sur Français, en dessous le bloc Facturation et le large bloc Remarques, avec en bas les boutons Enregistrer, Annuler et Supprimer.](../images/professionals-fiche-fr.png "La fiche complète d'un professionnel, avec les données générales, les coordonnées de facturation et les remarques"){ .volle-breedte }

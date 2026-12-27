@@ -45,6 +45,13 @@ que vous les retrouvez dans la liste **Contrats**.
 - Sur la fiche du dossier, **un clic** sur cette ligne ouvre le contrat.
 - Un contrat supprimé porte *(supprimé)* après son nom. Ses modifications restent dans l'historique.
 
+## Sur une relation : aussi les adresses
+
+L'historique d'une relation montre aussi ce qui est arrivé à ses **adresses** et à ses **adresses e-mail
+supplémentaires**. Sous l'heure figure de laquelle il s'agit, par exemple *Adresse principale*, *Adresse future* ou
+*Adresse e-mail supplémentaire* suivie de l'adresse. Une adresse supprimée porte la mention *(supprimé)*, et son
+contenu reste lisible.
+
 ## Notes, tâches et appels
 
 L'historique montre aussi ce qui est arrivé aux [notes](notities.md), aux [tâches](taken.md) et aux
@@ -67,9 +74,8 @@ jour n'y figure pas.
   enregistrement a eu lieu, et par qui — n'apparaissent pas comme modification dans la liste. Ce moment figure
   d'ailleurs déjà à droite de chaque ligne. Sans ce filtre, chaque ligne commencerait par là et la vraie
   modification disparaîtrait en dessous.
-- **Les lignes sous-jacentes.** L'historique porte sur la fiche elle-même, ses notes, tâches et appels et, pour
-  un dossier de crédit, aussi sur ses contrats. Si vous modifiez une **adresse** sur une relation, ou un
-  **demandeur** sur un dossier, il s'agit d'un enregistrement distinct qui n'apparaît pas ici.
+- **Les demandeurs et autres éléments d'un dossier.** Si vous ajoutez ou retirez un **demandeur**, un revenu ou une
+  charge dans un dossier, il s'agit d'un enregistrement distinct qui n'apparaît pas ici.
 - **Les e-mails.** Qui supprime un e-mail du [courrier](mailverkeer.md) apparaît dans le
   [Journal des actions](../administration/activity-log.md), avec l'objet et la date de l'e-mail.
 

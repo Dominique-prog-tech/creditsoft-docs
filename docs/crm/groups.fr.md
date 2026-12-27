@@ -14,7 +14,7 @@ Le tableau affiche le **nom** de chaque groupe et le nombre d'**apporteurs** qui
 
 - **Rechercher** — le champ de recherche porte sur le nom.
 - **Exporter** — vers Excel ou CSV.
-- **Nouveau / modifier** — cliquez sur **Nouveau**, ou **double-cliquez** une ligne pour la renommer.
+- **Nouveau / modifier** — cliquez sur **Nouveau groupe**, ou **double-cliquez** une ligne pour la renommer.
 - **Supprimer** — un groupe est **archivé**, pas définitivement effacé. Les apporteurs qui le portaient subsistent.
 
 ## Ajouter ou modifier un groupe

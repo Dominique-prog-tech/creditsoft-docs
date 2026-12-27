@@ -19,7 +19,7 @@ De tabel toont per aanbrenger: **naam**, **type**, **hoedanigheid**, **groeperin
 - **Kolommen kiezen** — toon of verberg kolommen; ook de breedtes die u instelt, blijven bewaard voor de volgende keer.
 - **Exporteren** — naar Excel of CSV, met alle kolommen.
 - **Samenvoegen** — staan er twee fiches voor dezelfde aanbrenger, dan voegt u ze samen: de gekozen rij blijft, de andere gaat erin op.
-- **Nieuw / bewerken** — klik op **Nieuw**, of **dubbelklik** een rij om de fiche te openen.
+- **Nieuw / bewerken** — klik op **Nieuwe aanbrenger**, of **dubbelklik** een rij om de fiche te openen.
 
 ### Journaal
 
@@ -50,7 +50,7 @@ fiche tonen hetzelfde en werken op elk scherm gelijk;
 
 ## De fiche van een aanbrenger
 
-**Nieuw** en een dubbelklik openen allebei de **fiche als een volledige pagina**, met vijf blokken — Identiteit, Erkenning en status, Contact en adres, Commissie en Opmerkingen — en onderaan een knoppenbalk die in beeld blijft.
+**Nieuwe aanbrenger** en een dubbelklik openen allebei de **fiche als een volledige pagina**, met vijf blokken — Identiteit, Erkenning en status, Contact en adres, Commissie en Opmerkingen — en onderaan een knoppenbalk die in beeld blijft.
 
 ![De fiche van een aanbrenger over de volle pagina, met de vijf blokken Identiteit (inclusief de groepering), Erkenning en status, Contact en adres, Commissie en Opmerkingen, en onderaan de knoppen Bewaren, Portaal, Bekijk als aanbrenger, Annuleren en Verwijderen.](../images/aanbrengers-fiche.png "De volledige fiche van een aanbrenger, met identiteit, erkenning, contact en commissie"){ .volle-breedte }
 

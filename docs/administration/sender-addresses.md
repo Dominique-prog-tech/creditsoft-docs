@@ -23,7 +23,7 @@ De tabel toont per verzendadres de **verzendnaam**, het **e-mailadres** en of he
 - **Als standaard instellen** — klik op die knop in de kolom *Standaard*. Er is altijd hoogstens één standaardadres; het vorige verliest de aanduiding vanzelf.
 - **Zoeken** — gebruik het zoekveld om te zoeken.
 - **Exporteren** — exporteer de lijst naar Excel of CSV.
-- **Nieuw / bewerken** — klik op **Nieuw**, of **dubbelklik** een rij om ze te bewerken.
+- **Nieuw / bewerken** — klik op **Nieuw verzendadres**, of **dubbelklik** een rij om ze te bewerken.
 - **Verwijderen** — een verzendadres wordt **gearchiveerd**, niet definitief gewist.
 
 ## Een verzendadres toevoegen of bewerken

@@ -125,6 +125,8 @@ Double-cliquez une ligne dans la liste. Pour garder la liste affichée, ouvrez l
 
 En haut figurent les **données générales** : numéro, date du document, apporteur et montant, ainsi que la date d'**envoi** et d'**impression**. En dessous se trouvent les **lignes de commission**, avec les mêmes données que sur l'impression : date d'acte, votre référence, client, bien, prêteur, montant du crédit et commission, triées par date d'acte. Si une ligne n'est rattachée à aucun dossier, la mention **libre** apparaît : il s'agit d'une commission libre, par exemple une indemnité mensuelle ou une correction, et sa description figure dans la colonne Client.
 
+Un montant ne correspond pas selon l'apporteur ? **Double-cliquez** la ligne : son dossier s'ouvre. Sous **Journal → Schémas de commission** figure le schéma dont provient le montant, avec ce qui a déjà été reçu et ce qui suit encore.
+
 En bas se trouve la barre de boutons : **Imprimer**, **Envoyer**, **Marquer payé** et **Retour aux
 bordereaux**. **Retirer** est à l'écart, avec un espace et en rouge — ce bouton annule un bordereau, et
 il n'a pas sa place à côté d'un bouton que vous utilisez tous les jours.

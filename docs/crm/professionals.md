@@ -16,7 +16,7 @@ De tabel toont per professional: **naam**, **type**, **gemeente**, **telefoon** 
 - **Zoeken** — gebruik het zoekveld om in alle kolommen tegelijk te zoeken.
 - **Kolommen kiezen** — toon of verberg kolommen; uw keuze wordt onthouden.
 - **Exporteren** — exporteer de lijst naar Excel of CSV.
-- **Nieuw / bewerken** — klik op **Nieuw**, of **dubbelklik** een rij om de fiche te openen.
+- **Nieuw / bewerken** — klik op **Nieuwe professional**, of **dubbelklik** een rij om de fiche te openen.
 - **In een nieuw tabblad** — met **Ctrl-klik** (Cmd op een Mac), het muiswiel of het **pijltje** vooraan de rij; de lijst blijft staan. Zie [Werken met lijsten](../getting-started/lijsten.md#in-een-nieuw-tabblad).
 - **Verwijderen** — een professional wordt **gearchiveerd** (soft-delete), niet definitief gewist; hij verdwijnt uit de lijst maar blijft bewaard.
 
@@ -32,7 +32,7 @@ terug naar de lijst om ze te raadplegen. Lade en fiche tonen hetzelfde en werken
 
 ## De fiche van een professional
 
-**Nieuw** en een dubbelklik openen allebei de **fiche als een volledige pagina**. Bovenaan staat een
+**Nieuwe professional** en een dubbelklik openen allebei de **fiche als een volledige pagina**. Bovenaan staat een
 terugkeerknop naar de lijst, met daarnaast het type en de naam.
 
 ![De fiche van makelaarskantoor Baken Immo Aalst over de volle pagina: het blok Algemeen met type, naam, adres Beukenlaan 50 in 1000 Brussel, telefoon en e-mail, het btw-nummer met de knop Ophalen en de documenttaal op Frans, daaronder het blok Facturatie en het brede blok Opmerkingen, met onderaan de knoppen Bewaren, Annuleren en Verwijderen.](../images/professionals-fiche.png "De volledige fiche van een professional, met de algemene gegevens, de facturatiecontactgegevens en de opmerkingen"){ .volle-breedte }

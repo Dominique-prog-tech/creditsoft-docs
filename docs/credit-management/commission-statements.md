@@ -125,6 +125,8 @@ Dubbelklik een regel in de lijst. Wilt u de lijst laten staan, open de rij dan i
 
 Bovenaan staan de **algemene gegevens**: nummer, documentdatum, aanbrenger en bedrag, en of het al **verstuurd** en **afgedrukt** werd. Daaronder staan de **commissielijnen**, met dezelfde gegevens als op de afdruk: aktedatum, uw kenmerk, klant, pand, kredietverstrekker, kredietbedrag en commissie, gesorteerd op aktedatum. Hangt een lijn niet aan een dossier, dan staat er **vrij**: dat is een vrije commissie, bijvoorbeeld een maandelijkse vergoeding of een correctie, en de omschrijving ervan leest u in de kolom Klant.
 
+Klopt een bedrag niet volgens de aanbrenger? **Dubbelklik** de lijn: haar dossier opent. Onder **Journaal → Commissieschema's** staat het schema waaruit het bedrag komt, met wat al ontvangen is en wat nog volgt.
+
 Onderaan staat de knoppenbalk: **Afdrukken**, **Mailen**, **Betaald markeren** en **Terug naar de
 borderellen**. **Intrekken** staat apart, met ruimte ertussen en in het rood — het maakt een borderel
 ongedaan, en die knop hoort niet naast een knop die u elke dag gebruikt.
