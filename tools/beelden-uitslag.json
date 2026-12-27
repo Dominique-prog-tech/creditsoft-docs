@@ -226,14 +226,14 @@
   "commissie-vooruitzicht": {
     "route": "/commissie/vooruitzicht",
     "app": {
-      "sha": "4142c5b1b659fd2007fa7e8a4ff3720e2367722b",
+      "sha": "62e6afa8c4202075cce727457c10be0cec29bbb6",
       "vuil": false
     }
   },
   "commissie-restanten": {
     "route": "/commissie/restanten",
     "app": {
-      "sha": "4142c5b1b659fd2007fa7e8a4ff3720e2367722b",
+      "sha": "62e6afa8c4202075cce727457c10be0cec29bbb6",
       "vuil": false
     }
   },
@@ -842,14 +842,14 @@
   "commissie-vooruitzicht-fr": {
     "route": "/commissie/vooruitzicht",
     "app": {
-      "sha": "fc789c636e51404ac639c8a34f6912731e6ecdba",
+      "sha": "62e6afa8c4202075cce727457c10be0cec29bbb6",
       "vuil": false
     }
   },
   "commissie-restanten-fr": {
     "route": "/commissie/restanten",
     "app": {
-      "sha": "fc789c636e51404ac639c8a34f6912731e6ecdba",
+      "sha": "62e6afa8c4202075cce727457c10be0cec29bbb6",
       "vuil": false
     }
   },
@@ -1248,14 +1248,14 @@
   "commissie-vooruitzicht-aanbrengers": {
     "route": "/commissie/vooruitzicht",
     "app": {
-      "sha": "4142c5b1b659fd2007fa7e8a4ff3720e2367722b",
+      "sha": "62e6afa8c4202075cce727457c10be0cec29bbb6",
       "vuil": false
     }
   },
   "commissie-vooruitzicht-aanbrengers-fr": {
     "route": "/commissie/vooruitzicht",
     "app": {
-      "sha": "fc789c636e51404ac639c8a34f6912731e6ecdba",
+      "sha": "62e6afa8c4202075cce727457c10be0cec29bbb6",
       "vuil": false
     }
   },
