@@ -2,14 +2,14 @@
   "kredietdossiers-lijst": {
     "route": "/credit-files",
     "app": {
-      "sha": "dfbd0814a4fec95e08373d50df617a5b92040048",
-      "vuil": true
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
+      "vuil": false
     }
   },
   "kredietdossiers-lijst-fr": {
     "route": "/credit-files",
     "app": {
-      "sha": "b4361fda9ed2cf82e94486bcd24857f618a2dee4",
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
       "vuil": false
     }
   },
@@ -23,42 +23,42 @@
   "relaties-lijst": {
     "route": "/crm/relaties",
     "app": {
-      "sha": "dfbd0814a4fec95e08373d50df617a5b92040048",
-      "vuil": true
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
+      "vuil": false
     }
   },
   "leads-lijst": {
     "route": "/crm/leads",
     "app": {
-      "sha": "dfbd0814a4fec95e08373d50df617a5b92040048",
-      "vuil": true
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
+      "vuil": false
     }
   },
   "professionals-lijst": {
     "route": "/crm/professionals",
     "app": {
-      "sha": "dfbd0814a4fec95e08373d50df617a5b92040048",
-      "vuil": true
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
+      "vuil": false
     }
   },
   "groepen-lijst": {
     "route": "/crm/groepen",
     "app": {
-      "sha": "dfbd0814a4fec95e08373d50df617a5b92040048",
-      "vuil": true
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
+      "vuil": false
     }
   },
   "kredietinstellingen-lijst": {
     "route": "/credit/financial-institutions",
     "app": {
-      "sha": "7de0201d1d50db2bd5e11fdf7f7c0e935a3bd152",
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
       "vuil": false
     }
   },
   "verzekeraars-lijst": {
     "route": "/credit/insurance-institutions",
     "app": {
-      "sha": "7de0201d1d50db2bd5e11fdf7f7c0e935a3bd152",
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
       "vuil": false
     }
   },
@@ -93,14 +93,14 @@
   "documenten-valideren": {
     "route": "/krediet/documenten-valideren",
     "app": {
-      "sha": "cf152fb78b13f1221e35312ecfdafb0e92eb7a43",
+      "sha": "986c9fdb3027932dbdf2cfa147fa53e719d6e62c",
       "vuil": false
     }
   },
   "documentbibliotheek": {
     "route": "/document-library",
     "app": {
-      "sha": "cf152fb78b13f1221e35312ecfdafb0e92eb7a43",
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
       "vuil": false
     }
   },
@@ -121,14 +121,14 @@
   "keuzelijsten": {
     "route": "/beheer/keuzelijsten",
     "app": {
-      "sha": "cf152fb78b13f1221e35312ecfdafb0e92eb7a43",
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
       "vuil": false
     }
   },
   "documenttypes": {
     "route": "/beheer/documenttypes",
     "app": {
-      "sha": "cf152fb78b13f1221e35312ecfdafb0e92eb7a43",
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
       "vuil": false
     }
   },
@@ -163,7 +163,7 @@
   "verzendadressen": {
     "route": "/administration/sender-addresses",
     "app": {
-      "sha": "cf152fb78b13f1221e35312ecfdafb0e92eb7a43",
+      "sha": "986c9fdb3027932dbdf2cfa147fa53e719d6e62c",
       "vuil": false
     }
   },
@@ -233,14 +233,14 @@
   "commissie-restanten": {
     "route": "/commissie/restanten",
     "app": {
-      "sha": "cf152fb78b13f1221e35312ecfdafb0e92eb7a43",
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
       "vuil": false
     }
   },
   "commissieschemas": {
     "route": "/commissie/schemas",
     "app": {
-      "sha": "cf152fb78b13f1221e35312ecfdafb0e92eb7a43",
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
       "vuil": false
     }
   },
@@ -254,7 +254,7 @@
   "borderel-overzicht": {
     "route": "/commissie/borderel",
     "app": {
-      "sha": "cf152fb78b13f1221e35312ecfdafb0e92eb7a43",
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
       "vuil": false
     }
   },
@@ -268,8 +268,8 @@
   "afspraken-week": {
     "route": "/crm/afspraken",
     "app": {
-      "sha": "a7146f5c81bb77429ca1c815b3aa4c542896b47d",
-      "vuil": true
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
+      "vuil": false
     }
   },
   "mijn-gegevens": {
@@ -310,15 +310,15 @@
   "portaal-commissies": {
     "route": "/portal-intermediary/commissies",
     "app": {
-      "sha": "cf152fb78b13f1221e35312ecfdafb0e92eb7a43",
-      "vuil": true
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
+      "vuil": false
     }
   },
   "aanbrengers-fiche": {
     "route": "/contributors/0447a42c-66a4-4afd-9939-80050a0b3279",
     "app": {
-      "sha": "cf152fb78b13f1221e35312ecfdafb0e92eb7a43",
-      "vuil": true
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
+      "vuil": false
     }
   },
   "relaties-fiche": {
@@ -331,8 +331,8 @@
   "lead-fiche": {
     "route": "/crm/leads/d87a24fd-a6aa-4d42-a412-25dbd99b45ba",
     "app": {
-      "sha": "cf152fb78b13f1221e35312ecfdafb0e92eb7a43",
-      "vuil": true
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
+      "vuil": false
     }
   },
   "professionals-fiche": {
@@ -380,50 +380,50 @@
   "journaal-taken": {
     "route": "/crm/relaties/09ee4eb1-5c32-4e3d-ade5-a0fe4fd9ded2",
     "app": {
-      "sha": "cf152fb78b13f1221e35312ecfdafb0e92eb7a43",
-      "vuil": true
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
+      "vuil": false
     }
   },
   "journaal-notities": {
     "route": "/crm/relaties/09ee4eb1-5c32-4e3d-ade5-a0fe4fd9ded2",
     "app": {
-      "sha": "cf152fb78b13f1221e35312ecfdafb0e92eb7a43",
-      "vuil": true
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
+      "vuil": false
     }
   },
   "journaal-gesprekken": {
     "route": "/crm/relaties/09ee4eb1-5c32-4e3d-ade5-a0fe4fd9ded2",
     "app": {
-      "sha": "cf152fb78b13f1221e35312ecfdafb0e92eb7a43",
-      "vuil": true
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
+      "vuil": false
     }
   },
   "journaal-bijlagen": {
     "route": "/crm/relaties/09ee4eb1-5c32-4e3d-ade5-a0fe4fd9ded2",
     "app": {
-      "sha": "cf152fb78b13f1221e35312ecfdafb0e92eb7a43",
-      "vuil": true
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
+      "vuil": false
     }
   },
   "journaal-mailverkeer": {
     "route": "/crm/relaties/09ee4eb1-5c32-4e3d-ade5-a0fe4fd9ded2",
     "app": {
-      "sha": "cf152fb78b13f1221e35312ecfdafb0e92eb7a43",
-      "vuil": true
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
+      "vuil": false
     }
   },
   "journaal-logboek": {
     "route": "/crm/relaties/09ee4eb1-5c32-4e3d-ade5-a0fe4fd9ded2",
     "app": {
-      "sha": "cf152fb78b13f1221e35312ecfdafb0e92eb7a43",
-      "vuil": true
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
+      "vuil": false
     }
   },
   "journaal-kredietdossiers": {
     "route": "/crm/relaties/09ee4eb1-5c32-4e3d-ade5-a0fe4fd9ded2",
     "app": {
-      "sha": "cf152fb78b13f1221e35312ecfdafb0e92eb7a43",
-      "vuil": true
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
+      "vuil": false
     }
   },
   "relaties-fiche-journaal": {
@@ -436,22 +436,22 @@
   "relaties-gevraagde-documenten": {
     "route": "/crm/relaties/09ee4eb1-5c32-4e3d-ade5-a0fe4fd9ded2",
     "app": {
-      "sha": "cf152fb78b13f1221e35312ecfdafb0e92eb7a43",
-      "vuil": true
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
+      "vuil": false
     }
   },
   "borderel-borderellen": {
     "route": "/commissie/borderel",
     "app": {
-      "sha": "cf152fb78b13f1221e35312ecfdafb0e92eb7a43",
-      "vuil": true
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
+      "vuil": false
     }
   },
   "borderel-nieuwe-ronde": {
     "route": "/commissie/borderel",
     "app": {
-      "sha": "cf152fb78b13f1221e35312ecfdafb0e92eb7a43",
-      "vuil": true
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
+      "vuil": false
     }
   },
   "online-afspraken-instellingen": {
@@ -464,29 +464,29 @@
   "documenttypes-categorieen": {
     "route": "/beheer/documenttypes",
     "app": {
-      "sha": "cf152fb78b13f1221e35312ecfdafb0e92eb7a43",
-      "vuil": true
+      "sha": "986c9fdb3027932dbdf2cfa147fa53e719d6e62c",
+      "vuil": false
     }
   },
   "lead-klant-maken": {
     "route": "/crm/leads/d87a24fd-a6aa-4d42-a412-25dbd99b45ba",
     "app": {
-      "sha": "cf152fb78b13f1221e35312ecfdafb0e92eb7a43",
-      "vuil": true
+      "sha": "986c9fdb3027932dbdf2cfa147fa53e719d6e62c",
+      "vuil": false
     }
   },
   "portaal-toegang": {
     "route": "/contributors/05b820be-792d-4ecb-b41e-c8b00619b872",
     "app": {
-      "sha": "cf152fb78b13f1221e35312ecfdafb0e92eb7a43",
-      "vuil": true
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
+      "vuil": false
     }
   },
   "commissieschemas-journaal": {
     "route": "/credit-files/903a2553-1e1d-4a9d-baab-f456bd96145c",
     "app": {
-      "sha": "cf152fb78b13f1221e35312ecfdafb0e92eb7a43",
-      "vuil": true
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
+      "vuil": false
     }
   },
   "dashboard-pijplijn": {
@@ -520,8 +520,8 @@
   "filteren-zoekveld": {
     "route": "/crm/relaties",
     "app": {
-      "sha": "cf152fb78b13f1221e35312ecfdafb0e92eb7a43",
-      "vuil": true
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
+      "vuil": false
     }
   },
   "aanbrenger-groepering": {
@@ -541,15 +541,15 @@
   "afspraken-per-medewerker": {
     "route": "/crm/afspraken",
     "app": {
-      "sha": "a7146f5c81bb77429ca1c815b3aa4c542896b47d",
-      "vuil": true
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
+      "vuil": false
     }
   },
   "agenda-afwezigheid": {
     "route": "/crm/afspraken",
     "app": {
-      "sha": "a7146f5c81bb77429ca1c815b3aa4c542896b47d",
-      "vuil": true
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
+      "vuil": false
     }
   },
   "portaal-dossier-detail": {
@@ -576,8 +576,8 @@
   "gebruikers-fiche": {
     "route": "/administration/users",
     "app": {
-      "sha": "cf152fb78b13f1221e35312ecfdafb0e92eb7a43",
-      "vuil": true
+      "sha": "986c9fdb3027932dbdf2cfa147fa53e719d6e62c",
+      "vuil": false
     }
   },
   "commissieschema-fiche": {
@@ -590,8 +590,8 @@
   "afspraak-venster": {
     "route": "/crm/afspraken",
     "app": {
-      "sha": "a7146f5c81bb77429ca1c815b3aa4c542896b47d",
-      "vuil": true
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
+      "vuil": false
     }
   },
   "globaal-overzicht-voorinstelling": {
@@ -618,15 +618,15 @@
   "verzendadressen-bewerken": {
     "route": "/administration/sender-addresses",
     "app": {
-      "sha": "cf152fb78b13f1221e35312ecfdafb0e92eb7a43",
-      "vuil": true
+      "sha": "986c9fdb3027932dbdf2cfa147fa53e719d6e62c",
+      "vuil": false
     }
   },
   "journaal-lade": {
     "route": "/crm/relaties",
     "app": {
-      "sha": "cf152fb78b13f1221e35312ecfdafb0e92eb7a43",
-      "vuil": true
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
+      "vuil": false
     }
   },
   "aanbrengers-lijst-fr": {
@@ -639,42 +639,42 @@
   "relaties-lijst-fr": {
     "route": "/crm/relaties",
     "app": {
-      "sha": "cf152fb78b13f1221e35312ecfdafb0e92eb7a43",
-      "vuil": true
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
+      "vuil": false
     }
   },
   "leads-lijst-fr": {
     "route": "/crm/leads",
     "app": {
-      "sha": "cf152fb78b13f1221e35312ecfdafb0e92eb7a43",
-      "vuil": true
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
+      "vuil": false
     }
   },
   "professionals-lijst-fr": {
     "route": "/crm/professionals",
     "app": {
-      "sha": "cf152fb78b13f1221e35312ecfdafb0e92eb7a43",
-      "vuil": true
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
+      "vuil": false
     }
   },
   "groepen-lijst-fr": {
     "route": "/crm/groepen",
     "app": {
-      "sha": "cf152fb78b13f1221e35312ecfdafb0e92eb7a43",
-      "vuil": true
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
+      "vuil": false
     }
   },
   "kredietinstellingen-lijst-fr": {
     "route": "/credit/financial-institutions",
     "app": {
-      "sha": "b4361fda9ed2cf82e94486bcd24857f618a2dee4",
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
       "vuil": false
     }
   },
   "verzekeraars-lijst-fr": {
     "route": "/credit/insurance-institutions",
     "app": {
-      "sha": "b4361fda9ed2cf82e94486bcd24857f618a2dee4",
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
       "vuil": false
     }
   },
@@ -709,14 +709,14 @@
   "documenten-valideren-fr": {
     "route": "/krediet/documenten-valideren",
     "app": {
-      "sha": "b4361fda9ed2cf82e94486bcd24857f618a2dee4",
+      "sha": "986c9fdb3027932dbdf2cfa147fa53e719d6e62c",
       "vuil": false
     }
   },
   "documentbibliotheek-fr": {
     "route": "/document-library",
     "app": {
-      "sha": "b4361fda9ed2cf82e94486bcd24857f618a2dee4",
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
       "vuil": false
     }
   },
@@ -737,14 +737,14 @@
   "keuzelijsten-fr": {
     "route": "/beheer/keuzelijsten",
     "app": {
-      "sha": "b4361fda9ed2cf82e94486bcd24857f618a2dee4",
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
       "vuil": false
     }
   },
   "documenttypes-fr": {
     "route": "/beheer/documenttypes",
     "app": {
-      "sha": "b4361fda9ed2cf82e94486bcd24857f618a2dee4",
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
       "vuil": false
     }
   },
@@ -779,8 +779,8 @@
   "verzendadressen-fr": {
     "route": "/administration/sender-addresses",
     "app": {
-      "sha": "b4361fda9ed2cf82e94486bcd24857f618a2dee4",
-      "vuil": true
+      "sha": "986c9fdb3027932dbdf2cfa147fa53e719d6e62c",
+      "vuil": false
     }
   },
   "mailmonitoring-fr": {
@@ -849,14 +849,14 @@
   "commissie-restanten-fr": {
     "route": "/commissie/restanten",
     "app": {
-      "sha": "592d5336de1dfdffdba11c535d29fdfa7f8e4598",
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
       "vuil": false
     }
   },
   "commissieschemas-fr": {
     "route": "/commissie/schemas",
     "app": {
-      "sha": "592d5336de1dfdffdba11c535d29fdfa7f8e4598",
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
       "vuil": false
     }
   },
@@ -870,7 +870,7 @@
   "borderel-overzicht-fr": {
     "route": "/commissie/borderel",
     "app": {
-      "sha": "592d5336de1dfdffdba11c535d29fdfa7f8e4598",
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
       "vuil": false
     }
   },
@@ -884,8 +884,8 @@
   "afspraken-week-fr": {
     "route": "/crm/afspraken",
     "app": {
-      "sha": "a7146f5c81bb77429ca1c815b3aa4c542896b47d",
-      "vuil": true
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
+      "vuil": false
     }
   },
   "mijn-gegevens-fr": {
@@ -926,15 +926,15 @@
   "portaal-commissies-fr": {
     "route": "/portal-intermediary/commissies",
     "app": {
-      "sha": "592d5336de1dfdffdba11c535d29fdfa7f8e4598",
-      "vuil": true
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
+      "vuil": false
     }
   },
   "aanbrengers-fiche-fr": {
     "route": "/contributors/0447a42c-66a4-4afd-9939-80050a0b3279",
     "app": {
-      "sha": "592d5336de1dfdffdba11c535d29fdfa7f8e4598",
-      "vuil": true
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
+      "vuil": false
     }
   },
   "relaties-fiche-fr": {
@@ -947,8 +947,8 @@
   "lead-fiche-fr": {
     "route": "/crm/leads/d87a24fd-a6aa-4d42-a412-25dbd99b45ba",
     "app": {
-      "sha": "592d5336de1dfdffdba11c535d29fdfa7f8e4598",
-      "vuil": true
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
+      "vuil": false
     }
   },
   "professionals-fiche-fr": {
@@ -996,50 +996,50 @@
   "journaal-taken-fr": {
     "route": "/crm/relaties/09ee4eb1-5c32-4e3d-ade5-a0fe4fd9ded2",
     "app": {
-      "sha": "d13a993425d22f99d31d8df84720bf025f3d4eba",
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
       "vuil": false
     }
   },
   "journaal-notities-fr": {
     "route": "/crm/relaties/09ee4eb1-5c32-4e3d-ade5-a0fe4fd9ded2",
     "app": {
-      "sha": "d13a993425d22f99d31d8df84720bf025f3d4eba",
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
       "vuil": false
     }
   },
   "journaal-gesprekken-fr": {
     "route": "/crm/relaties/09ee4eb1-5c32-4e3d-ade5-a0fe4fd9ded2",
     "app": {
-      "sha": "d13a993425d22f99d31d8df84720bf025f3d4eba",
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
       "vuil": false
     }
   },
   "journaal-bijlagen-fr": {
     "route": "/crm/relaties/09ee4eb1-5c32-4e3d-ade5-a0fe4fd9ded2",
     "app": {
-      "sha": "d13a993425d22f99d31d8df84720bf025f3d4eba",
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
       "vuil": false
     }
   },
   "journaal-mailverkeer-fr": {
     "route": "/crm/relaties/09ee4eb1-5c32-4e3d-ade5-a0fe4fd9ded2",
     "app": {
-      "sha": "d13a993425d22f99d31d8df84720bf025f3d4eba",
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
       "vuil": false
     }
   },
   "journaal-logboek-fr": {
     "route": "/crm/relaties/09ee4eb1-5c32-4e3d-ade5-a0fe4fd9ded2",
     "app": {
-      "sha": "d13a993425d22f99d31d8df84720bf025f3d4eba",
-      "vuil": true
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
+      "vuil": false
     }
   },
   "journaal-kredietdossiers-fr": {
     "route": "/crm/relaties/09ee4eb1-5c32-4e3d-ade5-a0fe4fd9ded2",
     "app": {
-      "sha": "d13a993425d22f99d31d8df84720bf025f3d4eba",
-      "vuil": true
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
+      "vuil": false
     }
   },
   "relaties-fiche-journaal-fr": {
@@ -1052,22 +1052,22 @@
   "relaties-gevraagde-documenten-fr": {
     "route": "/crm/relaties/09ee4eb1-5c32-4e3d-ade5-a0fe4fd9ded2",
     "app": {
-      "sha": "d13a993425d22f99d31d8df84720bf025f3d4eba",
-      "vuil": true
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
+      "vuil": false
     }
   },
   "borderel-borderellen-fr": {
     "route": "/commissie/borderel",
     "app": {
-      "sha": "d13a993425d22f99d31d8df84720bf025f3d4eba",
-      "vuil": true
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
+      "vuil": false
     }
   },
   "borderel-nieuwe-ronde-fr": {
     "route": "/commissie/borderel",
     "app": {
-      "sha": "d13a993425d22f99d31d8df84720bf025f3d4eba",
-      "vuil": true
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
+      "vuil": false
     }
   },
   "online-afspraken-instellingen-fr": {
@@ -1080,28 +1080,28 @@
   "documenttypes-categorieen-fr": {
     "route": "/beheer/documenttypes",
     "app": {
-      "sha": "d13a993425d22f99d31d8df84720bf025f3d4eba",
-      "vuil": true
+      "sha": "986c9fdb3027932dbdf2cfa147fa53e719d6e62c",
+      "vuil": false
     }
   },
   "lead-klant-maken-fr": {
     "route": "/crm/leads/d87a24fd-a6aa-4d42-a412-25dbd99b45ba",
     "app": {
-      "sha": "2e8eb7244a7cad4a9a8fd15d09a16e1dee3bcddd",
+      "sha": "986c9fdb3027932dbdf2cfa147fa53e719d6e62c",
       "vuil": false
     }
   },
   "portaal-toegang-fr": {
     "route": "/contributors/05b820be-792d-4ecb-b41e-c8b00619b872",
     "app": {
-      "sha": "2e8eb7244a7cad4a9a8fd15d09a16e1dee3bcddd",
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
       "vuil": false
     }
   },
   "commissieschemas-journaal-fr": {
     "route": "/credit-files/903a2553-1e1d-4a9d-baab-f456bd96145c",
     "app": {
-      "sha": "2e8eb7244a7cad4a9a8fd15d09a16e1dee3bcddd",
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
       "vuil": false
     }
   },
@@ -1136,7 +1136,7 @@
   "filteren-zoekveld-fr": {
     "route": "/crm/relaties",
     "app": {
-      "sha": "2e8eb7244a7cad4a9a8fd15d09a16e1dee3bcddd",
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
       "vuil": false
     }
   },
@@ -1157,15 +1157,15 @@
   "afspraken-per-medewerker-fr": {
     "route": "/crm/afspraken",
     "app": {
-      "sha": "a7146f5c81bb77429ca1c815b3aa4c542896b47d",
-      "vuil": true
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
+      "vuil": false
     }
   },
   "agenda-afwezigheid-fr": {
     "route": "/crm/afspraken",
     "app": {
-      "sha": "a7146f5c81bb77429ca1c815b3aa4c542896b47d",
-      "vuil": true
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
+      "vuil": false
     }
   },
   "portaal-dossier-detail-fr": {
@@ -1192,7 +1192,7 @@
   "gebruikers-fiche-fr": {
     "route": "/administration/users",
     "app": {
-      "sha": "2e8eb7244a7cad4a9a8fd15d09a16e1dee3bcddd",
+      "sha": "986c9fdb3027932dbdf2cfa147fa53e719d6e62c",
       "vuil": false
     }
   },
@@ -1206,8 +1206,8 @@
   "afspraak-venster-fr": {
     "route": "/crm/afspraken",
     "app": {
-      "sha": "a7146f5c81bb77429ca1c815b3aa4c542896b47d",
-      "vuil": true
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
+      "vuil": false
     }
   },
   "globaal-overzicht-voorinstelling-fr": {
@@ -1234,14 +1234,14 @@
   "verzendadressen-bewerken-fr": {
     "route": "/administration/sender-addresses",
     "app": {
-      "sha": "2e8eb7244a7cad4a9a8fd15d09a16e1dee3bcddd",
+      "sha": "986c9fdb3027932dbdf2cfa147fa53e719d6e62c",
       "vuil": false
     }
   },
   "journaal-lade-fr": {
     "route": "/crm/relaties",
     "app": {
-      "sha": "2e8eb7244a7cad4a9a8fd15d09a16e1dee3bcddd",
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
       "vuil": false
     }
   },
@@ -1262,14 +1262,14 @@
   "mededelingen-fr": {
     "route": "/beheer/mededelingen",
     "app": {
-      "sha": "b4361fda9ed2cf82e94486bcd24857f618a2dee4",
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
       "vuil": false
     }
   },
   "mededelingen": {
     "route": "/beheer/mededelingen",
     "app": {
-      "sha": "cf152fb78b13f1221e35312ecfdafb0e92eb7a43",
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
       "vuil": false
     }
   },
@@ -1304,15 +1304,15 @@
   "aanbrengers-productie": {
     "route": "/contributors/05b820be-792d-4ecb-b41e-c8b00619b872",
     "app": {
-      "sha": "cf152fb78b13f1221e35312ecfdafb0e92eb7a43",
-      "vuil": true
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
+      "vuil": false
     }
   },
   "aanbrengers-productie-fr": {
     "route": "/contributors/05b820be-792d-4ecb-b41e-c8b00619b872",
     "app": {
-      "sha": "592d5336de1dfdffdba11c535d29fdfa7f8e4598",
-      "vuil": true
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
+      "vuil": false
     }
   },
   "dashboard-productie": {
@@ -1402,15 +1402,15 @@
   "keuzelijsten-variabiliteit": {
     "route": "/beheer/keuzelijsten",
     "app": {
-      "sha": "cf152fb78b13f1221e35312ecfdafb0e92eb7a43",
-      "vuil": true
+      "sha": "986c9fdb3027932dbdf2cfa147fa53e719d6e62c",
+      "vuil": false
     }
   },
   "keuzelijsten-variabiliteit-fr": {
     "route": "/beheer/keuzelijsten",
     "app": {
-      "sha": "137c8737bd80c9b5aecafc302c7cf34bb41022b4",
-      "vuil": true
+      "sha": "986c9fdb3027932dbdf2cfa147fa53e719d6e62c",
+      "vuil": false
     }
   },
   "dashboard-grafieken": {
@@ -1528,14 +1528,14 @@
   "kredietdossiers-overdragen": {
     "route": "/credit-files",
     "app": {
-      "sha": "cf152fb78b13f1221e35312ecfdafb0e92eb7a43",
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
       "vuil": false
     }
   },
   "kredietdossiers-overdragen-fr": {
     "route": "/credit-files",
     "app": {
-      "sha": "b4361fda9ed2cf82e94486bcd24857f618a2dee4",
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
       "vuil": false
     }
   },
@@ -1577,15 +1577,15 @@
   "documenttypes-herinnering": {
     "route": "/beheer/documenttypes",
     "app": {
-      "sha": "cf152fb78b13f1221e35312ecfdafb0e92eb7a43",
-      "vuil": true
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
+      "vuil": false
     }
   },
   "documenttypes-herinnering-fr": {
     "route": "/beheer/documenttypes",
     "app": {
-      "sha": "d13a993425d22f99d31d8df84720bf025f3d4eba",
-      "vuil": true
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
+      "vuil": false
     }
   },
   "kredietdossier-herinnering-fr": {
@@ -1640,50 +1640,50 @@
   "groepsmail-venster": {
     "route": "/crm/relaties",
     "app": {
-      "sha": "cf152fb78b13f1221e35312ecfdafb0e92eb7a43",
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
       "vuil": false
     }
   },
   "groepsmail-venster-fr": {
     "route": "/crm/relaties",
     "app": {
-      "sha": "b4361fda9ed2cf82e94486bcd24857f618a2dee4",
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
       "vuil": false
     }
   },
   "relaties-gelinkt": {
     "route": "/crm/relaties/09ee4eb1-5c32-4e3d-ade5-a0fe4fd9ded2",
     "app": {
-      "sha": "cf152fb78b13f1221e35312ecfdafb0e92eb7a43",
-      "vuil": true
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
+      "vuil": false
     }
   },
   "relaties-gelinkt-fr": {
     "route": "/crm/relaties/09ee4eb1-5c32-4e3d-ade5-a0fe4fd9ded2",
     "app": {
-      "sha": "d13a993425d22f99d31d8df84720bf025f3d4eba",
-      "vuil": true
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
+      "vuil": false
     }
   },
   "facturen-lijst": {
     "route": "/facturen",
     "app": {
-      "sha": "cf152fb78b13f1221e35312ecfdafb0e92eb7a43",
-      "vuil": true
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
+      "vuil": false
     }
   },
   "factuur-fiche": {
     "route": "/facturen/6dca90ba-4bbf-4f66-a9a5-bfffb6db6b97",
     "app": {
-      "sha": "cf152fb78b13f1221e35312ecfdafb0e92eb7a43",
-      "vuil": true
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
+      "vuil": false
     }
   },
   "te-factureren": {
     "route": "/facturen/te-factureren",
     "app": {
-      "sha": "cf152fb78b13f1221e35312ecfdafb0e92eb7a43",
-      "vuil": true
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
+      "vuil": false
     }
   },
   "factuurinstellingen": {
@@ -1696,8 +1696,8 @@
   "factuur-mailen": {
     "route": "/facturen/bd33e79f-13e2-4173-adea-faf433a74938",
     "app": {
-      "sha": "cf152fb78b13f1221e35312ecfdafb0e92eb7a43",
-      "vuil": true
+      "sha": "986c9fdb3027932dbdf2cfa147fa53e719d6e62c",
+      "vuil": false
     }
   },
   "kredietdossier-facturen": {
@@ -1710,22 +1710,22 @@
   "facturen-lijst-fr": {
     "route": "/facturen",
     "app": {
-      "sha": "137c8737bd80c9b5aecafc302c7cf34bb41022b4",
-      "vuil": true
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
+      "vuil": false
     }
   },
   "factuur-fiche-fr": {
     "route": "/facturen/6dca90ba-4bbf-4f66-a9a5-bfffb6db6b97",
     "app": {
-      "sha": "137c8737bd80c9b5aecafc302c7cf34bb41022b4",
-      "vuil": true
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
+      "vuil": false
     }
   },
   "te-factureren-fr": {
     "route": "/facturen/te-factureren",
     "app": {
-      "sha": "137c8737bd80c9b5aecafc302c7cf34bb41022b4",
-      "vuil": true
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
+      "vuil": false
     }
   },
   "factuurinstellingen-fr": {
@@ -1738,8 +1738,8 @@
   "factuur-mailen-fr": {
     "route": "/facturen/bd33e79f-13e2-4173-adea-faf433a74938",
     "app": {
-      "sha": "137c8737bd80c9b5aecafc302c7cf34bb41022b4",
-      "vuil": true
+      "sha": "986c9fdb3027932dbdf2cfa147fa53e719d6e62c",
+      "vuil": false
     }
   },
   "kredietdossier-facturen-fr": {
@@ -1752,43 +1752,43 @@
   "factuur-fiche-klad": {
     "route": "/facturen/f3417517-947d-407f-9a7f-f99e3ccf4238",
     "app": {
-      "sha": "cf152fb78b13f1221e35312ecfdafb0e92eb7a43",
-      "vuil": true
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
+      "vuil": false
     }
   },
   "factuur-fiche-klad-fr": {
     "route": "/facturen/f3417517-947d-407f-9a7f-f99e3ccf4238",
     "app": {
-      "sha": "137c8737bd80c9b5aecafc302c7cf34bb41022b4",
-      "vuil": true
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
+      "vuil": false
     }
   },
   "creditnotas-koppelen": {
     "route": "/facturen/koppels",
     "app": {
-      "sha": "cf152fb78b13f1221e35312ecfdafb0e92eb7a43",
-      "vuil": true
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
+      "vuil": false
     }
   },
   "creditnotas-koppelen-fr": {
     "route": "/facturen/koppels",
     "app": {
-      "sha": "137c8737bd80c9b5aecafc302c7cf34bb41022b4",
-      "vuil": true
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
+      "vuil": false
     }
   },
   "btw-codes-en-artikelen": {
     "route": "/beheer/facturatie",
     "app": {
-      "sha": "cf152fb78b13f1221e35312ecfdafb0e92eb7a43",
-      "vuil": true
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
+      "vuil": false
     }
   },
   "btw-codes-en-artikelen-fr": {
     "route": "/beheer/facturatie",
     "app": {
-      "sha": "137c8737bd80c9b5aecafc302c7cf34bb41022b4",
-      "vuil": true
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
+      "vuil": false
     }
   },
   "portaal-aangebracht": {
@@ -1906,84 +1906,84 @@
   "commissiebarema-versies": {
     "route": "/beheer/commissiebarema",
     "app": {
-      "sha": "cf152fb78b13f1221e35312ecfdafb0e92eb7a43",
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
       "vuil": false
     }
   },
   "commissiebarema-versie": {
     "route": "/beheer/commissiebarema",
     "app": {
-      "sha": "cf152fb78b13f1221e35312ecfdafb0e92eb7a43",
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
       "vuil": false
     }
   },
   "commissiebarema-versies-fr": {
     "route": "/beheer/commissiebarema",
     "app": {
-      "sha": "592d5336de1dfdffdba11c535d29fdfa7f8e4598",
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
       "vuil": false
     }
   },
   "commissiebarema-versie-fr": {
     "route": "/beheer/commissiebarema",
     "app": {
-      "sha": "592d5336de1dfdffdba11c535d29fdfa7f8e4598",
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
       "vuil": false
     }
   },
   "commissie-te-bevestigen": {
     "route": "/commissie/te-bevestigen",
     "app": {
-      "sha": "cf152fb78b13f1221e35312ecfdafb0e92eb7a43",
-      "vuil": true
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
+      "vuil": false
     }
   },
   "terugvordering-te-bevestigen": {
     "route": "/commissie/te-bevestigen-terugvorderingen",
     "app": {
-      "sha": "cf152fb78b13f1221e35312ecfdafb0e92eb7a43",
-      "vuil": true
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
+      "vuil": false
     }
   },
   "commissie-te-bevestigen-fr": {
     "route": "/commissie/te-bevestigen",
     "app": {
-      "sha": "592d5336de1dfdffdba11c535d29fdfa7f8e4598",
-      "vuil": true
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
+      "vuil": false
     }
   },
   "terugvordering-te-bevestigen-fr": {
     "route": "/commissie/te-bevestigen-terugvorderingen",
     "app": {
-      "sha": "592d5336de1dfdffdba11c535d29fdfa7f8e4598",
-      "vuil": true
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
+      "vuil": false
     }
   },
   "kredietdossier-commissievoorstel": {
     "route": "/commissie/te-bevestigen",
     "app": {
-      "sha": "cf152fb78b13f1221e35312ecfdafb0e92eb7a43",
-      "vuil": true
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
+      "vuil": false
     }
   },
   "kredietdossier-commissievoorstel-fr": {
     "route": "/commissie/te-bevestigen",
     "app": {
-      "sha": "592d5336de1dfdffdba11c535d29fdfa7f8e4598",
-      "vuil": true
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
+      "vuil": false
     }
   },
   "commissiebarema-regel": {
     "route": "/beheer/commissiebarema",
     "app": {
-      "sha": "cf152fb78b13f1221e35312ecfdafb0e92eb7a43",
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
       "vuil": false
     }
   },
   "commissiebarema-regel-fr": {
     "route": "/beheer/commissiebarema",
     "app": {
-      "sha": "592d5336de1dfdffdba11c535d29fdfa7f8e4598",
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
       "vuil": false
     }
   },
@@ -2102,15 +2102,15 @@
   "keuzelijsten-aflossingswijze": {
     "route": "/beheer/keuzelijsten",
     "app": {
-      "sha": "cf152fb78b13f1221e35312ecfdafb0e92eb7a43",
-      "vuil": true
+      "sha": "986c9fdb3027932dbdf2cfa147fa53e719d6e62c",
+      "vuil": false
     }
   },
   "keuzelijsten-aflossingswijze-fr": {
     "route": "/beheer/keuzelijsten",
     "app": {
-      "sha": "137c8737bd80c9b5aecafc302c7cf34bb41022b4",
-      "vuil": true
+      "sha": "986c9fdb3027932dbdf2cfa147fa53e719d6e62c",
+      "vuil": false
     }
   },
   "kredietdossier-aflossingstabel": {
@@ -2130,15 +2130,15 @@
   "keuzelijsten-kredietdoel": {
     "route": "/beheer/keuzelijsten",
     "app": {
-      "sha": "cf152fb78b13f1221e35312ecfdafb0e92eb7a43",
-      "vuil": true
+      "sha": "986c9fdb3027932dbdf2cfa147fa53e719d6e62c",
+      "vuil": false
     }
   },
   "keuzelijsten-kredietdoel-fr": {
     "route": "/beheer/keuzelijsten",
     "app": {
-      "sha": "137c8737bd80c9b5aecafc302c7cf34bb41022b4",
-      "vuil": true
+      "sha": "986c9fdb3027932dbdf2cfa147fa53e719d6e62c",
+      "vuil": false
     }
   },
   "kredietdossier-raming": {
@@ -2214,14 +2214,14 @@
   "kredietdossiers-bord": {
     "route": "/credit-files",
     "app": {
-      "sha": "dfbd0814a4fec95e08373d50df617a5b92040048",
-      "vuil": true
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
+      "vuil": false
     }
   },
   "kredietdossiers-bord-fr": {
     "route": "/credit-files",
     "app": {
-      "sha": "b4361fda9ed2cf82e94486bcd24857f618a2dee4",
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
       "vuil": false
     }
   },
@@ -2410,14 +2410,14 @@
   "aanbrengers-portaalaanmeldingen": {
     "route": "/contributors/48966c0a-0c71-4524-96c5-9a37570c4f63",
     "app": {
-      "sha": "cf152fb78b13f1221e35312ecfdafb0e92eb7a43",
-      "vuil": true
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
+      "vuil": false
     }
   },
   "aanbrengers-portaalaanmeldingen-fr": {
     "route": "/contributors/48966c0a-0c71-4524-96c5-9a37570c4f63",
     "app": {
-      "sha": "2e8eb7244a7cad4a9a8fd15d09a16e1dee3bcddd",
+      "sha": "c12925f829cc2ed0e457f59001d3e486112e5853",
       "vuil": false
     }
   },
