@@ -315,7 +315,7 @@ Een klant mag vragen welke gegevens u over hem bewaart. U moet daar binnen een m
 fiche op **Alle gegevens downloaden** en bevestig. U krijgt één zip met:
 
 - een **overzicht in Excel**: zijn fiche, zijn kredietdossiers, zijn leads, afspraken, mails, notities, telefoons en
-  taken, zijn facturen, en de vroegere waarden van zijn fiche;
+  taken, zijn facturen, en de vroegere waarden van zijn fiche en zijn adressen;
 - alle **bestanden** die bij zijn fiche en zijn dossiers staan, per dossier in een eigen map.
 
 Heeft een dossier twee aanvragers, dan staan enkel de inkomsten, lasten en eigendommen van déze klant in het overzicht.

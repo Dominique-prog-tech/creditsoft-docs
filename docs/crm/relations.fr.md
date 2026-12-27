@@ -320,7 +320,7 @@ Un client peut demander quelles données vous conservez à son sujet. Vous devez
 sa fiche sur **Télécharger toutes les données** et confirmez. Vous recevez un zip avec :
 
 - un **aperçu dans Excel** : sa fiche, ses dossiers de crédit, ses leads, rendez-vous, e-mails, notes, appels et
-  tâches, ses factures, et les anciennes valeurs de sa fiche ;
+  tâches, ses factures, et les anciennes valeurs de sa fiche et de ses adresses ;
 - tous les **fichiers** liés à sa fiche et à ses dossiers, avec un répertoire par dossier.
 
 Si un dossier compte deux demandeurs, l'aperçu ne reprend que les revenus, les charges et les biens de ce client. S'il

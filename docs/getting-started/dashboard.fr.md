@@ -112,7 +112,8 @@ montant. Une phase est un groupe de statuts que vous composez vous-même, par ex
   s'ouvre avec exactement ces dossiers.
 - Les dossiers dont le statut n'a pas été classé sont regroupés sous **Non classé**.
 - Un dossier en cours **sans montant de crédit** est compté dans le nombre, mais pour 0 € dans le montant. Leur nombre
-  figure alors sous la rangée. Le [tableau](../credit-management/credit-files.md#bord) affiche leur montant demandé.
+  figure alors sous la rangée. Le [tableau](../credit-management/credit-files.md#bord) affiche leur montant demandé,
+  s'il est renseigné.
 
 **Chaque phase a une couleur fixe.** Elle découle de la nature de la phase, pas de son nom : les phases ouvertes sont
 tour à tour bleues et violettes, une phase de clôture qui compte comme réussie est verte, une autre phase de clôture est

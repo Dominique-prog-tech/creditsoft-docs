@@ -619,7 +619,7 @@ Loopt er nog iets, dan zegt de vraag dat vooraf:
 - **een ondertekening die nog bij de klant openstaat** — CreditSoft trekt ze mee in, zodat de klant niets meer kan
   ondertekenen. Lukt dat niet, dan vraagt CreditSoft of u het dossier toch wilt verwijderen;
 - **commissielijnen die nog op geen borderel staan** — die worden ook na het verwijderen gewoon afgerekend. Mag dat
-  niet, zet het commissieschema dan eerst stop.
+  niet, zet het commissieschema dan eerst stop vanaf de maand van de oudste open lijn.
 
 Een ingetrokken ondertekening komt niet terug als u het dossier herstelt: u verstuurt dan een nieuw verzoek.
 

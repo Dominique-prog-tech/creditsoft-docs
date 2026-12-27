@@ -98,9 +98,11 @@ Si vous rendez définitif un ancien brouillon et que vous avez déjà exporté c
 CreditSoft vous le signale d'abord, avec la date de cette exportation : la déclaration TVA est peut-être déjà introduite.
 Vous choisissez :
 
-- **Date d'aujourd'hui** — la facture figurera dans la prochaine exportation et l'échéance se décale d'autant ;
+- **Date d'aujourd'hui** — la facture tombe dans la période en cours et l'échéance se décale d'autant ;
 - **Garder l'ancienne date** — la facture tombe dans la période clôturée. Prévenez alors votre comptable ;
 - **Annuler** — la facture reste un brouillon.
+
+Si vous avez déjà exporté aujourd'hui une période qui comprend la date du jour, la confirmation le signale aussi. Refaites alors l'exportation.
 
 Il en va de même pour une note de crédit.
 

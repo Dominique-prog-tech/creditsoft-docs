@@ -97,9 +97,11 @@ Daarna kan de factuur niet meer gewijzigd of verwijderd worden. Een fout zet u r
 Maakt u een oud klad definitief en exporteerde u die periode al [voor de boekhouder](#de-lijst), dan zegt CreditSoft dat
 eerst, met de datum van die export. De btw-aangifte kan immers al ingediend zijn. U kiest:
 
-- **Datum van vandaag** — de factuur komt in de volgende export en de vervaldag schuift even ver mee;
+- **Datum van vandaag** — de factuur valt in de lopende periode en de vervaldag schuift even ver mee;
 - **Oude datum houden** — de factuur valt in de afgesloten periode. Verwittig dan uw boekhouder;
 - **Annuleren** — de factuur blijft een klad.
+
+Exporteerde u vandaag zelf al een periode waar vandaag in valt, dan zegt de bevestiging dat ook. Maak de export dan opnieuw.
 
 Voor een creditnota geldt hetzelfde.
 
