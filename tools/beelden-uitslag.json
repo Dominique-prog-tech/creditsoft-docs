@@ -233,8 +233,8 @@
   "commissie-restanten": {
     "route": "/commissie/restanten",
     "app": {
-      "sha": "62e6afa8c4202075cce727457c10be0cec29bbb6",
-      "vuil": false
+      "sha": "f3f48fe2d38f75569eb730682a09f9f32c7e8d1a",
+      "vuil": true
     }
   },
   "commissieschemas": {
@@ -849,8 +849,8 @@
   "commissie-restanten-fr": {
     "route": "/commissie/restanten",
     "app": {
-      "sha": "62e6afa8c4202075cce727457c10be0cec29bbb6",
-      "vuil": false
+      "sha": "f3f48fe2d38f75569eb730682a09f9f32c7e8d1a",
+      "vuil": true
     }
   },
   "commissieschemas-fr": {

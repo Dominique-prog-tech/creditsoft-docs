@@ -29,7 +29,9 @@ Een lijn uit deze lijst komt niet mee met de ronde van volgende maand. Maakt u v
 Kijk daarom eerst na of de lijn nog verschuldigd is. Vaak is ze een spoor van iets dat is misgelopen: een dubbel ingegeven schema, een stopzetting die halverwege kwam, een dossier dat is blijven hangen. Er staat hier om die reden geen knop om alles ineens te betalen.
 
 !!! warning "Betaal een lijn niet twee keer"
-    Hoort de lijn bij een schema dat nooit had mogen bestaan, zet dan het commissieschema op het dossier recht. Komt het bedrag de aanbrenger werkelijk toe, maak dan voor die periode opnieuw een afrekenronde. Betaalt u het op een andere manier, bijvoorbeeld als **vrije commissie**, zet dan **eerst** het schema recht. Anders betaalt een latere ronde over die periode hetzelfde bedrag nog eens.
+    Komt het bedrag de aanbrenger werkelijk toe, maak dan voor die periode opnieuw een afrekenronde, en betaal het enkel zo. Betaalt u het op een andere manier, bijvoorbeeld als **vrije commissie**, dan betaalt een latere ronde over die periode hetzelfde bedrag nog eens.
+
+    Hoort de lijn bij een schema dat nooit had mogen bestaan, zet dan het commissieschema op het dossier recht. Een schema dat al **stopgezet** is, kunt u niet meer wijzigen: neem dan contact met ons op vóór u over die periode opnieuw afrekent.
 
 ## Wie dit ziet
 
