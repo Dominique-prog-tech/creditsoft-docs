@@ -13,7 +13,11 @@ Au-dessus de la liste, cliquez sur **Nouvel utilisateur**. Dans la fenêtre, com
 - **Inviter par e-mail** : le collègue reçoit un e-mail pour choisir lui-même un mot de passe. Choisissez la langue de l'e-mail. Le lien est valable 7 jours et ne fonctionne qu'une fois. Le nom d'utilisateur doit pour cela être une adresse e-mail.
 - **Définir le mot de passe moi-même** : vous tapez un mot de passe temporaire et vous le transmettez vous-même, de préférence par un autre canal que le nom d'utilisateur. Le collègue le modifie à la première connexion.
 
-Cliquez sur **Créer l'utilisateur**. Le collègue apparaît dans la liste.
+Cliquez sur **Créer l'utilisateur**. Le collègue apparaît dans la liste. Ouvrez ensuite sa **Fiche** et cliquez sur **Enregistrer** : ce n'est qu'alors qu'il peut être choisi comme propriétaire d'un dossier ou pour un rendez-vous. Tant que ce n'est pas fait, un message au-dessus de la liste mentionne son nom.
+
+!!! tip "L'invitation n'arrive pas"
+    Vérifiez l'adresse et demandez au collègue de chercher dans son courrier indésirable. Envoyez ensuite une nouvelle
+    invitation, ou transmettez un mot de passe temporaire ([Donner un nouveau mot de passe](#donner-un-nouveau-mot-de-passe)).
 
 ## Modifier la fiche
 
@@ -26,7 +30,7 @@ Cliquez sur **Créer l'utilisateur**. Le collègue apparaît dans la liste.
 - **Signature d'e-mail** — une signature mise en forme (texte et éventuellement une image) utilisée dans les e-mails sortants.
 
 !!! note "Nom, e-mail et fonction"
-    Ils sont gérés par ADM One et ne peuvent pas être modifiés ici.
+    ADM les modifie pour vous. Si un collègue a reçu une autre adresse e-mail ou un autre nom, envoyez-nous un message de support.
 
 Cliquez sur **Enregistrer**.
 
@@ -57,6 +61,14 @@ Le collègue se connecte ensuite avec son seul mot de passe. Le lien avec son t�
 clés d'accès sont supprimés. Il en est informé par e-mail. Demandez-lui de réactiver aussitôt la vérification en deux
 étapes.
 
+## Un collègue quitte le bureau
+
+Sous les trois points, choisissez **Désactiver** et confirmez. Le collègue ne peut plus se connecter, et s'il est connecté, il est déconnecté dans les cinq minutes. Il disparaît des listes de choix, mais ses dossiers gardent son nom.
+
+Transmettez ensuite ses dossiers en cours à un collègue : cochez-les dans la liste et utilisez [Transférer des dossiers](../credit-management/credit-files.md#transferer-des-dossiers). Les tâches ouvertes de ces dossiers suivent. Vous modifiez vous-même les tâches liées à une relation et les rendez-vous.
+
+S'il revient plus tard, choisissez **Activer**. Son mot de passe, ses rôles et ses dossiers sont toujours là.
+
 ## Supprimer un utilisateur
 
-Cliquez sur **Supprimer** pour retirer la connexion d'un utilisateur, puis confirmez.
+N'utilisez **Supprimer** que pour un compte créé par erreur. Cette action est irréversible : le nom du propriétaire peut disparaître des dossiers de cet utilisateur.
