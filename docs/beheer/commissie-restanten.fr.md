@@ -29,7 +29,9 @@ Une ligne de cette liste n'est pas reprise dans la série du mois prochain. Si v
 Vérifiez donc d'abord si la ligne est encore due. Souvent, elle est la trace de quelque chose qui a dérapé : un schéma encodé en double, un arrêt survenu à mi-parcours, un dossier resté en suspens. C'est pourquoi il n'y a pas ici de bouton pour tout payer d'un coup.
 
 !!! warning "Ne payez pas une ligne deux fois"
-    Si la ligne relève d'un schéma qui n'aurait jamais dû exister, corrigez le schéma de commission du dossier. Si le montant revient réellement à l'apporteur, créez à nouveau une série de bordereaux pour cette période. Si vous le payez autrement, par exemple comme **commission libre**, corrigez **d'abord** le schéma. Sinon, une série ultérieure sur cette période paie encore une fois le même montant.
+    Si le montant revient réellement à l'apporteur, créez à nouveau une série de bordereaux pour cette période, et ne le payez que de cette façon. Si vous le payez autrement, par exemple comme **commission libre**, une série ultérieure sur cette période paie encore une fois le même montant.
+
+    Si la ligne relève d'un schéma qui n'aurait jamais dû exister, corrigez le schéma de commission du dossier. Un schéma déjà **arrêté** ne peut plus être modifié : contactez-nous avant de refaire un décompte pour cette période.
 
 ## Qui voit cet écran
 
