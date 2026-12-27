@@ -105,7 +105,7 @@ Kiest u bij **Wanneer** *De uiterste datum van het aanbod nadert* of *De uiterst
 
 ![Het venster Moment wijzigen voor een uiterste datum: Wanneer staat op De uiterste datum van het aanbod nadert, met daarnaast Dagen vooraf 7; bij Hoe staat dat de mail automatisch vertrekt, elke ochtend om 6 uur.](../images/mail-momenten-termijn.png "Een mail enkele dagen vóór de uiterste datum")
 
-Zo'n mail vertrekt altijd **automatisch**, elke ochtend om 6 uur:
+Zo'n mail vertrekt altijd **automatisch**, elke ochtend om 6 uur, ook in het weekend en op een feestdag, want wachten kan te laat zijn:
 
 - enkel bij een **lopend** dossier, en zolang de datum niet verstreken is;
 - niet meer als de stap al gezet is: bij het aanbod als het getekend is (ondertekeningsdatum, *Getekend aanbod verzonden*, of de akte is verleden), bij de akte als die verleden is;
@@ -146,13 +146,14 @@ Kiest u bij **Wanneer** *Een aantal dagen na de akte*, dan vraagt CreditSoft uw 
 Twee momenten mailen uw klant nadat de akte verleden is, op dezelfde momenten als de [beheersignalen](beheersignalen.md) die een taak maken voor uw medewerkers:
 
 - **De renteherziening van een contract nadert**: zoveel **dagen vooraf** als u invult (standaard 60), vóór de volgende herziening van een contract met een veranderlijke rentevoet. Hoogstens één mail per herziening.
-- **De verjaardag van de akte**: op de verjaardag van de akte, elk jaar zolang het krediet loopt. Een moment dat u vandaag aanmaakt, mailt niets over vorige verjaardagen. Liep de ronde een dag niet, dan vertrekt de mail hoogstens 7 dagen later alsnog.
+- **De verjaardag van de akte**: op de verjaardag van de akte, elk jaar zolang het krediet loopt. Een moment dat u vandaag aanmaakt, mailt niets over vorige verjaardagen. Liep de ronde een dag niet, dan vertrekt de mail hoogstens 7 dagen later alsnog, geteld vanaf de eerste werkdag.
 
 ![Het venster Moment wijzigen voor een renteherziening: Wanneer staat op De renteherziening van een contract nadert, met daarnaast Dagen vooraf 60; bij Naar staat dat de aanvragers elk een eigen mail met een afmeldlink krijgen, bij Tekst dat het een commerciële mail is, en bij Hoe dat de mail automatisch vertrekt, elke ochtend om 6 uur.](../images/mail-momenten-klantsignaal.png "Een mail aan de klant, ruim vóór de renteherziening")
 
 Dit zijn **commerciële mails**, en daarom gelden er strengere regels dan bij de andere momenten:
 
-- Ze vertrekken altijd **automatisch**, elke ochtend om 6 uur, en enkel bij een **lopend krediet**.
+- Ze vertrekken altijd **automatisch**, om 6 uur 's ochtends, en enkel bij een **lopend krediet**.
+- Ze vertrekken op een **werkdag**. Valt de dag in het weekend, op een feestdag of op een sluitingsdag van uw kantoor, dan vertrekt de mail de eerste werkdag erna. Eén uitzondering: komt er vóór een renteherziening geen werkdag meer, dan vertrekt die mail toch.
 - Ze gaan enkel naar **de aanvragers**, en **elke aanvrager krijgt een eigen mail**, met de eigen aanhef en in de eigen documenttaal.
 - Onder elke mail staat een **afmeldlink**. Wie erop klikt, krijgt op de [relatiefiche](../crm/relations.md) het vinkje *Geen groepsmail* en krijgt deze mails en uw groepsmails niet meer.
 - Wie dat vinkje al heeft, of een adres dat als ongeldig gemarkeerd staat, krijgt niets. Twee aanvragers met hetzelfde adres krijgen samen één mail.

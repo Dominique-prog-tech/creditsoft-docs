@@ -192,7 +192,8 @@ Niet elke lead is meteen klaar. Wie zegt *"misschien volgend jaar"*, vergeet u n
 
 - Het vinkje staat op de fiche, in het blok **Opvolging**. Het werkt **meteen**, zonder *Bewaren*.
 - Het kan enkel bij een **open** lead (niet gewonnen of verloren) met een **mailadres**.
-- De **eerste mail** vertrekt een maand na het aanvinken, daarna elke maand, telkens om 6 uur 's ochtends. Onder het vinkje
+- De **eerste mail** vertrekt een maand na het aanvinken, daarna elke maand, telkens om 6 uur 's ochtends. Valt die dag
+  in het weekend, op een feestdag of op een sluitingsdag, dan vertrekt de mail de eerste werkdag erna. Onder het vinkje
   staat wanneer de volgende vertrekt.
 - Een reeks loopt **hoogstens twaalf maanden**. Na de laatste mail gaat het vinkje vanzelf uit, en onder het vinkje staat
   wanneer die laatste vertrok. Wilt u de lead daarna verder opvolgen, vink dan opnieuw aan: zo begint een nieuwe reeks.

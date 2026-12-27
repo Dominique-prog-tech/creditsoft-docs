@@ -106,7 +106,7 @@ Si vous choisissez sous **Quand** *La date limite de l'offre approche* ou *La da
 
 ![La fenêtre Modifier le moment pour une date limite : Quand est réglé sur La date limite de l'offre approche, avec à côté Jours avant 7 ; sous Comment, il est indiqué que l'e-mail part automatiquement, chaque matin à 6 h.](../images/mail-momenten-termijn-fr.png "Un e-mail quelques jours avant la date limite")
 
-Un tel e-mail part toujours **automatiquement**, chaque matin à 6 h :
+Un tel e-mail part toujours **automatiquement**, chaque matin à 6 h, aussi le week-end et les jours fériés, car attendre pourrait être trop tard :
 
 - uniquement pour un dossier **en cours**, et tant que la date n'est pas dépassée ;
 - plus du tout si l'étape est franchie : pour l'offre si elle est signée (date de signature, *Offre signée envoyée*, ou l'acte est passé), pour l'acte s'il est passé ;
@@ -148,13 +148,14 @@ Si vous choisissez sous **Quand** *Quelques jours après l'acte*, CreditSoft dem
 Deux moments envoient un e-mail à votre client après la passation de l'acte, aux mêmes moments que les [signaux de gestion](beheersignalen.md) qui créent une tâche pour vos collaborateurs :
 
 - **La révision du taux d'un contrat approche** : autant de **jours avant** que vous l'indiquez (60 par défaut), avant la prochaine révision d'un contrat à taux variable. Au maximum un e-mail par révision.
-- **L'anniversaire de l'acte** : à l'anniversaire de l'acte, chaque année tant que le crédit court. Un moment créé aujourd'hui n'envoie rien pour les anniversaires passés. Si la tournée n'a pas eu lieu un jour, l'e-mail part encore au plus 7 jours plus tard.
+- **L'anniversaire de l'acte** : à l'anniversaire de l'acte, chaque année tant que le crédit court. Un moment créé aujourd'hui n'envoie rien pour les anniversaires passés. Si la tournée n'a pas eu lieu un jour, l'e-mail part encore au plus 7 jours plus tard, à compter du premier jour ouvrable.
 
 ![La fenêtre Modifier le moment pour une révision du taux : Quand est réglé sur La révision du taux d'un contrat approche, avec à côté Jours avant 60 ; sous À, il est indiqué que les demandeurs reçoivent chacun un e-mail personnel avec un lien de désinscription, sous Texte qu'il s'agit d'un e-mail commercial, et sous Comment que l'e-mail part automatiquement, chaque matin à 6 h.](../images/mail-momenten-klantsignaal-fr.png "Un e-mail au client, bien avant la révision du taux")
 
 Ce sont des **e-mails commerciaux**, et des règles plus strictes s'appliquent donc que pour les autres moments :
 
-- Ils partent toujours **automatiquement**, chaque matin à 6 h, et uniquement pour un **crédit en cours**.
+- Ils partent toujours **automatiquement**, à 6 h du matin, et uniquement pour un **crédit en cours**.
+- Ils partent un **jour ouvrable**. Si le jour tombe un week-end, un jour férié ou un jour de fermeture de votre bureau, l'e-mail part le premier jour ouvrable suivant. Une seule exception : s'il n'y a plus de jour ouvrable avant une révision du taux, cet e-mail part quand même.
 - Ils vont uniquement aux **demandeurs**, et **chaque demandeur reçoit son propre e-mail**, avec sa formule d'appel et dans sa langue des documents.
 - Sous chaque e-mail figure un **lien de désinscription**. Qui clique dessus reçoit sur sa [fiche de relation](../crm/relations.md) la coche *Pas d'e-mail groupé* et ne reçoit plus ces e-mails ni vos e-mails groupés.
 - Qui porte déjà cette coche, ou dont l'adresse est marquée comme non valable, ne reçoit rien. Deux demandeurs avec la même adresse reçoivent ensemble un seul e-mail.
