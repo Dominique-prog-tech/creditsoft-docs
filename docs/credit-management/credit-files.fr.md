@@ -617,6 +617,15 @@ L'onglet à côté de *Parties*. Vous y notez tout ce qui a été dit ou convenu
 droit **Supprimer les dossiers de crédit** (voir [Rôles et droits](../administration/roles.md)). Le dossier part dans
 la [Corbeille](../administration/recycle-bin.md) et n'est donc pas définitivement effacé.
 
+S'il reste quelque chose en cours, la question l'indique au préalable :
+
+- **une demande de signature encore ouverte auprès du client** — CreditSoft la retire en même temps, de sorte que le
+  client ne peut plus rien signer. Si cela échoue, CreditSoft demande si vous voulez quand même supprimer le dossier ;
+- **des lignes de commission qui ne figurent sur aucun bordereau** — elles seront tout de même décomptées après la
+  suppression. Si ce n'est pas voulu, arrêtez d'abord le plan de commission.
+
+Une demande de signature retirée ne revient pas si vous restaurez le dossier : vous envoyez alors une nouvelle demande.
+
 Les **tâches** du dossier l'accompagnent dans la Corbeille : elles disparaissent de la [liste des tâches](tasks.md) et
 ne comptent plus dans la cloche. Si vous restaurez le dossier, ces tâches reviennent avec lui. Une tâche que vous
 aviez déjà supprimée séparément reste dans la Corbeille.

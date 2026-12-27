@@ -92,6 +92,18 @@ La facture ne peut ensuite plus être modifiée ni supprimée. Une erreur se cor
 
 ![Une facture définitive F-2026-0002 avec l'étiquette Définitive : le client, le dossier et les lignes sont en lecture seule ; en dessous, le bloc Paiement et correction avec la communication structurée, 400,00 payé, 90,75 crédité avec le lien vers la note de crédit CN-2026-0001 et 295,75 ouvert ; puis le bloc Paiements avec l'étiquette Partiellement payée, les boutons Payée intégralement et Saisir un paiement… et un paiement de 400,00 par virement avec les boutons Modifier et Supprimer ; en bas, les boutons PDF, Envoyer par e-mail et Créer une note de crédit.](../images/factuur-fiche-fr.png "Une facture définitive, partiellement payée et partiellement corrigée"){ .volle-breedte }
 
+### Une facture dans une période déjà transmise au comptable
+
+Si vous rendez définitif un ancien brouillon et que vous avez déjà exporté cette période [pour le comptable](#la-liste),
+CreditSoft vous le signale d'abord, avec la date de cette exportation : la déclaration TVA est peut-être déjà introduite.
+Vous choisissez :
+
+- **Date d'aujourd'hui** — la facture figurera dans la prochaine exportation et l'échéance se décale d'autant ;
+- **Garder l'ancienne date** — la facture tombe dans la période clôturée. Prévenez alors votre comptable ;
+- **Annuler** — la facture reste un brouillon.
+
+Il en va de même pour une note de crédit.
+
 !!! warning "Ce qui empêche de rendre une facture définitive"
     CreditSoft le vérifie avant de demander votre confirmation. S'il manque quelque chose, la raison figure près des
     boutons et la facture reste un brouillon. C'est le cas quand :

@@ -24,7 +24,8 @@ Par défaut, la liste est triée sur **Nom**. Pour une personne, cette colonne c
 - **Fusionner** — fusionner deux fiches de la même partie ; voir ci-dessous.
 - **Supprimer** — une relation est **archivée** (suppression douce), pas définitivement effacée. Si elle est demandeur
   dans un dossier de crédit, ou figure comme partenaire de quelqu'un, la question préalable indique dans combien de
-  dossiers et chez qui.
+  dossiers et chez qui. Elle mentionne aussi les factures à ce nom (elles sont conservées) et une déclaration de
+  confidentialité encore en attente de signature (elle est retirée en même temps).
 - **Grouper par colonne** — faites glisser un en-tête de colonne dans la barre au-dessus de la liste. Vous voyez
   ainsi, par exemple, les prospects suivis par chaque collègue : filtrez sur le type de contact de vos prospects
   et groupez par **Responsable**. Faites glisser l'en-tête en retour pour annuler le groupement.

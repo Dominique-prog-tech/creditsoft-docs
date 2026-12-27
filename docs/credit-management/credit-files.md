@@ -614,6 +614,15 @@ Met **Verwijderen**, apart rechts in het kopblok, verwijdert u het dossier na ee
 **Kredietdossiers verwijderen** nodig (zie [Rollen & rechten](../administration/roles.md)). Het dossier verhuist naar
 de [Prullenbak](../administration/recycle-bin.md) en is dus niet definitief weg.
 
+Loopt er nog iets, dan zegt de vraag dat vooraf:
+
+- **een ondertekening die nog bij de klant openstaat** — CreditSoft trekt ze mee in, zodat de klant niets meer kan
+  ondertekenen. Lukt dat niet, dan vraagt CreditSoft of u het dossier toch wilt verwijderen;
+- **commissielijnen die nog op geen borderel staan** — die worden ook na het verwijderen gewoon afgerekend. Mag dat
+  niet, zet het commissieschema dan eerst stop.
+
+Een ingetrokken ondertekening komt niet terug als u het dossier herstelt: u verstuurt dan een nieuw verzoek.
+
 De **taken** van het dossier gaan mee naar de Prullenbak: ze verdwijnen uit de [takenlijst](tasks.md) en tellen niet
 meer mee bij het belletje. Herstelt u het dossier, dan komen die taken mee terug. Een taak die u vooraf apart
 verwijderde, blijft in de Prullenbak.

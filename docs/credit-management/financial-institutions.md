@@ -17,7 +17,7 @@ De tabel toont per instelling: **naam**, **gemeente**, **telefoon**, **e-mail** 
 - **Exporteren** — exporteer de lijst naar Excel of CSV.
 - **Nieuw / bewerken** — klik op **Nieuw**, of **dubbelklik** een rij om de fiche te openen.
 - **In een nieuw tabblad** — met **Ctrl-klik** (Cmd op een Mac), het muiswiel of het **pijltje** vooraan de rij; de lijst blijft staan. Zie [Werken met lijsten](../getting-started/lijsten.md#in-een-nieuw-tabblad).
-- **Verwijderen** — een instelling wordt **gearchiveerd** (soft-delete), niet definitief gewist; ze verdwijnt uit de lijst maar blijft bewaard.
+- **Verwijderen** — een instelling wordt **gearchiveerd** (soft-delete), niet definitief gewist; ze verdwijnt uit de lijst maar blijft bewaard. De vraag zegt vooraf op hoeveel kredieten ze staat; daar blijft haar naam staan.
 
 ### Journaal
 

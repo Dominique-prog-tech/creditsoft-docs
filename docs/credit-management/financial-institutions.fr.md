@@ -17,7 +17,7 @@ Le tableau affiche par institution : **nom**, **commune**, **téléphone**, **e-
 - **Exporter** — exportez la liste via Excel ou CSV.
 - **Nouveau / modifier** — cliquez sur **Nouveau**, ou **double-cliquez** une ligne pour ouvrir la fiche.
 - **Dans un nouvel onglet** — avec **Ctrl-clic** (Cmd sur un Mac), la molette ou la **flèche** en début de ligne ; la liste reste affichée. Voir [Travailler avec les listes](../getting-started/lijsten.md#dans-un-nouvel-onglet).
-- **Supprimer** — une institution est **archivée** (suppression douce), pas définitivement effacée ; elle disparaît de la liste mais reste conservée.
+- **Supprimer** — une institution est **archivée** (suppression douce), pas définitivement effacée ; elle disparaît de la liste mais reste conservée. La question indique au préalable sur combien de crédits elle figure ; son nom y reste affiché.
 
 ### Journal
 

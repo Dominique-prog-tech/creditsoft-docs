@@ -24,6 +24,8 @@ De lijst staat standaard gesorteerd op **Naam**. Bij een persoon staat daar de f
 - **Samenvoegen** — twee fiches voor dezelfde partij samenvoegen; zie hieronder.
 - **Verwijderen** — een relatie wordt **gearchiveerd** (soft-delete), niet definitief gewist. Is ze aanvrager in een
   kredietdossier, of staat ze bij iemand als partner, dan zegt de vraag vooraf in hoeveel dossiers en bij wie.
+  Ze noemt ook de facturen op deze naam (die blijven bestaan) en een privacyverklaring die nog ter ondertekening ligt
+  (die wordt mee ingetrokken).
 - **Groeperen op een kolom** — sleep een kolomkop naar de balk boven de lijst. Zo ziet u bijvoorbeeld per
   collega welke prospecten er opgevolgd worden: filter op het type contact van uw prospecten en groepeer op
   **Verantwoordelijke**. Sleep de kop terug om het groeperen op te heffen.
