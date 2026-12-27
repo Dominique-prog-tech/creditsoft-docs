@@ -76,7 +76,7 @@ Had een van de twee fiches het vinkje **Geen groepsmail**, dan heeft de fiche di
 
     Samenvoegen kan niet ongedaan gemaakt worden.
 
-Opent iemand later een oude link naar de fiche die verdween, dan staat er een balk met een verwijzing naar de fiche waarin ze opging.
+Opent iemand later een oude link naar de fiche die verdween, dan staat er bovenaan een verwijzing naar de fiche waarin ze opging.
 
 Na afloop toont het venster hoeveel er precies verhuisd is, per soort. Staat er niets in die lijst, dan hing
 er aan de verdwenen fiche ook niets vast.

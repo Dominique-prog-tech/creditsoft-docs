@@ -21,7 +21,7 @@ dan ziet u geen blok. U krijgt enkel te zien waar u rechten voor hebt. Dit kan e
 | Wat er staat | Wat u doet |
 |---|---|
 | Een mail werd niet afgeleverd, of het is niet zeker dat hij aankwam | **Bekijken** opent [Mailmonitoring](../administration/mail-monitoring.md) |
-| Een automatische mail kon niet vertrekken | Klik op het dossier of de lead: de reden staat ernaast. De volgende ochtend probeert CreditSoft opnieuw |
+| Een automatische mail kon niet vertrekken | Klik op het dossier of de lead: de reden staat ernaast. CreditSoft probeert vanzelf opnieuw, meestal op de eerstvolgende werkdag |
 | Een factuur kwam niet aan via Peppol | **Bekijken** opent [Facturen](../facturatie/facturen.md) met enkel die facturen, over alle jaren |
 | Uw afspraken gaan niet meer naar Outlook of Google | **Bekijken** opent [Mijn gegevens](mijn-gegevens.md), waar u de agenda opnieuw koppelt |
 | Het automatische werk van de ochtend liep niet volledig | Staat het er de volgende dag nog, verwittig dan ADM-Concept |

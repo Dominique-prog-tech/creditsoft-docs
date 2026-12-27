@@ -78,7 +78,7 @@ Si la case **Pas d'e-mail groupé** était cochée sur l'une des deux fiches, el
 
     Une fusion ne peut pas être annulée.
 
-Si quelqu'un ouvre plus tard un ancien lien vers la fiche disparue, un bandeau renvoie vers la fiche dans laquelle elle a été intégrée.
+Si quelqu'un ouvre plus tard un ancien lien vers la fiche disparue, une mention en haut renvoie vers la fiche dans laquelle elle a été intégrée.
 
 Ensuite, la fenêtre indique précisément ce qui a été déplacé, par catégorie. Si cette liste est vide, c'est que
 rien n'était rattaché à la fiche disparue.
