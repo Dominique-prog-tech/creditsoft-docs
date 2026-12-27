@@ -107,6 +107,8 @@ erboven tellen contracten; deze rij telt **dossiers**, zoals ze vandaag staan.
 - **Klik op de naam van de fase of op een status** in die lijst, en de lijst [Kredietdossiers](../credit-management/credit-files.md)
   opent met precies die dossiers.
 - Dossiers met een status die u niet hebt ingedeeld, komen samen onder **Niet ingedeeld**.
+- Een lopend dossier **zonder kredietbedrag** telt mee in het aantal, maar voor € 0 in het bedrag. Onder de rij staat dan
+  hoeveel dat er zijn. Het [bord](../credit-management/credit-files.md#bord) toont van zo'n dossier het gevraagde bedrag.
 
 **Elke fase heeft een vaste kleur.** Die volgt uit wat de fase is, niet uit haar naam: de open fases zijn om beurten
 blauw en paars, een afsluitende fase die als geslaagd telt is groen, een andere afsluitende fase is grijs. Dezelfde

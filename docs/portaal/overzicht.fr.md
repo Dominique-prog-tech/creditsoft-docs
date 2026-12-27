@@ -26,7 +26,7 @@ ce bloc reste absent — il n'y a donc pas d'espace vide auquel vous habituer.
 Quatre tuiles figurent en haut.
 
 - **Crédits conclus** — combien de crédits sont devenus définitifs cette année, et pour quel montant total.
-- **En cours** — les dossiers dont le crédit n'est pas encore définitif, avec le montant demandé. Ce chiffre
+- **En cours** — les dossiers dont le crédit n'est pas encore définitif, avec le montant du crédit. Ce chiffre
   porte sur aujourd'hui, pas sur une année.
 - **Commission** — ce qui est comptabilisé en commission cette année. Cette tuile n'apparaît que si votre
   bureau affiche les commissions dans le portail.
@@ -35,7 +35,8 @@ Quatre tuiles figurent en haut.
 
 !!! info "Quand un crédit compte-t-il ?"
     Un crédit compte pour l'année où il est devenu **définitif**, pas pour celle de la demande. Un dossier
-    sans cette date figure donc toujours sous *En cours*, quelle que soit son ancienneté.
+    sans cette date figure donc toujours sous *En cours*, quelle que soit son ancienneté. Si l'acte est déjà planifié,
+    le crédit ne compte qu'à partir du jour de l'acte.
 
 Sous les tuiles, une phrase indique sur combien de bureaux portent les chiffres. Si vous voyez les dossiers
 de vos collaborateurs mais pas leur commission, cela y est précisé — vous savez ainsi toujours ce que vous

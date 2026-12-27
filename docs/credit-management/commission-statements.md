@@ -152,6 +152,8 @@ Twee dingen kunnen het versturen tegenhouden, en CreditSoft zegt in beide gevall
 
 Afdrukken en mailen kan altijd, ook op een borderel dat al betaald is. Een aanbrenger die zijn afrekening kwijt is, moet ze opnieuw kunnen krijgen.
 
+Van een betaald borderel blijven **naam, adres en taal** die van het laatste exemplaar dat vóór de betaling vertrok, ook als de aanbrenger intussen verhuisde. Vertrok er nog geen, dan geldt zijn fiche op het moment dat u het op betaald zette. Zolang het borderel niet betaald is, volgt het de fiche: verbetert u een adres, dan staat het juist op het volgende exemplaar.
+
 ### Betaald markeren
 
 U geeft de **betaaldatum** op en bevestigt. Het borderel staat vanaf dan als betaald in de lijst, met die datum erbij. Vergiste u zich, dan zet **Betaling terugdraaien** het weer open.

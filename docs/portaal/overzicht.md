@@ -25,7 +25,7 @@ weg — er is dus geen lege plek waar u aan moet wennen.
 Bovenaan staan vier tegels.
 
 - **Afgesloten kredieten** — hoeveel kredieten er dit jaar definitief werden, en voor welk bedrag samen.
-- **In behandeling** — de dossiers waarvan het krediet nog niet definitief is, met het gevraagde bedrag.
+- **In behandeling** — de dossiers waarvan het krediet nog niet definitief is, met het kredietbedrag.
   Dit cijfer gaat over vandaag en niet over een jaar.
 - **Commissie** — wat er dit jaar aan commissie geboekt staat. Deze tegel staat er alleen wanneer uw
   kantoor commissies in het portaal toont.
@@ -34,7 +34,8 @@ Bovenaan staan vier tegels.
 
 !!! info "Wanneer telt een krediet mee?"
     Een krediet telt mee in het jaar waarin het **definitief** werd, niet in het jaar van de aanvraag. Een
-    dossier zonder die datum staat dus altijd bij *In behandeling*, hoe oud het ook is.
+    dossier zonder die datum staat dus altijd bij *In behandeling*, hoe oud het ook is. Is de akte al ingepland, dan
+    telt het krediet pas mee vanaf de dag van de akte.
 
 Onder de tegels staat één zin die zegt over hoeveel kantoren de cijfers gaan. Ziet u de dossiers van uw
 medewerkers maar niet hun commissie, dan staat dat er ook — zo weet u altijd wat u wel en niet voor u

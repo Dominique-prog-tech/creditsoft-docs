@@ -58,7 +58,7 @@ code de récupération**) et saisissez l'un de vos [codes de récupération](twe
 
 En haut, vous voyez vos chiffres : combien de dossiers, le **montant des actes de cette année**, combien de dossiers se
 sont ajoutés cette année et combien d'actes il y a cette année. Le montant compte les mêmes actes que *Crédits conclus*
-dans [le portail des apporteurs](../portaal/overzicht.md).
+dans [le portail des apporteurs](../portaal/overzicht.md) : un acte encore planifié ne compte qu'à partir du jour même.
 
 En dessous, de haut en bas :
 

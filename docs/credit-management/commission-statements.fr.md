@@ -152,6 +152,8 @@ Deux choses peuvent empêcher l'envoi, et dans les deux cas CreditSoft dit ce qu
 
 Imprimer et envoyer restent possibles à tout moment, même sur un bordereau déjà payé. Un apporteur qui a égaré son décompte doit pouvoir le recevoir à nouveau.
 
+Un bordereau payé garde le **nom, l'adresse et la langue** du dernier exemplaire parti avant le paiement, même si l'apporteur a déménagé depuis. Si aucun exemplaire n'était parti, c'est sa fiche au moment du paiement qui compte. Tant que le bordereau n'est pas payé, il suit la fiche : si vous corrigez une adresse, l'exemplaire suivant est exact.
+
 ### Marquer payé
 
 Vous indiquez la **date de paiement** et vous confirmez. Le bordereau figure dès lors comme payé dans la liste, avec cette date. En cas d'erreur, **Annuler le paiement** le remet en attente.

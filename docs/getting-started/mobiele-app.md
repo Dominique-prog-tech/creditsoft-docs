@@ -53,7 +53,7 @@ Heeft u uw authenticator-app of uw mail niet bij de hand, tik dan op **App niet 
 
 Bovenaan ziet u uw cijfers: hoeveel dossiers, het **kredietbedrag van de aktes van dit jaar**, hoeveel dossiers er dit
 jaar bij kwamen en hoeveel aktes er dit jaar zijn. Het kredietbedrag telt dezelfde aktes als *Afgesloten kredieten* in
-[het aanbrengersportaal](../portaal/overzicht.md).
+[het aanbrengersportaal](../portaal/overzicht.md): een akte die nog gepland is, telt pas mee op de dag zelf.
 
 Daaronder, van boven naar onder:
 
