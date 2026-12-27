@@ -6,7 +6,7 @@ Alle commissieafspraken van uw kantoor op één scherm: wie krijgt hoeveel op we
 
 Klik in het menu links op **Commissieschema's**, onder *Lijsten*.
 
-![Het scherm Commissieschema's: bovenaan de filters Actief en Alle vormen met het aantal gevonden schema's en de links Te bevestigen commissies en Te bevestigen terugvorderingen, daaronder de lijst met per regel de aanbrenger, de klant, het dossiernummer, de startdatum, de vorm als label — Gespreid, Geplande betalingen of Vast bedrag — de toestand Lopend en het commissiebedrag.](../images/commissieschemas.png "Alle commissieafspraken over de dossiers heen"){ .volle-breedte }
+![Het scherm Commissieschema's: bovenaan de filters Actief en Alle vormen met het aantal gevonden schema's en de links Te bevestigen commissies en Te bevestigen terugvorderingen, daaronder de lijst met per regel de aanbrenger, de klant, het dossiernummer, de startdatum, de vorm als label — Gespreid, Gepland of Vast bedrag — de toestand Lopend en het commissiebedrag.](../images/commissieschemas.png "Alle commissieafspraken over de dossiers heen"){ .volle-breedte }
 
 Elke regel is één afspraak tussen een **dossier** en een **aanbrenger**. Hangen er twee aanbrengers aan één dossier, dan staan er twee regels.
 
@@ -27,7 +27,7 @@ Elke regel is één afspraak tussen een **dossier** en een **aanbrenger**. Hange
 ## De drie vormen
 
 - **Gespreid** — de commissie wordt over een aantal maanden verdeeld, eventueel met een direct deel in procent. Het directe deel komt op het borderel van de maand na de startdatum; de rest wordt gelijk verdeeld over het aantal maanden, vanaf de maand daarna. De maandbedragen worden op de cent afgerond. Wat dat aan centen verschuift, komt op een van de maandlijnen: het totaal is altijd het commissiebedrag, en een rond bedrag bij de start blijft rond.
-- **Geplande betalingen** — u bepaalt zelf de termijnen: in welke maand welk percentage.
+- **Gepland** — u bepaalt zelf de termijnen: in welke maand welk percentage.
 - **Vast bedrag** — het volledige bedrag komt in één keer op het borderel van de maand na de startdatum. Het bedrag zelf
   is de **totale commissie** die u bovenaan invult; er is geen apart veld voor.
 

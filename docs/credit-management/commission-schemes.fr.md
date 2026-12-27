@@ -6,7 +6,7 @@ Tous les accords de commission de votre bureau sur un seul écran : qui reçoit 
 
 Dans le menu de gauche, cliquez sur **Schémas de commission**, sous *Listes*.
 
-![L'écran Schémas de commission : en haut les filtres Actif et Toutes les formes avec le nombre de schémas trouvés et les liens Commissions à confirmer et Récupérations à confirmer, en dessous la liste indiquant par ligne l'apporteur, le client, la numéro de dossier, la date de début, la forme sous forme d'étiquette — Étalé, Paiements planifiés ou Montant fixe — le statut En cours et le montant de la commission.](../images/commissieschemas-fr.png "Tous les accords de commission, tous dossiers confondus"){ .volle-breedte }
+![L'écran Schémas de commission : en haut les filtres Actif et Toutes les formes avec le nombre de schémas trouvés et les liens Commissions à confirmer et Récupérations à confirmer, en dessous la liste indiquant par ligne l'apporteur, le client, la numéro de dossier, la date de début, la forme sous forme d'étiquette — Étalé, Planifié ou Montant fixe — le statut En cours et le montant de la commission.](../images/commissieschemas-fr.png "Tous les accords de commission, tous dossiers confondus"){ .volle-breedte }
 
 Chaque ligne correspond à un accord entre un **dossier** et un **apporteur**. Si deux apporteurs sont liés à un même dossier, deux lignes apparaissent.
 
@@ -27,7 +27,7 @@ Chaque ligne correspond à un accord entre un **dossier** et un **apporteur**. S
 ## Les trois formes
 
 - **Étalé** — la commission est répartie sur un nombre de mois, éventuellement avec une part directe en pourcentage. La part directe figure sur le bordereau du mois qui suit la date de début ; le reste est réparti également sur le nombre de mois, à partir du mois suivant. Les montants mensuels sont arrondis au centime. Les centimes que cela déplace vont sur l'une des lignes mensuelles : le total est toujours le montant de la commission, et un montant rond au départ reste rond.
-- **Paiements planifiés** — vous fixez vous-même les échéances : quel pourcentage à quel mois.
+- **Planifié** — vous fixez vous-même les échéances : quel pourcentage à quel mois.
 - **Montant fixe** — le montant total figure en une seule fois sur le bordereau du mois qui suit la date de début. Le montant lui-même
   est la **commission totale** que vous saisissez en haut ; il n'y a pas de champ distinct.
 
