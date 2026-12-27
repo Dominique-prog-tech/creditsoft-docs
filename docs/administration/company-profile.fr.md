@@ -1,6 +1,6 @@
 # Fiche d'entreprise
 
-La fiche d'entreprise contient les données de votre propre bureau — utilisées sur les documents et lors de l'envoi d'e-mails. Vous les modifiez directement et cliquez sur **Enregistrer** en bas de l'écran.
+La fiche d'entreprise contient les données de votre propre bureau — utilisées sur les documents et lors de l'envoi d'e-mails. Vous les modifiez directement et cliquez sur **Enregistrer** en bas de l'écran. Si votre bureau n'a pas encore de fiche d'entreprise, remplissez simplement les champs : au premier **Enregistrer**, CreditSoft la crée.
 
 !!! note "Le nom"
     Vous modifiez vous-même le **nom** de votre bureau ici. Il n'existe que dans CreditSoft et n'est pas repris
@@ -12,7 +12,7 @@ Dans la barre latérale, cliquez sur **Administration**, puis sur la tuile **Fic
 
 ## Les données
 
-![La fiche d'entreprise de CreditSoft : le bloc Identité avec le nom, le numéro de TVA et le bouton Récupérer, le numéro FSMA et la liste Base de notre conseil, à côté Contact avec le téléphone, l'e-mail et le site web, en dessous Adresse et Banque avec l'IBAN, le BIC et le numéro de compte, et en bas Documents et charte graphique avec les zones de dépôt du logo et de la photo de l'écran de connexion.](../images/bedrijfsfiche-fr.png "Les données du bureau, telles qu'elles apparaissent sur les documents et dans les e-mails"){ .volle-breedte }
+![La fiche d'entreprise de CreditSoft : à gauche le bloc Identité et contact avec le nom, le numéro de TVA et le bouton Récupérer, le numéro FSMA, la liste Base de notre conseil, les cases pour la liaison d'agenda et les coordonnées, à droite le bloc Banque avec l'IBAN, le BIC et le numéro de compte, et en bas le début des blocs Adresse et Documents et charte graphique avec le logo.](../images/bedrijfsfiche-fr.png "Les données du bureau, telles qu'elles apparaissent sur les documents et dans les e-mails"){ .volle-breedte }
 
 Les champs sont regroupés en blocs :
 

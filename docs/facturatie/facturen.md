@@ -28,7 +28,7 @@ Een gewone gebruiker kan facturen bekijken en opmaken. Wie ze definitief mag mak
 Per factuur ziet u het **nummer**, de **datum**, de **vervaldatum**, de **klant**, het **dossier**, het **totaal incl. btw**, wat er nog **open** staat, en of ze **verzonden** werd: *Gemaild*, en bij een factuur die via Peppol vertrok *Peppol:* met de status, bijvoorbeeld *Peppol: afgeleverd*. Is de vervaldatum voorbij en staat er nog iets open, dan staat dat bedrag in het **rood**. Een klad heeft nog geen nummer: daar staat het label *Klad*. Via **Kolommen kiezen** zet u er twee bij: de **soort** (factuur of creditnota) en wat er al **betaald** is.
 
 - Bovenaan kiest u het **jaar**, of *Alle jaren*.
-- Daarnaast toont u enkel wat **Openstaand** is, of wat **Vervallen** is: open, en de vervaldatum is voorbij. Ook een losse creditnota die u nog moet terugbetalen, telt mee.
+- Daarnaast toont u enkel wat **Openstaand** is, of wat **Vervallen** is: open, en de vervaldatum is voorbij. Ook een losse creditnota die u nog moet terugbetalen, telt mee. Met **Niet aangekomen via Peppol** ziet u de facturen waarvan de aflevering mislukte of niet bevestigd werd.
 - **Nieuwe factuur** opent een lege factuur.
 - **Exporteren** zet de lijst in Excel of CSV — zie [Werken met lijsten](../getting-started/lijsten.md).
 - **Exporteren voor de boekhouder…** maakt één zip voor een periode. Het venster opent op het vorige kwartaal (de btw-aangifte); u past de datums aan voor een maand of een jaar, hoogstens **twee jaar** in één keer, en ziet meteen hoeveel facturen en creditnota's erin zitten. De periode telt op **factuurdatum**. In de zip: de **pdf** en de **e-factuur (UBL)** van elke definitieve factuur en creditnota, en een **overzicht.csv** met per document het nummer, de soort, de datums, de klant en zijn btw-nummer, de bedragen excl. btw, btw en incl. btw, wat betaald is en wat nog openstaat. Kladfacturen zitten er niet in. Ontbreekt een pdf of UBL — een factuur uit het vorige programma, of een factuur waarvoor geen UBL te maken is — dan zegt de kolom *Opmerking* waarom.
@@ -227,7 +227,7 @@ Een factuur die via Peppol vertrok, draagt bovenaan het label **Via Peppol op** 
 
 Staat een factuur na een uur nog op *aanvaard door het netwerk*, dan zegt het label erbij dat er nog geen bevestiging van aflevering is. Vraag het dan na bij ADM.
 
-- CreditSoft haalt de status **zelf** op wanneer u de factuur opent, zolang ze nog kan veranderen.
+- CreditSoft haalt de status **zelf** op, elke ochtend en telkens als u de factuur opent, zolang ze nog kan veranderen.
 - Met **Meer…** en dan **Peppol-status vernieuwen** vraagt u ze meteen op. Dat kan iedereen die de factuur mag bekijken.
 - In de lijst staat de status in de kolom **Verzonden**.
 

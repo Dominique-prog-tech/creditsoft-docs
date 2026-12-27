@@ -28,7 +28,7 @@ Un utilisateur ordinaire peut consulter et préparer des factures. Qui peut les 
 Pour chaque facture, vous voyez le **numéro**, la **date**, l'**échéance**, le **client**, le **dossier**, le **total TVA comprise**, ce qui reste **ouvert**, et si elle a été **envoyée** : *Envoyée par e-mail*, et pour une facture partie via Peppol *Peppol:* avec le statut, par exemple *Peppol: livrée*. Si l'échéance est dépassée et qu'un montant reste ouvert, ce montant apparaît en **rouge**. Un brouillon n'a pas encore de numéro : il porte l'étiquette *Brouillon*. Via **Choisir les colonnes**, vous en ajoutez deux : le **type** (facture ou note de crédit) et ce qui est déjà **payé**.
 
 - En haut, vous choisissez l'**année**, ou *Toutes les années*.
-- À côté, vous n'affichez que ce qui est **Ouvert**, ou ce qui est **Échu** : ouvert, et l'échéance est dépassée. Une note de crédit non liée que vous devez encore rembourser compte aussi.
+- À côté, vous n'affichez que ce qui est **Ouvert**, ou ce qui est **Échu** : ouvert, et l'échéance est dépassée. Une note de crédit non liée que vous devez encore rembourser compte aussi. Avec **Non arrivés via Peppol**, vous voyez les factures dont la livraison a échoué ou n'a pas été confirmée.
 - **Nouvelle facture** ouvre une facture vide.
 - **Exporter** place la liste dans Excel ou en CSV — voir [Travailler avec les listes](../getting-started/lijsten.md).
 - **Exporter pour le comptable…** crée un seul zip pour une période. La fenêtre s'ouvre sur le trimestre précédent (la déclaration TVA) ; vous adaptez les dates pour un mois ou une année, **deux ans** au maximum en une fois, et voyez tout de suite combien de factures et de notes de crédit s'y trouvent. La période compte selon la **date de facture**. Dans le zip : le **PDF** et la **facture électronique (UBL)** de chaque facture et note de crédit définitive, et un **overzicht.csv** avec par document le numéro, le type, les dates, le client et son numéro de TVA, les montants hors TVA, TVA et TVA comprise, ce qui est payé et ce qui reste ouvert. Les brouillons n'y sont pas. S'il manque un PDF ou un UBL — une facture de l'ancien programme, ou une facture pour laquelle aucun UBL ne peut être créé — la colonne *Remarque* dit pourquoi.
@@ -227,7 +227,7 @@ Une facture partie via Peppol porte en haut l'étiquette **Via Peppol le** avec 
 
 Si une facture est encore sur *acceptée par le réseau* après une heure, l'étiquette ajoute qu'il n'y a pas encore de confirmation de livraison. Renseignez-vous alors auprès d'ADM.
 
-- CreditSoft récupère **lui-même** le statut quand vous ouvrez la facture, tant qu'il peut encore changer.
+- CreditSoft récupère **lui-même** le statut, chaque matin et chaque fois que vous ouvrez la facture, tant qu'il peut encore changer.
 - Avec **Plus…** puis **Actualiser le statut Peppol**, vous le demandez immédiatement. Toute personne qui peut consulter la facture peut le faire.
 - Dans la liste, le statut figure dans la colonne **Envoyée**.
 

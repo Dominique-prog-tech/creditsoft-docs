@@ -121,7 +121,7 @@ Zijn er borderellen die niet in een geldig betaalbestand zitten, dan staan ze ap
 
 Dubbelklik een regel in de lijst. Wilt u de lijst laten staan, open de rij dan in een [nieuw tabblad](../getting-started/lijsten.md#in-een-nieuw-tabblad): met **Ctrl-klik** (Cmd op een Mac), het muiswiel of het **pijltje** vooraan de rij.
 
-![De fiche van één borderel: bovenaan de algemene gegevens met nummer, documentdatum, aanbrenger en bedrag, daaronder de commissielijnen met periode, dossier, omschrijving en bedrag, en onderaan de knoppen Afdrukken, Mailen, Betaald markeren en Terug naar de borderellen, met Intrekken apart aan de rechterkant.](../images/borderel-fiche.png "Eén borderel, met zijn lijnen en zijn acties"){ .volle-breedte }
+![De fiche van één borderel: bovenaan de algemene gegevens met nummer, documentdatum, aanbrenger en bedrag, daaronder de commissielijnen met akte, dossiernummer, klant, pand, kredietverstrekker, krediet en commissie, en onderaan de link Hele ronde en de knoppen Afdrukken, Mailen, Betaald markeren en Terug naar de borderellen, met Intrekken apart aan de rechterkant.](../images/borderel-fiche.png "Eén borderel, met zijn lijnen en zijn acties"){ .volle-breedte }
 
 Bovenaan staan de **algemene gegevens**: nummer, documentdatum, aanbrenger en bedrag, en of het al **verstuurd** en **afgedrukt** werd. Daaronder staan de **commissielijnen**, met dezelfde gegevens als op de afdruk: aktedatum, uw kenmerk, klant, pand, kredietverstrekker, kredietbedrag en commissie, gesorteerd op aktedatum. Hangt een lijn niet aan een dossier, dan staat er **vrij**: dat is een vrije commissie, bijvoorbeeld een maandelijkse vergoeding of een correctie, en de omschrijving ervan leest u in de kolom Klant.
 

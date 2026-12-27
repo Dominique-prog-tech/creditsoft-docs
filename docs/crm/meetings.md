@@ -80,7 +80,7 @@ De tekst zelf past u aan bij **Platformbeheer → Mailsjablonen**, sjabloon *Bev
 
 ## De weergave kiezen
 
-Rechtsboven schakelt u tussen dag, werkweek, week en maand. De werkweek toont maandag tot vrijdag en is de handigste weergave voor een gewone kantoorweek.
+Rechtsboven schakelt u tussen dag, werkweek, week en maand. De werkweek toont maandag tot vrijdag en is de handigste weergave voor een gewone kantoorweek. Op een telefoon opent de agenda op één dag.
 
 ### Samengevoegd of per medewerker
 

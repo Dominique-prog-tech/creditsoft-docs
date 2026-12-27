@@ -9,8 +9,10 @@
 // ── Waar de app draait en hoe de tooling erin komt ───────────────────────────────────────────────────────
 export const PAKKET = {
   naam:    'CreditSoft',
-  basis:   'http://localhost:5345',
-  repo:    '/Users/dominique/projects/adm-creditsoft',
+  // Een ronde uit een afgeschermde kopie (eigen databank, eigen poort) of uit een worktree: CS_BASIS en CS_REPO winnen. Zonder CS_REPO
+  // droeg de uitslag de sha van de hoofdmap, ook als de app uit een worktree draaide (29/09 en 27/12/2026).
+  basis:   process.env.CS_BASIS ?? 'http://localhost:5345',
+  repo:    process.env.CS_REPO ?? '/Users/dominique/projects/adm-creditsoft',
   // ⚠️ HET WACHTWOORD KOMT UIT USER-SECRETS, NIET UIT appsettings.Development.json. Die twee liepen op
   // 28/08/2026 uiteen, en user-secrets WINT bij het draaien van de app. De oudere scripts in deze map
   // (beelden-agenda.mjs, beelden-online-afspraken.mjs) lezen nog appsettings en melden zich dan als een

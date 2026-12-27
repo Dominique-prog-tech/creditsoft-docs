@@ -14,6 +14,19 @@ pas de bloc non plus.
 Celui qui rédige une communication choisit pour **Pour** les *Collaborateurs* ou *Les deux*. Comment faire et
 combien de temps un message reste affiché, vous le lisez dans [Communications](../beheer/mededelingen.fr.md).
 
+## Un problème s'est produit
+
+Si quelque chose a échoué pendant que personne ne regardait, un bloc coloré apparaît en haut : **À vérifier : un problème s'est produit**.
+Si tout est en ordre, il n'y a pas de bloc. Vous ne voyez que ce que vos droits vous permettent de voir. Voici ce qui peut y figurer :
+
+| Ce qui est indiqué | Ce que vous faites |
+|---|---|
+| Un e-mail n'a pas été livré, ou il n'est pas certain qu'il soit arrivé | **Consulter** ouvre [Suivi des e-mails](../administration/mail-monitoring.fr.md) |
+| Un e-mail automatique n'a pas pu partir | Cliquez sur le dossier ou le lead : la raison figure à côté. CreditSoft réessaie le lendemain matin |
+| Une facture n'est pas arrivée via Peppol | **Consulter** ouvre [Factures](../facturatie/facturen.md) avec ces factures uniquement, toutes années confondues |
+| Vos rendez-vous n'arrivent plus dans Outlook ou Google | **Consulter** ouvre [Mes données](mijn-gegevens.fr.md), où vous reliez l'agenda à nouveau |
+| Le travail automatique du matin n'est pas complet | Si le message est encore là le lendemain, prévenez ADM-Concept |
+
 ## Pour commencer
 
 Si votre environnement contient encore des **données d'exemple**, le bloc *Pour commencer* s'affiche en haut

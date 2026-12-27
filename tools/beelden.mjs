@@ -24,7 +24,9 @@ import { NIET_SCHERMTEKST_BASIS, ontbrekendeTermen, pngMaat, vormBesluit, scherm
   from '/Users/dominique/projects/adm-appkit/tools/beeldgenerator/kern.mjs';
 
 import { BASIS, ID, SECRETS, gebruiker, wachtwoord, meldAan, appToestand } from './aansturing.mjs';
-const UIT = '/Users/dominique/projects/creditsoft-docs/docs/images';
+// De map waarin DIT script staat, niet de hoofdmap: vanuit een worktree schreef een ronde anders over de beelden van de hoofdmap.
+const DOCS = new URL('../docs', import.meta.url).pathname;
+const UIT = `${DOCS}/images`;
 const BREED = 1700, HOOG = 900;
 
 // ⚠️ DE VORM PER BEELD. De bestaande beelden zijn NIET één formaat: ze dragen elf vensterbreedtes, elf hoogtes
@@ -213,7 +215,13 @@ const SCHOTEN = [
   ['contractenoverzicht-lijst',    '/contracts'],
   ['globaal-overzicht-lijst',      '/credit-files/overview'],
   ['schattingen-lijst',            '/credit-files/appraisals'],
-  ['documenten-valideren',         '/krediet/documenten-valideren'],
+  // Sinds 1.250.0 gaat het paneel enkel open met een klik, niet meer vanzelf bij de eerste rij.
+  ['documenten-valideren',         '/krediet/documenten-valideren', async p => {
+      await p.locator('.dv-cel').nth(2).click({ timeout: 20000 });
+      await p.locator('.dv-lade-open').first().waitFor({ timeout: 10000 });
+      await p.locator('button', { hasText: /Goedkeuren|Approuver/ }).first().waitFor({ timeout: 10000 });
+      await p.waitForTimeout(1200);
+  }],
   ['documentbibliotheek',          '/document-library'],
   ['taken-overzicht',              '/taken'],
   ['notities-lijst',               '/notities'],   // mak12
@@ -1796,9 +1804,9 @@ const filter = process.argv[2];
 const ALT = {};
 for (const map of ['', 'getting-started/', 'crm/', 'credit-management/', 'beheer/', 'administration/', 'journaal/', 'portaal/']) {
   try {
-    for (const f of readdirSync(`/Users/dominique/projects/creditsoft-docs/docs/${map}`)) {
+    for (const f of readdirSync(`${DOCS}/${map}`)) {
       if (!f.endsWith('.md')) continue;
-      const t = readFileSync(`/Users/dominique/projects/creditsoft-docs/docs/${map}${f}`, 'utf8');
+      const t = readFileSync(`${DOCS}/${map}${f}`, 'utf8');
       for (const m of t.matchAll(/!\[([^\]]*)\]\(\.\.\/images\/([^)"\s]+)\.png/g)) {
         if (!ALT[m[2]]) ALT[m[2]] = m[1];
       }
@@ -2523,7 +2531,7 @@ if (!filter) {
     console.log('   ' + vergeten.join(', '));
     console.log('   Voeg ze toe aan SCHOTEN, of aan ZONDER_RECEPT met de reden.');
   } else {
-    writeFileSync('/Users/dominique/projects/creditsoft-docs/tools/.schermteksten.json',
+    writeFileSync(new URL('./.schermteksten.json', import.meta.url),
               JSON.stringify(schermteksten, null, 1));
     // ⚠️ EN DE STRENGERE CONTROLE VAN DE KERN. Die hierboven vraagt "bestaat er een recept?"; deze vraagt
     // "is dit bestand in deze ronde ergens terechtgekomen?" — en dat is niet hetzelfde. Een beeld met een

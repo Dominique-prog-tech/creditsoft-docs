@@ -13,6 +13,19 @@ Staat er een mededeling voor de medewerkers klaar, dan staat ze helemaal bovenaa
 Wie een mededeling schrijft, kiest bij **Voor** de *Medewerkers* of *Allebei*. Hoe dat gaat en hoe lang een
 bericht blijft staan, leest u bij [Mededelingen](../beheer/mededelingen.md).
 
+## Er liep iets mis
+
+Ging er iets fout terwijl niemand keek, dan staat bovenaan het gekleurde blok **Vraagt uw aandacht: er liep iets mis**. Is alles in orde,
+dan ziet u geen blok. U krijgt enkel te zien waar u rechten voor hebt. Dit kan erin staan:
+
+| Wat er staat | Wat u doet |
+|---|---|
+| Een mail werd niet afgeleverd, of het is niet zeker dat hij aankwam | **Bekijken** opent [Mailmonitoring](../administration/mail-monitoring.md) |
+| Een automatische mail kon niet vertrekken | Klik op het dossier of de lead: de reden staat ernaast. De volgende ochtend probeert CreditSoft opnieuw |
+| Een factuur kwam niet aan via Peppol | **Bekijken** opent [Facturen](../facturatie/facturen.md) met enkel die facturen, over alle jaren |
+| Uw afspraken gaan niet meer naar Outlook of Google | **Bekijken** opent [Mijn gegevens](mijn-gegevens.md), waar u de agenda opnieuw koppelt |
+| Het automatische werk van de ochtend liep niet volledig | Staat het er de volgende dag nog, verwittig dan ADM-Concept |
+
 ## Aan de slag
 
 Draagt uw omgeving nog **voorbeeldgegevens**, dan staat bovenaan het dashboard het blok *Aan de slag*. Het

@@ -34,8 +34,8 @@ Met **Nieuw dossier** bovenaan de lijst maakt u een leeg dossier aan. Welke stat
 !!! tip "Eén keer instellen en de vraag verdwijnt"
     Legt u de beginstatus vast bij **Platformbeheer → Dashboard-fases**, dan wordt ze niet meer gevraagd en opent een nieuw dossier meteen als fiche.
 
-!!! note "Eerst uw statussen instellen"
-    Hebt u nog geen dossierstatussen ingesteld, dan meldt CreditSoft dat en maakt hij geen dossier aan. Stel ze eerst in bij **Keuzelijsten**.
+!!! note "Zonder statussen geen dossier"
+    Heeft uw kantoor nog geen dossierstatussen, dan meldt CreditSoft dat en maakt het geen dossier aan. ADM-Concept zet die lijst voor u klaar; neem contact op.
 
 !!! info "Het dossiernummer"
     CreditSoft kan het dossiernummer zelf uitdelen: een nieuw dossier krijgt dan vanzelf het volgende nummer in de reeks, en twee dossiers krijgen nooit hetzelfde. Dat wordt per kantoor aangezet; vraag het aan bij ADM-Concept, samen met het nummer waarop de reeks moet beginnen. Tikt u bij zo'n kantoor toch zelf een nummer in, dan moet het vrij zijn: een nummer dat al op een ander dossier staat, weigert CreditSoft bij het bewaren. Staat de nummering niet aan, dan typt u het nummer zelf en kijkt CreditSoft het niet na.

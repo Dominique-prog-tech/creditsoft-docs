@@ -1,6 +1,6 @@
 # Bedrijfsfiche
 
-De bedrijfsfiche bevat de gegevens van uw eigen kantoor — die gebruikt worden op documenten en bij het versturen van mail. U bewerkt ze rechtstreeks en klikt onderaan op **Bewaren**.
+De bedrijfsfiche bevat de gegevens van uw eigen kantoor — die gebruikt worden op documenten en bij het versturen van mail. U bewerkt ze rechtstreeks en klikt onderaan op **Bewaren**. Heeft uw kantoor nog geen bedrijfsfiche, dan vult u de velden gewoon in: bij de eerste keer **Bewaren** maakt CreditSoft ze aan.
 
 !!! note "De naam"
     De **naam** van uw kantoor past u hier zelf aan. Hij staat enkel in CreditSoft en wordt niet overgenomen
@@ -12,7 +12,7 @@ Klik in de zijbalk op **Platformbeheer** en daarna op de tegel **Bedrijfsfiche**
 
 ## De gegevens
 
-![De bedrijfsfiche van CreditSoft: het blok Identiteit met de naam, het btw-nummer met de knop Ophalen, het FSMA-nr. en de keuzelijst Basis van ons advies, daarnaast Contact met telefoon, e-mail en website, daaronder Adres en Bank met IBAN, BIC en rekeningnummer, en onderaan Documenten en huisstijl met de sleepvakken voor het logo en de foto van het aanmeldscherm.](../images/bedrijfsfiche.png "De gegevens van het eigen kantoor, zoals ze op documenten en in mails verschijnen"){ .volle-breedte }
+![De bedrijfsfiche van CreditSoft: links het blok Identiteit en contact met de naam, het btw-nummer met de knop Ophalen, het FSMA-nr., de keuzelijst Basis van ons advies, de vinkjes voor de agendakoppeling en de contactgegevens, rechts het blok Bank met IBAN, BIC en rekeningnummer, en onderaan het begin van Adres en van Documenten en huisstijl met het logo.](../images/bedrijfsfiche.png "De gegevens van het eigen kantoor, zoals ze op documenten en in mails verschijnen"){ .volle-breedte }
 
 De velden staan gegroepeerd in blokken:
 

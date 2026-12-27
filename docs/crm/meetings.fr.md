@@ -80,7 +80,7 @@ Le texte lui-même se modifie dans **Administration → Modèles d'e-mail**, mod
 
 ## Choisir l'affichage
 
-En haut à droite, vous basculez entre jour, semaine de travail, semaine et mois. La semaine de travail affiche du lundi au vendredi et constitue l'affichage le plus pratique pour une semaine de bureau ordinaire.
+En haut à droite, vous basculez entre jour, semaine de travail, semaine et mois. La semaine de travail affiche du lundi au vendredi et constitue l'affichage le plus pratique pour une semaine de bureau ordinaire. Sur un téléphone, l'agenda s'ouvre sur un seul jour.
 
 ### Fusionné ou par collaborateur
 
