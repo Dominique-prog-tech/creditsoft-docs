@@ -314,10 +314,31 @@ Si vous le supprimez d'un côté, il disparaît des deux. Un lien supprimé ne v
 Sur une **entreprise**, cet onglet n'apparaît pas ; pour la personne de contact d'une entreprise, il y a le lien
 entre la personne et l'entreprise.
 
+## Télécharger toutes les données d'un client { #alle-gegevens }
+
+Un client peut demander quelles données vous conservez à son sujet. Vous devez répondre dans le mois. Cliquez au bas de
+sa fiche sur **Télécharger toutes les données** et confirmez. Vous recevez un zip avec :
+
+- un **aperçu dans Excel** : sa fiche, ses dossiers de crédit, ses leads, rendez-vous, e-mails, notes, appels et
+  tâches, ses factures, et les anciennes valeurs de sa fiche ;
+- tous les **fichiers** liés à sa fiche et à ses dossiers, avec un répertoire par dossier.
+
+Si un dossier compte deux demandeurs, l'aperçu ne reprend que les revenus, les charges et les biens de ce client. S'il
+est caution ou personne assurée dans le dossier de quelqu'un d'autre, seuls le numéro du dossier et son rôle y figurent.
+
+!!! warning "Relisez le zip avant de le transmettre"
+    Les notes, les e-mails et les fichiers d'un dossier peuvent aussi concerner quelqu'un d'autre, par exemple un
+    partenaire ou un vendeur. CreditSoft ne peut pas le voir. Retirez ce qui ne concerne pas votre client.
+
+La première feuille de l'aperçu indique ce qui n'est pas repris. Si votre compte ne peut pas voir les e-mails, par
+exemple, ils n'y figurent pas, et la mention **INCOMPLET** apparaît sur cette feuille et dans le nom du zip. Demandez
+alors à un collègue qui peut tout voir de faire le téléchargement. La même feuille indique aussi où vous devez encore
+regarder vous-même, comme dans la boîte mail de vos collaborateurs.
+
 ## Enregistrer
 
 La barre de boutons du bas reste visible pendant que vous faites défiler la fiche. Les boutons se trouvent à
-droite : **Enregistrer**, **Nouveau dossier de crédit** et **Annuler**, avec **Supprimer** à distance, tout
+droite : **Enregistrer**, **Nouveau dossier de crédit**, **Télécharger toutes les données** et **Annuler**, avec **Supprimer** à distance, tout
 au bout — il est mis à l'écart, car vous l'utilisez rarement et jamais volontiers par erreur.
 
 Si ce client est arrivé comme lead d'un apporteur, l'onglet **Général** indique **Apporté par**, et

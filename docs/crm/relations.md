@@ -309,10 +309,31 @@ van Bert. Verwijdert u ze aan één kant, dan verdwijnt ze aan beide. Een verwij
 Bij een **bedrijf** staat dit tabblad niet; voor de contactpersoon van een bedrijf is er de koppeling tussen persoon
 en bedrijf.
 
+## Alle gegevens van een klant downloaden { #alle-gegevens }
+
+Een klant mag vragen welke gegevens u over hem bewaart. U moet daar binnen een maand op antwoorden. Klik onderaan zijn
+fiche op **Alle gegevens downloaden** en bevestig. U krijgt één zip met:
+
+- een **overzicht in Excel**: zijn fiche, zijn kredietdossiers, zijn leads, afspraken, mails, notities, telefoons en
+  taken, zijn facturen, en de vroegere waarden van zijn fiche;
+- alle **bestanden** die bij zijn fiche en zijn dossiers staan, per dossier in een eigen map.
+
+Heeft een dossier twee aanvragers, dan staan enkel de inkomsten, lasten en eigendommen van déze klant in het overzicht.
+Is hij in het dossier van iemand anders borg of verzekerde, dan staat enkel het dossiernummer met zijn rol erin.
+
+!!! warning "Lees de zip na voor u hem bezorgt"
+    Notities, mails en bestanden van een dossier kunnen ook over iemand anders gaan, zoals een partner of een verkoper.
+    CreditSoft kan dat niet zien. Haal weg wat niet over uw klant gaat.
+
+Het eerste blad van het overzicht zegt wat er niet in staat. Mag uw account bijvoorbeeld geen mails zien, dan staan de
+mails er niet in, en staat **NIET VOLLEDIG** op dat blad en in de naam van de zip. Laat de download dan doen door een
+collega die alles mag zien. Op hetzelfde blad staat ook waar u zelf nog moet kijken, zoals in de mailbox van uw
+medewerkers.
+
 ## Bewaren
 
 De knoppenbalk onderaan blijft in beeld terwijl u door de fiche scrolt. De knoppen staan rechts:
-**Bewaren**, **Nieuw kredietdossier** en **Annuleren**, met **Verwijderen** op afstand aan het einde —
+**Bewaren**, **Nieuw kredietdossier**, **Alle gegevens downloaden** en **Annuleren**, met **Verwijderen** op afstand aan het einde —
 die staat er los van, want u klikt hem zelden en per ongeluk nooit graag.
 
 Kwam deze klant binnen als lead van een aanbrenger, dan staat op het tabblad **Algemeen** **Aangebracht door**, en
