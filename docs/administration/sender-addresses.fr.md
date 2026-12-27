@@ -1,8 +1,8 @@
 # Adresses d'envoi
 
-Les adresses d'envoi sont les **adresses e-mail utilisées comme expéditeur** lorsque CreditSoft envoie des e-mails. Vous en constituez ici une courte liste et vous en désignez une comme **adresse par défaut**. L'envoi lui-même passe par la connexion e-mail sécurisée avec ADM One.
+Les adresses d'envoi sont les **adresses e-mail utilisées comme expéditeur** lorsque CreditSoft envoie des e-mails. Vous en constituez ici une courte liste et vous en désignez une comme **adresse par défaut**. L'envoi lui-même passe par le service d'e-mail sécurisé d'ADM-Concept.
 
-![L'écran Adresses d'envoi dans CreditSoft : en haut un encadré indiquant l'adresse standard d'ADM One et les domaines autorisés, en dessous un interrupteur pour bloquer les e-mails sortants, puis un tableau avec les colonnes Nom de l'expéditeur, Adresse e-mail et Par défaut.](../images/verzendadressen-fr.png "Les adresses avec lesquelles CreditSoft envoie vos e-mails")
+![L'écran Adresses d'envoi dans CreditSoft : en haut un encadré indiquant l'adresse standard d'ADM-Concept et les domaines autorisés, en dessous un interrupteur pour bloquer les e-mails sortants, puis un tableau avec les colonnes Nom de l'expéditeur, Adresse e-mail et Par défaut.](../images/verzendadressen-fr.png "Les adresses avec lesquelles CreditSoft envoie vos e-mails")
 
 ## Ouvrir l'écran
 
@@ -39,7 +39,7 @@ Complétez les champs et cliquez sur **Enregistrer**. La suppression se fait dan
 
 ## Utiliser votre propre domaine
 
-En haut de l'écran, deux informations apparaissent : l'**adresse standard d'ADM One** et les **domaines autorisés** pour votre plateforme.
+En haut de l'écran, deux informations apparaissent : l'**adresse standard d'ADM-Concept** et les **domaines autorisés** pour votre plateforme.
 
 Pendant que vous saisissez une adresse, CreditSoft vérifie le domaine par rapport à cette liste :
 

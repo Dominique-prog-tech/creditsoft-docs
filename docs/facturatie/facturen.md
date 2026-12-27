@@ -213,7 +213,7 @@ Op een definitieve factuur of creditnota staat de knop **Versturen via Peppol** 
 | *De klant staat op Peppol en kan e-facturen ontvangen.* | Klik op **Versturen**. |
 | *De klant staat niet op Peppol en kan (nog) geen e-facturen ontvangen.* | Sluit het venster en [mail](#mailen) de factuur. |
 | *De klant staat op Peppol, maar kan er geen facturen ontvangen.* | Sluit het venster en mail de factuur. |
-| *Niet gecontroleerd: ADM One antwoordde niet.* | Probeer het later opnieuw. CreditSoft weet dan niet of de klant op Peppol staat, en verstuurt niets. |
+| *Niet gecontroleerd: de Peppol-dienst antwoordde niet.* | Probeer het later opnieuw. CreditSoft weet dan niet of de klant op Peppol staat, en verstuurt niets. |
 
 Bij een creditnota spreekt het venster van *creditnota's* in plaats van *e-facturen*. Kan de e-factuur niet gemaakt worden, dan staat de reden in het rood, zoals bij **E-factuur (UBL)**.
 

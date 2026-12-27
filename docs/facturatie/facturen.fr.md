@@ -214,7 +214,7 @@ Sur une facture ou une note de crédit définitive, le bouton **Envoyer via Pepp
 | *Le client est sur Peppol et peut recevoir des factures électroniques.* | Cliquez sur **Envoyer**. |
 | *Le client n'est pas sur Peppol et ne peut pas (encore) recevoir de factures électroniques.* | Fermez la fenêtre et [envoyez la facture par e-mail](#envoyer-par-e-mail). |
 | *Le client est sur Peppol, mais ne peut pas y recevoir de factures.* | Fermez la fenêtre et envoyez la facture par e-mail. |
-| *Non vérifié : ADM One n'a pas répondu.* | Réessayez plus tard. CreditSoft ne sait pas alors si le client est sur Peppol, et n'envoie rien. |
+| *Non vérifié : le service Peppol n'a pas répondu.* | Réessayez plus tard. CreditSoft ne sait pas alors si le client est sur Peppol, et n'envoie rien. |
 
 Pour une note de crédit, la fenêtre parle de *notes de crédit* au lieu de *factures électroniques*. Si la facture électronique ne peut pas être créée, la raison apparaît en rouge, comme avec **Facture électronique (UBL)**.
 

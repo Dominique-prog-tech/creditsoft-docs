@@ -1,8 +1,8 @@
 # Verzendadressen
 
-Verzendadressen zijn de **e-mailadressen die als afzender** gebruikt worden wanneer CreditSoft e-mails verstuurt. U legt hier een korte lijst aan en duidt er één aan als **standaard**. Het versturen zelf verloopt via de beveiligde mailkoppeling met ADM One.
+Verzendadressen zijn de **e-mailadressen die als afzender** gebruikt worden wanneer CreditSoft e-mails verstuurt. U legt hier een korte lijst aan en duidt er één aan als **standaard**. Het versturen zelf verloopt via de beveiligde maildienst van ADM-Concept.
 
-![Het scherm Verzendadressen in CreditSoft: bovenaan een kader met het standaardadres van ADM One en de toegelaten domeinen, daaronder een schakelaar om uitgaande mail te blokkeren, en een tabel met de kolommen Verzendnaam, E-mailadres en Standaard.](../images/verzendadressen.png "De adressen waarmee CreditSoft uw mails verstuurt")
+![Het scherm Verzendadressen in CreditSoft: bovenaan een kader met het standaardadres van ADM-Concept en de toegelaten domeinen, daaronder een schakelaar om uitgaande mail te blokkeren, en een tabel met de kolommen Verzendnaam, E-mailadres en Standaard.](../images/verzendadressen.png "De adressen waarmee CreditSoft uw mails verstuurt")
 
 ## Het scherm openen
 
@@ -39,7 +39,7 @@ Vul de velden in en klik op **Bewaren**. Verwijderen doet u in hetzelfde bewerks
 
 ## Uw eigen domein gebruiken
 
-Bovenaan het scherm ziet u twee dingen: het **standaardadres van ADM One**, en welke **domeinen toegelaten zijn** voor uw platform.
+Bovenaan het scherm ziet u twee dingen: het **standaardadres van ADM-Concept**, en welke **domeinen toegelaten zijn** voor uw platform.
 
 Terwijl u een adres intikt, controleert CreditSoft het domein tegen die lijst:
 
