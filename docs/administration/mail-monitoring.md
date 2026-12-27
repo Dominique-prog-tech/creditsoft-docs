@@ -15,7 +15,7 @@ Elke rij is één verstuurde mail. De kolommen:
 - **Aangemaakt** — wanneer de mail vertrok.
 - **Aan** — de ontvanger.
 - **Verzonden** — of de mail door het platform verstuurd is.
-- **Aflevering** — de **afleverstatus**: **Afgeleverd** (groen) als de mail is aangekomen, of een probleem in het rood (bv. **Geweigerd (bounce)** of **Mislukt**).
+- **Aflevering** — de **afleverstatus**: **Afgeleverd** (groen) als de mail is aangekomen, of een probleem in het rood (bv. **Geweigerd** of **Mislukt**).
 - **Reden / fout** — bij een probleem: de reden waarom de mail niet is toegekomen. Gaf het verzendplatform geen reden door, dan staat er *geen reden ontvangen*.
 - **Onderwerp** — het onderwerp van de mail.
 - **Type** en **Naam** — het soort entiteit waar de mail bij hoort (bv. *Kredietinstelling*, *Relatie*, *Kredietdossier*) en haar naam. Deze twee kolommen staan er enkel als minstens één mail in de lijst ze invult. Gaat de mail over een kredietdossier, dan is de naam een link: ze opent **Kredietdossiers** met die naam of dat dossiernummer in het zoekveld.
@@ -30,7 +30,7 @@ Antwoordt de mailserver al vóór het versturen niet, dan blijven de automatisch
 
 ## Filteren en zoeken
 
-- **Statusfilter** (bovenaan links) — toon bijvoorbeeld enkel **Niet afgeleverd**, **Geweigerd (bounce)** of **Mislukt** om snel de probleemgevallen te vinden. Standaard staat hij op **Alle**.
+- **Statusfilter** (bovenaan links) — toon bijvoorbeeld enkel **Niet afgeleverd**, **Geweigerd** of **Mislukt** om snel de probleemgevallen te vinden. Standaard staat hij op **Alle**.
 - **Periode** — toon enkel de mails van de **laatste 7, 30 of 90 dagen**. Op **Elke periode** ziet u, zoals voorheen, de recentste 500.
 - **Vernieuwen** — haalt de recentste status opnieuw op.
 - **Zoeken** (rechtsboven) — zoek vrij in de lijst, bijvoorbeeld op ontvanger of onderwerp.
@@ -40,5 +40,5 @@ Antwoordt de mailserver al vóór het versturen niet, dan blijven de automatisch
 
 - U ziet enkel de mail van **uw eigen kantoor**. Mail die vóór eind augustus 2026 vertrok, staat er niet bij: die droeg nog geen kenmerk van het kantoor.
 - De lijst toont hoogstens de **500 nieuwste** mails. Staan er meer, dan zegt een regel bovenaan dat; kies dan een status om gerichter te zoeken.
-- De afleverstatus komt rechtstreeks van het verzendplatform: **Afgeleverd**, **Geweigerd (bounce)**, **Mislukt**, … Dat is de betrouwbare bron.
+- De afleverstatus komt rechtstreeks van het verzendplatform: **Afgeleverd**, **Geweigerd**, **Mislukt**, … Dat is de betrouwbare bron.
 - De kolommen **Type** en **Naam** vullen zich voor mail die u **vanuit een fiche** verstuurt (bv. vanuit een kredietinstelling). Draagt geen enkele mail in de lijst die gegevens, dan staan de twee kolommen er niet.

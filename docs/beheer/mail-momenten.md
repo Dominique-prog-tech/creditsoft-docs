@@ -16,7 +16,7 @@ Met **Nieuw moment** — of een dubbelklik op een bestaand moment — opent het 
 
 | Veld | Waarvoor |
 |---|---|
-| **Wanneer** | *Een contract krijgt de status* of *Het dossier krijgt de status* — werkt uw kantoor met contractstatussen, dan kiest u de eerste. Of *De datum akte wordt ingevuld*: zie [De datum akte](#de-datum-akte). Of *Een partij wordt aangesteld*: zie [Bij een aanstelling](#bij-een-aanstelling). Of *De uiterste datum van het aanbod nadert* of *… van de akte nadert*: zie [Bij een uiterste datum](#bij-een-uiterste-datum). Of *Een aantal dagen na de akte*: zie [Enkele weken na de akte](#enkele-weken-na-de-akte). Of *De renteherziening van een contract nadert* of *De akte verjaart*: zie [Tijdens de looptijd van het krediet](#tijdens-de-looptijd-van-het-krediet). Of *Een commissieschema wordt stopgezet* of *Commissie wordt teruggevorderd*: zie [Bij commissie](#bij-commissie). |
+| **Wanneer** | *Een contract krijgt de status* of *Het dossier krijgt de status* — werkt uw kantoor met contractstatussen, dan kiest u de eerste. Of *De datum akte wordt ingevuld*: zie [De datum akte](#de-datum-akte). Of *Een partij wordt aangesteld*: zie [Bij een aanstelling](#bij-een-aanstelling). Of *De uiterste datum van het aanbod nadert* of *… van de akte nadert*: zie [Bij een uiterste datum](#bij-een-uiterste-datum). Of *Een aantal dagen na de akte*: zie [Enkele weken na de akte](#enkele-weken-na-de-akte). Of *De renteherziening van een contract nadert* of *De verjaardag van de akte*: zie [Tijdens de looptijd van het krediet](#tijdens-de-looptijd-van-het-krediet). Of *Een commissieschema wordt stopgezet* of *Commissie wordt teruggevorderd*: zie [Bij commissie](#bij-commissie). |
 | **Status** | De status waarbij de mail vertrekt. |
 | **Naar** | *De aanvragers* of *De aanbrenger* van het dossier: zie [Naar de aanbrenger](#naar-de-aanbrenger). Of *De notaris*, *De schatter* of *Het immokantoor*: zie [Naar een notaris, schatter of immokantoor](#naar-een-notaris-schatter-of-immokantoor). |
 | **Tekst** | De mail zelf. Met *Nieuwe tekst* krijgt u een standaardtekst; met **Tekst aanpassen** past u die aan bij [Mailsjablonen](../administration/mail-templates.md). |
@@ -44,7 +44,7 @@ Bij **Verborgen kopie (BCC)** vult u een mailadres in dat elke mail van dit mome
 - Gaat het moment naar **de aanvragers**, dan krijgt met een kopie **elke aanvrager een eigen mail**, aangesproken op zijn eigen naam. Zonder kopie gaat er, zoals altijd, één mail naar alle aanvragers samen. Twee aanvragers met hetzelfde adres krijgen samen één mail.
 - Bij **Voorstellen** opent het mailvenster dan één keer per aanvrager, met de kopie ingevuld. Wist u het veld, dan vertrekt die ene mail zonder kopie.
 - Mislukt de mail aan één aanvrager, dan noemt de melding zijn adres. Wie de mail wel kreeg, krijgt bij een volgende wissel geen tweede.
-- Bij *De renteherziening van een contract nadert*, *De akte verjaart* en *Een aantal dagen na de akte* kan er geen kopie mee: die mails dragen een afmeldlink.
+- Bij *De renteherziening van een contract nadert*, *De verjaardag van de akte* en *Een aantal dagen na de akte* kan er geen kopie mee: die mails hebben een afmeldlink.
 
 !!! warning "Privacy"
     Met de kopie gaan de naam en het mailadres van uw klant naar de dienst achter dat adres. Vermeld dat in uw privacyverklaring en maak er afspraken over met die dienst, bijvoorbeeld in een verwerkersovereenkomst.
@@ -146,7 +146,7 @@ Kiest u bij **Wanneer** *Een aantal dagen na de akte*, dan vraagt CreditSoft uw 
 Twee momenten mailen uw klant nadat de akte verleden is, op dezelfde momenten als de [beheersignalen](beheersignalen.md) die een taak maken voor uw medewerkers:
 
 - **De renteherziening van een contract nadert**: zoveel **dagen vooraf** als u invult (standaard 60), vóór de volgende herziening van een contract met een veranderlijke rentevoet. Hoogstens één mail per herziening.
-- **De akte verjaart**: op de verjaardag van de akte, elk jaar zolang het krediet loopt. Een moment dat u vandaag aanmaakt, mailt niets over vorige verjaardagen. Liep de ronde een dag niet, dan vertrekt de mail hoogstens 7 dagen later alsnog.
+- **De verjaardag van de akte**: op de verjaardag van de akte, elk jaar zolang het krediet loopt. Een moment dat u vandaag aanmaakt, mailt niets over vorige verjaardagen. Liep de ronde een dag niet, dan vertrekt de mail hoogstens 7 dagen later alsnog.
 
 ![Het venster Moment wijzigen voor een renteherziening: Wanneer staat op De renteherziening van een contract nadert, met daarnaast Dagen vooraf 60; bij Naar staat dat de aanvragers elk een eigen mail met een afmeldlink krijgen, bij Tekst dat het een commerciële mail is, en bij Hoe dat de mail automatisch vertrekt, elke ochtend om 6 uur.](../images/mail-momenten-klantsignaal.png "Een mail aan de klant, ruim vóór de renteherziening")
 

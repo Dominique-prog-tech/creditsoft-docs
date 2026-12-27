@@ -52,7 +52,7 @@ déconnecte.
 2. Cliquez sur **Applications** → **CreditSoft**. Le volet s'ouvre à droite.
 3. Sous **Que voulez-vous lier ?**, choisissez :
     - **L'e-mail complet** — l'e-mail arrive dans le [courrier](../journaal/mailverkeer.md) du dossier ou de la
-      relation, avec ses pièces jointes, comme avec **Ajouter un courrier**.
+      relation, avec ses pièces jointes, comme avec **Ajouter un e-mail**.
     - **Uniquement les pièces jointes** — les fichiers arrivent dans les [pièces jointes](../journaal/bijlagen.md).
       Vous cochez lesquelles.
     - **L'e-mail et les pièces jointes** — les deux. Si vous ne cochez aucune pièce jointe, seul l'e-mail est lié.

@@ -31,7 +31,7 @@ l'anniversaire de l'acte ou à la date *À revoir le*. Lesquelles, votre bureau 
 
 ## Ce que vous voyez par défaut
 
-La liste s'ouvre sur les tâches **en cours**. C'est voulu : c'est ce qui reste à faire. Réglez la première liste de choix sur *Traitées* pour voir les tâches terminées et annulées, ou sur *Tous les statuts* pour l'ensemble.
+La liste s'ouvre sur les tâches **ouvertes**. C'est voulu : c'est ce qui reste à faire. Réglez la première liste de choix sur *Terminées* pour voir les tâches terminées et annulées, ou sur *Tous les statuts* pour l'ensemble.
 
 Vous filtrez en outre par **responsable** et par **type** — uniquement les tâches sur dossiers, par exemple.
 
@@ -68,7 +68,7 @@ Une tâche quitte ce compteur lorsqu'elle est **terminée ou reportée**, y comp
 
 ## Travailler avec la liste
 
-- **Cocher** — cliquez sur le cercle devant la tâche. Elle passe à *Terminé* et le cercle devient une coche ; un second clic la rouvre. Vous ne devez donc pas ouvrir la tâche pour la clôturer.
+- **Marquer comme terminée** — cliquez sur le cercle devant la tâche. Elle passe à *Terminé* et le cercle devient une coche ; un second clic la rouvre. Vous ne devez donc pas ouvrir la tâche pour la clôturer.
 - **Ouvrir** — double-cliquez sur la ligne. La fenêtre de modification s'ouvre, avec en haut un lien vers la fiche ou le dossier auquel la tâche se rattache. Pour une tâche libre, ce lien est absent : il n'y a rien vers quoi aller.
 - **Rechercher** — le champ de recherche en haut à droite porte sur tout ce que vous voyez.
 - **Exporter** — vers Excel ou CSV, avec les filtres actifs à ce moment-là.

@@ -102,7 +102,7 @@ choisissez un autre client dans la fenêtre, enregistrez d'abord.
 
 | Partie | Contenu |
 |---|---|
-| **Identité** | Appellation, nom, données de naissance, sexe, nationalité, langues, numéro de registre national et carte d'identité |
+| **Identité** | Civilité, nom, données de naissance, sexe, nationalité, langues, numéro de registre national et carte d'identité |
 | **Famille** | État civil, mariage, partenaire, enfants et autres personnes à charge |
 | **Adresse et contact** | L'adresse, le téléphone, le GSM et l'adresse e-mail |
 | **Profession** | Profession, type de contrat, employeur, fonction, date d'entrée en service, ou l'activité indépendante |

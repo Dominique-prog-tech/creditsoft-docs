@@ -35,7 +35,7 @@ Daarnaast filtert u op **status**, **instelling**, **verantwoordelijke** en **sa
 | **Kredietbedrag** | Het totale kredietbedrag |
 | **Doorlooptijd** | Aantal dagen tussen de indiening en de akte |
 | **Opmerkingen** | De openstaande opmerkingen op het dossier |
-| **Indiening** en **Ingangsdatum** | Wanneer het dossier is ingediend, en wanneer het krediet ingaat |
+| **Indiening** en **Datum akte** | Wanneer het dossier is ingediend, en wanneer de akte verleden wordt |
 | **Verantwoordelijke** | De medewerker die het dossier opvolgt |
 
 **Doorlooptijd** telt door tot vandaag zolang er nog geen akte is. Zit een dossier in een eindfase zonder akte — geweigerd of zonder gevolg — dan blijft de cel leeg: de teller loopt dan niet zinloos verder.
@@ -55,7 +55,7 @@ Via **Kolommen kiezen** (het icoon naast Exporteren) zet u negen extra kolommen 
 
 **Afdruk lijst** maakt een pdf van de dossiers die u op dat moment ziet. De afdruk volgt dus uw filters: wat u weggefilterd hebt, staat er niet in. Bovenaan het document leest u welke selectie u gebruikte en hoeveel dossiers erin zitten; onderaan elke bladzijde staan de aanmaakdatum en de paginanummering. Zo weet ook iemand die de pdf later terugvindt waar hij naar kijkt.
 
-De afdruk is niet hetzelfde als de tabel op uw scherm. Ze toont de aanvragers, de aanbrenger, de quotiteit, de status, het kredietbedrag, de opmerkingen, de indiening, of er een schatter is aangesteld, de ingangsdatum en de uiterste datum voor de opschortende voorwaarden.
+De afdruk is niet hetzelfde als de tabel op uw scherm. Ze toont de aanvragers, de aanbrenger, de quotiteit, de status, het kredietbedrag, de opmerkingen, de indiening, of er een schatter is aangesteld, de datum akte en de uiterste datum voor de opschortende voorwaarden.
 
 Zodra de afdruk klaar is, verschijnt ze in een voorbeeldvenster met twee mogelijkheden:
 

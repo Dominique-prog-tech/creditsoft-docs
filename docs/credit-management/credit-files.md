@@ -23,9 +23,9 @@ Per dossier ziet u wie het aanvraagt, via wie het loopt en waar het staat:
 | **Instelling** | De kredietinstelling |
 | **Eigenaar** | De medewerker die het dossier opvolgt |
 | **Datum indiening** | Wanneer het dossier is ingediend |
-| **Ingangsdatum** | Wanneer het krediet ingaat |
+| **Datum akte** | De dag waarop de akte verleden wordt |
 
-Via **Kolommen kiezen** zet u er nog zes bij: *Sales*, *Gevraagd krediet*, *Totale investering*, *Eigen middelen*, *Quotiteit* en *Pand*. Ze staan standaard uit omdat lang niet elk kantoor ze invult, en omdat de lijst anders niet meer naast het journaal past. Uw keuze wordt onthouden voor de volgende keer.
+Via **Kolommen kiezen** zet u er nog zes bij: *Sales*, *Gevraagd krediet*, *Totale investering*, *Eigen inbreng*, *Quotiteit* en *Pand*. Ze staan standaard uit omdat lang niet elk kantoor ze invult, en omdat de lijst anders niet meer naast het journaal past. Uw keuze wordt onthouden voor de volgende keer.
 
 ### Een dossier aanmaken
 
@@ -44,7 +44,7 @@ Met **Nieuw dossier** bovenaan de lijst maakt u een leeg dossier aan. Welke stat
 
 - **Zoeken** — het zoekveld zoekt over alle **zichtbare** kolommen. Zet u een kolom aan via **Kolommen kiezen**, dan zoekt u er meteen ook in.
 - **Status**, **Aanbrenger** en **Eigenaar** — de drie keuzelijsten bovenaan. Ze tonen alleen wat in uw dossiers voorkomt, dus geen statussen zonder dossier. *Aanbrenger* toont bovendien enkel de aanbrengers binnen de gekozen status en eigenaar: kiest u eerst een status, dan staat een aanbrenger zonder dossier in die status er niet bij. Bij *Eigenaar* staat onderaan ook **Zonder eigenaar**, als er zulke dossiers zijn.
-- **Op datum** — de kolommen **Datum indiening** en **Ingangsdatum** filtert u via het trechtertje op de kolomkop, of via de filterbouwer voor een bereik zoals "tussen 1 januari en 30 juni". Zie [Filteren en zoeken in lijsten](filteren-in-lijsten.md).
+- **Op datum** — de kolommen **Datum indiening** en **Datum akte** filtert u via het trechtertje op de kolomkop, of via de filterbouwer voor een bereik zoals "tussen 1 januari en 30 juni". Zie [Filteren en zoeken in lijsten](filteren-in-lijsten.md).
 - **Vanaf het dashboard** — klikt u door vanaf een fase of vanaf [Stilgevallen dossiers](../getting-started/dashboard.md#stilgevallen-dossiers) op het dashboard, dan staat de lijst al gefilterd. Bovenaan ziet u welke filter actief is, met een knop **Filter wissen** ernaast.
 - **Exporteren** — naar Excel of CSV, met de filters die op dat moment aan staan. De export volgt de taal van uw scherm.
 
@@ -287,7 +287,7 @@ Bij een nieuwe regel kiest u eerst de **soort**. Wat het venster daarna vraagt, 
 
 Een **lening** — hypothecair krediet, lening op afbetaling, verkoop op afbetaling, kredietopening of leasing — vraagt de kredietmaatschappij, het contractnummer, de looptijd, het oorspronkelijke bedrag, het saldo, de aflossing per maand, de rentevoet, de begin- en einddatum, de regelmatigheid van de terugbetaling (regelmatig, geregulariseerd of geficheerd) en een eventuele wederbeleggingsvergoeding.
 
-- **Kredietmaatschappij** stelt uw kredietinstellingen voor, maar u mag er ook een andere naam in typen: een lopende lening zit vaak bij een bank waarmee u niet samenwerkt.
+- **Kredietinstelling** stelt uw kredietinstellingen voor, maar u mag er ook een andere naam in typen: een lopende lening zit vaak bij een bank waarmee u niet samenwerkt.
 - **Overnemen** vinkt u aan wanneer het nieuwe krediet deze lening overneemt.
 
 Bij **huur**, **alimentatie** of een **andere last** vraagt het venster enkel het bedrag per maand en de periode, met het vinkje **Valt weg na het nieuwe krediet** — bijvoorbeeld de huur die stopt wanneer uw klant naar zijn nieuwe woning verhuist.

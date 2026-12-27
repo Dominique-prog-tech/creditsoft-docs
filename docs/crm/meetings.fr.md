@@ -54,17 +54,17 @@ Le lien accompagne :
 - votre **agenda associé** (Outlook ou Google), dans la description du rendez-vous ;
 - l'**application mobile**.
 
-Si vous modifiez le lien d'un rendez-vous dont une case de confirmation est cochée, la fenêtre de courriel s'ouvre à nouveau, pour que le client reçoive le nouveau lien.
+Si vous modifiez le lien d'un rendez-vous dont une case de confirmation est cochée, la fenêtre d'e-mail s'ouvre à nouveau, pour que le client reçoive le nouveau lien.
 
 ## Envoyer une confirmation
 
-Sous **Contact** et **Apporteur** figurent deux cases : **Confirmation au contact** et **Confirmation à l'apporteur**. Cochez-en une et enregistrez : la fenêtre de courriel s'ouvre avec la confirmation déjà remplie — le destinataire, l'objet avec la date, et un bloc indiquant quand et où le rendez-vous a lieu.
+Sous **Contact** et **Apporteur** figurent deux cases : **Confirmation au contact** et **Confirmation à l'apporteur**. Cochez-en une et enregistrez : la fenêtre d'e-mail s'ouvre avec la confirmation déjà remplie — le destinataire, l'objet avec la date, et un bloc indiquant quand et où le rendez-vous a lieu.
 
-Si vous modifiez plus tard un rendez-vous dont une case est cochée, la fenêtre de courriel s'ouvre à nouveau si la date, l'heure, le lieu ou le lien vidéo a changé, y compris quand vous déplacez le rendez-vous dans l'agenda. Pour une autre modification, comme l'objet, elle ne s'ouvre pas.
+Si vous modifiez plus tard un rendez-vous dont une case est cochée, la fenêtre d'e-mail s'ouvre à nouveau si la date, l'heure, le lieu ou le lien vidéo a changé, y compris quand vous déplacez le rendez-vous dans l'agenda. Pour une autre modification, comme l'objet, elle ne s'ouvre pas.
 
 Si vous choisissez un apporteur qui a coché **E-mails par moment** sur sa fiche (voir [Apporteurs](contributors.fr.md#agrement-et-statut)), **Confirmation à l'apporteur** est déjà cochée. Si vous ne voulez rien lui envoyer cette fois, décochez-la.
 
-Le courriel ne part **pas tout seul**. Vous le relisez, ajoutez éventuellement une phrase, et l'envoyez vous-même. Si vous cochez les deux, le contact vient d'abord et l'apporteur ensuite.
+L'e-mail ne part **pas tout seul**. Vous le relisez, ajoutez éventuellement une phrase, et l'envoyez vous-même. Si vous cochez les deux, le contact vient d'abord et l'apporteur ensuite.
 
 !!! tip "Où retrouver la confirmation envoyée"
     Sur la fiche du contact ou de l'apporteur, sous **Journal → Courrier**. Vous y voyez ce qui a été envoyé exactement, avec la date et le destinataire.

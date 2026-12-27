@@ -16,7 +16,7 @@ Avec **Nouveau moment** — ou un double-clic sur un moment existant — la fen�
 
 | Champ | Utilité |
 |---|---|
-| **Quand** | *Un contrat reçoit le statut* ou *Le dossier reçoit le statut* — si votre bureau travaille avec des statuts de contrat, choisissez le premier. Ou *La date de l'acte est complétée* : voir [La date de l'acte](#la-date-de-lacte). Ou *Une partie est désignée* : voir [Lors d'une désignation](#lors-dune-designation). Ou *La date limite de l'offre approche* ou *… de l'acte approche* : voir [Lors d'une date limite](#lors-dune-date-limite). Ou *Quelques jours après l'acte* : voir [Quelques semaines après l'acte](#quelques-semaines-apres-lacte). Ou *La révision du taux d'un contrat approche* ou *L'acte a son anniversaire* : voir [Pendant la durée du crédit](#pendant-la-duree-du-credit). Ou *Un schéma de commission est arrêté* ou *Une commission est récupérée* : voir [Lors d'une commission](#lors-dune-commission). |
+| **Quand** | *Un contrat reçoit le statut* ou *Le dossier reçoit le statut* — si votre bureau travaille avec des statuts de contrat, choisissez le premier. Ou *La date de l'acte est complétée* : voir [La date de l'acte](#la-date-de-lacte). Ou *Une partie est désignée* : voir [Lors d'une désignation](#lors-dune-designation). Ou *La date limite de l'offre approche* ou *… de l'acte approche* : voir [Lors d'une date limite](#lors-dune-date-limite). Ou *Quelques jours après l'acte* : voir [Quelques semaines après l'acte](#quelques-semaines-apres-lacte). Ou *La révision du taux d'un contrat approche* ou *L'anniversaire de l'acte* : voir [Pendant la durée du crédit](#pendant-la-duree-du-credit). Ou *Un schéma de commission est arrêté* ou *Une commission est récupérée* : voir [Lors d'une commission](#lors-dune-commission). |
 | **Statut** | Le statut auquel l'e-mail part. |
 | **À** | *Les demandeurs* ou *L'apporteur* du dossier : voir [À l'apporteur](#a-lapporteur). Ou *Le notaire*, *L'expert* ou *L'agence immobilière* : voir [À un notaire, un expert ou une agence immobilière](#a-un-notaire-un-expert-ou-une-agence-immobiliere). |
 | **Texte** | L'e-mail lui-même. Avec *Nouveau texte*, vous recevez un texte standard ; avec **Adapter le texte**, vous l'adaptez sous [Modèles d'e-mail](../administration/mail-templates.md). |
@@ -44,7 +44,7 @@ Sous **Copie cachée (CCI)**, vous indiquez une adresse e-mail qui reçoit, sans
 - Si le moment s'adresse **aux demandeurs**, avec une copie **chaque demandeur reçoit son propre e-mail**, à son propre nom. Sans copie, un seul e-mail part, comme toujours, à tous les demandeurs ensemble. Deux demandeurs avec la même adresse reçoivent un seul e-mail.
 - En mode **Proposer**, la fenêtre d'e-mail s'ouvre alors une fois par demandeur, avec la copie complétée. Si vous videz le champ, cet e-mail-là part sans copie.
 - Si l'e-mail à un demandeur échoue, le message cite son adresse. Celui qui a reçu l'e-mail n'en reçoit pas un deuxième lors d'un changement suivant.
-- Pour *La révision du taux d'un contrat approche*, *L'acte a son anniversaire* et *Quelques jours après l'acte*, aucune copie n'est possible : ces e-mails portent un lien de désinscription.
+- Pour *La révision du taux d'un contrat approche*, *L'anniversaire de l'acte* et *Quelques jours après l'acte*, aucune copie n'est possible : ces e-mails portent un lien de désinscription.
 
 !!! warning "Vie privée"
     Avec la copie, le nom et l'adresse e-mail de votre client partent vers le service derrière cette adresse. Mentionnez-le dans votre déclaration de confidentialité et convenez-en avec ce service, par exemple dans un contrat de sous-traitance.
@@ -148,7 +148,7 @@ Si vous choisissez sous **Quand** *Quelques jours après l'acte*, CreditSoft dem
 Deux moments envoient un e-mail à votre client après la passation de l'acte, aux mêmes moments que les [signaux de gestion](beheersignalen.md) qui créent une tâche pour vos collaborateurs :
 
 - **La révision du taux d'un contrat approche** : autant de **jours avant** que vous l'indiquez (60 par défaut), avant la prochaine révision d'un contrat à taux variable. Au maximum un e-mail par révision.
-- **L'acte a son anniversaire** : à l'anniversaire de l'acte, chaque année tant que le crédit court. Un moment créé aujourd'hui n'envoie rien pour les anniversaires passés. Si la tournée n'a pas eu lieu un jour, l'e-mail part encore au plus 7 jours plus tard.
+- **L'anniversaire de l'acte** : à l'anniversaire de l'acte, chaque année tant que le crédit court. Un moment créé aujourd'hui n'envoie rien pour les anniversaires passés. Si la tournée n'a pas eu lieu un jour, l'e-mail part encore au plus 7 jours plus tard.
 
 ![La fenêtre Modifier le moment pour une révision du taux : Quand est réglé sur La révision du taux d'un contrat approche, avec à côté Jours avant 60 ; sous À, il est indiqué que les demandeurs reçoivent chacun un e-mail personnel avec un lien de désinscription, sous Texte qu'il s'agit d'un e-mail commercial, et sous Comment que l'e-mail part automatiquement, chaque matin à 6 h.](../images/mail-momenten-klantsignaal-fr.png "Un e-mail au client, bien avant la révision du taux")
 

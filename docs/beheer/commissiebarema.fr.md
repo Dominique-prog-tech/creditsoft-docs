@@ -27,7 +27,7 @@ Vous recevez le barème sous forme de liste de dizaines de règles ? Vous ne dev
 1. Donnez à la version un **nom** et une date **Valable à partir du**.
 2. Cliquez sur **Choisir un fichier** et choisissez le fichier csv. CreditSoft indique combien de règles, de compagnies et de produits il contient. S'il manque une colonne, son nom est indiqué.
 3. **Liez** chaque compagnie du fichier à une institution de crédit de votre bureau. Si une règle mentionne un produit, choisissez les produits concernés, ou cochez **Tout produit**. CreditSoft ne lie rien lui-même, même si le nom semble identique.
-4. Vérifiez l'**aperçu** : par règle l'institution de crédit, la commission, la renonce à la commission, la récupération et ce qui ne va pas. Avec **Seulement les règles avec un problème**, vous ne voyez que ces règles.
+4. Vérifiez l'**aperçu** : par règle l'institution de crédit, la commission, la renonciation à la commission, la récupération et ce qui ne va pas. Avec **Seulement les règles avec un problème**, vous ne voyez que ces règles.
 5. Cliquez sur **Importer**.
 
 L'importation se fait en une fois : si une seule règle échoue, rien n'est enregistré. S'il manque encore quelque chose, le message en haut l'indique. La nouvelle version s'ouvre ensuite, et vous y modifiez une règle comme toute autre.
@@ -48,7 +48,7 @@ Un fichier csv avec un **point-virgule** entre les colonnes et une ligne d'en-t�
 | `ingediend_van`, `ingediend_tot`, `akte_van`, `akte_tot` | Dates (toutes deux incluses) | `15/09/2026` |
 | `uitbetaling_direct_pct`, `uitbetaling_spreiding_mnd`, `uitbetaling_spreiding_vanaf_mnd` | Partie directe, reste étalé | `50` · `24` · `2` |
 | `uitbetaling_gepland` | Paiements planifiés : mois et part | `1:50 | 12:25 | 24:25` |
-| `afstand_trappen` | Réduction de taux : renonce / réduction, éventuellement une condition | `0,25/0,15; 0,50/0,20` |
+| `afstand_trappen` | Réduction de taux : renonciation / réduction, éventuellement une condition | `0,25/0,15; 0,50/0,20` |
 | `terugvordering_trappen` | Par palier, séparé par une barre verticale : dans combien de mois · percentage ou prorata · uitbetaald ou upfront · part · prorata sur combien de mois. Séparez les paliers par un point-virgule | `24|percentage|upfront|50|` |
 | `stop_spreiding` | La commission étalée est-elle annulée ? | `ja` ou `nee` |
 | `terugvordering`, `info` | Explication et pour info, en texte | |
@@ -57,13 +57,13 @@ Les noms des colonnes et les mots `ja`, `nee`, `percentage`, `prorata`, `uitbeta
 
 Cliquez sur une version dans la liste pour voir ses règles. Vous y modifiez le nom, la date et les remarques, et **Supprimer** retire une version. Les dossiers dont l'acte tombait dans cette version calculent alors avec la précédente.
 
-![Une version du barème : en haut le nom, la date Valable à partir du et les remarques, en dessous les règles avec par règle la compagnie, la formule, la commission, les conditions, le paiement et la renonce à la commission — Record à 2,25 % avec trois paliers, VSW avec Formule A et Formule B, et Allianz.](../images/commissiebarema-versie-fr.png "Une version et ses règles"){ .volle-breedte }
+![Une version du barème : en haut le nom, la date Valable à partir du et les remarques, en dessous les règles avec par règle la compagnie, la formule, la commission, les conditions, le paiement et la renonciation à la commission — Record à 2,25 % avec trois paliers, VSW avec Formule A et Formule B, et Allianz.](../images/commissiebarema-versie-fr.png "Une version et ses règles"){ .volle-breedte }
 
 ## Une règle
 
 Une règle correspond à une compagnie, ou à une **formule** d'une compagnie qui en a plusieurs (par exemple *Formule A* et *Formule B*). **+ Ajouter une règle** en crée une ; double-cliquez une règle pour la modifier.
 
-![Le bas de la page d'une règle : le paiement par la compagnie avec 50 % direct et le reste étalé sur 24 mois à partir du mois 2, en dessous le bloc Réduction de taux par renonce à la commission avec trois paliers et ce que devient chaque fois la commission, et le bloc Récupération en cas de remboursement anticipé ou d'exigibilité avec la case pour la commission étalée et un palier : dans les 24 mois, 50 % de la partie upfront.](../images/commissiebarema-regel-fr.png "Une règle avec renonce à la commission et récupération")
+![Le bas de la page d'une règle : le paiement par la compagnie avec 50 % direct et le reste étalé sur 24 mois à partir du mois 2, en dessous le bloc Réduction de taux par renonciation à la commission avec trois paliers et ce que devient chaque fois la commission, et le bloc Récupération en cas de remboursement anticipé ou d'exigibilité avec la case pour la commission étalée et un palier : dans les 24 mois, 50 % de la partie upfront.](../images/commissiebarema-regel-fr.png "Une règle avec renonciation à la commission et récupération")
 
 ### Compagnie et formule
 
@@ -95,15 +95,15 @@ Le rythme auquel la compagnie paie votre bureau. Les schémas de commission du b
 - **Une partie directe, le reste étalé** — un pourcentage le mois après l'acte, le reste sur un nombre de mois.
 - **Paiements planifiés** — par paiement, le mois après l'acte et la part. Au total 100 %.
 
-### Réduction de taux par renonce à la commission
+### Réduction de taux par renonciation à la commission
 
 Chez certaines compagnies, le client obtient un taux plus bas si vous renoncez à une partie de votre commission. Chaque **palier** indique combien de points de commission vous cédez et combien de points de réduction de taux le client obtient. La colonne *Commission devient* montre ce qui reste du pourcentage.
 
-- Introduisez toujours un palier comme **renonce en points**, même si la compagnie montre une échelle. Si elle indique *1,75 %* pour une base de 2,25 %, c'est une renonce de 0,50.
+- Introduisez toujours un palier comme **renonciation en points**, même si la compagnie montre une échelle. Si elle indique *1,75 %* pour une base de 2,25 %, c'est une renonciation de 0,50.
 - Si un palier a une condition que vous ne pouvez pas cocher (par exemple *pour une première habitation*), notez-la dans **Condition**.
 - Un palier est enregistré **aussitôt**, indépendamment du bouton *Enregistrer* en bas. Enregistrez d'abord une nouvelle règle ; ajoutez ensuite les paliers.
 
-Vous choisissez ensuite la renonce sur le dossier : voir [Dossiers de crédit](../credit-management/credit-files.md#proposition-selon-le-bareme).
+Vous choisissez ensuite la renonciation sur le dossier : voir [Dossiers de crédit](../credit-management/credit-files.md#proposition-selon-le-bareme).
 
 ### Récupération en cas de remboursement anticipé ou d'exigibilité
 
@@ -123,8 +123,8 @@ Ce qui ne se calcule pas, comme une récupération sur du capital non prélevé,
 !!! warning "Un barème avec deux règles qui conviennent toutes les deux"
     Si deux règles conviennent au même crédit (par exemple deux formules sans produit), CreditSoft ne choisit pas lui-même. Le dossier affiche alors *choisissez la formule*. Liez des produits aux règles pour l'éviter.
 
-!!! warning "Une renonce supérieure au pourcentage"
-    Un palier de 2,50 sur une règle de 2,25 % est refusé. Vérifiez si vous avez introduit la renonce ou le nouveau pourcentage.
+!!! warning "Une renonciation supérieure au pourcentage"
+    Un palier de 2,50 sur une règle de 2,25 % est refusé. Vérifiez si vous avez introduit la renonciation ou le nouveau pourcentage.
 
 !!! warning "Un nombre avec un point des milliers dans le fichier"
     `1.250.000` est refusé lors de l'importation, avec la colonne et la valeur. Écrivez `1250000`. Ainsi CreditSoft ne lit jamais en silence un autre nombre que celui que vous vouliez.

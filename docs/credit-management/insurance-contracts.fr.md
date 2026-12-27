@@ -54,7 +54,7 @@ L'impression n'est pas identique au tableau affiché à l'écran. Elle reprend l
 
 Dès que l'impression est prête, elle s'affiche dans une fenêtre d'aperçu offrant deux possibilités :
 
-- **Envoyer par courriel** — une fenêtre de rédaction s'ouvre avec le pdf déjà en pièce jointe, sur la base de votre modèle général. Vous complétez vous-même les destinataires et adaptez le texte si nécessaire.
+- **Envoyer par e-mail** — une fenêtre de rédaction s'ouvre avec le pdf déjà en pièce jointe, sur la base de votre modèle général. Vous complétez vous-même les destinataires et adaptez le texte si nécessaire.
 - **Télécharger** — vous conservez le pdf sur votre ordinateur.
 
 !!! note "Quels contrats apparaissent ici"

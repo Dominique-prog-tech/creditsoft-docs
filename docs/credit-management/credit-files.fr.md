@@ -22,10 +22,10 @@ Par dossier, vous voyez qui en fait la demande, par qui il passe et où il en es
 | **Apporteur** | L'apporteur par lequel le dossier est arrivé |
 | **Institution** | L'institution de crédit |
 | **Propriétaire** | Le collaborateur qui suit le dossier |
-| **Date de dépôt** | Quand le dossier a été introduit |
-| **Date d'effet** | Quand le crédit prend effet |
+| **Date d'introduction** | Quand le dossier a été introduit |
+| **Date de l'acte** | Le jour où l'acte est passé |
 
-Via **Choisir les colonnes**, vous en ajoutez six autres : *Sales*, *Crédit demandé*, *Investissement total*, *Fonds propres*, *Quotité* et *Bien*. Elles sont masquées par défaut, car tous les bureaux ne les remplissent pas, et parce que la liste ne tiendrait plus à côté du journal. Votre choix est mémorisé pour la fois suivante.
+Via **Choisir les colonnes**, vous en ajoutez six autres : *Sales*, *Crédit demandé*, *Investissement total*, *Apport propre*, *Quotité* et *Bien*. Elles sont masquées par défaut, car tous les bureaux ne les remplissent pas, et parce que la liste ne tiendrait plus à côté du journal. Votre choix est mémorisé pour la fois suivante.
 
 ### Créer un dossier
 
@@ -44,7 +44,7 @@ Avec **Nouveau dossier** en haut de la liste, vous créez un dossier vide. Le st
 
 - **Rechercher** — le champ de recherche porte sur toutes les colonnes **visibles**. Si vous activez une colonne via le sélecteur, la recherche s'y applique aussitôt.
 - **Statut**, **Apporteur** et **Propriétaire** — les trois listes de choix du haut. Elles n'affichent que ce qui figure dans vos dossiers, donc aucun statut sans dossier. *Apporteur* n'affiche en outre que les apporteurs présents dans le statut et le propriétaire choisis : si vous choisissez d'abord un statut, un apporteur sans dossier dans ce statut n'y figure pas. Sous *Propriétaire* figure aussi **Sans propriétaire**, s'il y a de tels dossiers.
-- **Par date** — les colonnes **Date de dépôt** et **Date d'effet** se filtrent via l'entonnoir sur l'en-tête de colonne, ou via le constructeur de filtres pour une plage telle que « entre le 1er janvier et le 30 juin ». Voir [Filtrer et rechercher dans les listes](filteren-in-lijsten.md).
+- **Par date** — les colonnes **Date d'introduction** et **Date de l'acte** se filtrent via l'entonnoir sur l'en-tête de colonne, ou via le constructeur de filtres pour une plage telle que « entre le 1er janvier et le 30 juin ». Voir [Filtrer et rechercher dans les listes](filteren-in-lijsten.md).
 - **Depuis le tableau de bord** — si vous arrivez depuis une phase ou depuis les [Dossiers à l'arrêt](../getting-started/dashboard.md#dossiers-a-larret) du tableau de bord, la liste est déjà filtrée. Le filtre actif s'affiche en haut, avec un bouton **Effacer le filtre** à côté.
 - **Exporter** — vers Excel ou CSV, avec les filtres actifs à ce moment-là. L'export suit la langue de votre écran.
 
@@ -116,19 +116,19 @@ Avec le bouton **Tableau** dans la barre d'outils de la liste, à côté du nomb
 
 ## Le dossier
 
-![Un dossier de crédit ouvert : en haut l'aperçu avec les demandeurs, les données clés, les cinq étapes du dossier et Demande attention ; en dessous le bloc principal avec le statut, le numéro de dossier, le propriétaire et le responsable commercial sous forme de listes déroulantes, l'institution financière, l'apporteur, le montant du crédit, le montant de commission avec la case Retenir à côté et la date d'acte, et à droite les boutons Enregistrer, Annuler, Imprimer l'aperçu et Supprimer. En dessous, à gauche les dates de dépôt et d'approbation avec le type de dossier, la signature de l'offre à côté de la date limite de l'offre, les dates limites de l'acte et des conditions suspensives, À revoir le avec le motif à côté, le but, la valeur estimée et la quotité avec la case Offre signée envoyée ainsi que le champ Remarques internes. À droite les demandeurs de crédit avec, pour chacun, le nombre de revenus et de charges, en dessous les contrats et les onglets Parties, Remarques, Demandés, Prêts et charges et Patrimoine, chacun avec un compteur, ainsi que Fiche d'investissement & bien, Conseil, Signature et Factures.](../images/kredietdossier-fiche-fr.png "Le dossier de crédit : tout sur une seule page"){ .volle-breedte }
+![Un dossier de crédit ouvert : en haut l'aperçu avec les demandeurs, les données clés, les cinq étapes du dossier et Requiert votre attention ; en dessous le bloc principal avec le statut, le numéro de dossier, le propriétaire et le responsable commercial sous forme de listes déroulantes, l'institution financière, l'apporteur, le montant du crédit, le montant de commission avec la case Retenir à côté et la date d'acte, et à droite les boutons Enregistrer, Annuler, Imprimer l'aperçu et Supprimer. En dessous, à gauche les dates de dépôt et d'approbation avec le type de dossier, la signature de l'offre à côté de la date limite de l'offre, les dates limites de l'acte et des conditions suspensives, À revoir le avec le motif à côté, le but, la valeur estimée et la quotité avec la case Offre signée envoyée ainsi que le champ Remarques internes. À droite les demandeurs de crédit avec, pour chacun, le nombre de revenus et de charges, en dessous les contrats et les onglets Parties, Remarques, Demandés, Prêts et charges et Patrimoine, chacun avec un compteur, ainsi que Fiche d'investissement & bien, Conseil, Signature et Factures.](../images/kredietdossier-fiche-fr.png "Le dossier de crédit : tout sur une seule page"){ .volle-breedte }
 
 Le dossier tient sur une seule page. En haut figure un [aperçu](#overzicht) de tout le dossier, puis le bloc principal qui reprend les données dont vous avez le plus souvent besoin ; en dessous, les dates et le bien à gauche, les demandeurs de crédit et les contrats à droite, chacun aussi haut que son contenu. À côté du numéro de dossier, tout en haut, figure le statut, dans la couleur de sa phase, comme sur le [tableau de bord](../getting-started/dashboard.md). Une petite ligne grise indique quand le dossier ou l'un de ses contrats a été modifié pour la dernière fois et par qui ; un dossier qui n'a plus été modifié depuis le passage à CreditSoft n'affiche pas cette ligne. En bas à droite, **Parties**, **Remarques**, **Demandés** et **Prêts et charges** figurent côte à côte sous forme d'onglets — quatre listes qui partagent le même emplacement, pour que vous puissiez les atteindre toutes les quatre sans faire défiler la page.
 
 ### L'aperçu en haut { #overzicht }
 
-![L'aperçu en haut d'un dossier de crédit : à gauche les noms des demandeurs, avec le montant du crédit, l'institution, la quotité, l'apporteur et le propriétaire ; en dessous les cinq étapes Introduit, Approuvé, Offre signée, Conditions suspensives et Acte, avec la date à laquelle une étape a été franchie ou la date limite ; à droite Demande attention, avec les documents demandés qui ne sont pas encore en ordre et un délai dépassé.](../images/kredietdossier-overzicht-fr.png "Qui, combien, où en est le dossier et ce qui reste à faire"){ .volle-breedte }
+![L'aperçu en haut d'un dossier de crédit : à gauche les noms des demandeurs, avec le montant du crédit, l'institution, la quotité, l'apporteur et le propriétaire ; en dessous les cinq étapes Introduit, Approuvé, Offre signée, Conditions suspensives et Acte, avec la date à laquelle une étape a été franchie ou la date limite ; à droite Requiert votre attention, avec les documents demandés qui ne sont pas encore en ordre et un délai dépassé.](../images/kredietdossier-overzicht-fr.png "Qui, combien, où en est le dossier et ce qui reste à faire"){ .volle-breedte }
 
 En haut du dossier, vous voyez d'un coup d'œil qui, combien, où en est le dossier et ce qui reste à faire. Vous n'y modifiez rien : l'aperçu montre ce qui est enregistré dans les champs en dessous.
 
 - **Les données clés** : les demandeurs et le but, le montant du crédit, l'institution financière, la quotité, l'apporteur et le propriétaire.
 - **Les cinq étapes** : *Introduit*, *Approuvé*, *Offre signée*, *Conditions suspensives* et *Acte*. Une étape franchie est en vert, avec sa date. Une étape encore ouverte montre sa date limite : en orange si elle tombe dans la [fenêtre de votre bureau](../beheer/dashboard-fases.md), en rouge si elle est dépassée. Une date d'acte encore à venir figure comme *prévu*.
-- **Demande attention** : les documents demandés qui ne sont pas encore en ordre, une signature en attente, un délai qui approche ou qui est dépassé, un dossier à revoir et une révision du taux à venir. Une ligne sur les documents ou la signature ouvre l'onglet où vous le réglez. S'il n'y a rien, vous lisez *Rien d'urgent*.
+- **Requiert votre attention** : les documents demandés qui ne sont pas encore en ordre, une signature en attente, un délai qui approche ou qui est dépassé, un dossier à revoir et une révision du taux à venir. Une ligne sur les documents ou la signature ouvre l'onglet où vous le réglez. S'il n'y a rien, vous lisez *Rien d'urgent*.
 
 Une étape compte aussi comme franchie lorsqu'une étape suivante l'est : une offre signée a été introduite et approuvée, même si ces dates sont vides. Aucune date n'apparaît alors. Si l'offre est signée (une *Date de signature de l'offre* ou la case *Offre signée envoyée*), la date limite de l'offre ne demande plus d'attention. Une fois l'acte passé, l'acte, les conditions suspensives et le certificat PEB ne demandent plus rien non plus. Le tableau de bord suit la même règle.
 
@@ -162,12 +162,12 @@ Si votre bureau a un [barème des commissions](../beheer/commissiebarema.md) qui
 - **Reprendre** place le montant proposé dans le champ *Montant de commission*. Rien n'est encore enregistré : vous vérifiez et cliquez sur **Enregistrer**, comme pour toute modification. Si le montant y figure déjà, la mention *figure déjà dans le champ* apparaît.
 - **détails ▸** déplie l'explication : par contrat (ou pour le dossier s'il n'y a pas de contrats) la compagnie, le pourcentage, le montant de calcul et la version du barème qui s'applique.
 
-![La proposition selon le barème sur un dossier, dépliée : le montant avec le lien Reprendre, l'explication par contrat avec la compagnie, le pourcentage et le montant, la version du barème, la liste Renonce à la commission et en bas le lien Remboursement anticipé ou exigibilité.](../images/kredietdossier-commissievoorstel-fr.png "La proposition selon le barème, dépliée"){ .volle-breedte }
+![La proposition selon le barème sur un dossier, dépliée : le montant avec le lien Reprendre, l'explication par contrat avec la compagnie, le pourcentage et le montant, la version du barème, la liste Renonciation à la commission et en bas le lien Remboursement anticipé ou exigibilité.](../images/kredietdossier-commissievoorstel-fr.png "La proposition selon le barème, dépliée"){ .volle-breedte }
 
 S'il y a quelque chose à choisir, la ligne se déplie d'elle-même :
 
 - **Choisissez la formule** — la compagnie a plusieurs formules et le produit ne décide pas laquelle. Choisissez celle de ce crédit. **autre formule** permet de choisir à nouveau.
-- **Renonce à la commission** — si la règle a des paliers de réduction de taux, vous choisissez ici combien de commission vous cédez. L'explication montre alors le calcul et la réduction de taux pour le client. Si vous choisissez ensuite une autre formule, la renonce choisie tombe.
+- **Renonciation à la commission** — si la règle a des paliers de réduction de taux, vous choisissez ici combien de commission vous cédez. L'explication montre alors le calcul et la réduction de taux pour le client. Si vous choisissez ensuite une autre formule, la renonciation choisie tombe.
 
 La proposition calcule avec les données **enregistrées** : le montant des contrats (ou le montant octroyé, sinon le montant demandé), la durée, le taux et la date d'acte. Si vous les modifiez, enregistrez d'abord.
 
@@ -289,7 +289,7 @@ Pour une nouvelle ligne, vous choisissez d'abord le **type**. Ce que la fenêtre
 
 Un **prêt** — crédit hypothécaire, prêt à tempérament, vente à tempérament, ouverture de crédit ou leasing — demande l'organisme de crédit, le numéro de contrat, la durée, le montant initial, le solde, le remboursement mensuel, le taux d'intérêt, les dates de début et de fin, la régularité du remboursement (régulier, régularisé ou fiché) et une éventuelle indemnité de remploi.
 
-- **Organisme de crédit** propose vos institutions de crédit, mais vous pouvez aussi y taper un autre nom : un prêt en cours se trouve souvent auprès d'une banque avec laquelle vous ne travaillez pas.
+- **Institution de crédit** propose vos institutions de crédit, mais vous pouvez aussi y taper un autre nom : un prêt en cours se trouve souvent auprès d'une banque avec laquelle vous ne travaillez pas.
 - Cochez **Reprendre** lorsque le nouveau crédit reprend ce prêt.
 
 Pour un **loyer**, une **pension alimentaire** ou une **autre charge**, la fenêtre ne demande que le montant par mois et la période, avec la case **Disparaît après le nouveau crédit** — par exemple le loyer qui s'arrête lorsque votre client emménage dans son nouveau logement.
@@ -559,7 +559,7 @@ Ce que vous pouvez faire ensuite dépend de l'état du schéma :
 
     Pour la même raison, un schéma ne peut plus être supprimé dès qu'un mois a été payé. Si vous voulez malgré tout l'arrêter, utilisez **Arrêter**.
 
-Sous *Courrier*, vous retrouvez l'invitation envoyée à votre client ainsi que l'e-mail concernant les pièces refusées, chacun avec son statut de livraison. Vous pouvez aussi y rédiger un courriel : le destinataire est alors déjà rempli avec le premier demandeur du dossier.
+Sous *Courrier*, vous retrouvez l'invitation envoyée à votre client ainsi que l'e-mail concernant les pièces refusées, chacun avec son statut de livraison. Vous pouvez aussi y rédiger un e-mail : le destinataire est alors déjà rempli avec le premier demandeur du dossier.
 
 Le panneau flotte au-dessus de la fiche et la masque temporairement. Sur un écran large, cliquez l'**épingle** en haut à droite du panneau : la fiche se décale et les deux s'affichent côte à côte. Ce choix est mémorisé.
 
@@ -567,11 +567,11 @@ Le panneau flotte au-dessus de la fiche et la masque temporairement. Sur un écr
 
 Le bouton **Inviter le client**, au-dessus de la liste, envoie à votre client un e-mail contenant un **lien personnel**. Il y voit les pièces que vous demandez et les téléverse — sans mot de passe, sans compte.
 
-Vous choisissez le destinataire parmi les demandeurs du dossier ; leur nom et leur adresse sont indiqués, et vous pouvez aussi saisir une autre adresse. Le courriel provient de votre modèle *Invitation portail client* et est **conservé dans le courrier de ce dossier**, afin que vous puissiez retrouver quand et à qui vous l'avez envoyé.
+Vous choisissez le destinataire parmi les demandeurs du dossier ; leur nom et leur adresse sont indiqués, et vous pouvez aussi saisir une autre adresse. L'e-mail provient de votre modèle *Invitation portail client* et est **conservé dans le courrier de ce dossier**, afin que vous puissiez retrouver quand et à qui vous l'avez envoyé.
 
 Si votre client n'a pas d'adresse e-mail, utilisez **Créer uniquement le lien** : le lien s'affiche et vous le transmettez vous-même, par téléphone par exemple.
 
-Si le courriel ne peut pas partir, par exemple parce que votre bureau n'a pas encore d'[adresse d'envoi](../administration/sender-addresses.md), la fenêtre le dit aussitôt. Aucun lien n'est alors créé.
+Si l'e-mail ne peut pas partir, par exemple parce que votre bureau n'a pas encore d'[adresse d'envoi](../administration/sender-addresses.md), la fenêtre le dit aussitôt. Aucun lien n'est alors créé.
 
 Dans la même fenêtre, **Liens émis** reprend toutes les invitations de ce dossier, avec la date d'envoi, si elles ont été *envoyées par e-mail* ou créées comme *lien uniquement*, et **la dernière fois que le client a ouvert le lien** — ou *pas encore ouvert*. Vous voyez ainsi si votre client a déjà regardé. Cette date change chaque fois qu'il clique sur le lien ; s'il reste connecté et revient plus tard sans cliquer à nouveau, elle ne bouge pas.
 
@@ -620,7 +620,7 @@ aviez déjà supprimée séparément reste dans la Corbeille.
 
 ## Impression
 
-Le bouton **Imprimer l'aperçu** génère un pdf de ce dossier, surmonté de votre propre en-tête. Il reprend, dans cet ordre : les données du dossier, les demandeurs de crédit, leurs revenus, leurs prêts et charges, le bien, la fiche d'investissement, les contrats, les parties et les remarques. Vous pouvez télécharger ce pdf ou l'envoyer directement par courriel. **Envoyer par e-mail** ne figure que pour qui peut envoyer des e-mails.
+Le bouton **Imprimer l'aperçu** génère un pdf de ce dossier, surmonté de votre propre en-tête. Il reprend, dans cet ordre : les données du dossier, les demandeurs de crédit, leurs revenus, leurs prêts et charges, le bien, la fiche d'investissement, les contrats, les parties et les remarques. Vous pouvez télécharger ce pdf ou l'envoyer directement par e-mail. **Envoyer par e-mail** ne figure que pour qui peut envoyer des e-mails.
 
 - L'impression montre ce qui est **enregistré**. Si vous venez de modifier quelque chose, enregistrez-le d'abord.
 - Pour le bien et la fiche d'investissement, seul ce qui est complété apparaît. La fiche d'investissement se termine par l'investissement total, l'apport propre et le crédit demandé.

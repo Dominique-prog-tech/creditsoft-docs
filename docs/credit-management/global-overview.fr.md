@@ -55,11 +55,11 @@ Via **Choisir les colonnes** (l'icône à côté d'Exporter), vous ajoutez neuf 
 
 **Imprimer la liste** génère un pdf des dossiers que vous voyez à cet instant. L'impression suit donc vos filtres : ce que vous avez écarté n'y figure pas. L'en-tête du document indique la sélection utilisée et le nombre de dossiers ; le bas de chaque page reprend la date de génération et la pagination. Ainsi, la personne qui retrouve le pdf plus tard sait de quoi il s'agit.
 
-L'impression n'est pas identique au tableau affiché à l'écran. Elle reprend les demandeurs, l'apporteur, la quotité, le statut, le montant du crédit, les remarques, l'introduction, la présence d'un expert désigné, la date d'effet et la date limite des conditions suspensives.
+L'impression n'est pas identique au tableau affiché à l'écran. Elle reprend les demandeurs, l'apporteur, la quotité, le statut, le montant du crédit, les remarques, l'introduction, la présence d'un expert désigné, la date de l'acte et la date limite des conditions suspensives.
 
 Dès que l'impression est prête, elle s'affiche dans une fenêtre d'aperçu offrant deux possibilités :
 
-- **Envoyer par courriel** — une fenêtre de rédaction s'ouvre avec le pdf déjà en pièce jointe, sur la base de votre modèle général. Vous complétez vous-même les destinataires et adaptez le texte si nécessaire.
+- **Envoyer par e-mail** — une fenêtre de rédaction s'ouvre avec le pdf déjà en pièce jointe, sur la base de votre modèle général. Vous complétez vous-même les destinataires et adaptez le texte si nécessaire.
 - **Télécharger** — vous conservez le pdf sur votre ordinateur.
 
 !!! tip "Le suivi après l'acte a sa propre liste"

@@ -31,7 +31,7 @@ de akte of op de datum *Herbekijken op*. Welke daarvan, stelt uw kantoor in onde
 
 ## Wat u standaard ziet
 
-De lijst opent op de **openstaande** taken. Dat is bewust: dat is wat er nog moet gebeuren. Zet de eerste keuzelijst op *Afgehandeld* om de afgewerkte en geannuleerde te zien, of op *Alle statussen* voor het geheel.
+De lijst opent op de **openstaande** taken. Dat is bewust: dat is wat er nog moet gebeuren. Zet de eerste keuzelijst op *Afgewerkt* om de afgewerkte en geannuleerde te zien, of op *Alle statussen* voor het geheel.
 
 Daarnaast filtert u op **verantwoordelijke** en op **soort** — enkel de taken op dossiers bijvoorbeeld.
 
@@ -42,7 +42,7 @@ Daarnaast filtert u op **verantwoordelijke** en op **soort** — enkel de taken 
 | **Taak** | De titel. Staat er *(zonder titel)*, dan draagt de taak geen naam |
 | **Omschrijving** | De omschrijving, ingekort tot één regel — wijs ze aan voor de volledige tekst. De zoekbalk zoekt er ook in |
 | **Hangt aan** | Het dossier, de relatie of de aanbrenger waar de taak bij hoort. In het venster van de taak opent die naam de fiche |
-| **Tegen** | Wanneer de taak klaar moet zijn |
+| **Vervaldatum** | Wanneer de taak klaar moet zijn |
 | **Status** | Openstaand, bezig, afgewerkt of geannuleerd |
 | **Verantwoordelijke** | Wie ze moet doen |
 

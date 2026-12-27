@@ -8,7 +8,7 @@ pouvez aussi y rédiger immédiatement un nouveau message.
 
 ## Envoyer un message
 
-Cliquez sur **Nouveau courrier**. Dans la fenêtre qui s'ouvre :
+Cliquez sur **Nouvel e-mail**. Dans la fenêtre qui s'ouvre :
 
 - **À** — l'adresse e-mail du destinataire. Obligatoire.
 - **Cc** — qui reçoit une copie. Séparez plusieurs adresses par une virgule ou un point-virgule. Si une adresse
@@ -63,20 +63,20 @@ partis, combien ont été ignorés et, si le serveur de messagerie en a refusé 
     même partis. Laissez la fenêtre ouverte et cliquez un peu plus tard sur **Réessayer**. Qui a déjà reçu l'e-mail n'en
     reçoit pas un second. Entre-temps, le courrier indique *Incertain : pas de réponse du serveur* pour un tel e-mail.
 
-## Ajouter un courrier depuis Outlook
+## Ajouter un e-mail depuis Outlook
 
-Un e-mail que vous avez reçu ou envoyé dans Outlook se conserve sur la fiche avec **Ajouter un courrier**. Il figure
+Un e-mail que vous avez reçu ou envoyé dans Outlook se conserve sur la fiche avec **Ajouter un e-mail**. Il figure
 ensuite dans la liste comme tout autre e-mail : vous pouvez l'ouvrir, y répondre, le transférer et le supprimer.
 
 <!-- Na de proef op een Windows-pc met Outlook (25/11/2026, beslissing 1 in adm-creditsoft/docs/mail-toevoegen-structuuroverzicht.md):
      lukt rechtstreeks slepen uit Outlook naar het venster, dan wordt stap 1 overbodig en past de tekst in de zone mee aan. -->
 1. Enregistrez l'e-mail comme fichier. Dans Outlook, faites-le glisser vers votre bureau ou vers un dossier. Vous
    obtenez un fichier avec l'extension `.msg` ; un autre programme de messagerie donne un `.eml`.
-2. Cliquez sur **Ajouter un courrier**.
+2. Cliquez sur **Ajouter un e-mail**.
 3. Glissez un ou plusieurs fichiers dans la fenêtre, ou cliquez dans la zone pour les choisir. Jusqu'à 20 fichiers
    à la fois, de 25 Mo maximum chacun.
 
-<!-- AFBEELDING: het venster "Ajouter un courrier depuis Outlook" na het neerzetten van vier bestanden, met per bestand de uitkomst;
+<!-- AFBEELDING: het venster "Ajouter un e-mail depuis Outlook" na het neerzetten van vier bestanden, met per bestand de uitkomst;
      tenant_demo, een dossier met Courrier, recht Envoyer un courrier aan. Bestandsnaam journaal-mail-toevoegen-fr.png. -->
 
 La fenêtre indique pour chaque fichier ce qui s'est passé :
@@ -107,7 +107,7 @@ chose de cliquable.
 !!! note "CreditSoft ne récupère pas le courrier entrant"
     CreditSoft enregistre ce qu'il envoie lui-même. Le courrier entrant n'est pas récupéré depuis votre boîte
     aux lettres : il reste où il est. Un e-mail reçu se conserve sur la fiche avec
-    [Ajouter un courrier](#ajouter-un-courrier-depuis-outlook).
+    [Ajouter un e-mail](#ajouter-un-e-mail-depuis-outlook).
 
 ## Ouvrir un message
 
@@ -125,7 +125,7 @@ texte tel qu'il a été envoyé. Cette fenêtre comporte ces boutons :
 
 Certains e-mails figurent dans la liste avec leur expéditeur, leur objet et leur date, alors que l'e-mail lui-même
 est conservé sous forme de fichier dans l'archive de votre bureau. C'est aussi le cas de chaque e-mail que vous
-avez conservé avec **Ajouter un courrier**. Lorsque vous ouvrez un tel e-mail, CreditSoft le récupère dans cette
+avez conservé avec **Ajouter un e-mail**. Lorsque vous ouvrez un tel e-mail, CreditSoft le récupère dans cette
 archive. La fenêtre indique brièvement que l'e-mail est en cours de chargement, puis affiche
 l'expéditeur, les destinataires, la date, le texte et les pièces jointes, comme pour un e-mail dans les
 [Pièces jointes](bijlagen.md#ouvrir-une-piece-jointe). Une pièce jointe d'un tel e-mail se télécharge d'un clic.

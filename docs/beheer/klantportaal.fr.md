@@ -10,7 +10,7 @@ En bas à gauche, cliquez sur **Administration**, puis sur la tuile **Apparence 
 
 ## Vous n'avez rien à remplir
 
-C'est le principe. Chaque champ laissé vide est repris de votre **fiche d'entreprise** : votre nom, votre logo, votre courriel et votre numéro de téléphone. Ce qui n'y figure pas non plus se rabat sur le standard CreditSoft. Votre portail est donc soigné sans le moindre réglage — et tout ce que vous remplissez prend le dessus.
+C'est le principe. Chaque champ laissé vide est repris de votre **fiche d'entreprise** : votre nom, votre logo, votre e-mail et votre numéro de téléphone. Ce qui n'y figure pas non plus se rabat sur le standard CreditSoft. Votre portail est donc soigné sans le moindre réglage — et tout ce que vous remplissez prend le dessus.
 
 ## Ce que vous pouvez adapter
 

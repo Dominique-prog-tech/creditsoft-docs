@@ -50,7 +50,7 @@ Pour envoyer depuis votre propre domaine, **adressez-en la demande à votre pers
 
 ## Bloquer les e-mails sortants
 
-L'interrupteur **Bloquer les courriels sortants pour cet environnement** retient tous les e-mails sortants. Utilisez-le sur les environnements de **démonstration et de formation** : rien ne peut alors partir par erreur vers un destinataire réel. Toute tentative d'envoi affiche un message clair et l'e-mail n'est pas envoyé.
+L'interrupteur **Bloquer les e-mails sortants pour cet environnement** retient tous les e-mails sortants. Utilisez-le sur les environnements de **démonstration et de formation** : rien ne peut alors partir par erreur vers un destinataire réel. Toute tentative d'envoi affiche un message clair et l'e-mail n'est pas envoyé.
 
 Sur votre propre environnement de travail, laissez cet interrupteur désactivé.
 

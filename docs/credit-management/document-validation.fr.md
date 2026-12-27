@@ -45,17 +45,17 @@ Pour traiter plusieurs pièces à la fois — un client qui a envoyé six fichie
 
 ## Avertir le client
 
-Lors du refus, l'option **Avertir le client par e-mail** est activée par défaut. Un courriel part alors avec les pièces refusées, votre motif et un **nouveau lien** vers son portail.
+Lors du refus, l'option **Avertir le client par e-mail** est activée par défaut. Un e-mail part alors avec les pièces refusées, votre motif et un **nouveau lien** vers son portail.
 
 Ce lien est volontairement nouveau : la clé d'origine n'est conservée nulle part, elle ne peut donc pas être récupérée. Votre client dispose ainsi toujours d'un chemin de retour qui fonctionne.
 
-Le texte de ce courriel provient du modèle d'e-mail **Documents non valides**. Vous pouvez l'adapter vous-même dans les modèles d'e-mail — les endroits où votre client lit son nom, le numéro de dossier, les pièces refusées et le lien vers le portail sont des champs de fusion remplis automatiquement.
+Le texte de cet e-mail provient du modèle d'e-mail **Documents non valides**. Vous pouvez l'adapter vous-même dans les modèles d'e-mail — les endroits où votre client lit son nom, le numéro de dossier, les pièces refusées et le lien vers le portail sont des champs de fusion remplis automatiquement.
 
-Si vous refusez des pièces de **plusieurs dossiers ou relations** en même temps, l'avertissement ne peut pas être activé — la case est décochée et le reste. Ces pièces appartiennent à des clients différents, et un seul courriel pour plusieurs clients n'existe pas. Avertissez-les séparément depuis leur propre dossier ou relation.
+Si vous refusez des pièces de **plusieurs dossiers ou relations** en même temps, l'avertissement ne peut pas être activé — la case est décochée et le reste. Ces pièces appartiennent à des clients différents, et un seul e-mail pour plusieurs clients n'existe pas. Avertissez-les séparément depuis leur propre dossier ou relation.
 
-Pour une pièce sur une **relation**, le courriel part à l'adresse de cette relation, avec un nouveau lien vers son portail.
+Pour une pièce sur une **relation**, l'e-mail part à l'adresse de cette relation, avec un nouveau lien vers son portail.
 
-!!! warning "Si le courriel ne part pas"
+!!! warning "Si l'e-mail ne part pas"
     Si l'envoi échoue — une panne du serveur de messagerie, par exemple — un bandeau apparaît en haut : *les pièces ont été refusées, mais le client n'a pas été averti*. Le refus lui-même a bien eu lieu. Vous ne devez pas le recommencer ; seul l'avertissement reste à faire.
 
 ## Une pièce d'un apporteur
@@ -68,7 +68,7 @@ Si vous refusez une pièce transmise par un apporteur, ce refus est **réservé 
 - le client ne voit **aucun motif** dans son portail : pour lui, la pièce est simplement encore *demandée* ;
 - l'apporteur voit *Refusé* dans son application, avec votre motif, et peut envoyer immédiatement autre chose.
 
-Si vous refusez plusieurs pièces en même temps, dont certaines viennent d'un apporteur, seules les pièces du client lui-même figurent dans le courriel.
+Si vous refusez plusieurs pièces en même temps, dont certaines viennent d'un apporteur, seules les pièces du client lui-même figurent dans l'e-mail.
 
 ## Une pièce sans fichier
 

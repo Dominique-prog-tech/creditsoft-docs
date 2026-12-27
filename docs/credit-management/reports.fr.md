@@ -1,6 +1,6 @@
 # Rapports
 
-Neuf rapports fixes sur vos dossiers de crédit : combien de dossiers par statut, ce qui a été réalisé, par prêteur, par apporteur ou par responsable commercial. Vous choisissez un rapport, indiquez une période, et obtenez un pdf que vous pouvez **télécharger** ou **envoyer directement par courriel**.
+Neuf rapports fixes sur vos dossiers de crédit : combien de dossiers par statut, ce qui a été réalisé, par prêteur, par apporteur ou par responsable commercial. Vous choisissez un rapport, indiquez une période, et obtenez un pdf que vous pouvez **télécharger** ou **envoyer directement par e-mail**.
 
 ## Ouvrir l'écran
 
@@ -20,7 +20,7 @@ La période va par défaut du **1er janvier de cette année à aujourd'hui**. Le
 
 Cliquez sur **Imprimer**. Le rapport s'affiche dans une fenêtre d'aperçu avec deux possibilités :
 
-- **Envoyer par courriel** — une fenêtre de courriel s'ouvre avec le pdf déjà en pièce jointe. Vous complétez vous-même les destinataires.
+- **Envoyer par e-mail** — une fenêtre d'e-mail s'ouvre avec le pdf déjà en pièce jointe. Vous complétez vous-même les destinataires.
 - **Télécharger** — vous enregistrez le pdf sur votre ordinateur. Le fichier porte le nom du rapport dans votre propre langue.
 
 ![Le rapport Statut par période sur la date d'acte en pdf : en haut l'en-tête du bureau, en dessous le titre et la période, un diagramme circulaire de la répartition par statut et un tableau indiquant par statut le nombre, le montant du crédit et la commission, avec les totaux en dessous.](../images/rapporten-voorbeeld-fr.png "Chaque rapport porte votre propre en-tête"){ .volle-breedte }
