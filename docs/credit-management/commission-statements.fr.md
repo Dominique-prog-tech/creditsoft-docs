@@ -85,6 +85,9 @@ Si rien ne s'ajoute la période suivante, le solde avance d'une période, sans b
 
 L'onglet **Séries de bordereaux** reprend chaque série avec sa période, le nombre de bordereaux, le total, et combien sont déjà envoyés et payés. Ouvrez une série : vous voyez tous ses bordereaux avec le montant, l'adresse e-mail et le numéro de compte de l'apporteur. En bas se trouvent quatre boutons.
 
+!!! warning "Une série de plus de trois mois"
+    S'il reste quelque chose en attente dans une telle série, CreditSoft vous demande, pour **Tout envoyer** et pour **Fichier de paiement**, de vérifier d'abord auprès de votre banque si elle a déjà été payée. Cela concerne surtout les séries antérieures à CreditSoft : elles sont en attente, même si vous les avez déjà payées. Si elle est payée, choisissez **Tout marquer payé** et ne créez pas de fichier de paiement.
+
 ### Tout imprimer
 
 Réunit tous les bordereaux dans un seul pdf, triés par nom. Chaque bordereau commence sur une nouvelle page et garde sa propre numérotation, afin que vous puissiez les envoyer séparément.

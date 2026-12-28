@@ -85,6 +85,9 @@ Komt er de volgende periode niets bij, dan schuift het saldo één periode verde
 
 Op het tabblad **Afrekenrondes** staat elke ronde met haar periode, het aantal borderellen, het totaal, en hoeveel er al gemaild en betaald zijn. Open een ronde: u ziet al haar borderellen met het bedrag, het e-mailadres en het rekeningnummer van de aanbrenger. Onderaan staan vier knoppen.
 
+!!! warning "Een ronde van meer dan drie maanden oud"
+    Staat er in zo'n ronde nog iets open, dan vraagt CreditSoft bij **Alles mailen** en bij **Betaalbestand** om eerst bij uw bank na te kijken of ze al betaald is. Dat gebeurt vooral bij rondes van vóór CreditSoft: die staan op openstaand, ook als u ze al betaalde. Is ze betaald, kies dan **Alles betaald** en maak geen betaalbestand.
+
 ### Samen afdrukken
 
 Zet alle borderellen in één pdf, op naam gesorteerd. Elk borderel begint op een nieuw blad en houdt zijn eigen paginanummers, zodat u ze afzonderlijk kunt versturen.
