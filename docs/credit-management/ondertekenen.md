@@ -58,7 +58,7 @@ voor die dag, op het dossier of de relatie. Ze telt mee bij wat u vandaag te doe
 Bij een verzoek dat wacht, staan bij elke ondertekenaar twee knoppen:
 
 - **Link kopiëren**: de persoonlijke link, om hem zelf door te geven. Geef hem enkel aan die ondertekenaar.
-- **Opnieuw mailen**: dezelfde mail nog eens.
+- **Opnieuw mailen**: dezelfde mail nog eens, naar het adres dat nu op de fiche van de klant staat.
 
 Staat er *(mail niet vertrokken)* naast een naam, dan kreeg die persoon geen mail. Kopieer dan de link.
 

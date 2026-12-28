@@ -61,7 +61,7 @@ Si tout le monde signe, ou si quelqu'un refuse de signer, la personne qui a envo
 Pour une demande en attente, deux boutons figurent à côté de chaque signataire :
 
 - **Copier le lien** : le lien personnel, pour le transmettre vous-même. Ne le donnez qu'à ce signataire.
-- **Renvoyer l'e-mail** : le même e-mail, une nouvelle fois.
+- **Renvoyer l'e-mail** : le même e-mail, une nouvelle fois, à l'adresse qui figure maintenant sur la fiche du client.
 
 Si *(e-mail non parti)* figure à côté d'un nom, cette personne n'a pas reçu d'e-mail. Copiez alors le lien.
 
