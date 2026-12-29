@@ -8,7 +8,7 @@ Klik in de zijbalk op **Verzekeraars**.
 
 ## De lijst
 
-![Het scherm Verzekeraars in CreditSoft: een lijst van verzekeringsmaatschappijen met kolommen voor naam, gemeente, telefoon, e-mail en website, met bovenaan de knoppen Nieuw en Exporteren en een zoekveld.](../images/verzekeraars-lijst.png "Overzicht van de verzekeraars voor de schuldsaldoverzekering")
+![Het scherm Verzekeraars in CreditSoft: een lijst van verzekeringsmaatschappijen met kolommen voor naam, gemeente, telefoon, e-mail en website, met bovenaan de knoppen Nieuwe verzekeraar en Exporteren en een zoekveld.](../images/verzekeraars-lijst.png "Overzicht van de verzekeraars voor de schuldsaldoverzekering")
 
 De tabel toont per verzekeraar: **naam**, **gemeente**, **telefoon**, **e-mail** en **website**.
 

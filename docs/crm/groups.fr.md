@@ -6,7 +6,7 @@ Les groupes sont un **classement libre de vos apporteurs** — par région, par 
 
 Dans la barre latérale, cliquez sur **CRM**, puis sur **Groupes**.
 
-![La liste des groupes : une seule colonne avec le nom de chaque groupe, et en haut le bouton Nouveau, le champ de recherche et Exporter.](../images/groepen-lijst-fr.png "Les groupes que vous créez vous-même"){ .volle-breedte }
+![La liste des groupes : une seule colonne avec le nom de chaque groupe, et en haut le bouton Nouveau groupe, le champ de recherche et Exporter.](../images/groepen-lijst-fr.png "Les groupes que vous créez vous-même"){ .volle-breedte }
 
 ## La liste
 

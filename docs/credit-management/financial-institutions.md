@@ -8,7 +8,7 @@ Klik in de zijbalk op **Kredietinstellingen**.
 
 ## De lijst
 
-![Het scherm Kredietinstellingen in CreditSoft: een lijst van banken en kredietverstrekkers met kolommen voor naam, gemeente, telefoon, e-mail en website, met bovenaan de knoppen Nieuw en Exporteren en een zoekveld.](../images/kredietinstellingen-lijst.png "Overzicht van de kredietinstellingen waarmee het kantoor samenwerkt")
+![Het scherm Kredietinstellingen in CreditSoft: een lijst van banken en kredietverstrekkers met kolommen voor naam, gemeente, telefoon, e-mail en website, met bovenaan de knoppen Nieuwe instelling en Exporteren en een zoekveld.](../images/kredietinstellingen-lijst.png "Overzicht van de kredietinstellingen waarmee het kantoor samenwerkt")
 
 De tabel toont per instelling: **naam**, **gemeente**, **telefoon**, **e-mail** en **website**.
 

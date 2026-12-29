@@ -10,7 +10,7 @@ Op het scherm [Facturen](facturen.md) staat de knop **Creditnota's koppelen**, m
 
 ## De voorstellen
 
-![Het scherm Creditnota's koppelen met één voorstel: links de creditnota met haar nummer, datum en omschrijving, rechts de factuur met haar nummer en factuurdatum, de klant en het bedrag, en de knoppen Bevestigen en Niet koppelen; bovenaan de knop Alles bevestigen.](../images/creditnotas-koppelen.png "Een creditnota en de factuur die ze rechtzet"){ .volle-breedte }
+![Het scherm Creditnota's koppelen met één voorstel: de creditnota met haar nummer, datum en omschrijving, de factuur als link, de klant en het bedrag, en rechts de knop Bevestigen met drie puntjes ernaast voor Niet koppelen; bovenaan de knop Alles bevestigen.](../images/creditnotas-koppelen.png "Een creditnota en de factuur die ze rechtzet"){ .volle-breedte }
 
 Per creditnota staat hier de factuur die er **eenduidig** bij past: dezelfde klant, hetzelfde bedrag, onbetaald en ouder dan de creditnota. De omschrijving van de creditnota staat erbij — vaak noemt die zelf de factuur, zodat u het voorstel kan nakijken.
 

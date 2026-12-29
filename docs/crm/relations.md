@@ -111,7 +111,7 @@ terugkeerknop naar de lijst, met daarnaast de soort en de naam. Een kleine grijz
 laatst gewijzigd werd en door wie, zoals in het [logboek](../journaal/logboek.md). Een fiche die sinds de overzet naar
 CreditSoft niet meer gewijzigd werd, toont die regel niet.
 
-![De fiche van particulier Alain Adriaenssens over de volle pagina: het tabblad Algemeen met type, naam, voornaam, telefoon, gsm, documenttaal en het hoofdadres links, en rechts het interne nummer, de aanspreking, e-mail en website, daaronder het brede blok Opmerkingen en een balk met de knoppen Bewaren, Annuleren en Verwijderen.](../images/relaties-fiche.png "De volledige fiche van een relatie, met de algemene gegevens en de opmerkingen"){ .volle-breedte }
+![De fiche van particulier Alain Adriaenssens over de volle pagina: het tabblad Algemeen met links type, aanspreking, naam, voornaam, telefoon, gsm en documenttaal, rechts het interne nummer, e-mail en website, daaronder het begin van het hoofdadres, en onderaan een balk met de knoppen Bewaren, Nieuw kredietdossier, Alle gegevens downloaden, Annuleren en Verwijderen.](../images/relaties-fiche.png "De volledige fiche van een relatie, met de algemene gegevens en de opmerkingen"){ .volle-breedte }
 
 De gegevens van de relatie staan op **twee tabbladen**, met daarnaast *Kredietdossiers*, *Facturen* en het
 tabblad [Journaal](../journaal/overzicht.md). Elk van de twee sluit af met een blok **Opmerkingen** — het is telkens
@@ -275,7 +275,7 @@ voordat er sprake is van een kredietaanvraag.
 In de titel staan twee getallen. *Gevraagd (2/5)* betekent twee gevalideerd van de vijf die u
 vraagt.
 
-![Het tabblad Gevraagd op de fiche van Alain Adriaenssens: bovenaan de knoppen Document toevoegen, Klant uitnodigen en Bekijken als klant, daaronder een tabel met de kolommen Document, Status en Reden, met één regel — Laatste 3 loonfiches met de status Ontvangen.](../images/relaties-gevraagde-documenten.png "De stukken die u van deze relatie verwacht, met hun status"){ .volle-breedte }
+![Het tabblad Gevraagd op de fiche van Alain Adriaenssens: bovenaan de knoppen Document toevoegen, Klant uitnodigen en Bekijken als klant, daaronder een tabel met de kolommen Document, Status en Reden, met drie regels: één In orde, één Ontvangen en één Gevraagd.](../images/relaties-gevraagde-documenten.png "De stukken die u van deze relatie verwacht, met hun status"){ .volle-breedte }
 
 - **Document toevoegen** — kies een documenttype uit de lijst en het komt op de checklist. De lijst is
   gegroepeerd per **categorie**, met de naam van de categorie als kop erboven. Dat is nodig omdat

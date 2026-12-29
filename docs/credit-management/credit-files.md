@@ -592,7 +592,7 @@ Ontbreken er nog stukken, dan krijgt uw klant vanzelf een **herinnering per mail
 
 Boven de lijst ziet u waar het dossier staat: wanneer de volgende herinnering vertrekt, en hoeveel er al verstuurd zijn. Een dossier krijgt er hoogstens drie. Ze stoppen vanzelf zodra er niets meer ontbreekt of het dossier afgesloten is.
 
-![Het tabblad Gevraagd van een kredietdossier, met bovenaan de regel Herinneringen: de volgende (2 van 3) op 02/09, 1 van 3 verstuurd, met de knoppen Nu herinneren en Geen herinneringen meer, en daaronder de lijst van gevraagde stukken.](../images/kredietdossier-herinnering.png "De stand van de herinneringen voor dit dossier")
+![Het tabblad Gevraagd van een kredietdossier, met bovenaan de regel Herinneringen: geen, want het dossier loopt niet meer, met 1 van 3 verstuurd en de laatste op 26/08, met de knoppen Nu herinneren en Geen herinneringen meer, en daaronder de lijst van gevraagde stukken.](../images/kredietdossier-herinnering.png "De stand van de herinneringen voor dit dossier")
 
 - **Nu herinneren** stuurt er meteen een. De volgende automatische herinnering telt dan vanaf vandaag.
 - **Geen herinneringen meer** stopt ze voor dit dossier. Met **Hervatten** zet u ze weer aan; wat al verstuurd is, blijft meetellen.

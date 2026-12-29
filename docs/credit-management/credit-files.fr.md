@@ -595,7 +595,7 @@ S'il manque encore des pièces, votre client reçoit automatiquement un **rappel
 
 Au-dessus de la liste, vous voyez où en est le dossier : quand part le prochain rappel, et combien ont déjà été envoyés. Un dossier en reçoit au maximum trois. Ils s'arrêtent d'eux-mêmes dès qu'il ne manque plus rien ou que le dossier est clôturé.
 
-![L'onglet Demandés d'un dossier de crédit, avec en haut la ligne Rappels : le prochain (2 sur 3) le 02/09, 1 sur 3 envoyé, avec les boutons Rappeler maintenant et Plus de rappels, et en dessous la liste des pièces demandées.](../images/kredietdossier-herinnering-fr.png "L'état des rappels pour ce dossier")
+![L'onglet Demandés d'un dossier de crédit, avec en haut la ligne Rappels : aucun, car le dossier n'est plus en cours, avec 1 sur 3 envoyé et le dernier le 26/08, avec les boutons Rappeler maintenant et Plus de rappels, et en dessous la liste des pièces demandées.](../images/kredietdossier-herinnering-fr.png "L'état des rappels pour ce dossier")
 
 - **Rappeler maintenant** en envoie un tout de suite. Le prochain rappel automatique compte alors à partir d'aujourd'hui.
 - **Plus de rappels** les arrête pour ce dossier. Avec **Reprendre**, vous les réactivez ; ce qui a déjà été envoyé continue de compter.
