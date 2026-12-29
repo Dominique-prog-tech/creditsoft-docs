@@ -46,8 +46,8 @@ iets bijkwam. Met **Vernieuwen** doet u het zelf.
 
 ### Oudere gegevens { #oudere-gegevens }
 
-Wijzigt u het dossier nadat u het doorstuurde, dan vertrekken de nieuwe gegevens vanzelf: bij het openen van het tabblad, en elke
-ochtend. Een simulatie van vóór die wijziging blijft staan, met **oudere gegevens** erbij. Ze rekende op wat er toen in het dossier
+Wijzigt u het dossier nadat u het doorstuurde, dan vertrekken de nieuwe gegevens vanzelf: bij het openen van het tabblad, bij het
+bewaren als het tabblad openstaat, en elke ochtend. Een simulatie van vóór die wijziging blijft staan, met **oudere gegevens** erbij. Ze rekende op wat er toen in het dossier
 stond. Simuleer opnieuw om op de huidige gegevens te rekenen.
 
 ## De rente overnemen { #rente }
@@ -70,6 +70,10 @@ aanbrenger, dan opent hij het dossier in uw portaal.
 
 - **CrediMatch antwoordt nu niet**: u ziet de simulaties die CreditSoft al had. Probeer het later opnieuw met *Vernieuwen*.
 - **CrediMatch staat nog niet open voor uw kantoor**: neem contact op met ADM-Concept.
+- **Het dossier is gewijzigd, maar het kon niet naar CrediMatch**: bij elke simulatie staat dan *oudere gegevens*. Klik op *Simuleren in
+  CrediMatch* om te zien wat u moet verbeteren.
+- **De simulaties ophalen is niet gelukt**: u ziet de simulaties die CreditSoft al had. Klik later opnieuw op *Vernieuwen*.
+- **Uw kantoor staat op alleen-lezen**: u ziet de simulaties die er al stonden, met de reden erbij. CreditSoft haalt dan niets op.
 - **Het dossier staat bij CrediMatch in de prullenbak**: zet het daar eerst terug.
 - **Het dossier is in CrediMatch definitief gewist**: de simulaties verdwijnen ook in CreditSoft, en u kunt op dit dossier niet meer
   simuleren. Het kredietdossier zelf blijft in CreditSoft staan.
