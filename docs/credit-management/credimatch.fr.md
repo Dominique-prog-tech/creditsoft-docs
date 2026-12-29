@@ -46,8 +46,8 @@ signale une nouveauté. Avec **Actualiser**, vous le faites vous-même.
 
 ### Données antérieures { #oudere-gegevens }
 
-Si vous modifiez le dossier après l'avoir envoyé, les nouvelles données partent automatiquement : à l'ouverture de l'onglet, et chaque
-matin. Une simulation antérieure à cette modification reste visible, avec la mention **données antérieures**. Elle a calculé avec ce que
+Si vous modifiez le dossier après l'avoir envoyé, les nouvelles données partent automatiquement : à l'ouverture de l'onglet, à
+l'enregistrement si l'onglet est ouvert, et chaque matin. Une simulation antérieure à cette modification reste visible, avec la mention **données antérieures**. Elle a calculé avec ce que
 le dossier contenait à ce moment-là. Simulez à nouveau pour calculer avec les données actuelles.
 
 ## Reprendre le taux { #rente }
@@ -70,6 +70,11 @@ travaillez comme apporteur, il ouvre le dossier dans votre portail.
 
 - **CrediMatch ne répond pas pour le moment** : vous voyez les simulations que CreditSoft avait déjà. Réessayez plus tard avec *Actualiser*.
 - **CrediMatch n'est pas encore ouvert pour votre bureau** : contactez ADM-Concept.
+- **Le dossier a été modifié, mais il n'a pas pu être envoyé à CrediMatch** : chaque simulation porte alors la mention *données
+  antérieures*. Cliquez sur *Simuler dans CrediMatch* pour voir ce que vous devez corriger.
+- **La récupération des simulations a échoué** : vous voyez les simulations que CreditSoft avait déjà. Cliquez plus tard à nouveau sur
+  *Actualiser*.
+- **Votre bureau est en lecture seule** : vous voyez les simulations déjà présentes, avec la raison. CreditSoft ne récupère alors rien.
 - **Le dossier se trouve dans la corbeille de CrediMatch** : restaurez-le d'abord là-bas.
 - **Le dossier a été effacé définitivement dans CrediMatch** : les simulations disparaissent aussi dans CreditSoft, et vous ne pouvez plus
   simuler sur ce dossier. Le dossier de crédit lui-même reste dans CreditSoft.

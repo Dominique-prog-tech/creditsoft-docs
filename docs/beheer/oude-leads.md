@@ -30,13 +30,17 @@ CreditSoft neemt de jongste datum van alles wat hieronder links staat.
 | Een afgewerkte taak | Iemand die de leadfiche opent of wijzigt |
 | Een afspraak | Een verwijderde afspraak |
 
+Heeft dezelfde persoon meer dan één lead, dan telt contact met de ene ook voor de andere. CreditSoft herkent de persoon aan het
+e-mailadres of het telefoonnummer. Kwam iemand na een verloren lead terug met een nieuwe vraag, dan staat ook die oude lead dus
+niet op de lijst.
+
 ## Wat u in de lijst ziet
 
 - **Laatste contact**: de datum volgens de tabel hierboven. De oudste staan bovenaan.
 - **Wat u bewaart**: hoeveel gesprekken, notities, mails, taken, afspraken en bijlagen er aan de lead hangen, ook die in de
   prullenbak.
-- **Loopt nog**: er hangt nog iets aan de lead, zoals een open taak, een komende afspraak of een afspraak die online geboekt
-  werd.
+- **Loopt nog**: er hangt nog iets aan de lead, zoals een open taak, een komende afspraak, een afspraak die online geboekt
+  werd, een afspraak die ook bij een aanbrenger hoort, of de maandelijkse opvolging.
 
 Een lead in de **prullenbak** staat ook in de lijst, want zijn gegevens zijn er nog. Zijn fiche kunt u niet openen.
 

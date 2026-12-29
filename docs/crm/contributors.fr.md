@@ -45,7 +45,8 @@ saisissez vous-même une description au lieu de choisir un dossier, et l'apporte
 Pour un bureau qui règle lui-même ses apporteurs, vous voyez aussi en dessous **Indemnités libres payées par ce bureau** :
 une indemnité mensuelle ou une prime que le bureau a accordée dans le portail à l'un de ses apporteurs, avec le nom de
 celui-ci. Vous pouvez les consulter et les retrouver dans l'export, mais pas les modifier. Elles figurent sur le bordereau
-de ce bureau, pas sur le vôtre.
+de ce bureau, pas sur le vôtre. Si le bureau ne règle plus lui-même, ou si l'apporteur n'en dépend plus, le bureau ne peut
+plus arrêter l'indemnité. Le bouton **Arrêter** apparaît alors pour vous à côté de cette indemnité.
 
 Lorsque vous ouvrez la fiche, les schémas de commission libres et la perspective y ont leur propre
 **onglet**, et le reste figure sous l'onglet **Journal** — vous ne devez donc pas revenir à la liste pour les

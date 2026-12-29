@@ -46,6 +46,8 @@ fiche staat.
 Bij een kantoor dat zelf afrekent met zijn aanbrengers staat eronder ook **Losse vergoedingen die dit kantoor zelf betaalt**:
 een maandvergoeding of premie die het kantoor in het portaal aan een van zijn aanbrengers gaf, met diens naam. U leest ze
 mee en vindt ze ook in de export, maar u kunt ze niet wijzigen. Ze komen op het borderel van dat kantoor, niet op het uwe.
+Rekent het kantoor niet langer zelf af, of hoort de aanbrenger er niet meer bij, dan kan het kantoor de vergoeding niet meer
+stopzetten. Bij die vergoeding staat dan voor u de knop **Stopzetten**.
 
 Opent u de fiche, dan staan de vrije commissieschema's en het vooruitzicht er als eigen **tabblad**, en
 de rest onder het tabblad **Journaal** — u hoeft dus niet terug naar de lijst om ze te raadplegen. Lade en
