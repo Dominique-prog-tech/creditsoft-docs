@@ -31,13 +31,17 @@ CreditSoft prend la date la plus récente de tout ce qui figure dans la colonne 
 | Une tâche terminée | Quelqu'un qui ouvre ou modifie la fiche du lead |
 | Un rendez-vous | Un rendez-vous supprimé |
 
+Si une même personne a plusieurs leads, un contact pour l'un compte aussi pour les autres. CreditSoft reconnaît la personne à son
+adresse e-mail ou à son numéro de téléphone. Si quelqu'un revient avec une nouvelle demande après un lead perdu, cet ancien lead ne
+figure donc pas non plus dans la liste.
+
 ## Ce que montre la liste
 
 - **Dernier contact** : la date selon le tableau ci-dessus. Les plus anciens figurent en haut.
 - **Ce que vous conservez** : le nombre d'appels, de notes, d'e-mails, de tâches, de rendez-vous et de pièces jointes liés au lead,
   y compris ceux de la corbeille.
-- **Encore en cours** : quelque chose est encore lié au lead, comme une tâche ouverte, un rendez-vous à venir ou un rendez-vous
-  réservé en ligne.
+- **Encore en cours** : quelque chose est encore lié au lead, comme une tâche ouverte, un rendez-vous à venir, un rendez-vous
+  réservé en ligne, un rendez-vous lié aussi à un apporteur, ou le suivi mensuel.
 
 Un lead dans la **corbeille** figure aussi dans la liste, car ses données existent encore. Vous ne pouvez pas ouvrir sa fiche.
 
