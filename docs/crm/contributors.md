@@ -285,4 +285,6 @@ Ontbreekt er iets, zoals de naam of de documenttaal, of klopt een gegeven niet, 
 
 **Verwijderen** vraagt eerst bevestiging, met de naam van de aanbrenger erbij. De fiche verhuist dan naar de prullenbak, waar u ze desnoods terughaalt.
 
+Betaalt een kantoor zijn makelaars zelf en staat daar nog commissie van open, dan zegt de vraag hoeveel. Zonder dat kantoor rekent niemand die lijnen nog af: laat ze dus eerst afrekenen of stopzetten.
+
 Heeft de aanbrenger een [online boekingspagina](online-afspraken.md), dan gaat die mee dicht: klanten kunnen er niet meer boeken. De vraag zegt dat vooraf, met het aantal afspraken dat nog komt; die blijven in uw agenda staan. Kan CreditSoft de pagina op dat moment niet sluiten, dan wordt de aanbrenger niet verwijderd en leest u dat. Probeer het dan na enkele minuten opnieuw.

@@ -21,6 +21,8 @@ Eindigt een krediet vroeger dan gepland — de klant betaalt het vervroegd terug
 
 Elk schema geeft terug **naar wat het ontving**: het kantoor en het hoofdkantoor elk hun deel. Een schema dat een kantoor zelf aan zijn medewerkers betaalt, telt niet mee; dat regelt het kantoor zelf.
 
+Kreeg het schema intussen een andere aanbrenger, dan geeft terug **wie het geld ontving**, niet wie er nu op staat. Ontvingen er twee, dan ziet u er twee, elk met zijn deel.
+
 ## Verwerken
 
 Klik op de knop in de kolom *Toestand*. U ziet eerst wat er gebeurt; bevestigt u, dan gebeurt het in één keer:

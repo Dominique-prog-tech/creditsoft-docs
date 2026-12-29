@@ -57,6 +57,8 @@ In de tabel staat bij elke doorgave die nog loopt **Wijzigen** en **Stopzetten**
 Heeft de backoffice een doorgave anders ingesteld, bijvoorbeeld met vaste betalingsdata, dan wijzigt de backoffice ze;
 stopzetten kunt u wel.
 
+Ontvangt u zelf geen commissie meer op een dossier, dan kunt u er niets nieuws doorgeven. Het tabblad blijft staan zolang er een doorgave van u loopt, zodat u ze kunt stopzetten.
+
 ## Afrekenen
 
 Klik in het portaal bovenaan op **Afrekeningen**. Dat onderdeel verschijnt zodra u iets hebt doorgegeven.

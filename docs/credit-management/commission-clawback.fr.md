@@ -21,6 +21,8 @@ Quand un crédit se termine plus tôt que prévu — le client le rembourse anti
 
 Chaque schéma rembourse **selon ce qu'il a reçu** : le bureau et le bureau principal chacun leur part. Un schéma qu'un bureau paie lui-même à ses collaborateurs ne compte pas ; c'est le bureau qui s'en charge.
 
+Si le schéma a entre-temps changé d'apporteur, c'est **celui qui a reçu l'argent** qui rembourse, et non celui qui y figure aujourd'hui. S'ils sont deux à l'avoir reçu, vous en voyez deux, chacun avec sa part.
+
 ## Traiter
 
 Cliquez sur le bouton de la colonne *État*. Vous voyez d'abord ce qui va se passer ; si vous confirmez, tout se fait en une fois :

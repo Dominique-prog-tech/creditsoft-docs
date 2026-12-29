@@ -288,4 +288,6 @@ S'il manque quelque chose, comme le nom ou la langue des documents, ou si une do
 
 **Supprimer** demande d'abord confirmation, en rappelant le nom de l'apporteur. La fiche part alors à la corbeille, où vous pouvez au besoin la récupérer.
 
+Si un bureau paie lui-même ses courtiers et que des commissions restent ouvertes, la question indique le montant. Sans ce bureau, plus personne ne décompte ces lignes : faites-les d'abord décompter ou arrêter.
+
 Si l'apporteur a une [page de réservation en ligne](online-afspraken.md), elle est fermée en même temps : les clients ne peuvent plus y réserver. La question l'annonce, avec le nombre de rendez-vous à venir ; ceux-ci restent dans votre agenda. Si CreditSoft ne peut pas fermer la page à ce moment, l'apporteur n'est pas supprimé et l'écran vous le dit. Réessayez alors après quelques minutes.

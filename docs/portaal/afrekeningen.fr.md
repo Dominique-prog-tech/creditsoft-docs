@@ -61,6 +61,8 @@ Dans le tableau, chaque reversement en cours porte **Modifier** et **Arrêter**.
 Si le backoffice a configuré un reversement autrement, par exemple avec des dates de paiement fixes, c'est lui qui le
 modifie ; vous pouvez toutefois l'arrêter.
 
+Si vous ne percevez plus vous-même de commission sur un dossier, vous ne pouvez plus rien y reverser. L'onglet reste affiché tant que l'un de vos reversements est en cours, afin que vous puissiez l'arrêter.
+
 
 ## Décompter
 
