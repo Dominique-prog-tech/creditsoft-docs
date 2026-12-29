@@ -49,3 +49,5 @@ bordereaux concernent le même mois, ils figurent tous, chacun avec son numéro.
     Si l'un de ces bureaux reverse lui-même une commission à un autre bureau sous votre responsabilité, ce montant n'est pas
     compté une seconde fois : il figure déjà dans la commission du premier bureau. Sous le total, vous lisez alors de quel
     montant il s'agit.
+
+    Si un courtier vient d'un autre bureau, vous ne voyez pas ce que ce bureau précédent lui a payé. Lui-même le voit toujours.

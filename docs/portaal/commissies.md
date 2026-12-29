@@ -47,3 +47,5 @@ in dezelfde maand, dan staan ze er alle, elk met hun nummer.
 
     Geeft een van die kantoren zelf commissie door aan een ander kantoor onder u, dan telt dat bedrag niet nog eens mee: het
     zit al in de commissie van het eerste kantoor. Onder het totaal leest u dan om welk bedrag het gaat.
+
+    Komt een makelaar van een ander kantoor naar u, dan ziet u niet wat dat vorige kantoor hem betaalde. Hij ziet het zelf wel nog.

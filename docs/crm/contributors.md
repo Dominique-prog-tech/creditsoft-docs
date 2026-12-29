@@ -230,6 +230,7 @@ Per aanbrenger bepaalt u of hij het commissie-tabblad en het documenten-tabblad 
 
 !!! warning "Een aanbrenger ziet enkel zijn eigen gegevens"
     Het portaal is afgeschermd per aanbrenger. Een kantoor ziet de dossiers van zijn eigen medewerkers, maar nooit die van een ander kantoor.
+    Hangt u een makelaar onder een ander kantoor, dan volgen zijn dossiers hem. Wat zijn vorige kantoor hem betaalde, ziet het nieuwe kantoor niet.
 
 ## Het portaal bekijken als de aanbrenger
 

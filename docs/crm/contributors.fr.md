@@ -231,6 +231,7 @@ Vous déterminez par apporteur s'il voit l'onglet des commissions et celui des d
 
 !!! warning "Un apporteur ne voit que ses propres données"
     Le portail est cloisonné par apporteur. Un bureau voit les dossiers de ses propres collaborateurs, mais jamais ceux d'un autre bureau.
+    Si vous rattachez un courtier à un autre bureau, ses dossiers le suivent. Le nouveau bureau ne voit pas ce que le bureau précédent lui a payé.
 
 ## Voir le portail comme l'apporteur
 
