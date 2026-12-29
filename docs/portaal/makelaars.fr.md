@@ -18,7 +18,7 @@ Par courtier, vous voyez le **nom**, le **numéro**, le **numéro d'entreprise**
 Double-cliquez une ligne pour ouvrir la fiche. Avec **Ctrl-clic** (Cmd sur un Mac), la molette de la souris ou la **flèche** au début de la ligne, elle s'ouvre dans un **nouvel onglet** de votre navigateur.
 
 !!! note "Ce que voit le back-office"
-    Le back-office ne peut pas ouvrir ces fiches, et les courtiers ne figurent pas dans sa liste d'apporteurs. Il voit bien leur nom et les montants reversés sur les dossiers et dans les rapports.
+    Le back-office ne peut pas ouvrir ces fiches, et les courtiers ne figurent pas dans sa liste d'apporteurs. Il voit bien leur nom et les montants reversés sur les dossiers et dans les rapports, et les [indemnités libres](#indemnites-libres) sur la fiche de votre bureau.
 
 ## Créer un courtier
 
@@ -47,6 +47,25 @@ Ce que vous indiquez sur la fiche sous **Accord** est prêt lorsque vous [revers
 | **Payé directement (%)** | La part payée immédiatement. À 100, vous payez la totalité en une fois. Si vous laissez ce champ vide, c'est aussi la valeur par défaut dans la fenêtre. |
 | **Étalé sur (mois)** | Sur combien de mois le solde est réparti. Obligatoire dès que vous payez moins de 100 % immédiatement. |
 | **IBAN** | Le compte du courtier. |
+
+## Indemnités libres
+
+Pour accorder à un courtier un montant qui n'est lié à aucun dossier, comme une indemnité mensuelle fixe ou une prime, utilisez **Indemnités libres** en bas de sa fiche. C'est votre bureau qui paie.
+
+1. Remplissez la **Description**. L'indemnité figure ainsi sur le bordereau.
+2. Remplissez le **Montant par mois**.
+3. Choisissez le **Premier mois** et remplissez le **Nombre de mois**. Pour une prime, indiquez 1 mois ; le maximum est de 60 mois.
+4. Vérifiez le total sous les champs et cliquez sur **Accorder l'indemnité**.
+5. Confirmez dans la fenêtre.
+
+Les mois sont ensuite prêts à être [décomptés](afrekeningen.md#decompter). Le courtier voit l'indemnité dans *Mes commissions*, et elle compte sur sa [fiche 281.50](fiches-281-50.md) établie par votre bureau.
+
+Chaque indemnité indique le montant qui figure déjà sur un bordereau. Il n'est pas possible de la modifier : arrêtez-la et accordez-en une nouvelle.
+
+**Arrêter une indemnité.** Cliquez sur **Arrêter** à côté de l'indemnité, choisissez la date dans **Arrêter à partir du** et cliquez à nouveau sur **Arrêter**. À partir de ce mois, les mois qui ne figurent pas encore sur un bordereau sont supprimés. Ce qui figure déjà sur un bordereau est conservé.
+
+!!! note "Le bureau de crédit peut les consulter"
+    Le bureau de crédit avec lequel vous travaillez voit ces indemnités sur la fiche de votre bureau, avec le nom du courtier et le montant. Il ne peut pas les modifier.
 
 ## Arrêter un courtier
 

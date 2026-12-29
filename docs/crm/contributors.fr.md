@@ -42,6 +42,11 @@ saisissez vous-même une description au lieu de choisir un dossier, et l'apporte
     Une commission que vous reprenez — parce que l'apporteur l'a déjà perçue lui-même, par exemple — s'encode comme un
     montant **négatif**. Cela vaut ici comme pour les schémas liés à un dossier.
 
+Pour un bureau qui règle lui-même ses apporteurs, vous voyez aussi en dessous **Indemnités libres payées par ce bureau** :
+une indemnité mensuelle ou une prime que le bureau a accordée dans le portail à l'un de ses apporteurs, avec le nom de
+celui-ci. Vous pouvez les consulter et les retrouver dans l'export, mais pas les modifier. Elles figurent sur le bordereau
+de ce bureau, pas sur le vôtre.
+
 Lorsque vous ouvrez la fiche, les schémas de commission libres et la perspective y ont leur propre
 **onglet**, et le reste figure sous l'onglet **Journal** — vous ne devez donc pas revenir à la liste pour les
 consulter. Le tiroir et la fiche affichent la même chose et fonctionnent de manière identique sur chaque
@@ -93,8 +98,7 @@ Le mode de paiement détermine les champs qui apparaissent ensuite :
 **Règle lui-même les apporteurs qui dépendent de lui.** Cochez cette case pour un bureau qui paie ses propres apporteurs.
 Sur un dossier d'un apporteur qui dépend de ce bureau, votre bureau paie alors le **bureau**, et le bureau reverse
 lui-même une commission à son apporteur, via [Reverser une commission](../portaal/afrekeningen.md#reverser-une-commission)
-dans le portail. Votre bureau n'a alors pas de vue sur ce que le bureau et ses apporteurs conviennent entre eux, et n'en a
-pas besoin. Concrètement :
+dans le portail. Le bureau et ses apporteurs règlent eux-mêmes ce qu'ils conviennent entre eux. Concrètement :
 
 - lors d'un nouveau schéma de commission, CreditSoft propose le bureau, et les apporteurs de ce bureau ne figurent pas dans
   la liste ;
@@ -102,7 +106,9 @@ pas besoin. Concrètement :
   le bureau reçoit la part du bureau apporteur ;
 - le bureau gère lui-même les fiches de ces apporteurs, dans [Mes courtiers](../portaal/makelaars.md) dans le portail.
   Elles ne figurent ni dans la liste *Apporteurs*, ni dans la recherche, ni dans la corbeille, et la fiche ne s'ouvre pas.
-  Vous voyez bien leur nom et les montants sur les dossiers et dans les rapports.
+  Vous voyez bien leur nom et les montants sur les dossiers et dans les rapports ;
+- les [indemnités libres](../portaal/makelaars.md#indemnites-libres) que le bureau accorde à ses apporteurs sont visibles
+  sur la fiche du bureau, sous [Schémas de commission libres](#schemas-de-commission-libres). Vous ne pouvez pas les modifier.
 
 Laissez la case vide pour un bureau dont vous payez vous-même les apporteurs. Un schéma qui existait déjà reste tel quel.
 

@@ -18,7 +18,7 @@ Per makelaar ziet u de **naam**, het **nummer**, het **ondernemingsnummer**, het
 Dubbelklik een rij om de fiche te openen. Met **Ctrl-klik** (Cmd op een Mac), het muiswiel of het **pijltje** vooraan de rij opent ze in een **nieuw tabblad** van uw browser.
 
 !!! note "Wat de backoffice ziet"
-    De backoffice kan deze fiches niet openen, en de makelaars staan niet in haar lijst van aanbrengers. Hun naam en de doorgegeven bedragen ziet ze wel op de dossiers en in de rapporten.
+    De backoffice kan deze fiches niet openen, en de makelaars staan niet in haar lijst van aanbrengers. Hun naam en de doorgegeven bedragen ziet ze wel op de dossiers en in de rapporten, en de [losse vergoedingen](#losse-vergoedingen) op de fiche van uw kantoor.
 
 ## Een makelaar aanmaken
 
@@ -47,6 +47,25 @@ Wat u op de fiche invult bij **Afspraak**, staat klaar wanneer u [commissie door
 | **Direct uitbetaald (%)** | Welk deel meteen betaald wordt. Op 100 betaalt u alles in één keer. Laat u het leeg, dan is dat ook de standaard in het venster. |
 | **Gespreid over (maanden)** | Over hoeveel maanden de rest gespreid wordt. Verplicht zodra u minder dan 100 % direct uitbetaalt. |
 | **IBAN** | De rekening van de makelaar. |
+
+## Losse vergoedingen
+
+Wil u een makelaar een bedrag geven dat niet aan een dossier hangt, zoals een vaste maandvergoeding of een premie, dan doet u dat onderaan zijn fiche bij **Losse vergoedingen**. Uw kantoor betaalt het.
+
+1. Vul de **Omschrijving** in. Zo staat de vergoeding op het borderel.
+2. Vul het **Bedrag per maand** in.
+3. Kies de **Eerste maand** en vul het **Aantal maanden** in. Voor een premie is dat 1 maand; het kunnen er hoogstens 60 zijn.
+4. Kijk het totaal na onder de velden en klik op **Vergoeding geven**.
+5. Bevestig in het venster.
+
+De maanden staan daarna klaar om [af te rekenen](afrekeningen.md#afrekenen). De makelaar ziet de vergoeding bij *Mijn commissies*, en ze telt mee op zijn [fiche 281.50](fiches-281-50.md) van uw kantoor.
+
+Bij elke vergoeding staat hoeveel er al op een borderel staat. Een vergoeding wijzigen kan niet: zet ze stop en geef een nieuwe.
+
+**Een vergoeding stopzetten.** Klik bij de vergoeding op **Stopzetten**, kies de datum bij **Stopzetten vanaf** en klik opnieuw op **Stopzetten**. Vanaf die maand vervallen de maanden die nog niet op een borderel staan. Wat al op een borderel staat, blijft.
+
+!!! note "Het kredietkantoor kan meelezen"
+    Het kredietkantoor waarmee u werkt, ziet deze vergoedingen op de fiche van uw kantoor, met de naam van de makelaar en het bedrag. Het kan ze niet wijzigen.
 
 ## Een makelaar stopzetten
 

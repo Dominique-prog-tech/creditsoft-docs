@@ -43,6 +43,10 @@ fiche staat.
     Een commissie die u terugneemt — bijvoorbeeld omdat de aanbrenger ze zelf al ontvangen heeft — voert u in als
     een **negatief** bedrag. Dat geldt zowel hier als bij de schema's op een dossier.
 
+Bij een kantoor dat zelf afrekent met zijn aanbrengers staat eronder ook **Losse vergoedingen die dit kantoor zelf betaalt**:
+een maandvergoeding of premie die het kantoor in het portaal aan een van zijn aanbrengers gaf, met diens naam. U leest ze
+mee en vindt ze ook in de export, maar u kunt ze niet wijzigen. Ze komen op het borderel van dat kantoor, niet op het uwe.
+
 Opent u de fiche, dan staan de vrije commissieschema's en het vooruitzicht er als eigen **tabblad**, en
 de rest onder het tabblad **Journaal** — u hoeft dus niet terug naar de lijst om ze te raadplegen. Lade en
 fiche tonen hetzelfde en werken op elk scherm gelijk;
@@ -93,8 +97,7 @@ De betaalwijze bepaalt welke velden er daarna bijkomen:
 **Rekent zelf af met de aanbrengers onder zich.** Vink dit aan bij een kantoor dat zijn eigen aanbrengers betaalt. Op
 een dossier van een aanbrenger onder dat kantoor betaalt uw kantoor dan het **kantoor**, en geeft het kantoor zelf
 commissie door aan zijn aanbrenger, via [Commissie doorgeven](../portaal/afrekeningen.md#commissie-doorgeven) in het
-portaal. Uw kantoor heeft dan geen zicht op wat het kantoor en zijn aanbrengers onderling afspreken, en hoeft dat ook
-niet. Concreet:
+portaal. Wat het kantoor en zijn aanbrengers onderling afspreken, regelen zij zelf. Concreet:
 
 - bij een nieuw commissieschema stelt CreditSoft het kantoor voor, en staan de aanbrengers onder dat kantoor niet in de
   lijst;
@@ -102,7 +105,9 @@ niet. Concreet:
   krijgt het kantoor het deel van het aanbrengende kantoor;
 - de fiches van die aanbrengers beheert het kantoor zelf, bij [Mijn makelaars](../portaal/makelaars.md) in het portaal.
   Ze staan niet in de lijst *Aanbrengers*, niet in de zoekfunctie en niet in de prullenbak, en de fiche opent niet.
-  Hun naam en de bedragen ziet u wel op de dossiers en in de rapporten.
+  Hun naam en de bedragen ziet u wel op de dossiers en in de rapporten;
+- de [losse vergoedingen](../portaal/makelaars.md#losse-vergoedingen) die het kantoor aan zijn aanbrengers geeft, leest u
+  mee op de fiche van het kantoor, onder [Vrije commissieschema's](#vrije-commissieschemas). U kunt ze niet wijzigen.
 
 Laat het uit bij een kantoor waarvan u de aanbrengers zelf betaalt. Een schema dat al bestond, blijft zoals het is.
 
