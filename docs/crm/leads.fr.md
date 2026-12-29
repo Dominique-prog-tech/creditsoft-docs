@@ -24,6 +24,8 @@ La liste s'ouvre sur **celui qui attend le plus longtemps**, et non sur la derni
 - **Dans un nouvel onglet** — avec **Ctrl-clic** (Cmd sur un Mac), la molette ou la **flèche** en début de ligne ; la liste reste affichée. Voir [Travailler avec les listes](../getting-started/lijsten.md#dans-un-nouvel-onglet).
 - **Supprimer** — un lead est **archivé**, jamais effacé définitivement. Vous le récupérez via la [Corbeille](../administration/recycle-bin.md).
 
+Si votre bureau a activé la liste [Anciens leads](../beheer/oude-leads.md), un message au-dessus de la liste indique avec combien de leads vous n'avez plus eu de contact depuis longtemps.
+
 À côté de *Leads* dans le menu figure un compteur : le nombre de leads qui attendent encore un premier contact.
 
 ## Les cinq statuts

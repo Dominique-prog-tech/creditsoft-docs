@@ -24,6 +24,8 @@ De lijst opent op **wie het langst wacht**, niet op wie het laatst binnenkwam. P
 - **In een nieuw tabblad** — met **Ctrl-klik** (Cmd op een Mac), het muiswiel of het **pijltje** vooraan de rij; de lijst blijft staan. Zie [Werken met lijsten](../getting-started/lijsten.md#in-een-nieuw-tabblad).
 - **Verwijderen** — een lead wordt **gearchiveerd**, niet definitief gewist. U haalt hem terug via de [Prullenbak](../administration/recycle-bin.md).
 
+Zette uw kantoor de lijst [Oude leads](../beheer/oude-leads.md) aan, dan staat boven de lijst met hoeveel leads u al lang geen contact meer had.
+
 Naast *Leads* in het menu staat een teller: het aantal leads dat nog op een eerste contact wacht.
 
 ## De vijf statussen

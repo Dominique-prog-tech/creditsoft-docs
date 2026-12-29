@@ -219,6 +219,7 @@ plugins:
             Uw publieke pagina's: Vos pages publiques
             Verlof & sluitingsdagen: Congés & jours de fermeture
             Instellingen: Paramètres
+            Oude leads: Anciens leads
             Keuzelijsten: Listes de choix
             Documenttypes: Types de documents
             Uw voorkeuren: Vos préférences
@@ -449,6 +450,7 @@ nav:
     - Uw publieke pagina's: beheer/kantoorprofiel.md
     - Verlof & sluitingsdagen: beheer/afwezigheden.md
     - Instellingen: beheer/instellingen.md
+    - Oude leads: beheer/oude-leads.md
     - Keuzelijsten: beheer/keuzelijsten.md
     - Documenttypes: beheer/documenttypes.md
     - Portaalvormgeving: beheer/klantportaal.md
