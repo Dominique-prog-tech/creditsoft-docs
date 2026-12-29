@@ -67,8 +67,10 @@ Sous les trois points, choisissez **Désactiver** et confirmez. Le collègue ne 
 
 Transmettez ensuite ses dossiers en cours à un collègue : cochez-les dans la liste et utilisez [Transférer des dossiers](../credit-management/credit-files.md#transferer-des-dossiers). Les tâches ouvertes de ces dossiers suivent. Vous modifiez vous-même les tâches liées à une relation et les rendez-vous.
 
+Au-dessus de la liste figure le nombre de dossiers en cours, de leads ouverts, de tâches ouvertes et de rendez-vous à venir qui sont encore à son nom.
+
 S'il revient plus tard, choisissez **Activer**. Son mot de passe, ses rôles et ses dossiers sont toujours là.
 
 ## Supprimer un utilisateur
 
-N'utilisez **Supprimer** que pour un compte créé par erreur. Cette action est irréversible : le nom du propriétaire peut disparaître des dossiers de cet utilisateur.
+N'utilisez **Supprimer** que pour un compte créé par erreur. Cette action est irréversible. Son nom reste toutefois sur ses dossiers.

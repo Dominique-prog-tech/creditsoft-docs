@@ -170,6 +170,10 @@ Trois statuts indiquent qu'un message n'est **pas parti**, même s'il figure dan
 
 L'écran le dit aussi au moment de l'envoi : il indique alors *est prêt* au lieu de *envoyé*.
 
+Si un e-mail n'a pas atteint le destinataire, par exemple parce que l'adresse n'existe pas, c'est indiqué **en haut de
+la fiche** du client, du dossier, du lead, de l'apporteur ou de la facture. Corrigez l'adresse e-mail et renvoyez
+l'e-mail si nécessaire. Le rappel automatique des documents attend tant que la fiche ne porte pas une autre adresse.
+
 Si vous préférez la vue d'ensemble sur tous les messages plutôt que par fiche, utilisez le
 [Suivi des e-mails](../administration/mail-monitoring.md) dans l'Administration.
 

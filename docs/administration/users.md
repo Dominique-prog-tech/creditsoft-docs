@@ -65,8 +65,10 @@ Kies bij de drie puntjes **Deactiveren** en bevestig de vraag. De collega kan ni
 
 Geef zijn lopende dossiers daarna door aan een collega: vink ze aan in de lijst en gebruik [Dossiers overdragen](../credit-management/credit-files.md#dossiers-overdragen). De open taken van die dossiers gaan mee. Taken op een relatie en afspraken wijzigt u zelf.
 
+Boven de lijst staat hoeveel lopende dossiers, open leads, open taken en komende afspraken er nog op zijn naam staan.
+
 Komt hij later terug, kies dan **Activeren**. Zijn wachtwoord, zijn rollen en zijn dossiers zijn er nog.
 
 ## Een gebruiker verwijderen
 
-Gebruik **Verwijderen** enkel voor een account dat u bij vergissing aanmaakte. Dit kan niet ongedaan gemaakt worden: op de dossiers van die gebruiker kan de naam van de eigenaar verdwijnen.
+Gebruik **Verwijderen** enkel voor een account dat u bij vergissing aanmaakte. Dit kan niet ongedaan gemaakt worden. Zijn naam blijft wel op zijn dossiers staan.

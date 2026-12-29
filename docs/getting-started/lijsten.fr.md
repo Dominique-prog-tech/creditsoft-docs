@@ -49,8 +49,8 @@ vos filtres.
 
 ## Ouvrir une ligne
 
-**Double-cliquez** une ligne pour l'ouvrir. Sur la plupart des écrans, le bouton **Nouveau** ouvre une fiche
-vierge.
+**Double-cliquez** une ligne pour l'ouvrir. Sur la plupart des écrans, le bouton qui commence par **Nouveau** ou
+**Nouvelle**, comme **Nouvelle relation**, ouvre une fiche vierge.
 
 ### Dans un nouvel onglet
 

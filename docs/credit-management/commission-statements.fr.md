@@ -86,7 +86,7 @@ Si rien ne s'ajoute la période suivante, le solde avance d'une période, sans b
 L'onglet **Séries de bordereaux** reprend chaque série avec sa période, le nombre de bordereaux, le total, et combien sont déjà envoyés et payés. Ouvrez une série : vous voyez tous ses bordereaux avec le montant, l'adresse e-mail et le numéro de compte de l'apporteur. En bas se trouvent quatre boutons.
 
 !!! warning "Une série de plus de trois mois"
-    S'il reste quelque chose en attente dans une telle série, CreditSoft vous demande, pour **Tout envoyer** et pour **Fichier de paiement**, de vérifier d'abord auprès de votre banque si elle a déjà été payée. Cela concerne surtout les séries antérieures à CreditSoft : elles sont en attente, même si vous les avez déjà payées. Si elle est payée, choisissez **Tout marquer payé** et ne créez pas de fichier de paiement.
+    S'il reste quelque chose en attente dans une telle série, CreditSoft vous demande, pour **Tout envoyer** et pour **Fichier de paiement**, de vérifier d'abord auprès de votre banque si elle a déjà été payée. Cela concerne surtout d'anciennes séries que vous avez payées sans les marquer comme payées dans CreditSoft : elles sont encore en attente. Si elle est payée, choisissez **Tout marquer payé** et ne créez pas de fichier de paiement.
 
 ### Tout imprimer
 
@@ -163,7 +163,7 @@ Deux choses peuvent empêcher l'envoi, et dans les deux cas CreditSoft dit ce qu
 
 Imprimer et envoyer restent possibles à tout moment, même sur un bordereau déjà payé. Un apporteur qui a égaré son décompte doit pouvoir le recevoir à nouveau.
 
-Un bordereau payé garde le **nom, l'adresse et la langue** du dernier exemplaire parti avant le paiement, même si l'apporteur a déménagé depuis. Si aucun exemplaire n'était parti, c'est sa fiche au moment du paiement qui compte. Tant que le bordereau n'est pas payé, il suit la fiche : si vous corrigez une adresse, l'exemplaire suivant est exact.
+Un bordereau payé garde le **nom, l'adresse et la langue** du dernier exemplaire parti avant le paiement, même si l'apporteur a déménagé depuis. Si aucun exemplaire n'était parti, c'est sa fiche au moment du paiement qui compte. Si aucun destinataire n'a été conservé pour un bordereau payé, il affiche les données actuelles de la fiche. Tant que le bordereau n'est pas payé, il suit la fiche : si vous corrigez une adresse, l'exemplaire suivant est exact.
 
 ### Marquer payé
 

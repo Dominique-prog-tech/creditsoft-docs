@@ -86,7 +86,7 @@ Komt er de volgende periode niets bij, dan schuift het saldo één periode verde
 Op het tabblad **Afrekenrondes** staat elke ronde met haar periode, het aantal borderellen, het totaal, en hoeveel er al gemaild en betaald zijn. Open een ronde: u ziet al haar borderellen met het bedrag, het e-mailadres en het rekeningnummer van de aanbrenger. Onderaan staan vier knoppen.
 
 !!! warning "Een ronde van meer dan drie maanden oud"
-    Staat er in zo'n ronde nog iets open, dan vraagt CreditSoft bij **Alles mailen** en bij **Betaalbestand** om eerst bij uw bank na te kijken of ze al betaald is. Dat gebeurt vooral bij rondes van vóór CreditSoft: die staan op openstaand, ook als u ze al betaalde. Is ze betaald, kies dan **Alles betaald** en maak geen betaalbestand.
+    Staat er in zo'n ronde nog iets open, dan vraagt CreditSoft bij **Alles mailen** en bij **Betaalbestand** om eerst bij uw bank na te kijken of ze al betaald is. Dat gebeurt vooral bij oude rondes die u betaalde zonder ze in CreditSoft op betaald te zetten: die staan nog op openstaand. Is ze betaald, kies dan **Alles betaald** en maak geen betaalbestand.
 
 ### Samen afdrukken
 
@@ -163,7 +163,7 @@ Twee dingen kunnen het versturen tegenhouden, en CreditSoft zegt in beide gevall
 
 Afdrukken en mailen kan altijd, ook op een borderel dat al betaald is. Een aanbrenger die zijn afrekening kwijt is, moet ze opnieuw kunnen krijgen.
 
-Van een betaald borderel blijven **naam, adres en taal** die van het laatste exemplaar dat vóór de betaling vertrok, ook als de aanbrenger intussen verhuisde. Vertrok er nog geen, dan geldt zijn fiche op het moment dat u het op betaald zette. Zolang het borderel niet betaald is, volgt het de fiche: verbetert u een adres, dan staat het juist op het volgende exemplaar.
+Van een betaald borderel blijven **naam, adres en taal** die van het laatste exemplaar dat vóór de betaling vertrok, ook als de aanbrenger intussen verhuisde. Vertrok er nog geen, dan geldt zijn fiche op het moment dat u het op betaald zette. Is er bij een betaald borderel geen ontvanger bewaard, dan toont het de gegevens van de fiche van nu. Zolang het borderel niet betaald is, volgt het de fiche: verbetert u een adres, dan staat het juist op het volgende exemplaar.
 
 ### Betaald markeren
 

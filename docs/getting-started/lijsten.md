@@ -45,8 +45,8 @@ kolommen die u verborgen hebt, staan er niet in. Wilt u alles, zet dan eerst uw 
 
 ## Een rij openen
 
-**Dubbelklik** een rij om ze te openen. Op de meeste schermen kan dat ook met de knop **Nieuw** voor een lege
-fiche.
+**Dubbelklik** een rij om ze te openen. Op de meeste schermen opent de knop die met **Nieuw** begint,
+zoals **Nieuwe relatie**, een lege fiche.
 
 ### In een nieuw tabblad
 

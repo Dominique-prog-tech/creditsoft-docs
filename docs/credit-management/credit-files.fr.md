@@ -622,7 +622,7 @@ S'il reste quelque chose en cours, la question l'indique au préalable :
 - **une demande de signature encore ouverte auprès du client** — CreditSoft la retire en même temps, de sorte que le
   client ne peut plus rien signer. Si cela échoue, CreditSoft demande si vous voulez quand même supprimer le dossier ;
 - **des lignes de commission qui ne figurent sur aucun bordereau** — elles seront tout de même décomptées après la
-  suppression. Si ce n'est pas voulu, arrêtez d'abord le plan de commission à partir du mois de la
+  suppression. Si ce n'est pas voulu, arrêtez d'abord le schéma de commission à partir du mois de la
   plus ancienne ligne ouverte.
 
 Une demande de signature retirée ne revient pas si vous restaurez le dossier : vous envoyez alors une nouvelle demande.

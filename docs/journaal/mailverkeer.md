@@ -168,6 +168,10 @@ Drie statussen zeggen dat een bericht **niet vertrokken** is, al staat het wel i
 
 Het scherm zegt het ook meteen bij het versturen: er staat dan *staat klaar* in plaats van *verstuurd*.
 
+Bereikte een mail de ontvanger niet, bijvoorbeeld omdat het adres niet bestaat, dan staat dat **bovenaan de fiche**
+van de klant, het dossier, de lead, de aanbrenger of de factuur. Verbeter het e-mailadres en stuur de mail zo nodig
+opnieuw. De automatische herinnering voor documenten wacht zolang er geen ander adres op de fiche staat.
+
 Wilt u het overzicht over alle berichten heen in plaats van per fiche, dan gebruikt u
 [Mailmonitoring](../administration/mail-monitoring.md) in het Platformbeheer.
 

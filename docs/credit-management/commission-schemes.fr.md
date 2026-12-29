@@ -6,7 +6,7 @@ Tous les accords de commission de votre bureau sur un seul écran : qui reçoit 
 
 Dans le menu de gauche, cliquez sur **Schémas de commission**, sous *Listes*.
 
-![L'écran Schémas de commission : en haut les filtres Actif et Toutes les formes avec le nombre de schémas trouvés et les liens Commissions à confirmer et Récupérations à confirmer, en dessous la liste indiquant par ligne l'apporteur, le client, la numéro de dossier, la date de début, la forme sous forme d'étiquette — Étalé, Planifié ou Montant fixe — le statut En cours et le montant de la commission.](../images/commissieschemas-fr.png "Tous les accords de commission, tous dossiers confondus"){ .volle-breedte }
+![L'écran Schémas de commission : en haut les filtres Actif et Toutes les formes avec le nombre de schémas trouvés et les liens Commissions à confirmer et Récupérations à confirmer, en dessous la liste indiquant par ligne l'apporteur, le client, le numéro de dossier, la date de début, la forme sous forme d'étiquette — Étalé, Planifié ou Montant fixe — le statut Actif et le montant de la commission.](../images/commissieschemas-fr.png "Tous les accords de commission, tous dossiers confondus"){ .volle-breedte }
 
 Chaque ligne correspond à un accord entre un **dossier** et un **apporteur**. Si deux apporteurs sont liés à un même dossier, deux lignes apparaissent.
 
