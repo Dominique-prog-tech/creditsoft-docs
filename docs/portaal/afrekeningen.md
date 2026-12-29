@@ -31,6 +31,9 @@ Klik bovenaan op **+ Commissie doorgeven**. In het venster dat opengaat, vult u 
 Klik op **Doorgeven**. Ontbreekt er nog iets, dan zegt het venster wat. Lukt het, dan sluit het venster en staat de
 makelaar in de tabel. Wat u zelf ontvangt, staat er ter informatie bij: de commissie op het dossier maal het standaardpercentage op de fiche van uw kantoor, met de berekening ernaast, bijvoorbeeld *€ 1.117,75 (85 % van € 1.315,00)*. Het percentage van een makelaar rekent op dat bedrag. Dat is een hulpmiddel, geen grens: u beslist zelf.
 
+!!! warning "Bewaard, maar nog niet geboekt"
+    Zegt CreditSoft dat het schema bewaard is maar dat er geen termijnen geboekt zijn, geef dan niet opnieuw door: anders staat het bedrag er twee keer. Vraag de backoffice van uw kantoor om het schema te activeren of te verwijderen. Krijgt u bij het wijzigen van een doorgave te lezen dat de termijnen niet herrekend zijn, klik dan nog eens op **Wijziging bewaren**.
+
 !!! note "Bewaard wordt het bedrag"
     Het percentage helpt u enkel rekenen op het moment dat u doorgeeft. Wijzigt uw eigen commissie later, dan beweegt het bedrag van uw makelaar niet mee. Staat er op het dossier geen commissiebedrag, of op de fiche van uw kantoor geen standaardpercentage, dan kunt u geen percentage invullen, maar wel een bedrag. Het standaardpercentage van uw kantoor vult de backoffice in.
 

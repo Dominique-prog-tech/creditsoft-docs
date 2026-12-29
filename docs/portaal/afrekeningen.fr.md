@@ -35,6 +35,9 @@ du dossier multipliée par le pourcentage standard de la fiche de votre bureau, 
 *€ 1.117,75 (85 % de € 1.315,00)*. Le pourcentage d'un courtier se calcule sur ce montant. C'est une aide, pas une limite :
 la décision vous appartient.
 
+!!! warning "Enregistré, mais pas encore comptabilisé"
+    Si CreditSoft indique que le schéma est enregistré mais qu'aucune échéance n'a été comptabilisée, ne recommencez pas : sinon, le montant y figure deux fois. Demandez au backoffice de votre bureau d'activer ou de supprimer le schéma. Si, en modifiant une rétrocession, vous lisez que les échéances n'ont pas été recalculées, cliquez une nouvelle fois sur **Enregistrer la modification**.
+
 !!! note "C'est le montant qui est enregistré"
     Le pourcentage vous aide uniquement à calculer au moment où vous reversez. Si votre propre commission change par la suite, le montant de votre courtier ne suit pas. Si le dossier n'a pas de montant de commission, ou si la fiche de votre bureau n'a pas de pourcentage standard, vous ne pouvez pas saisir de pourcentage, mais bien un montant. Le pourcentage standard de votre bureau est rempli par le backoffice.
 
