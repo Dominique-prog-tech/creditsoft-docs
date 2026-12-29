@@ -8,7 +8,7 @@ Dans la barre latérale, cliquez sur **Institutions de crédit**.
 
 ## La liste
 
-![L'écran Institutions de crédit dans CreditSoft : une liste de banques et de prêteurs avec les colonnes nom, commune, téléphone, e-mail et site web, avec en haut les boutons Nouveau et Exporter ainsi qu'un champ de recherche.](../images/kredietinstellingen-lijst-fr.png "Aperçu des institutions de crédit avec lesquelles le bureau collabore")
+![L'écran Institutions de crédit dans CreditSoft : une liste de banques et de prêteurs avec les colonnes nom, commune, téléphone, e-mail et site web, avec en haut les boutons Nouvelle institution et Exporter ainsi qu'un champ de recherche.](../images/kredietinstellingen-lijst-fr.png "Aperçu des institutions de crédit avec lesquelles le bureau collabore")
 
 Le tableau affiche par institution : **nom**, **commune**, **téléphone**, **e-mail** et **site web**.
 

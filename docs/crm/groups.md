@@ -6,7 +6,7 @@ Groepen zijn een **vrije indeling van uw aanbrengers** — per regio, per soort 
 
 Klik in de zijbalk op **CRM** en dan op **Groepen**.
 
-![De lijst met groepen: één kolom met de naam van elke groep, met bovenaan de knop Nieuw, het zoekveld en Exporteren.](../images/groepen-lijst.png "De groepen die u zelf aanmaakt"){ .volle-breedte }
+![De lijst met groepen: één kolom met de naam van elke groep, met bovenaan de knop Nieuwe groep, het zoekveld en Exporteren.](../images/groepen-lijst.png "De groepen die u zelf aanmaakt"){ .volle-breedte }
 
 ## De lijst
 

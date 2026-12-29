@@ -14,7 +14,7 @@ Klik in de zijbalk op **Professionals**.
 
 ## De lijst
 
-![Het scherm Professionals in CreditSoft: een lijst van externe partijen met kolommen voor naam, type, gemeente, telefoon en e-mail, met bovenaan de typefilter en de knoppen Nieuw en Exporteren en een zoekveld.](../images/professionals-lijst.png "Overzicht van de professionals waarmee het kantoor samenwerkt")
+![Het scherm Professionals in CreditSoft: een lijst van externe partijen met kolommen voor naam, type, gemeente, telefoon en e-mail, met bovenaan de typefilter en de knoppen Nieuwe professional en Exporteren en een zoekveld.](../images/professionals-lijst.png "Overzicht van de professionals waarmee het kantoor samenwerkt")
 
 De tabel toont per professional: **naam**, **type**, **gemeente**, **telefoon** en **e-mail**.
 

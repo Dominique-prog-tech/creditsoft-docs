@@ -112,7 +112,7 @@ retour vers la liste, suivi du type et du nom. Une petite ligne grise indique qu
 dernière fois et par qui, comme dans l'[historique](../journaal/logboek.md). Une fiche qui n'a plus été modifiée depuis
 le passage à CreditSoft n'affiche pas cette ligne.
 
-![La fiche du particulier Alain Adriaenssens sur toute la page : l'onglet Général avec le type, le nom, le prénom, le téléphone, le GSM, la langue des documents et l'adresse principale à gauche, et à droite le numéro interne, la formule d'appel, l'e-mail et le site web, en dessous le large bloc Remarques et une barre avec les boutons Enregistrer, Annuler et Supprimer.](../images/relaties-fiche-fr.png "La fiche complète d'une relation, avec les données générales et les remarques"){ .volle-breedte }
+![La fiche du particulier Alain Adriaenssens sur toute la page : l'onglet Général avec à gauche le type, la civilité, le nom, le prénom, le téléphone, le GSM et la langue des documents, à droite le numéro interne, l'e-mail et le site web, en dessous le début de l'adresse principale, et en bas une barre avec les boutons Enregistrer, Nouveau dossier de crédit, Télécharger toutes les données, Annuler et Supprimer.](../images/relaties-fiche-fr.png "La fiche complète d'une relation, avec les données générales et les remarques"){ .volle-breedte }
 
 Les données de la relation figurent sur **deux onglets**, à côté desquels se trouvent *Dossiers de crédit*,
 *Factures* et l'onglet [Journal](../journaal/overzicht.md). Chacun des deux se termine par un bloc **Remarques** — il s'agit chaque
@@ -279,7 +279,7 @@ d'identité avant qu'il soit question d'une demande de crédit.
 
 Le titre affiche deux nombres. *Demandés (2/5)* signifie deux validés sur les cinq demandés.
 
-![L'onglet Demandés sur la fiche d'Alain Adriaenssens : en haut les boutons Ajouter un document, Inviter le client et Voir comme le client, en dessous un tableau avec les colonnes Document, Statut et Motif, avec une seule ligne — Les 3 derniers versements de salaire au statut Reçu.](../images/relaties-gevraagde-documenten-fr.png "Les pièces que vous attendez de cette relation, avec leur statut"){ .volle-breedte }
+![L'onglet Demandés sur la fiche d'Alain Adriaenssens : en haut les boutons Ajouter un document, Inviter le client et Voir comme le client, en dessous un tableau avec les colonnes Document, Statut et Motif, avec trois lignes : une En ordre, une Reçu et une Demandé.](../images/relaties-gevraagde-documenten-fr.png "Les pièces que vous attendez de cette relation, avec leur statut"){ .volle-breedte }
 
 - **Ajouter un document** — choisissez un type de document dans la liste et il rejoint la checklist. La
   liste est groupée par **catégorie**, avec le nom de la catégorie en en-tête. C'est nécessaire, car une

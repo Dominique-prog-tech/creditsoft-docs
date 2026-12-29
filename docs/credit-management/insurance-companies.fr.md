@@ -8,7 +8,7 @@ Dans la barre latérale, cliquez sur **Assureurs**.
 
 ## La liste
 
-![L'écran Assureurs dans CreditSoft : une liste de compagnies d'assurance avec les colonnes nom, commune, téléphone, e-mail et site web, avec en haut les boutons Nouveau et Exporter ainsi qu'un champ de recherche.](../images/verzekeraars-lijst-fr.png "Aperçu des assureurs pour l'assurance solde restant dû")
+![L'écran Assureurs dans CreditSoft : une liste de compagnies d'assurance avec les colonnes nom, commune, téléphone, e-mail et site web, avec en haut les boutons Nouvel assureur et Exporter ainsi qu'un champ de recherche.](../images/verzekeraars-lijst-fr.png "Aperçu des assureurs pour l'assurance solde restant dû")
 
 Le tableau affiche par assureur : **nom**, **commune**, **téléphone**, **e-mail** et **site web**.
 

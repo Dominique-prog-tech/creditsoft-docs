@@ -173,7 +173,7 @@ Cliquez sur **Envoyer par e-mail**. La fenêtre *Nouvel e-mail* s'ouvre, déjà 
 - l'**objet** et le **texte** du modèle d'e-mail *Facture ou note de crédit*, dans la langue du client ;
 - le **PDF** en pièce jointe.
 
-![La fenêtre Nouvel e-mail pour la facture F-2026-0001 : le destinataire et l'expéditeur remplis, l'objet Facture F-2026-0001 avec le nom du bureau, le texte avec la formule d'appel, le numéro, la date et le montant de la facture, et en bas le PDF de la facture en pièce jointe avec les boutons Envoyer et Annuler.](../images/factuur-mailen-fr.png "Envoyer la facture à votre client"){ .volle-breedte }
+![La fenêtre Nouvel e-mail pour la facture F-2026-0001 : le destinataire et l'expéditeur remplis, l'objet Factuur F-2026-0001 (en néerlandais, la langue du client) avec le nom du bureau, le texte avec la formule d'appel, le numéro, la date et le montant de la facture, et en bas le PDF de la facture en pièce jointe avec les boutons Envoyer et Annuler.](../images/factuur-mailen-fr.png "Envoyer la facture à votre client"){ .volle-breedte }
 
 Relisez, adaptez ce que vous voulez, et cliquez sur **Envoyer**. L'e-mail apparaît dans le courrier du client, et la facture porte désormais l'étiquette **Envoyée le** avec la date. Vous pouvez envoyer une facture une nouvelle fois.
 

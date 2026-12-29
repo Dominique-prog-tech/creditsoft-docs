@@ -14,7 +14,7 @@ Dans la barre latérale, cliquez sur **Professionnels**.
 
 ## La liste
 
-![L'écran Professionnels dans CreditSoft : une liste de tiers externes avec les colonnes nom, type, commune, téléphone et e-mail, avec en haut le filtre par type, les boutons Nouveau et Exporter ainsi qu'un champ de recherche.](../images/professionals-lijst-fr.png "Aperçu des professionnels avec lesquels le bureau collabore")
+![L'écran Professionnels dans CreditSoft : une liste de tiers externes avec les colonnes nom, type, commune, téléphone et e-mail, avec en haut le filtre par type, les boutons Nouveau professionnel et Exporter ainsi qu'un champ de recherche.](../images/professionals-lijst-fr.png "Aperçu des professionnels avec lesquels le bureau collabore")
 
 Le tableau affiche par professionnel : **nom**, **type**, **commune**, **téléphone** et **e-mail**.
 
