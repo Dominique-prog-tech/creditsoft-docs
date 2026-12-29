@@ -13,7 +13,7 @@ Vous ne voyez que ce que **vous** avez versé à vos courtiers. Ce que le bureau
 
 ## Sur quoi porte le comptage
 
-Le comptage se fait sur la **date du document de votre clôture** : le moment où l'argent est parti, et non le mois pour lequel la commission était comptabilisée. Une commission de décembre que vous décomptez en janvier compte dans l'année du paiement.
+Le comptage se fait sur la **date du document de votre clôture**, et non sur le mois pour lequel la commission était comptabilisée. Une commission de décembre que vous décomptez en janvier compte dans la nouvelle année. Le jour où vous marquez un bordereau payé ne compte pas.
 
 !!! info "L'écran s'ouvre sur l'année précédente"
     De l'année en cours, tout n'est par définition pas encore payé. Si vous souhaitez tout de même suivre ce qui est déjà parti cette année, choisissez l'exercice en cours.

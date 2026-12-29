@@ -27,7 +27,7 @@ Een gewone gebruiker kan facturen bekijken en opmaken. Wie ze definitief mag mak
 
 Per factuur ziet u het **nummer**, de **datum**, de **vervaldag**, de **klant**, het **dossier**, het **totaal incl. btw**, wat er nog **open** staat, en of ze **verzonden** werd: *Gemaild*, en bij een factuur die via Peppol vertrok *Peppol:* met de status, bijvoorbeeld *Peppol: afgeleverd*. Is de vervaldag voorbij en staat er nog iets open, dan staat dat bedrag in het **rood**. Een klad heeft nog geen nummer: daar staat het label *Klad*. Via **Kolommen kiezen** zet u er twee bij: de **soort** (factuur of creditnota) en wat er al **betaald** is.
 
-- Bovenaan kiest u het **jaar**, of *Alle jaren*.
+- Bovenaan kiest u het **jaar**, of *Alle jaren*. Ligt er in een ander jaar nog een klad, een openstaande factuur of een terug te betalen creditnota, dan staat dat onder de werkbalk.
 - Daarnaast toont u enkel wat **Openstaand** is, of wat **Vervallen** is: open, en de vervaldag is voorbij. Ook een losse creditnota die u nog moet terugbetalen, telt mee. Met **Niet aangekomen via Peppol** ziet u de facturen waarvan de aflevering mislukte of niet bevestigd werd.
 - **Nieuwe factuur** opent een lege factuur.
 - **Exporteren** zet de lijst in Excel of CSV — zie [Werken met lijsten](../getting-started/lijsten.md).

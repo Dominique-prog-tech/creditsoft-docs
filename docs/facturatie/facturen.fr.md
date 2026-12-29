@@ -27,7 +27,7 @@ Un utilisateur ordinaire peut consulter et préparer des factures. Qui peut les 
 
 Pour chaque facture, vous voyez le **numéro**, la **date**, l'**échéance**, le **client**, le **dossier**, le **total TVA comprise**, ce qui reste **ouvert**, et si elle a été **envoyée** : *Envoyée par e-mail*, et pour une facture partie via Peppol *Peppol:* avec le statut, par exemple *Peppol: livrée*. Si l'échéance est dépassée et qu'un montant reste ouvert, ce montant apparaît en **rouge**. Un brouillon n'a pas encore de numéro : il porte l'étiquette *Brouillon*. Via **Choisir les colonnes**, vous en ajoutez deux : le **type** (facture ou note de crédit) et ce qui est déjà **payé**.
 
-- En haut, vous choisissez l'**année**, ou *Toutes les années*.
+- En haut, vous choisissez l'**année**, ou *Toutes les années*. S'il reste dans une autre année un brouillon, une facture ouverte ou une note de crédit à rembourser, la ligne sous la barre d'outils l'indique.
 - À côté, vous n'affichez que ce qui est **Ouvert**, ou ce qui est **Échu** : ouvert, et l'échéance est dépassée. Une note de crédit non liée que vous devez encore rembourser compte aussi. Avec **Non arrivés via Peppol**, vous voyez les factures dont la livraison a échoué ou n'a pas été confirmée.
 - **Nouvelle facture** ouvre une facture vide.
 - **Exporter** place la liste dans Excel ou en CSV — voir [Travailler avec les listes](../getting-started/lijsten.md).

@@ -13,7 +13,7 @@ U ziet enkel wat **u** aan uw makelaars uitbetaalde. Wat het kantoor u zelf uitb
 
 ## Waarop er geteld wordt
 
-Er wordt geteld op de **documentdatum van uw afrekenronde**: het moment dat het geld vertrok, niet de maand waarvoor de commissie geboekt stond. Commissie van december die u in januari afrekent, telt mee in het jaar van de betaling.
+Er wordt geteld op de **documentdatum van uw afrekenronde**, niet op de maand waarvoor de commissie geboekt stond. Commissie van december die u in januari afrekent, telt mee in het nieuwe jaar. De dag waarop u een borderel op betaald zet, telt niet.
 
 !!! info "Het scherm opent op vorig jaar"
     Van het lopende jaar is per definitie nog niet alles uitbetaald. Wilt u toch meekijken met wat er dit jaar al vertrokken is, kies dan het huidige boekjaar.

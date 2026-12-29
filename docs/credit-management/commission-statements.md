@@ -60,6 +60,8 @@ Klik bovenaan op **Nieuwe ronde aanmaken**. U kiest drie dingen:
 
 ![Het venster Nieuwe ronde aanmaken met de velden Jaar, Maand en Documentdatum ingevuld, en de knoppen Voorbeeld tonen en Annuleren eronder.](../images/borderel-nieuwe-ronde.png "Jaar, periode en documentdatum kiezen"){ .volle-breedte }
 
+Staat er nog commissie open in een maand **vóór** de gekozen periode, dan noemt het venster die maand en het bedrag. Dat gebeurt bijvoorbeeld als u een [terugvordering](commission-clawback.md) verwerkt nadat die maand al afgerekend was. Zo'n bedrag komt enkel op een borderel als u hier die maand kiest.
+
 Klik daarna op **Voorbeeld tonen**. U krijgt per aanbrenger te zien hoeveel lijnen er meegaan en voor welk bedrag, met het totaal onderaan. **Er is dan nog niets vastgelegd** — u kan gerust een andere periode kiezen en opnieuw kijken.
 
 Staat er niets? Dan zegt CreditSoft dat: *er staat geen enkele niet-afgerekende commissie in deze periode*. Meestal betekent dat dat u die periode al afgerekend had.
