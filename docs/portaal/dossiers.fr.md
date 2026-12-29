@@ -145,6 +145,10 @@ vous, **Demandés** et cet onglet n'apparaissent pas.
 vous travaillez avec vos propres courtiers. Vous y voyez aussi ce que vous avez **reçu** sur ce dossier selon les bordereaux,
 ce que vous avez **encore à recevoir**, et si votre commission est **arrêtée**. Voir [Décomptes à mes courtiers](afrekeningen.fr.md).
 
+**CrediMatch** — les simulations par banque que vous avez enregistrées dans CrediMatch. Vous ne voyez cet onglet et le bouton **Simuler
+dans CrediMatch** que si votre bureau est raccordé et que vous pouvez modifier le dossier. Voir
+[Simuler dans CrediMatch](../credit-management/credimatch.md).
+
 ## Le conseil
 
 Si votre bureau est autorisé à introduire lui-même des dossiers, vous enregistrez aussi le **conseil** sur un dossier : si

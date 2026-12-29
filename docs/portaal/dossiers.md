@@ -142,6 +142,9 @@ staan **Gevraagd** en dit tabblad er niet.
 werkt. Daar ziet u ook wat u op dit dossier **ontving** volgens de borderellen, wat u **nog te ontvangen** heeft, en of
 uw commissie **gestopt** is. Zie [Afrekeningen aan mijn makelaars](afrekeningen.md).
 
+**CrediMatch** — de simulaties per bank die u in CrediMatch bewaarde. U ziet dit tabblad en de knop **Simuleren in CrediMatch**
+enkel als uw kantoor daarop aangesloten is en u het dossier mag wijzigen. Zie [Simuleren in CrediMatch](../credit-management/credimatch.md).
+
 ## Het advies
 
 Mag uw kantoor zelf dossiers inleiden, dan legt u op een dossier ook het **advies** vast: of u advies geeft, op welke

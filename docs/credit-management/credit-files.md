@@ -346,6 +346,12 @@ OKSign. Elke aanvrager krijgt een mail met zijn eigen link, en het getekende doc
 bijlagen van het dossier. Uw kantoor heeft daarvoor een contract met OKSign nodig. Hoe het werkt, leest u bij
 [Digitaal ondertekenen](ondertekenen.md). Een aanbrenger ziet dit tabblad niet.
 
+### CrediMatch { #credimatch }
+
+Is uw kantoor aangesloten op CrediMatch, dan staat bovenaan het dossier de knop **Simuleren in CrediMatch** en onderaan het tabblad
+**CrediMatch**. U stuurt het dossier door, simuleert daar per bank, en vindt de bewaarde simulaties op het tabblad terug. De rente
+neemt u met één klik over in een contract. Hoe het werkt, leest u bij [Simuleren in CrediMatch](credimatch.md).
+
 ### Facturen
 
 Het tabblad **Facturen** toont het **charter** van dit dossier en de **facturen** die eraan hangen. U ziet het met het recht *Facturen bekijken*.

@@ -245,6 +245,7 @@ plugins:
             Opvolging na de akte: Suivi après l'acte
             Herfinanciering: Refinancement
             Simulatie: Simulation
+            Simuleren in CrediMatch: Simuler dans CrediMatch
             # Het nav-item heet Contractenoverzicht (één woord); zonder deze regel bleef het onvertaald
             # in de Franse navigatie staan. Gezien 18/08/2026.
             Contractenoverzicht: Aperçu des contrats
@@ -370,6 +371,7 @@ nav:
     - Opvolging na de akte: credit-management/after-deed.md
     - Herfinanciering: credit-management/herfinanciering.md
     - Simulatie: credit-management/simulation.md
+    - Simuleren in CrediMatch: credit-management/credimatch.md
     - Kredietinstellingen: credit-management/financial-institutions.md
     - Verzekeraars: credit-management/insurance-companies.md
     - Borderel: credit-management/commission-statements.md

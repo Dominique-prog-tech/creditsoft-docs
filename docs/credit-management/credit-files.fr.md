@@ -348,6 +348,12 @@ Dans l'onglet **Signature**, vous faites signer le **document de mission** par l
 automatiquement dans les pièces jointes du dossier. Votre bureau a besoin pour cela d'un contrat avec OKSign. Le
 fonctionnement est expliqué dans [Signature électronique](ondertekenen.md). Un apporteur ne voit pas cet onglet.
 
+### CrediMatch { #credimatch }
+
+Si votre bureau est raccordé à CrediMatch, le bouton **Simuler dans CrediMatch** se trouve en haut du dossier et l'onglet **CrediMatch**
+en bas. Vous envoyez le dossier, vous y simulez par banque, et vous retrouvez les simulations enregistrées dans l'onglet. Vous reprenez
+le taux dans un contrat en un clic. Le fonctionnement est expliqué dans [Simuler dans CrediMatch](credimatch.md).
+
 ### Factures
 
 L'onglet **Factures** montre la **charte** de ce dossier et les **factures** qui s'y rattachent. Vous le voyez avec le droit *Voir les factures*.
