@@ -60,6 +60,8 @@ Cliquez en haut sur **Créer une nouvelle série**. Vous choisissez trois élém
 
 ![La fenêtre Créer une nouvelle série avec les champs Année, Mois et Date du document remplis, et les boutons Afficher l'aperçu et Annuler en dessous.](../images/borderel-nieuwe-ronde-fr.png "Choisir l'année, la période et la date du document"){ .volle-breedte }
 
+S'il reste des commissions ouvertes pour un mois **antérieur** à la période choisie, la fenêtre indique ce mois et le montant. C'est le cas, par exemple, si vous traitez une [récupération](commission-clawback.md) alors que ce mois était déjà décompté. Un tel montant ne figure sur un bordereau que si vous choisissez ce mois ici.
+
 Cliquez ensuite sur **Afficher l'aperçu**. Vous voyez par apporteur combien de lignes sont reprises et pour quel montant, avec le total en bas. **Rien n'est encore enregistré** — vous pouvez tout à fait choisir une autre période et regarder à nouveau.
 
 Rien ne s'affiche ? CreditSoft vous le dit : *aucune commission non décomptée dans cette période*. Cela signifie le plus souvent que vous aviez déjà décompté cette période.
