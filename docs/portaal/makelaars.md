@@ -60,7 +60,7 @@ Wil u een makelaar een bedrag geven dat niet aan een dossier hangt, zoals een va
 
 De maanden staan daarna klaar om [af te rekenen](afrekeningen.md#afrekenen). De makelaar ziet de vergoeding bij *Mijn commissies*, en ze telt mee op zijn [fiche 281.50](fiches-281-50.md) van uw kantoor.
 
-Bij elke vergoeding staat hoeveel er al op een borderel staat. Een vergoeding wijzigen kan niet: zet ze stop en geef een nieuwe.
+Bij elke vergoeding staat hoeveel er al op een borderel staat. Staat alles erop, dan leest u **Afgerekend**. Een vergoeding wijzigen kan niet: zet ze stop en geef een nieuwe.
 
 **Een vergoeding stopzetten.** Klik bij de vergoeding op **Stopzetten**, kies de datum bij **Stopzetten vanaf** en klik opnieuw op **Stopzetten**. Vanaf die maand vervallen de maanden die nog niet op een borderel staan. Wat al op een borderel staat, blijft.
 
