@@ -60,7 +60,7 @@ Pour accorder à un courtier un montant qui n'est lié à aucun dossier, comme u
 
 Les mois sont ensuite prêts à être [décomptés](afrekeningen.md#decompter). Le courtier voit l'indemnité dans *Mes commissions*, et elle compte sur sa [fiche 281.50](fiches-281-50.md) établie par votre bureau.
 
-Chaque indemnité indique le montant qui figure déjà sur un bordereau. Il n'est pas possible de la modifier : arrêtez-la et accordez-en une nouvelle.
+Chaque indemnité indique le montant qui figure déjà sur un bordereau. Quand tout y figure, elle porte la mention **Réglée**. Il n'est pas possible de la modifier : arrêtez-la et accordez-en une nouvelle.
 
 **Arrêter une indemnité.** Cliquez sur **Arrêter** à côté de l'indemnité, choisissez la date dans **Arrêter à partir du** et cliquez à nouveau sur **Arrêter**. À partir de ce mois, les mois qui ne figurent pas encore sur un bordereau sont supprimés. Ce qui figure déjà sur un bordereau est conservé.
 
