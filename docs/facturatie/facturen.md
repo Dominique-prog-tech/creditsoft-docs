@@ -138,6 +138,8 @@ Daaronder staat het blok **Betalingen**, met de betaalstatus: *Open*, *Deels bet
 
 Op een **creditnota** die aan geen factuur hangt, heet het blok **Terugbetalingen**, met de knoppen **Volledig terugbetaald** en **Terugbetaling ingeven…**: daar boekt u wat u de klant terugbetaalde. Een creditnota die aan haar factuur gekoppeld is, is daarin verrekend; daar valt niets te betalen.
 
+Heeft die klant nog een factuur openstaan, dan vraagt CreditSoft eerst of u toch wilt terugbetalen. Zet de creditnota die factuur recht, betaal dan niets terug, maar koppel ze in het blok **Rechtzetting**.
+
 !!! info "Wat niet kan"
     - **Meer ingeven dan er openstaat.** Het venster zegt hoeveel er nog openstaat.
     - **Een datum in de toekomst.** Een betaling is iets wat al gebeurd is. Een datum vóór de factuurdatum mag wel, voor een voorschot.
@@ -271,7 +273,7 @@ Klopt een definitieve factuur niet, dan maakt u een **creditnota**. Een factuur 
 
 Op de factuur staat de creditnota daarna bij **Gecrediteerd**, en het openstaande bedrag daalt. Samen kunnen de creditnota's van een factuur niet meer bedragen dan de factuur zelf. Is de factuur volledig rechtgezet, dan verdwijnt de knop.
 
-Heeft de klant al een creditnota die aan geen enkele factuur hangt, dan vraagt CreditSoft eerst of u toch een nieuwe wilt maken. Kijk dan na of die creditnota deze factuur al rechtzet, ook als ze al terugbetaald is: anders krijgt de klant zijn geld twee keer.
+Heeft de klant al een creditnota die aan geen enkele factuur hangt, dan vraagt CreditSoft eerst of u toch een nieuwe wilt maken. Kijk dan na of die creditnota deze factuur al rechtzet, ook als ze al terugbetaald is: anders krijgt de klant zijn geld twee keer. Ook het venster bij **Definitief maken** noemt zo'n creditnota.
 
 Een tweede creditnota voor dezelfde factuur begint opnieuw met **alle** lijnen van de factuur, ook wat al rechtgezet is. Zou ze samen met de vorige meer rechtzetten dan de factuur, dan zegt de melding bovenaan het klad hoeveel er nog kan: *een totaal van ten hoogste … € (wat van de factuur nog niet gecrediteerd is)*. Verlaag de bedragen tot ze daarbinnen blijven.
 

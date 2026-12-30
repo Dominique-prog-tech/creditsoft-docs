@@ -139,6 +139,8 @@ En dessous figure le bloc **Paiements**, avec le statut de paiement : *Ouverte*,
 
 Sur une **note de crédit** liée à aucune facture, le bloc s'appelle **Remboursements**, avec les boutons **Remboursée intégralement** et **Saisir un remboursement…** : vous y enregistrez ce que vous avez remboursé au client. Une note de crédit liée à sa facture y est compensée ; il n'y a rien à payer.
 
+Si ce client a encore une facture ouverte, CreditSoft vous demande d'abord si vous voulez quand même rembourser. Si la note de crédit corrige cette facture, ne remboursez rien, mais liez-la dans le bloc **Correction**.
+
 !!! info "Ce qui n'est pas possible"
     - **Saisir plus que le montant ouvert.** La fenêtre indique combien il reste ouvert.
     - **Une date dans le futur.** Un paiement est un fait accompli. Une date antérieure à la date de facture est permise, pour un acompte.
@@ -272,7 +274,7 @@ Si une facture définitive n'est pas correcte, vous créez une **note de crédit
 
 Sur la facture, la note de crédit figure ensuite sous **Crédité**, et le montant ouvert diminue. Ensemble, les notes de crédit d'une facture ne peuvent pas dépasser la facture elle-même. Quand la facture est entièrement corrigée, le bouton disparaît.
 
-Si le client a déjà une note de crédit qui n'est liée à aucune facture, CreditSoft vous demande d'abord si vous voulez quand même en créer une nouvelle. Vérifiez alors si cette note de crédit corrige déjà cette facture, même si elle est déjà remboursée : sinon, le client récupère son argent deux fois.
+Si le client a déjà une note de crédit qui n'est liée à aucune facture, CreditSoft vous demande d'abord si vous voulez quand même en créer une nouvelle. Vérifiez alors si cette note de crédit corrige déjà cette facture, même si elle est déjà remboursée : sinon, le client récupère son argent deux fois. La fenêtre de **Rendre définitive** mentionne elle aussi une telle note de crédit.
 
 Une deuxième note de crédit pour la même facture reprend à nouveau **toutes** les lignes de la facture, y compris ce qui est déjà corrigé. Si, avec les précédentes, elle corrigeait plus que la facture, le message en haut du brouillon indique ce qui reste possible : *un total de … € au maximum (ce qui n'est pas encore crédité sur la facture)*. Réduisez les montants jusqu'à rester dans cette limite.
 
