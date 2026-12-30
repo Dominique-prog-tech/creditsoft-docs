@@ -713,7 +713,7 @@
   },
   "portaal-makelaar-fiche": {
     "breedte": 1440,
-    "hoogte": 1180
+    "hoogte": 1750
   },
   "portaal-nieuwe-klant": {
     "breedte": 1440,
@@ -882,5 +882,17 @@
   "portaal-profiel": {
     "breedte": 1280,
     "hoogte": 620
+  },
+  "portaal-makelaar-fiche-fr": {
+    "breedte": 1440,
+    "hoogte": 1750
+  },
+  "oude-leads": {
+    "breedte": 1440,
+    "hoogte": 900
+  },
+  "oude-leads-fr": {
+    "breedte": 1440,
+    "hoogte": 900
   }
 }

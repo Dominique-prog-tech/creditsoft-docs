@@ -24,7 +24,7 @@ Double-cliquez une ligne pour ouvrir la fiche. Avec **Ctrl-clic** (Cmd sur un Ma
 
 Cliquez sur **Nouveau courtier**, complétez la fiche et cliquez sur **Enregistrer**. Le courtier est rattaché à votre bureau et la fiche reste ouverte, pour que vous puissiez lui donner immédiatement un [accès au portail](#acces-au-portail).
 
-![La fiche d'un courtier : en haut l'identité avec la forme juridique, la relation, la langue des documents, le nom, le numéro d'entreprise et le numéro de registre national, en dessous l'adresse et le contact, l'accord avec le pourcentage standard, la part directe, l'étalement et l'IBAN, et en bas le statut.](../images/portaal-makelaar-fiche-fr.png "La fiche d'un courtier"){ .volle-breedte }
+![La fiche d'un courtier : en haut l'identité avec la forme juridique, la relation, la langue des documents, le nom, le numéro d'entreprise et le numéro de registre national, en dessous l'adresse et le contact, l'accord avec le pourcentage standard, la part directe, l'étalement et l'IBAN, le statut, le remplacement, et en bas les indemnités libres.](../images/portaal-makelaar-fiche-fr.png "La fiche d'un courtier"){ .volle-breedte }
 
 | Champ | Signification |
 |---|---|

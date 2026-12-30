@@ -37,6 +37,8 @@ figure donc pas non plus dans la liste.
 
 ## Ce que montre la liste
 
+![L'écran Anciens leads : en haut le réglage avec le nombre de mois sans contact, en dessous la liste avec, par lead, le nom, le dernier contact, ce que vous conservez et si quelque chose est encore en cours.](../images/oude-leads-fr.png "La liste des anciens leads"){ .volle-breedte }
+
 - **Dernier contact** : la date selon le tableau ci-dessus. Les plus anciens figurent en haut.
 - **Ce que vous conservez** : le nombre d'appels, de notes, d'e-mails, de tâches, de rendez-vous et de pièces jointes liés au lead,
   y compris ceux de la corbeille.

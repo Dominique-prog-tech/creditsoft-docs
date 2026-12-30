@@ -24,7 +24,7 @@ Dubbelklik een rij om de fiche te openen. Met **Ctrl-klik** (Cmd op een Mac), he
 
 Klik op **Nieuwe makelaar**, vul de fiche in en klik op **Bewaren**. De makelaar komt onder uw kantoor te staan en de fiche blijft open, zodat u hem meteen [portaaltoegang](#portaaltoegang) kunt geven.
 
-![De fiche van een makelaar: bovenaan de identiteit met rechtsvorm, relatie, documenttaal, naam, ondernemingsnummer en rijksregisternummer, daaronder adres en contact, de afspraak met het standaard percentage, het direct deel, de spreiding en de IBAN, en onderaan de status.](../images/portaal-makelaar-fiche.png "De fiche van een makelaar"){ .volle-breedte }
+![De fiche van een makelaar: bovenaan de identiteit met rechtsvorm, relatie, documenttaal, naam, ondernemingsnummer en rijksregisternummer, daaronder adres en contact, de afspraak met het standaard percentage, het direct deel, de spreiding en de IBAN, de status, de vervanging, en onderaan de losse vergoedingen.](../images/portaal-makelaar-fiche.png "De fiche van een makelaar"){ .volle-breedte }
 
 | Veld | Wat het betekent |
 |---|---|

@@ -306,6 +306,9 @@ const SCHOTEN = [
   ['mailsjablonen',                '/administration/mail-templates'],
   ['verzendadressen',              '/administration/sender-addresses'],
   ['mailmonitoring',               '/administration/mail-monitoring'],
+  // CS-272 stap 1 (1.255.0). Vraagt adm-creditsoft/dev/beeldronde/oude-leads-demo.sql: een gewone demo heeft geen leads ouder dan twee jaar.
+  // ⚠️ Na het schot de data weer weg (zelfde script, weg=1), anders staan ze ook op leads-lijst.
+  ['oude-leads',                   '/administration/old-leads'],
   ['rollen',                       '/administration/roles', async p => {
       // ⚠️ KLANT KIEZEN EN DE SYSTEEMROL OPENEN (30/09/2026). Zonder dat toont het scherm enkel de uitleg en een lege
       //    keuzelijst — en DAT stond sinds cae71575 in de handleiding, onder een beschrijving van drie kolommen. De
@@ -516,7 +519,21 @@ const SCHOTEN = [
   // 1.205.0: de klantgegevens. Haar eerste vorm staat met de hand in beeldvorm.json: een nieuw beeld heeft nog geen PNG.
   ['portaal-klantgegevens',        `/portal-intermediary/klanten/${ID.klantPortaal}?dossier=${ID.dossierKlantPortaal}`],
   ['portaal-makelaars',            '/portal-intermediary/makelaars'],
-  ['portaal-makelaar-fiche',       `/portal-intermediary/makelaars/${ID.makelaarPortaal}`],
+  // 1.255.0: het blok Losse vergoedingen onderaan (CS-72). Het recept geeft er één, via het scherm, als er nog geen staat: dan heeft het kaartje
+  // een echte stand en echte maanden. Een tweede ronde vindt ze en geeft er geen bij.
+  ['portaal-makelaar-fiche',       `/portal-intermediary/makelaars/${ID.makelaarPortaal}`, async p => {
+      const blok = p.locator('.losse-vergoedingen');
+      await blok.waitFor({ timeout: 15000 });
+      await blok.locator('.vergoeding-rij, .vergoeding-geen').first().waitFor({ timeout: 15000 });
+      if (await blok.locator('.vergoeding-geen').count()) {
+        const typ = async (k, w) => { await blok.locator(`.${k} input`).first().click(); await p.keyboard.press('ControlOrMeta+a'); await p.keyboard.type(w, { delay: 40 }); await p.keyboard.press('Tab'); await p.waitForTimeout(400); };
+        await typ('vergoeding-omschrijving', 'Tussenkomst beurs Oostende'); await typ('vergoeding-bedrag', '125'); await typ('vergoeding-maanden', '6');
+        await blok.locator('.vergoeding-geef').click();
+        await p.locator('.dxbl-popup:visible, .dxbl-modal:visible').last().getByRole('button', { name: /Vergoeding geven|Accorder l'indemnité/ }).click();
+        await blok.locator('.vergoeding-rij').first().waitFor({ timeout: 15000 });
+        await p.goto(p.url()); await blok.locator('.vergoeding-rij').first().waitFor({ timeout: 15000 });   // zonder de melding en zonder de resten van het formulier
+      }
+  }],
   ['portaal-commissies',           '/portal-intermediary/commissies'],
   ['portaal-documenten',           '/portal-intermediary/documenten'],
   // CS-140 (20/12/2026): Mijn profiel. Haar eerste vorm staat met de hand in beeldvorm.json: een nieuw beeld heeft nog geen PNG.
@@ -1671,7 +1688,10 @@ const VERWACHT = {
   // DATA: een makelaar in de lijst. De titel staat er ook boven de melding voor wie dit scherm niet mag openen.
   'portaal-makelaars':          /Sint-Niklaas 61/,
   // Een veld dat enkel op het formulier staat, niet op "Deze makelaar is niet beschikbaar".
-  'portaal-makelaar-fiche':     /Standaard percentage|Pourcentage standard/,
+  // En het gegeven kaartje onderaan (1.255.0): het blok staat er ook zonder één vergoeding.
+  'portaal-makelaar-fiche':     /(Standaard percentage|Pourcentage standard)[\s\S]*Tussenkomst beurs Oostende/,
+  // DATA: een lege lijst of een uitgezette instelling toont dezelfde titel.
+  'oude-leads':                 /Bogaert[\s\S]*Vandamme/,
   // De groep met de velden die de aanbrenger zelf wijzigt: staat enkel op het formulier, niet boven "hangt aan geen enkele
   // aanbrengerfiche" en niet bij een laadfout (de titel Mijn profiel staat er wel boven allebei).
   'portaal-profiel':            /Adres en telefoon|Adresse et téléphone/,

@@ -2025,8 +2025,8 @@
   "portaal-makelaar-fiche": {
     "route": "/portal-intermediary/makelaars/5a09da98-9e26-4bd5-94aa-9153348607c4",
     "app": {
-      "sha": "7989cc0424f50cdfda6105aa785bf6bd17f2fee1",
-      "vuil": false
+      "sha": "70a4149933d10f5be248dac2a4659101bba9fd74",
+      "vuil": true
     }
   },
   "portaal-makelaars-fr": {
@@ -2039,8 +2039,8 @@
   "portaal-makelaar-fiche-fr": {
     "route": "/portal-intermediary/makelaars/5a09da98-9e26-4bd5-94aa-9153348607c4",
     "app": {
-      "sha": "7989cc0424f50cdfda6105aa785bf6bd17f2fee1",
-      "vuil": false
+      "sha": "70a4149933d10f5be248dac2a4659101bba9fd74",
+      "vuil": true
     }
   },
   "betrokken-personen-lijst": {
@@ -2433,6 +2433,20 @@
     "app": {
       "sha": "7989cc0424f50cdfda6105aa785bf6bd17f2fee1",
       "vuil": false
+    }
+  },
+  "oude-leads": {
+    "route": "/administration/old-leads",
+    "app": {
+      "sha": "70a4149933d10f5be248dac2a4659101bba9fd74",
+      "vuil": true
+    }
+  },
+  "oude-leads-fr": {
+    "route": "/administration/old-leads",
+    "app": {
+      "sha": "70a4149933d10f5be248dac2a4659101bba9fd74",
+      "vuil": true
     }
   }
 }

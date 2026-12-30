@@ -36,6 +36,8 @@ niet op de lijst.
 
 ## Wat u in de lijst ziet
 
+![Het scherm Oude leads: bovenaan de instelling met het aantal maanden zonder contact, daaronder de lijst met per lead de naam, het laatste contact, wat u bewaart en of er nog iets loopt.](../images/oude-leads.png "De lijst met oude leads"){ .volle-breedte }
+
 - **Laatste contact**: de datum volgens de tabel hierboven. De oudste staan bovenaan.
 - **Wat u bewaart**: hoeveel gesprekken, notities, mails, taken, afspraken en bijlagen er aan de lead hangen, ook die in de
   prullenbak.
