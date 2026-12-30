@@ -271,7 +271,7 @@ Klopt een definitieve factuur niet, dan maakt u een **creditnota**. Een factuur 
 
 Op de factuur staat de creditnota daarna bij **Gecrediteerd**, en het openstaande bedrag daalt. Samen kunnen de creditnota's van een factuur niet meer bedragen dan de factuur zelf. Is de factuur volledig rechtgezet, dan verdwijnt de knop.
 
-Heeft de klant al een creditnota die aan geen enkele factuur hangt en nog openstaat, dan vraagt CreditSoft eerst of u toch een nieuwe wilt maken. Kijk dan na of die creditnota deze factuur al rechtzet.
+Heeft de klant al een creditnota die aan geen enkele factuur hangt, dan vraagt CreditSoft eerst of u toch een nieuwe wilt maken. Kijk dan na of die creditnota deze factuur al rechtzet, ook als ze al terugbetaald is: anders krijgt de klant zijn geld twee keer.
 
 Een tweede creditnota voor dezelfde factuur begint opnieuw met **alle** lijnen van de factuur, ook wat al rechtgezet is. Zou ze samen met de vorige meer rechtzetten dan de factuur, dan zegt de melding bovenaan het klad hoeveel er nog kan: *een totaal van ten hoogste … € (wat van de factuur nog niet gecrediteerd is)*. Verlaag de bedragen tot ze daarbinnen blijven.
 

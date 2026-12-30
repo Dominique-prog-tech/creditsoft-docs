@@ -272,7 +272,7 @@ Si une facture définitive n'est pas correcte, vous créez une **note de crédit
 
 Sur la facture, la note de crédit figure ensuite sous **Crédité**, et le montant ouvert diminue. Ensemble, les notes de crédit d'une facture ne peuvent pas dépasser la facture elle-même. Quand la facture est entièrement corrigée, le bouton disparaît.
 
-Si le client a déjà une note de crédit liée à aucune facture et encore ouverte, CreditSoft vous demande d'abord si vous voulez quand même en créer une nouvelle. Vérifiez alors si cette note de crédit corrige déjà cette facture.
+Si le client a déjà une note de crédit qui n'est liée à aucune facture, CreditSoft vous demande d'abord si vous voulez quand même en créer une nouvelle. Vérifiez alors si cette note de crédit corrige déjà cette facture, même si elle est déjà remboursée : sinon, le client récupère son argent deux fois.
 
 Une deuxième note de crédit pour la même facture reprend à nouveau **toutes** les lignes de la facture, y compris ce qui est déjà corrigé. Si, avec les précédentes, elle corrigeait plus que la facture, le message en haut du brouillon indique ce qui reste possible : *un total de … € au maximum (ce qui n'est pas encore crédité sur la facture)*. Réduisez les montants jusqu'à rester dans cette limite.
 
