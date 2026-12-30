@@ -131,6 +131,8 @@ Onderaan een definitieve factuur staat:
 Daaronder staat het blok **Betalingen**, met de betaalstatus: *Open*, *Deels betaald*, *Betaald* of *Verrekend*.
 
 - **Volledig betaald** boekt in één klik wat er nog openstaat, op vandaag, per overschrijving.
+- Boekte een collega intussen een betaling op dezelfde factuur, dan zegt CreditSoft dat vóór het iets bewaart, met het bedrag en de datum. Is het
+  dezelfde betaling, kies dan **Annuleren**. Is het een andere, klik dan opnieuw op **Bewaren**.
 - **Betaling ingeven…** opent een venster met de **datum** (standaard vandaag), het **bedrag** (standaard wat er openstaat), de **betaalwijze** en eventueel een **referentie** en een **opmerking**.
 - Met **Wijzigen** en **Verwijderen** past u een betaling aan. Een verwijderde betaling blijft bewaard: in de historiek van de factuur en in het actielogboek.
 

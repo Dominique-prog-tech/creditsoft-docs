@@ -132,6 +132,8 @@ En bas d'une facture définitive figurent :
 En dessous figure le bloc **Paiements**, avec le statut de paiement : *Ouverte*, *Partiellement payée*, *Payée* ou *Compensée*.
 
 - **Payée intégralement** enregistre en un clic ce qui reste ouvert, à la date du jour, par virement.
+- Si un collègue a entre-temps enregistré un paiement sur la même facture, CreditSoft le signale avant d'enregistrer, avec le montant et la date. S'il
+  s'agit du même paiement, choisissez **Annuler**. S'il s'agit d'un autre, cliquez à nouveau sur **Enregistrer**.
 - **Saisir un paiement…** ouvre une fenêtre avec la **date** (par défaut aujourd'hui), le **montant** (par défaut ce qui reste ouvert), le **mode de paiement** et éventuellement une **référence** et une **remarque**.
 - **Modifier** et **Supprimer** adaptent un paiement. Un paiement supprimé reste conservé : dans l'historique de la facture et dans le journal des actions.
 
