@@ -280,7 +280,7 @@ Sur la fiche d'une note de crédit figure le bloc **Correction** : la facture qu
 
 ## Factures avec l'étiquette « Du programme précédent »
 
-Les factures qui portent cette étiquette sont en lecture seule. Elles n'ont pas de PDF : l'original existe déjà. **Créer une note de crédit** reste possible — c'est ainsi que vous annulez une facture encore ouverte.
+Les factures qui portent cette étiquette sont en lecture seule. Elles n'ont pas de PDF : l'original existe déjà. **Créer une note de crédit** reste possible — c'est ainsi que vous annulez une facture encore ouverte. Si une proposition attend encore pour cette facture dans [Lier les notes de crédit](creditnotas-koppelen.md), examinez-la d'abord.
 
 Vous pouvez aussi y saisir des **paiements**. Un paiement repris de l'ancien programme porte l'étiquette *Repris* : il se modifie ou se supprime là-bas, pas ici. Une prochaine reprise annulerait sinon votre modification.
 

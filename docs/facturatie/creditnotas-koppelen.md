@@ -18,6 +18,8 @@ Per creditnota staat hier de factuur die er **eenduidig** bij past: dezelfde kla
 - **Niet koppelen** legt het voorstel weg. Het komt niet terug.
 - **Alles bevestigen** doet het voor de hele lijst.
 
+Zolang een voorstel hier staat, kunt u van die factuur geen nieuwe creditnota maken: ze is wellicht al rechtgezet. Bevestig het voorstel, of kies **Niet koppelen** als het niet klopt. Daarna werkt **Creditnota maken** weer.
+
 Kreeg een creditnota geen voorstel, of was het voorstel fout? Open de creditnota en koppel ze daar, in het blok **Rechtzetting**, met **Koppelen aan een factuur…**. Daar maakt u een koppeling ook ongedaan.
 
 ## Zie ook

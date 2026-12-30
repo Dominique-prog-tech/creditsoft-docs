@@ -279,7 +279,7 @@ Op de fiche van een creditnota staat het blok **Rechtzetting**: welke factuur ze
 
 ## Facturen met het label "Uit het vorige programma"
 
-Facturen met dit label kunt u enkel lezen. Ze krijgen geen pdf: het origineel bestaat al. **Creditnota maken** kan wel — zo annuleert u een factuur die nog openstaat.
+Facturen met dit label kunt u enkel lezen. Ze krijgen geen pdf: het origineel bestaat al. **Creditnota maken** kan wel — zo annuleert u een factuur die nog openstaat. Staat er voor die factuur nog een voorstel klaar bij [Creditnota's koppelen](creditnotas-koppelen.md), beoordeel dat dan eerst.
 
 U kunt er ook **betalingen** op ingeven. Een betaling die uit het vorige programma overgenomen is, draagt het label *Overgenomen*: die wijzigt of verwijdert u daar, niet hier. Een volgende overname zou uw wijziging anders terugdraaien.
 

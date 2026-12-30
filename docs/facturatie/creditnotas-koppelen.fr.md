@@ -18,6 +18,8 @@ Pour chaque note de crédit, vous voyez ici la facture qui lui correspond **sans
 - **Ne pas lier** écarte la proposition. Elle ne reviendra pas.
 - **Tout confirmer** le fait pour toute la liste.
 
+Tant qu'une proposition figure ici, vous ne pouvez pas créer de nouvelle note de crédit pour cette facture : elle est peut-être déjà corrigée. Confirmez la proposition, ou choisissez **Ne pas lier** si elle est erronée. **Créer une note de crédit** fonctionne ensuite à nouveau.
+
 Une note de crédit sans proposition, ou une proposition erronée ? Ouvrez la note de crédit et liez-la là, dans le bloc **Correction**, avec **Lier à une facture…**. C'est là aussi que vous annulez une liaison.
 
 ## Voir aussi
