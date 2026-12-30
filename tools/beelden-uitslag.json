@@ -198,8 +198,8 @@
   "platformbeheer-hub": {
     "route": "/administration",
     "app": {
-      "sha": "7989cc0424f50cdfda6105aa785bf6bd17f2fee1",
-      "vuil": false
+      "sha": "70a4149933d10f5be248dac2a4659101bba9fd74",
+      "vuil": true
     }
   },
   "bedrijfsfiche": {
@@ -814,8 +814,8 @@
   "platformbeheer-hub-fr": {
     "route": "/administration",
     "app": {
-      "sha": "7989cc0424f50cdfda6105aa785bf6bd17f2fee1",
-      "vuil": false
+      "sha": "70a4149933d10f5be248dac2a4659101bba9fd74",
+      "vuil": true
     }
   },
   "bedrijfsfiche-fr": {
