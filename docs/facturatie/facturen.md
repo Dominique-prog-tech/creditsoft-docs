@@ -138,7 +138,7 @@ Daaronder staat het blok **Betalingen**, met de betaalstatus: *Open*, *Deels bet
 
 Op een **creditnota** die aan geen factuur hangt, heet het blok **Terugbetalingen**, met de knoppen **Volledig terugbetaald** en **Terugbetaling ingeven…**: daar boekt u wat u de klant terugbetaalde. Een creditnota die aan haar factuur gekoppeld is, is daarin verrekend; daar valt niets te betalen.
 
-Heeft die klant nog een factuur openstaan, dan vraagt CreditSoft eerst of u toch wilt terugbetalen. Zet de creditnota die factuur recht, betaal dan niets terug, maar koppel ze in het blok **Rechtzetting**.
+Heeft die klant nog een factuur openstaan, dan vraagt CreditSoft eerst of u toch wilt terugbetalen. Zet de creditnota die factuur recht, betaal dan nog niets terug, maar koppel ze eerst in het blok **Rechtzetting**. Daarna ziet u of er nog iets terug moet.
 
 !!! info "Wat niet kan"
     - **Meer ingeven dan er openstaat.** Het venster zegt hoeveel er nog openstaat.

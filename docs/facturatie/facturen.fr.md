@@ -139,7 +139,7 @@ En dessous figure le bloc **Paiements**, avec le statut de paiement : *Ouverte*,
 
 Sur une **note de crédit** liée à aucune facture, le bloc s'appelle **Remboursements**, avec les boutons **Remboursée intégralement** et **Saisir un remboursement…** : vous y enregistrez ce que vous avez remboursé au client. Une note de crédit liée à sa facture y est compensée ; il n'y a rien à payer.
 
-Si ce client a encore une facture ouverte, CreditSoft vous demande d'abord si vous voulez quand même rembourser. Si la note de crédit corrige cette facture, ne remboursez rien, mais liez-la dans le bloc **Correction**.
+Si ce client a encore une facture ouverte, CreditSoft vous demande d'abord si vous voulez quand même rembourser. Si la note de crédit corrige cette facture, ne remboursez encore rien, mais liez-la d'abord dans le bloc **Correction**. Vous verrez ensuite s'il reste un montant à rembourser.
 
 !!! info "Ce qui n'est pas possible"
     - **Saisir plus que le montant ouvert.** La fenêtre indique combien il reste ouvert.
