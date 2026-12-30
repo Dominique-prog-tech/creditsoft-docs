@@ -10,7 +10,7 @@ Op het scherm [Facturen](facturen.md) staat de knop **Creditnota's koppelen**, m
 
 ## De voorstellen
 
-![Het scherm Creditnota's koppelen met één voorstel: de creditnota met haar nummer, datum en omschrijving, de factuur als link, de klant en het bedrag, en rechts de knop Bevestigen met drie puntjes ernaast voor Niet koppelen; bovenaan de knop Alles bevestigen.](../images/creditnotas-koppelen.png "Een creditnota en de factuur die ze rechtzet"){ .volle-breedte }
+![Het scherm Creditnota's koppelen met één voorstel: de creditnota met haar nummer, datum en omschrijving, de factuur als link, de klant en het bedrag, en rechts de knoppen Bevestigen en Niet koppelen; bovenaan de knop Alles bevestigen.](../images/creditnotas-koppelen.png "Een creditnota en de factuur die ze rechtzet"){ .volle-breedte }
 
 Per creditnota staat hier de factuur die er **eenduidig** bij past: dezelfde klant, hetzelfde bedrag, onbetaald en ouder dan de creditnota. De omschrijving van de creditnota staat erbij — vaak noemt die zelf de factuur, zodat u het voorstel kan nakijken.
 
@@ -18,7 +18,7 @@ Per creditnota staat hier de factuur die er **eenduidig** bij past: dezelfde kla
 - **Niet koppelen** legt het voorstel weg. Het komt niet terug.
 - **Alles bevestigen** doet het voor de hele lijst.
 
-Zolang een voorstel hier staat, kunt u van die factuur geen nieuwe creditnota maken: ze is wellicht al rechtgezet. Bevestig het voorstel, of kies **Niet koppelen** als het niet klopt. Daarna werkt **Creditnota maken** weer.
+Zolang een voorstel hier staat, kunt u van die factuur geen nieuwe creditnota maken: ze is wellicht al rechtgezet. Bevestig het voorstel, of kies **Niet koppelen** als het niet klopt. Daarna werkt **Creditnota maken** weer. Ook een terugbetaling boekt u pas nadat het voorstel beoordeeld is.
 
 Kreeg een creditnota geen voorstel, of was het voorstel fout? Open de creditnota en koppel ze daar, in het blok **Rechtzetting**, met **Koppelen aan een factuur…**. Daar maakt u een koppeling ook ongedaan.
 

@@ -1766,14 +1766,14 @@
   "creditnotas-koppelen": {
     "route": "/facturen/koppels",
     "app": {
-      "sha": "7989cc0424f50cdfda6105aa785bf6bd17f2fee1",
+      "sha": "231bfa3edf3bb20bf0cc10634bb61fd528ffb91e",
       "vuil": false
     }
   },
   "creditnotas-koppelen-fr": {
     "route": "/facturen/koppels",
     "app": {
-      "sha": "7989cc0424f50cdfda6105aa785bf6bd17f2fee1",
+      "sha": "231bfa3edf3bb20bf0cc10634bb61fd528ffb91e",
       "vuil": false
     }
   },
