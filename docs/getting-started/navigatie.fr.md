@@ -102,9 +102,9 @@ question en langage courant et recevez un tableau. Six questions sont préparée
 
 | Question | Ce que vous obtenez |
 |---|---|
-| Dossiers par statut | Nombre de dossiers de crédit par statut sur une période — comptés sur la date d'encodage ou la date d'acte |
+| Dossiers par statut | Nombre de dossiers de crédit par statut sur une période. Sur la date d'encodage, seuls comptent les dossiers sans acte ; sur la date d'acte, seuls ceux qui en ont un |
 | Introduits par mois | Nombre de dossiers introduits par mois, avec le montant total du crédit |
-| Dossiers actés | Les dossiers avec un acte sur une période, avec le prêteur, le montant et la date d'acte |
+| Dossiers actés | Les dossiers avec un acte sur une période qui ne sont pas encore réalisés, avec le prêteur, le montant et la date d'acte |
 | Dossiers réalisés | Les dossiers réalisés sur une période, avec le montant du crédit par dossier |
 | Par apporteur | Ce que chaque apporteur a rapporté : nombre de dossiers et montant du crédit |
 | Par prêteur | Ce qui a été réalisé par prêteur, avec la quotité moyenne |

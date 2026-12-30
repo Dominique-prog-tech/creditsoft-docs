@@ -99,9 +99,9 @@ gewone taal en krijgt een tabel terug. Zes vragen zijn voorbereid:
 
 | Vraag | Wat u krijgt |
 |---|---|
-| Dossiers per status | Aantal kredietdossiers per status in een periode — te tellen op ingavedatum of op aktedatum |
+| Dossiers per status | Aantal kredietdossiers per status in een periode. Op ingavedatum telt enkel wat nog geen akte heeft, op aktedatum enkel wat er een heeft |
 | Ingediend per maand | Aantal ingediende dossiers per maand, met het totale kredietbedrag |
-| Geakteerde dossiers | De dossiers met een akte in een periode, met kredietverstrekker, bedrag en aktedatum |
+| Geakteerde dossiers | De dossiers met een akte in een periode die nog niet gerealiseerd zijn, met kredietverstrekker, bedrag en aktedatum |
 | Gerealiseerde dossiers | De gerealiseerde dossiers in een periode, met het kredietbedrag per dossier |
 | Per aanbrenger | Wat elke aanbrenger opbracht: aantal dossiers en kredietbedrag |
 | Per kredietverstrekker | Wat er per kredietverstrekker gerealiseerd is, met de gemiddelde quotiteit |
